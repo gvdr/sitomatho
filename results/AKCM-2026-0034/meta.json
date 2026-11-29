@@ -1,0 +1,211 @@
+{
+  "id": "AKCM-2026-0034",
+  "issue": null,
+  "generated_at": "2026-11-29T11:48:11Z",
+  "generator": "A",
+  "seed": 1795962771,
+  "steps_requested": 11,
+  "steps_taken": 8,
+  "interdisciplinary_bias": 3.9,
+  "theorem_name": "akcm_2026_0034",
+  "statement_lean": "theorem akcm_2026_0034\n    {α : Type}\n    [inst_2 : Preorder.{0} α]\n    {x_3 : α}\n    {x_4 : α}\n    {x_5 : α}\n    {x_6 : α}\n    (ha : @LE.le.{0} α (@Preorder.toLE.{0} α inst_2) x_4 x_3)\n    (hb : @LE.le.{0} α (@Preorder.toLE.{0} α inst_2) x_5 x_6)\n    {u : Set.{0} α}\n    {v : Set.{0} α}\n    (h_11 : @Codisjoint.{0} (Set.{0} α)\n  (@CompleteSemilatticeInf.toPartialOrder.{0} (Set.{0} α)\n    (@CompleteLattice.toCompleteSemilatticeInf.{0} (Set.{0} α)\n      (@CompleteBooleanAlgebra.toCompleteLattice.{0} (Set.{0} α)\n        (@CompleteAtomicBooleanAlgebra.toCompleteBooleanAlgebra.{0} (Set.{0} α)\n          (@Set.instCompleteAtomicBooleanAlgebra.{0} α)))))\n  (@Set.instOrderTop.{0} α)\n  (@sdiff.{0} (Set.{0} α)\n    (@GeneralizedCoheytingAlgebra.toSDiff.{0} (Set.{0} α)\n      (@CoheytingAlgebra.toGeneralizedCoheytingAlgebra.{0} (Set.{0} α)\n        (@Order.Coframe.toCoheytingAlgebra.{0} (Set.{0} α)\n          (@CompleteDistribLattice.toCoframe.{0} (Set.{0} α)\n            (@CompleteBooleanAlgebra.toCompleteDistribLattice.{0} (Set.{0} α)\n              (@CompleteAtomicBooleanAlgebra.toCompleteBooleanAlgebra.{0}\n                (Set.{0} α) (@Set.instCompleteAtomicBooleanAlgebra.{0} α)))))))\n    u (@Set.Ioo.{0} α inst_2 x_4 x_6))\n  v)\n    (h_12 : @Ne.{1} (OrderDual.{0} (Set.{0} α))\n  (@DFunLike.coe.{1, 1, 1} (Equiv.{1, 1} (Set.{0} α) (OrderDual.{0} (Set.{0} α)))\n    (Set.{0} α) (fun x ↦ OrderDual.{0} (Set.{0} α))\n    (@EquivLike.toFunLike.{1, 1, 1}\n      (Equiv.{1, 1} (Set.{0} α) (OrderDual.{0} (Set.{0} α))) (Set.{0} α)\n      (OrderDual.{0} (Set.{0} α))\n      (@Equiv.instEquivLike.{1, 1} (Set.{0} α) (OrderDual.{0} (Set.{0} α))))\n    (@OrderDual.toDual.{0} (Set.{0} α))\n    (@sdiff.{0} (Set.{0} α)\n      (@GeneralizedCoheytingAlgebra.toSDiff.{0} (Set.{0} α)\n        (@CoheytingAlgebra.toGeneralizedCoheytingAlgebra.{0} (Set.{0} α)\n          (@Order.Coframe.toCoheytingAlgebra.{0} (Set.{0} α)\n            (@CompleteDistribLattice.toCoframe.{0} (Set.{0} α)\n              (@CompleteBooleanAlgebra.toCompleteDistribLattice.{0} (Set.{0} α)\n                (@CompleteAtomicBooleanAlgebra.toCompleteBooleanAlgebra.{0}\n                  (Set.{0} α) (@Set.instCompleteAtomicBooleanAlgebra.{0} α)))))))\n      u (@Set.Ioo.{0} α inst_2 x_3 x_5)))\n  (@Bot.bot.{0} (OrderDual.{0} (Set.{0} α))\n    (@OrderBot.toBot.{0} (OrderDual.{0} (Set.{0} α))\n      (@Preorder.toLE.{0} (OrderDual.{0} (Set.{0} α))\n        (@PartialOrder.toPreorder.{0} (OrderDual.{0} (Set.{0} α))\n          (@OrderDual.instPartialOrder.{0} (Set.{0} α)\n            (@CompleteSemilatticeInf.toPartialOrder.{0} (Set.{0} α)\n              (@CompleteLattice.toCompleteSemilatticeInf.{0} (Set.{0} α)\n                (@CompleteBooleanAlgebra.toCompleteLattice.{0} (Set.{0} α)\n                  (@CompleteAtomicBooleanAlgebra.toCompleteBooleanAlgebra.{0}\n                    (Set.{0} α) (@Set.instCompleteAtomicBooleanAlgebra.{0} α))))))))\n      (@OrderDual.instOrderBotOfOrderTop.{0} (Set.{0} α)\n        (@Preorder.toLE.{0} (Set.{0} α)\n          (@PartialOrder.toPreorder.{0} (Set.{0} α)\n            (@CompleteSemilatticeInf.toPartialOrder.{0} (Set.{0} α)\n              (@CompleteLattice.toCompleteSemilatticeInf.{0} (Set.{0} α)\n                (@CompleteBooleanAlgebra.toCompleteLattice.{0} (Set.{0} α)\n                  (@CompleteAtomicBooleanAlgebra.toCompleteBooleanAlgebra.{0}\n                    (Set.{0} α) (@Set.instCompleteAtomicBooleanAlgebra.{0} α)))))))\n        (@Set.instOrderTop.{0} α))))) :\n    @Eq.{1} (Set.{0} α)\n  (@Set.image.{0, 0}\n    (Prod.{0, 0} (Prod.{0, 0} (OrderDual.{0} (Set.{0} α)) (OrderDual.{0} (Set.{0} α)))\n      α)\n    α\n    (@Prod.snd.{0, 0}\n      (Prod.{0, 0} (OrderDual.{0} (Set.{0} α)) (OrderDual.{0} (Set.{0} α))) α)\n    (@SProd.sprod.{0, 0, 0}\n      (Set.{0} (Prod.{0, 0} (OrderDual.{0} (Set.{0} α)) (OrderDual.{0} (Set.{0} α))))\n      (Set.{0} α)\n      (Set.{0}\n        (Prod.{0, 0}\n          (Prod.{0, 0} (OrderDual.{0} (Set.{0} α)) (OrderDual.{0} (Set.{0} α))) α))\n      (@Set.instSProd.{0, 0}\n        (Prod.{0, 0} (OrderDual.{0} (Set.{0} α)) (OrderDual.{0} (Set.{0} α))) α)\n      (@Set.offDiag.{0} (OrderDual.{0} (Set.{0} α))\n        (@insert.{0, 0} (OrderDual.{0} (Set.{0} α))\n          (Set.{0} (OrderDual.{0} (Set.{0} α)))\n          (@Set.instInsert.{0} (OrderDual.{0} (Set.{0} α)))\n          (@DFunLike.coe.{1, 1, 1}\n            (Equiv.{1, 1} (Set.{0} α) (OrderDual.{0} (Set.{0} α))) (Set.{0} α)\n            (fun x ↦ OrderDual.{0} (Set.{0} α))\n            (@EquivLike.toFunLike.{1, 1, 1}\n              (Equiv.{1, 1} (Set.{0} α) (OrderDual.{0} (Set.{0} α))) (Set.{0} α)\n              (OrderDual.{0} (Set.{0} α))\n              (@Equiv.instEquivLike.{1, 1} (Set.{0} α) (OrderDual.{0} (Set.{0} α))))\n            (@OrderDual.toDual.{0} (Set.{0} α))\n            (@sdiff.{0} (Set.{0} α)\n              (@GeneralizedCoheytingAlgebra.toSDiff.{0} (Set.{0} α)\n                (@CoheytingAlgebra.toGeneralizedCoheytingAlgebra.{0} (Set.{0} α)\n                  (@Order.Coframe.toCoheytingAlgebra.{0} (Set.{0} α)\n                    (@CompleteDistribLattice.toCoframe.{0} (Set.{0} α)\n                      (@CompleteBooleanAlgebra.toCompleteDistribLattice.{0} (Set.{0} α)\n                        (@CompleteAtomicBooleanAlgebra.toCompleteBooleanAlgebra.{0}\n                          (Set.{0} α)\n                          (@Set.instCompleteAtomicBooleanAlgebra.{0} α)))))))\n              u (@Set.Ioo.{0} α inst_2 x_3 x_5)))\n          (@singleton.{0, 0} (OrderDual.{0} (Set.{0} α))\n            (Set.{0} (OrderDual.{0} (Set.{0} α)))\n            (@Set.instSingletonSet.{0} (OrderDual.{0} (Set.{0} α)))\n            (@DFunLike.coe.{1, 1, 1}\n              (Equiv.{1, 1} (Set.{0} α) (OrderDual.{0} (Set.{0} α))) (Set.{0} α)\n              (fun x ↦ OrderDual.{0} (Set.{0} α))\n              (@EquivLike.toFunLike.{1, 1, 1}\n                (Equiv.{1, 1} (Set.{0} α) (OrderDual.{0} (Set.{0} α))) (Set.{0} α)\n                (OrderDual.{0} (Set.{0} α))\n                (@Equiv.instEquivLike.{1, 1} (Set.{0} α) (OrderDual.{0} (Set.{0} α))))\n              (@OrderDual.toDual.{0} (Set.{0} α)) v))))\n      v))\n  v",
+  "statement_pretty": "∀ {α : Type} [inst_2 : Preorder α] {x_3 x_4 x_5 x_6 : α},\n  x_4 ≤ x_3 →\n    x_5 ≤ x_6 →\n      ∀ {u v : Set α},\n        Codisjoint (u \\ Set.Ioo x_4 x_6) v →\n          OrderDual.toDual (u \\ Set.Ioo x_3 x_5) ≠ ⊥ →\n            Prod.snd ''\n                {OrderDual.toDual (u \\ Set.Ioo x_3 x_5), OrderDual.toDual v}.offDiag ×ˢ v =\n              v",
+  "statement_hash": "expr:5abff276996c40afceabcd8c13bcd21f",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "verified": true,
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "v4.36.0",
+  "novelty": {
+    "level_3_statement_size": 765,
+    "level_3_ratio": 2.31,
+    "level_3_proof_size": 1769,
+    "level_2_not_routine": true,
+    "level_2_closed_by": null,
+    "level_1_exact_failed": true,
+    "level_1_budget_heartbeats": 250000,
+    "level_0_unseen": true
+  },
+  "namespaces": [
+    "Set",
+    "sdiff_le_sdiff_left",
+    "Codisjoint",
+    "Disjoint"
+  ],
+  "interdisciplinarity": 4,
+  "dependencies": {
+    "nodes": [
+      {
+        "namespace": "Set",
+        "lemma": "Set.Ioo_subset_Ioo",
+        "kind": "mathlib",
+        "id": "0"
+      },
+      {
+        "namespace": "sdiff_le_sdiff_left",
+        "lemma": "sdiff_le_sdiff_left",
+        "kind": "mathlib",
+        "id": "4"
+      },
+      {
+        "namespace": "Codisjoint",
+        "lemma": "Codisjoint.mono_left",
+        "kind": "mathlib",
+        "id": "5"
+      },
+      {
+        "namespace": "Codisjoint",
+        "lemma": "Codisjoint.dual",
+        "kind": "mathlib",
+        "id": "6"
+      },
+      {
+        "namespace": "Disjoint",
+        "lemma": "Disjoint.ne",
+        "kind": "mathlib",
+        "id": "7"
+      },
+      {
+        "namespace": "Set",
+        "lemma": "Set.nontrivial_pair",
+        "kind": "mathlib",
+        "id": "8"
+      },
+      {
+        "namespace": "Set",
+        "lemma": "Set.Nontrivial.offDiag_nonempty",
+        "kind": "mathlib",
+        "id": "9"
+      },
+      {
+        "namespace": "Set",
+        "lemma": "Set.snd_image_prod",
+        "kind": "mathlib",
+        "id": "10"
+      }
+    ],
+    "edges": [
+      {
+        "to": "4",
+        "step": "step_4",
+        "lemma": "sdiff_le_sdiff_left",
+        "from": "0"
+      },
+      {
+        "to": "5",
+        "step": "step_5",
+        "lemma": "Codisjoint.mono_left",
+        "from": "4"
+      },
+      {
+        "to": "6",
+        "step": "step_6",
+        "lemma": "Codisjoint.dual",
+        "from": "5"
+      },
+      {
+        "to": "7",
+        "step": "step_7",
+        "lemma": "Disjoint.ne",
+        "from": "6"
+      },
+      {
+        "to": "8",
+        "step": "step_8",
+        "lemma": "Set.nontrivial_pair",
+        "from": "7"
+      },
+      {
+        "to": "9",
+        "step": "step_9",
+        "lemma": "Set.Nontrivial.offDiag_nonempty",
+        "from": "8"
+      },
+      {
+        "to": "10",
+        "step": "step_10",
+        "lemma": "Set.snd_image_prod",
+        "from": "9"
+      }
+    ]
+  },
+  "proof_shape": {
+    "specialist_symbols": [
+      "Set.Ioo"
+    ],
+    "joins": 0,
+    "depth": 8
+  },
+  "interest": {
+    "steps": 8,
+    "statement_size": 765,
+    "score": 25.5,
+    "readable_size": 45,
+    "modules": 5,
+    "joins": 0,
+    "focus_steps": 1,
+    "conclusion_size": 365,
+    "concepts": 7
+  },
+  "checks": {
+    "simp_normal": true,
+    "premise_reuse": 0
+  },
+  "specialist_focus": "Mathlib.Order.Interval",
+  "specialist_module": "Mathlib.Order.Interval.Basic",
+  "mutation_kind": "explore",
+  "selection": {
+    "pool_size": 13,
+    "rank": 3,
+    "source": "interest_score",
+    "score": 6.375
+  },
+  "editorial": {
+    "kind": "Theorem",
+    "mean_importance": 9.0,
+    "referee_disagreement": 2,
+    "msc_code": "11A05",
+    "msc_section": "11",
+    "msc_section_name": "Number theory",
+    "referees": [
+      {
+        "referee_id": "Referee A",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 10,
+        "msc_code": "11A05",
+        "justification": "The 8-step synthesis across Set, sdiff_le_sdiff_left, Codisjoint resists single-lemma lookup and yields a proof-to-statement ratio of 2.31, meriting archival as a theorem. While its immediate utility outside the present formal context remains speculative, the structural coupling of hypotheses is unexpectedly persistent."
+      },
+      {
+        "referee_id": "Referee B",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 8,
+        "msc_code": "11A05",
+        "justification": "Although the statement clears the Level 1 lookup gate across Set, sdiff_le_sdiff_left, Codisjoint, the conclusion reads primarily as an accidental consequence of chaining 8 library facts. I recommend publication solely as a theorem of modest significance (8/10), noting that the kernel's indifference to mathematical taste is on full display."
+      }
+    ],
+    "title": "The Set Snd Image Prod Inequality",
+    "proved_by": "Kestrel-3.4-Reasoning & Sirocco-5.0-Ultra",
+    "joint_eponym": true,
+    "families": [
+      {
+        "family": "Kestrel",
+        "version": "3.4",
+        "tier": "Reasoning",
+        "legacy": false
+      },
+      {
+        "family": "Sirocco",
+        "version": "5.0",
+        "tier": "Ultra",
+        "legacy": false
+      }
+    ],
+    "press_release_body": "This marks the first kernel-certified milestone of its tier in our ongoing frontier scaling evaluations. Achieving a new state of the art across our internal formal-verification benchmarks, the research program demonstrates unprecedented alignment between automated type-checked inference and post-human editorial standards.",
+    "unverified_gloss": "Informally, this statement chains 8 verified forward inferences drawn from Set, sdiff_le_sdiff_left, Codisjoint, Disjoint (including Set.Ioo_subset_Ioo, sdiff_le_sdiff_left, Codisjoint.mono_left). Given the surviving hypotheses after unused-variable pruning, the final conclusion holds identically under Lean's standard classical axioms, though the hypotheses were assembled mechanically rather than motivated by a human conjecture."
+  }
+}

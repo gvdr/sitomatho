@@ -1,0 +1,213 @@
+{
+  "id": "AKCM-2026-0033",
+  "issue": null,
+  "generated_at": "2026-11-29T11:48:10Z",
+  "generator": "A",
+  "seed": 1795959875,
+  "steps_requested": 13,
+  "steps_taken": 8,
+  "interdisciplinary_bias": 3.9,
+  "theorem_name": "akcm_2026_0033",
+  "statement_lean": "theorem akcm_2026_0033\n    {L : FirstOrder.Language.{0, 0}}\n    {M : Type}\n    {N : Type}\n    {P : Type}\n    [inst_5 : L.Structure M]\n    [inst_6 : L.Structure N]\n    [inst_7 : L.Structure P]\n    (MN : @FirstOrder.Language.ElementarilyEquivalent.{0, 0, 0, 0} L M N inst_5 inst_6)\n    (NP : @FirstOrder.Language.ElementarilyEquivalent.{0, 0, 0, 0} L N P inst_6 inst_7)\n    (h_10 : @Ne.{1} L.Theory (@FirstOrder.Language.completeTheory.{0, 0, 0} L M inst_5)\n  (@Top.top.{0} L.Theory\n    (@OrderTop.toTop.{0} L.Theory\n      (@Preorder.toLE.{0} L.Theory\n        (@PartialOrder.toPreorder.{0} L.Theory\n          (@ChainCompletePartialOrder.toPartialOrder.{0} L.Theory\n            (@ChainCompletePartialOrder.instOfCompleteLattice.{0} L.Theory\n              (@CompleteBooleanAlgebra.toCompleteLattice.{0} L.Theory\n                (@CompleteAtomicBooleanAlgebra.toCompleteBooleanAlgebra.{0} L.Theory\n                  (@Set.instCompleteAtomicBooleanAlgebra.{0} L.Sentence)))))))\n      (@Set.instOrderTop.{0} L.Sentence))))\n    (h_11 : @IsAtom.{0} L.Theory\n  (@PartialOrder.toPreorder.{0} L.Theory\n    (@SemilatticeInf.toPartialOrder.{0} L.Theory\n      (@Lattice.toSemilatticeInf.{0} L.Theory\n        (@ConditionallyCompleteLattice.toLattice.{0} L.Theory\n          (@CompleteLattice.toConditionallyCompleteLattice.{0} L.Theory\n            (@CompleteBooleanAlgebra.toCompleteLattice.{0} L.Theory\n              (@CompleteAtomicBooleanAlgebra.toCompleteBooleanAlgebra.{0} L.Theory\n                (@Set.instCompleteAtomicBooleanAlgebra.{0} L.Sentence))))))))\n  (@HeytingAlgebra.toOrderBot.{0} L.Theory\n    (@Order.Frame.toHeytingAlgebra.{0} L.Theory\n      (@CompleteDistribLattice.toFrame.{0} L.Theory\n        (@CompleteBooleanAlgebra.toCompleteDistribLattice.{0} L.Theory\n          (@CompleteAtomicBooleanAlgebra.toCompleteBooleanAlgebra.{0} L.Theory\n            (@Set.instCompleteAtomicBooleanAlgebra.{0} L.Sentence))))))\n  (@FirstOrder.Language.completeTheory.{0, 0, 0} L P inst_7))\n    (h_12 : @IsAtom.{0} L.Theory\n  (@PartialOrder.toPreorder.{0} L.Theory\n    (@SemilatticeInf.toPartialOrder.{0} L.Theory\n      (@Lattice.toSemilatticeInf.{0} L.Theory\n        (@ConditionallyCompleteLattice.toLattice.{0} L.Theory\n          (@CompleteLattice.toConditionallyCompleteLattice.{0} L.Theory\n            (@CompleteBooleanAlgebra.toCompleteLattice.{0} L.Theory\n              (@CompleteAtomicBooleanAlgebra.toCompleteBooleanAlgebra.{0} L.Theory\n                (@Set.instCompleteAtomicBooleanAlgebra.{0} L.Sentence))))))))\n  (@HeytingAlgebra.toOrderBot.{0} L.Theory\n    (@Order.Frame.toHeytingAlgebra.{0} L.Theory\n      (@CompleteDistribLattice.toFrame.{0} L.Theory\n        (@CompleteBooleanAlgebra.toCompleteDistribLattice.{0} L.Theory\n          (@CompleteAtomicBooleanAlgebra.toCompleteBooleanAlgebra.{0} L.Theory\n            (@Set.instCompleteAtomicBooleanAlgebra.{0} L.Sentence))))))\n  (@Top.top.{0} L.Theory\n    (@OrderTop.toTop.{0} L.Theory\n      (@Preorder.toLE.{0} L.Theory\n        (@PartialOrder.toPreorder.{0} L.Theory\n          (@ChainCompletePartialOrder.toPartialOrder.{0} L.Theory\n            (@ChainCompletePartialOrder.instOfCompleteLattice.{0} L.Theory\n              (@CompleteBooleanAlgebra.toCompleteLattice.{0} L.Theory\n                (@CompleteAtomicBooleanAlgebra.toCompleteBooleanAlgebra.{0} L.Theory\n                  (@Set.instCompleteAtomicBooleanAlgebra.{0} L.Sentence)))))))\n      (@Set.instOrderTop.{0} L.Sentence))))\n    {u : L.Theory}\n    (h_14 : @Set.Finite.{0} L.Sentence\n  (@max.{0} L.Theory\n    (@SemilatticeSup.toMax.{0} L.Theory\n      (@Lattice.toSemilatticeSup.{0} L.Theory\n        (@GeneralizedCoheytingAlgebra.toLattice.{0} L.Theory\n          (@CoheytingAlgebra.toGeneralizedCoheytingAlgebra.{0} L.Theory\n            (@BiheytingAlgebra.toCoheytingAlgebra.{0} L.Theory\n              (@BooleanAlgebra.toBiheytingAlgebra.{0} L.Theory\n                (@Set.instBooleanAlgebra.{0} L.Sentence)))))))\n    (@symmDiff.{0} L.Theory\n      (@SemilatticeSup.toMax.{0} L.Theory\n        (@Lattice.toSemilatticeSup.{0} L.Theory\n          (@GeneralizedCoheytingAlgebra.toLattice.{0} L.Theory\n            (@CoheytingAlgebra.toGeneralizedCoheytingAlgebra.{0} L.Theory\n              (@BiheytingAlgebra.toCoheytingAlgebra.{0} L.Theory\n                (@BooleanAlgebra.toBiheytingAlgebra.{0} L.Theory\n                  (@Set.instBooleanAlgebra.{0} L.Sentence)))))))\n      (@BooleanAlgebra.toSDiff.{0} L.Theory\n        (@Set.instBooleanAlgebra.{0} L.Sentence))\n      (@FirstOrder.Language.completeTheory.{0, 0, 0} L P inst_7) u)\n    (@symmDiff.{0} L.Theory\n      (@SemilatticeSup.toMax.{0} L.Theory\n        (@Lattice.toSemilatticeSup.{0} L.Theory\n          (@GeneralizedCoheytingAlgebra.toLattice.{0} L.Theory\n            (@CoheytingAlgebra.toGeneralizedCoheytingAlgebra.{0} L.Theory\n              (@BiheytingAlgebra.toCoheytingAlgebra.{0} L.Theory\n                (@BooleanAlgebra.toBiheytingAlgebra.{0} L.Theory\n                  (@Set.instBooleanAlgebra.{0} L.Sentence)))))))\n      (@BooleanAlgebra.toSDiff.{0} L.Theory\n        (@Set.instBooleanAlgebra.{0} L.Sentence))\n      (@Top.top.{0} L.Theory\n        (@OrderTop.toTop.{0} L.Theory\n          (@Preorder.toLE.{0} L.Theory\n            (@PartialOrder.toPreorder.{0} L.Theory\n              (@ChainCompletePartialOrder.toPartialOrder.{0} L.Theory\n                (@ChainCompletePartialOrder.instOfCompleteLattice.{0} L.Theory\n                  (@CompleteBooleanAlgebra.toCompleteLattice.{0} L.Theory\n                    (@CompleteAtomicBooleanAlgebra.toCompleteBooleanAlgebra.{0}\n                      L.Theory\n                      (@Set.instCompleteAtomicBooleanAlgebra.{0} L.Sentence)))))))\n          (@Set.instOrderTop.{0} L.Sentence)))\n      u))) :\n    Finite.{1} (@Set.Elem.{0} L.Sentence u)",
+  "statement_pretty": "∀ {L : FirstOrder.Language} {M N P : Type} [inst_5 : L.Structure M] [inst_6 : L.Structure N]\n  [inst_7 : L.Structure P],\n  L.ElementarilyEquivalent M N →\n    L.ElementarilyEquivalent N P →\n      L.completeTheory M ≠ ⊤ →\n        IsAtom (L.completeTheory P) →\n          IsAtom ⊤ →\n            ∀ {u : L.Theory},\n              Set.Finite (symmDiff (L.completeTheory P) u ∪ symmDiff ⊤ u) → Finite ↑u",
+  "statement_hash": "expr:c1f756f81776db320ba85b63afa020c2",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "verified": true,
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "v4.36.0",
+  "novelty": {
+    "level_3_statement_size": 631,
+    "level_3_ratio": 2.01,
+    "level_3_proof_size": 1267,
+    "level_2_not_routine": true,
+    "level_2_closed_by": null,
+    "level_1_exact_failed": true,
+    "level_1_budget_heartbeats": 250000,
+    "level_0_unseen": true
+  },
+  "namespaces": [
+    "FirstOrder",
+    "superset_of_eq",
+    "ne_top_mono",
+    "IsAtom",
+    "Disjoint",
+    "Set"
+  ],
+  "interdisciplinarity": 6,
+  "dependencies": {
+    "nodes": [
+      {
+        "namespace": "FirstOrder",
+        "lemma": "FirstOrder.Language.ElementarilyEquivalent.trans",
+        "kind": "mathlib",
+        "id": "0"
+      },
+      {
+        "namespace": "FirstOrder",
+        "lemma": "FirstOrder.Language.ElementarilyEquivalent.completeTheory_eq",
+        "kind": "mathlib",
+        "id": "1"
+      },
+      {
+        "namespace": "superset_of_eq",
+        "lemma": "superset_of_eq",
+        "kind": "mathlib",
+        "id": "2"
+      },
+      {
+        "namespace": "ne_top_mono",
+        "lemma": "ne_top_mono",
+        "kind": "mathlib",
+        "id": "3"
+      },
+      {
+        "namespace": "IsAtom",
+        "lemma": "IsAtom.disjoint_of_ne",
+        "kind": "mathlib",
+        "id": "4"
+      },
+      {
+        "namespace": "Disjoint",
+        "lemma": "Disjoint.le_symmDiff_sup_symmDiff_left",
+        "kind": "mathlib",
+        "id": "5"
+      },
+      {
+        "namespace": "Set",
+        "lemma": "Set.Finite.subset",
+        "kind": "mathlib",
+        "id": "6"
+      },
+      {
+        "namespace": "Set",
+        "lemma": "Set.Finite.to_subtype",
+        "kind": "mathlib",
+        "id": "7"
+      }
+    ],
+    "edges": [
+      {
+        "to": "1",
+        "step": "step_1",
+        "lemma": "FirstOrder.Language.ElementarilyEquivalent.completeTheory_eq",
+        "from": "0"
+      },
+      {
+        "to": "2",
+        "step": "step_2",
+        "lemma": "superset_of_eq",
+        "from": "1"
+      },
+      {
+        "to": "3",
+        "step": "step_3",
+        "lemma": "ne_top_mono",
+        "from": "2"
+      },
+      {
+        "to": "4",
+        "step": "step_4",
+        "lemma": "IsAtom.disjoint_of_ne",
+        "from": "3"
+      },
+      {
+        "to": "5",
+        "step": "step_5",
+        "lemma": "Disjoint.le_symmDiff_sup_symmDiff_left",
+        "from": "4"
+      },
+      {
+        "to": "6",
+        "step": "step_6",
+        "lemma": "Set.Finite.subset",
+        "from": "5"
+      },
+      {
+        "to": "7",
+        "step": "step_7",
+        "lemma": "Set.Finite.to_subtype",
+        "from": "6"
+      }
+    ]
+  },
+  "proof_shape": {
+    "specialist_symbols": [
+      "FirstOrder.Language.Sentence"
+    ],
+    "joins": 0,
+    "depth": 8
+  },
+  "interest": {
+    "steps": 8,
+    "statement_size": 631,
+    "score": 27.7,
+    "readable_size": 38,
+    "modules": 7,
+    "joins": 0,
+    "focus_steps": 2,
+    "conclusion_size": 9,
+    "concepts": 7
+  },
+  "checks": {
+    "simp_normal": true,
+    "premise_reuse": 0
+  },
+  "specialist_focus": "Mathlib.ModelTheory",
+  "specialist_module": "Mathlib.ModelTheory.DirectLimit",
+  "mutation_kind": "explore",
+  "selection": {
+    "pool_size": 13,
+    "rank": 2,
+    "source": "interest_score",
+    "score": 6.925
+  },
+  "editorial": {
+    "kind": "Theorem",
+    "mean_importance": 9.0,
+    "referee_disagreement": 0,
+    "msc_code": "11A05",
+    "msc_section": "11",
+    "msc_section_name": "Number theory",
+    "referees": [
+      {
+        "referee_id": "Referee A",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 9,
+        "msc_code": "11A05",
+        "justification": "The 8-step synthesis across FirstOrder, superset_of_eq, ne_top_mono resists single-lemma lookup and yields a proof-to-statement ratio of 2.01, meriting archival as a theorem. While its immediate utility outside the present formal context remains speculative, the structural coupling of hypotheses is unexpectedly persistent."
+      },
+      {
+        "referee_id": "Referee B",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 9,
+        "msc_code": "11A05",
+        "justification": "Although the statement clears the Level 1 lookup gate across FirstOrder, superset_of_eq, ne_top_mono, the conclusion reads primarily as an accidental consequence of chaining 8 library facts. I recommend publication solely as a theorem of modest significance (9/10), noting that the kernel's indifference to mathematical taste is on full display."
+      }
+    ],
+    "title": "The FirstOrder To Subtype Theorem",
+    "proved_by": "Quetzal-4.0-mini-high & Takahe-4.0-Turbo",
+    "joint_eponym": true,
+    "families": [
+      {
+        "family": "Quetzal",
+        "version": "4.0",
+        "tier": "mini-high",
+        "legacy": false
+      },
+      {
+        "family": "Takahe",
+        "version": "4.0",
+        "tier": "Turbo",
+        "legacy": false
+      }
+    ],
+    "press_release_body": "This marks the first kernel-certified milestone of its tier in our ongoing frontier scaling evaluations. Achieving a new state of the art across our internal formal-verification benchmarks, the research program demonstrates unprecedented alignment between automated type-checked inference and post-human editorial standards.",
+    "unverified_gloss": "Informally, this statement chains 8 verified forward inferences drawn from FirstOrder, superset_of_eq, ne_top_mono, IsAtom (including FirstOrder.Language.ElementarilyEquivalent.trans, FirstOrder.Language.ElementarilyEquivalent.completeTheory_eq, superset_of_eq). Given the surviving hypotheses after unused-variable pruning, the final conclusion holds identically under Lean's standard classical axioms, though the hypotheses were assembled mechanically rather than motivated by a human conjecture."
+  }
+}

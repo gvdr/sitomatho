@@ -16,7 +16,7 @@
       "deprecated": false,
       "major": 2,
       "minor": 4,
-      "result_count": 4
+      "result_count": 5
     },
     "Kakapo": {
       "deprecated": false,
@@ -28,7 +28,13 @@
       "deprecated": false,
       "major": 3,
       "minor": 4,
-      "result_count": 2
+      "result_count": 3
+    },
+    "Noumenon": {
+      "deprecated": false,
+      "major": 5,
+      "minor": 4,
+      "result_count": 1
     },
     "Parhelion": {
       "deprecated": false,
@@ -40,7 +46,13 @@
       "deprecated": false,
       "major": 4,
       "minor": 4,
-      "result_count": 3
+      "result_count": 4
+    },
+    "Quetzal": {
+      "deprecated": false,
+      "major": 4,
+      "minor": 0,
+      "result_count": 1
     },
     "Rhea": {
       "deprecated": false,
@@ -48,11 +60,17 @@
       "minor": 2,
       "result_count": 3
     },
+    "Sirocco": {
+      "deprecated": false,
+      "major": 5,
+      "minor": 0,
+      "result_count": 2
+    },
     "Takahe": {
       "deprecated": false,
       "major": 4,
       "minor": 0,
-      "result_count": 1
+      "result_count": 2
     },
     "Tephra": {
       "deprecated": false,

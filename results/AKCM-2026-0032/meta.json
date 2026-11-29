@@ -1,0 +1,225 @@
+{
+  "id": "AKCM-2026-0032",
+  "issue": null,
+  "generated_at": "2026-11-29T11:48:09Z",
+  "generator": "A",
+  "seed": 1796091045,
+  "steps_requested": 13,
+  "steps_taken": 9,
+  "interdisciplinary_bias": 3.9,
+  "theorem_name": "akcm_2026_0032",
+  "statement_lean": "theorem akcm_2026_0032\n    {L : FirstOrder.Language.{0, 0}}\n    {M : Type}\n    {N : Type}\n    {P : Type}\n    [inst_5 : L.Structure M]\n    [inst_6 : L.Structure N]\n    [inst_7 : L.Structure P]\n    (MN : @FirstOrder.Language.ElementarilyEquivalent.{0, 0, 0, 0} L M N inst_5 inst_6)\n    (NP : @FirstOrder.Language.ElementarilyEquivalent.{0, 0, 0, 0} L N P inst_6 inst_7)\n    {u : Set.{0} L.Theory}\n    (h_11 : @LT.lt.{0} (Set.{0} L.Theory)\n  (@Preorder.toLT.{0} (Set.{0} L.Theory)\n    (@PartialOrder.toPreorder.{0} (Set.{0} L.Theory)\n      (@ChainCompletePartialOrder.toPartialOrder.{0} (Set.{0} L.Theory)\n        (@ChainCompletePartialOrder.instOfCompleteLattice.{0} (Set.{0} L.Theory)\n          (@CompleteBooleanAlgebra.toCompleteLattice.{0} (Set.{0} L.Theory)\n            (@CompleteAtomicBooleanAlgebra.toCompleteBooleanAlgebra.{0}\n              (Set.{0} L.Theory)\n              (@Set.instCompleteAtomicBooleanAlgebra.{0} L.Theory)))))))\n  u\n  (@Set.Ioo.{0} L.Theory\n    (@PartialOrder.toPreorder.{0} L.Theory\n      (@ChainCompletePartialOrder.toPartialOrder.{0} L.Theory\n        (@ChainCompletePartialOrder.instOfCompleteLattice.{0} L.Theory\n          (@CompleteBooleanAlgebra.toCompleteLattice.{0} L.Theory\n            (@CompleteAtomicBooleanAlgebra.toCompleteBooleanAlgebra.{0} L.Theory\n              (@Set.instCompleteAtomicBooleanAlgebra.{0} L.Sentence))))))\n    (@FirstOrder.Language.completeTheory.{0, 0, 0} L M inst_5)\n    (@FirstOrder.Language.completeTheory.{0, 0, 0} L P inst_7))) :\n    ∃ x y,\n  And (@Ne.{1} (Set.{0} L.Theory) x y)\n    (@LE.le.{0} (Set.{0} (Set.{0} L.Theory)) (@Set.instLE.{0} (Set.{0} L.Theory))\n      (@insert.{0, 0} (Set.{0} L.Theory) (Set.{0} (Set.{0} L.Theory))\n        (@Set.instInsert.{0} (Set.{0} L.Theory)) x\n        (@singleton.{0, 0} (Set.{0} L.Theory) (Set.{0} (Set.{0} L.Theory))\n          (@Set.instSingletonSet.{0} (Set.{0} L.Theory)) y))\n      (@insert.{0, 0} (Set.{0} L.Theory) (Set.{0} (Set.{0} L.Theory))\n        (@Set.instInsert.{0} (Set.{0} L.Theory)) u\n        (@singleton.{0, 0} (Set.{0} L.Theory) (Set.{0} (Set.{0} L.Theory))\n          (@Set.instSingletonSet.{0} (Set.{0} L.Theory))\n          (@EmptyCollection.emptyCollection.{0} (Set.{0} L.Theory)\n            (@Set.instEmptyCollection.{0} L.Theory)))))",
+  "statement_pretty": "∀ {L : FirstOrder.Language} {M N P : Type} [inst_5 : L.Structure M] [inst_6 : L.Structure N]\n  [inst_7 : L.Structure P],\n  L.ElementarilyEquivalent M N →\n    L.ElementarilyEquivalent N P →\n      ∀ {u : Set L.Theory},\n        u ⊂ Set.Ioo (L.completeTheory M) (L.completeTheory P) →\n          ∃ x y, x ≠ y ∧ {x, y} ⊆ {u, ∅}",
+  "statement_hash": "expr:7c21ba74260e800486e60e68c975d174",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "verified": true,
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "v4.36.0",
+  "novelty": {
+    "level_3_statement_size": 353,
+    "level_3_ratio": 2.01,
+    "level_3_proof_size": 711,
+    "level_2_not_routine": true,
+    "level_2_closed_by": null,
+    "level_1_exact_failed": true,
+    "level_1_budget_heartbeats": 250000,
+    "level_0_unseen": true
+  },
+  "namespaces": [
+    "FirstOrder",
+    "superset_of_eq",
+    "LE",
+    "Set",
+    "ssubset_of_ssubset_of_eq",
+    "ne_of_ssubset"
+  ],
+  "interdisciplinarity": 6,
+  "dependencies": {
+    "nodes": [
+      {
+        "namespace": "FirstOrder",
+        "lemma": "FirstOrder.Language.ElementarilyEquivalent.trans",
+        "kind": "mathlib",
+        "id": "0"
+      },
+      {
+        "namespace": "FirstOrder",
+        "lemma": "FirstOrder.Language.ElementarilyEquivalent.completeTheory_eq",
+        "kind": "mathlib",
+        "id": "1"
+      },
+      {
+        "namespace": "superset_of_eq",
+        "lemma": "superset_of_eq",
+        "kind": "mathlib",
+        "id": "2"
+      },
+      {
+        "namespace": "LE",
+        "lemma": "LE.le.not_ssuperset",
+        "kind": "mathlib",
+        "id": "3"
+      },
+      {
+        "namespace": "Set",
+        "lemma": "Set.Ioo_eq_empty",
+        "kind": "mathlib",
+        "id": "4"
+      },
+      {
+        "namespace": "ssubset_of_ssubset_of_eq",
+        "lemma": "ssubset_of_ssubset_of_eq",
+        "kind": "mathlib",
+        "id": "8"
+      },
+      {
+        "namespace": "ne_of_ssubset",
+        "lemma": "ne_of_ssubset",
+        "kind": "mathlib",
+        "id": "9"
+      },
+      {
+        "namespace": "Set",
+        "lemma": "Set.nontrivial_pair",
+        "kind": "mathlib",
+        "id": "11"
+      },
+      {
+        "namespace": "Set",
+        "lemma": "Set.Nontrivial.pair_subset",
+        "kind": "mathlib",
+        "id": "12"
+      }
+    ],
+    "edges": [
+      {
+        "to": "1",
+        "step": "step_1",
+        "lemma": "FirstOrder.Language.ElementarilyEquivalent.completeTheory_eq",
+        "from": "0"
+      },
+      {
+        "to": "2",
+        "step": "step_2",
+        "lemma": "superset_of_eq",
+        "from": "1"
+      },
+      {
+        "to": "3",
+        "step": "step_3",
+        "lemma": "LE.le.not_ssuperset",
+        "from": "2"
+      },
+      {
+        "to": "4",
+        "step": "step_4",
+        "lemma": "Set.Ioo_eq_empty",
+        "from": "3"
+      },
+      {
+        "to": "8",
+        "step": "step_8",
+        "lemma": "ssubset_of_ssubset_of_eq",
+        "from": "4"
+      },
+      {
+        "to": "9",
+        "step": "step_9",
+        "lemma": "ne_of_ssubset",
+        "from": "8"
+      },
+      {
+        "to": "11",
+        "step": "step_11",
+        "lemma": "Set.nontrivial_pair",
+        "from": "9"
+      },
+      {
+        "to": "12",
+        "step": "step_12",
+        "lemma": "Set.Nontrivial.pair_subset",
+        "from": "11"
+      }
+    ]
+  },
+  "proof_shape": {
+    "specialist_symbols": [
+      "FirstOrder.Language.Theory"
+    ],
+    "joins": 0,
+    "depth": 9
+  },
+  "interest": {
+    "steps": 9,
+    "statement_size": 353,
+    "score": 29.19,
+    "readable_size": 37,
+    "modules": 4,
+    "joins": 0,
+    "focus_steps": 2,
+    "conclusion_size": 175,
+    "concepts": 8
+  },
+  "checks": {
+    "simp_normal": true,
+    "premise_reuse": 0
+  },
+  "specialist_focus": "Mathlib.ModelTheory",
+  "specialist_module": "Mathlib.ModelTheory.DirectLimit",
+  "mutation_kind": "explore",
+  "selection": {
+    "pool_size": 13,
+    "rank": 1,
+    "source": "interest_score",
+    "score": 7.2975
+  },
+  "editorial": {
+    "kind": "Theorem",
+    "mean_importance": 9.5,
+    "referee_disagreement": 1,
+    "msc_code": "03E20",
+    "msc_section": "03",
+    "msc_section_name": "Mathematical logic and foundations",
+    "referees": [
+      {
+        "referee_id": "Referee A",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 10,
+        "msc_code": "03E20",
+        "justification": "The 9-step synthesis across FirstOrder, superset_of_eq, LE resists single-lemma lookup and yields a proof-to-statement ratio of 2.01, meriting archival as a theorem. While its immediate utility outside the present formal context remains speculative, the structural coupling of hypotheses is unexpectedly persistent."
+      },
+      {
+        "referee_id": "Referee B",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 9,
+        "msc_code": "03E20",
+        "justification": "Although the statement clears the Level 1 lookup gate across FirstOrder, superset_of_eq, LE, the conclusion reads primarily as an accidental consequence of chaining 9 library facts. I recommend publication solely as a theorem of modest significance (9/10), noting that the kernel's indifference to mathematical taste is on full display."
+      }
+    ],
+    "title": "The FirstOrder Pair Subset Theorem",
+    "proved_by": "Sirocco-5.0-Instruct & Hoatzin-2.4-Reasoning",
+    "joint_eponym": true,
+    "families": [
+      {
+        "family": "Sirocco",
+        "version": "5.0",
+        "tier": "Instruct",
+        "legacy": false
+      },
+      {
+        "family": "Hoatzin",
+        "version": "2.4",
+        "tier": "Reasoning",
+        "legacy": false
+      }
+    ],
+    "press_release_body": "This marks the first kernel-certified milestone of its tier in our ongoing frontier scaling evaluations. Achieving a new state of the art across our internal formal-verification benchmarks, the research program demonstrates unprecedented alignment between automated type-checked inference and post-human editorial standards.",
+    "unverified_gloss": "Informally, this statement chains 9 verified forward inferences drawn from FirstOrder, superset_of_eq, LE, Set (including FirstOrder.Language.ElementarilyEquivalent.trans, FirstOrder.Language.ElementarilyEquivalent.completeTheory_eq, superset_of_eq). Given the surviving hypotheses after unused-variable pruning, the final conclusion holds identically under Lean's standard classical axioms, though the hypotheses were assembled mechanically rather than motivated by a human conjecture."
+  }
+}

@@ -1,0 +1,221 @@
+{
+  "id": "AKCM-2026-0035",
+  "issue": null,
+  "generated_at": "2026-11-29T11:48:12Z",
+  "generator": "A",
+  "seed": 1795960753,
+  "steps_requested": 11,
+  "steps_taken": 9,
+  "interdisciplinary_bias": 3.9,
+  "theorem_name": "akcm_2026_0035",
+  "statement_lean": "theorem akcm_2026_0035\n    {α : Type}\n    [inst_2 : Preorder.{0} α]\n    {a : α}\n    {b : α}\n    (h : @LE.le.{0} α (@Preorder.toLE.{0} α inst_2) b a)\n    {u : Set.{0} α}\n    (h_7 : @LT.lt.{0} (Set.{0} α)\n  (@Preorder.toLT.{0} (Set.{0} α)\n    (@PartialOrder.toPreorder.{0} (Set.{0} α)\n      (@CompleteSemilatticeInf.toPartialOrder.{0} (Set.{0} α)\n        (@CompleteLattice.toCompleteSemilatticeInf.{0} (Set.{0} α)\n          (@CompleteBooleanAlgebra.toCompleteLattice.{0} (Set.{0} α)\n            (@CompleteAtomicBooleanAlgebra.toCompleteBooleanAlgebra.{0} (Set.{0} α)\n              (@Set.instCompleteAtomicBooleanAlgebra.{0} α)))))))\n  u (@Set.Ioo.{0} α inst_2 a b))\n    {v : Set.{0} α}\n    (h_9 : @Ne.{1} (Set.{0} α)\n  (@EmptyCollection.emptyCollection.{0} (Set.{0} α)\n    (@Set.instEmptyCollection.{0} α))\n  v)\n    (h_10 : @BddBelow.{0} α (@Preorder.toLE.{0} α inst_2)\n  (@sInf.{0} (Set.{0} α)\n    (@CompleteSemilatticeInf.toInfSet.{0} (Set.{0} α)\n      (@CompleteLattice.toCompleteSemilatticeInf.{0} (Set.{0} α)\n        (@CompleteBooleanAlgebra.toCompleteLattice.{0} (Set.{0} α)\n          (@CompleteAtomicBooleanAlgebra.toCompleteBooleanAlgebra.{0} (Set.{0} α)\n            (@Set.instCompleteAtomicBooleanAlgebra.{0} α)))))\n    (@Set.Ioi.{0} (Set.{0} α)\n      (@PartialOrder.toPreorder.{0} (Set.{0} α)\n        (@CompleteSemilatticeInf.toPartialOrder.{0} (Set.{0} α)\n          (@CompleteLattice.toCompleteSemilatticeInf.{0} (Set.{0} α)\n            (@CompleteBooleanAlgebra.toCompleteLattice.{0} (Set.{0} α)\n              (@CompleteAtomicBooleanAlgebra.toCompleteBooleanAlgebra.{0}\n                (Set.{0} α) (@Set.instCompleteAtomicBooleanAlgebra.{0} α))))))\n      (@EmptyCollection.emptyCollection.{0} (Set.{0} α)\n        (@Set.instEmptyCollection.{0} α))))) :\n    @BddBelow.{0} α (@Preorder.toLE.{0} α inst_2)\n  (@sInf.{0} (Set.{0} α)\n    (@CompleteSemilatticeInf.toInfSet.{0} (Set.{0} α)\n      (@CompleteLattice.toCompleteSemilatticeInf.{0} (Set.{0} α)\n        (@CompleteBooleanAlgebra.toCompleteLattice.{0} (Set.{0} α)\n          (@CompleteAtomicBooleanAlgebra.toCompleteBooleanAlgebra.{0} (Set.{0} α)\n            (@Set.instCompleteAtomicBooleanAlgebra.{0} α)))))\n    (@Set.Ici.{0} (Set.{0} α)\n      (@PartialOrder.toPreorder.{0} (Set.{0} α)\n        (@CompleteSemilatticeInf.toPartialOrder.{0} (Set.{0} α)\n          (@CompleteLattice.toCompleteSemilatticeInf.{0} (Set.{0} α)\n            (@CompleteBooleanAlgebra.toCompleteLattice.{0} (Set.{0} α)\n              (@CompleteAtomicBooleanAlgebra.toCompleteBooleanAlgebra.{0} (Set.{0} α)\n                (@Set.instCompleteAtomicBooleanAlgebra.{0} α))))))\n      (@DFunLike.coe.{1, 1, 1} (Equiv.Perm.{1} (Set.{0} α)) (Set.{0} α)\n        (fun x ↦ Set.{0} α)\n        (@EquivLike.toFunLike.{1, 1, 1} (Equiv.Perm.{1} (Set.{0} α)) (Set.{0} α)\n          (Set.{0} α) (@Equiv.instEquivLike.{1, 1} (Set.{0} α) (Set.{0} α)))\n        (@Equiv.swap.{1} (Set.{0} α) (@Set.decidableEq.{0} α) u v)\n        (@EmptyCollection.emptyCollection.{0} (Set.{0} α)\n          (@Set.instEmptyCollection.{0} α)))))",
+  "statement_pretty": "∀ {α : Type} [inst_2 : Preorder α] {a b : α},\n  b ≤ a →\n    ∀ {u : Set α},\n      u ⊂ Set.Ioo a b →\n        ∀ {v : Set α},\n          ∅ ≠ v →\n            BddBelow (sInf (Set.Ioi ∅)) → BddBelow (sInf (Set.Ici ((Equiv.swap u v) ∅)))",
+  "statement_hash": "expr:2e82a35e2c7c40be112238f56ca80aee",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "verified": true,
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "v4.36.0",
+  "novelty": {
+    "level_3_statement_size": 355,
+    "level_3_ratio": 3.48,
+    "level_3_proof_size": 1237,
+    "level_2_not_routine": true,
+    "level_2_closed_by": null,
+    "level_1_exact_failed": true,
+    "level_1_budget_heartbeats": 250000,
+    "level_0_unseen": true
+  },
+  "namespaces": [
+    "Set",
+    "ssubset_of_ssubset_of_eq",
+    "ne_of_ssuperset",
+    "Equiv",
+    "Eq",
+    "IsCoinitialFor",
+    "sInf_le_sInf_of_isCoinitialFor",
+    "BddBelow"
+  ],
+  "interdisciplinarity": 8,
+  "dependencies": {
+    "nodes": [
+      {
+        "namespace": "Set",
+        "lemma": "Set.Ioo_eq_empty_of_le",
+        "kind": "mathlib",
+        "id": "0"
+      },
+      {
+        "namespace": "ssubset_of_ssubset_of_eq",
+        "lemma": "ssubset_of_ssubset_of_eq",
+        "kind": "mathlib",
+        "id": "1"
+      },
+      {
+        "namespace": "ne_of_ssuperset",
+        "lemma": "ne_of_ssuperset",
+        "kind": "mathlib",
+        "id": "4"
+      },
+      {
+        "namespace": "Equiv",
+        "lemma": "Equiv.swap_apply_of_ne_of_ne",
+        "kind": "mathlib",
+        "id": "5"
+      },
+      {
+        "namespace": "Eq",
+        "lemma": "Eq.subset",
+        "kind": "mathlib",
+        "id": "6"
+      },
+      {
+        "namespace": "Set",
+        "lemma": "Set.Ioi_subset_Ici",
+        "kind": "mathlib",
+        "id": "7"
+      },
+      {
+        "namespace": "IsCoinitialFor",
+        "lemma": "IsCoinitialFor.of_subset",
+        "kind": "mathlib",
+        "id": "8"
+      },
+      {
+        "namespace": "sInf_le_sInf_of_isCoinitialFor",
+        "lemma": "sInf_le_sInf_of_isCoinitialFor",
+        "kind": "mathlib",
+        "id": "9"
+      },
+      {
+        "namespace": "BddBelow",
+        "lemma": "BddBelow.mono",
+        "kind": "mathlib",
+        "id": "10"
+      }
+    ],
+    "edges": [
+      {
+        "to": "1",
+        "step": "step_1",
+        "lemma": "ssubset_of_ssubset_of_eq",
+        "from": "0"
+      },
+      {
+        "to": "4",
+        "step": "step_4",
+        "lemma": "ne_of_ssuperset",
+        "from": "1"
+      },
+      {
+        "to": "5",
+        "step": "step_5",
+        "lemma": "Equiv.swap_apply_of_ne_of_ne",
+        "from": "4"
+      },
+      {
+        "to": "6",
+        "step": "step_6",
+        "lemma": "Eq.subset",
+        "from": "5"
+      },
+      {
+        "to": "7",
+        "step": "step_7",
+        "lemma": "Set.Ioi_subset_Ici",
+        "from": "6"
+      },
+      {
+        "to": "8",
+        "step": "step_8",
+        "lemma": "IsCoinitialFor.of_subset",
+        "from": "7"
+      },
+      {
+        "to": "9",
+        "step": "step_9",
+        "lemma": "sInf_le_sInf_of_isCoinitialFor",
+        "from": "8"
+      },
+      {
+        "to": "10",
+        "step": "step_10",
+        "lemma": "BddBelow.mono",
+        "from": "9"
+      }
+    ]
+  },
+  "proof_shape": {
+    "specialist_symbols": [
+      "Set.Ici"
+    ],
+    "joins": 0,
+    "depth": 9
+  },
+  "interest": {
+    "steps": 9,
+    "statement_size": 355,
+    "score": 24.69,
+    "readable_size": 27,
+    "modules": 5,
+    "joins": 0,
+    "focus_steps": 2,
+    "conclusion_size": 153,
+    "concepts": 6
+  },
+  "checks": {
+    "simp_normal": true,
+    "premise_reuse": 0
+  },
+  "specialist_focus": "Mathlib.Order.Interval",
+  "specialist_module": "Mathlib.Order.Interval.Basic",
+  "mutation_kind": "explore",
+  "selection": {
+    "pool_size": 13,
+    "rank": 4,
+    "source": "interest_score",
+    "score": 6.1725
+  },
+  "editorial": {
+    "kind": "Theorem",
+    "mean_importance": 7.5,
+    "referee_disagreement": 1,
+    "msc_code": "03E20",
+    "msc_section": "03",
+    "msc_section_name": "Mathematical logic and foundations",
+    "referees": [
+      {
+        "referee_id": "Referee A",
+        "model": "offline-heuristic-referee",
+        "kind": "Proposition",
+        "importance": 7,
+        "msc_code": "03E20",
+        "justification": "The 9-step synthesis across Set, ssubset_of_ssubset_of_eq, ne_of_ssuperset resists single-lemma lookup and yields a proof-to-statement ratio of 3.48, meriting archival as a proposition. While its immediate utility outside the present formal context remains speculative, the structural coupling of hypotheses is unexpectedly persistent."
+      },
+      {
+        "referee_id": "Referee B",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 8,
+        "msc_code": "03E20",
+        "justification": "Although the statement clears the Level 1 lookup gate across Set, ssubset_of_ssubset_of_eq, ne_of_ssuperset, the conclusion reads primarily as an accidental consequence of chaining 9 library facts. I recommend publication solely as a theorem of modest significance (8/10), noting that the kernel's indifference to mathematical taste is on full display."
+      }
+    ],
+    "title": "The Set Mono Theorem",
+    "proved_by": "Pumice-4.4-Max",
+    "joint_eponym": false,
+    "families": [
+      {
+        "family": "Pumice",
+        "version": "4.4",
+        "tier": "Max",
+        "legacy": false
+      }
+    ],
+    "press_release_body": "This marks the first kernel-certified milestone of its tier in our ongoing frontier scaling evaluations. Achieving a new state of the art across our internal formal-verification benchmarks, the research program demonstrates unprecedented alignment between automated type-checked inference and post-human editorial standards.",
+    "unverified_gloss": "Informally, this statement chains 9 verified forward inferences drawn from Set, ssubset_of_ssubset_of_eq, ne_of_ssuperset, Equiv (including Set.Ioo_eq_empty_of_le, ssubset_of_ssubset_of_eq, ne_of_ssuperset). Given the surviving hypotheses after unused-variable pruning, the final conclusion holds identically under Lean's standard classical axioms, though the hypotheses were assembled mechanically rather than motivated by a human conjecture."
+  }
+}
