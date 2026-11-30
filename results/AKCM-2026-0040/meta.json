@@ -1,0 +1,184 @@
+{
+  "id": "AKCM-2026-0040",
+  "issue": null,
+  "generated_at": "2026-11-30T13:11:51Z",
+  "generator": "A",
+  "seed": 1796046310,
+  "steps_requested": 10,
+  "steps_taken": 6,
+  "interdisciplinary_bias": 3.8,
+  "theorem_name": "akcm_2026_0040",
+  "statement_lean": "theorem akcm_2026_0040\n    {K : Type}\n    [inst_2 : Field.{0} K]\n    (f : @Polynomial.{0} K\n  (@CommSemiring.toSemiring.{0} K\n    (@Semifield.toCommSemiring.{0} K (@Field.toSemifield.{0} K inst_2))))\n    (h_4 : @Irreducible.{0}\n  (@Polynomial.{0} K\n    (@CommSemiring.toSemiring.{0} K\n      (@Semifield.toCommSemiring.{0} K (@Field.toSemifield.{0} K inst_2))))\n  (@Semiring.toMonoid.{0}\n    (@Polynomial.{0} K\n      (@CommSemiring.toSemiring.{0} K\n        (@Semifield.toCommSemiring.{0} K (@Field.toSemifield.{0} K inst_2))))\n    (@AddMonoidAlgebra.semiring.{0, 0} K Nat\n      (@CommSemiring.toSemiring.{0} K\n        (@Semifield.toCommSemiring.{0} K (@Field.toSemifield.{0} K inst_2)))\n      Nat.instAddMonoid))\n  f)\n    (h_5 : Not\n  (@Dvd.dvd.{0} Nat\n    (@semigroupDvd.{0} Nat\n      (@SemigroupWithZero.toSemigroup.{0} Nat\n        (@MonoidWithZero.toSemigroupWithZero.{0} Nat\n          (@CommMonoidWithZero.toMonoidWithZero.{0} Nat\n            Nat.instCommMonoidWithZero))))\n    (@Module.finrank.{0, 0} K (@Polynomial.SplittingField.{0} K inst_2 f)\n      (@CommSemiring.toSemiring.{0} K\n        (@Semifield.toCommSemiring.{0} K (@Field.toSemifield.{0} K inst_2)))\n      (@Semiring.toAddCommMonoid.{0} (@Polynomial.SplittingField.{0} K inst_2 f)\n        (@CommSemiring.toSemiring.{0} (@Polynomial.SplittingField.{0} K inst_2 f)\n          (@Semifield.toCommSemiring.{0} (@Polynomial.SplittingField.{0} K inst_2 f)\n            (@Field.toSemifield.{0} (@Polynomial.SplittingField.{0} K inst_2 f)\n              (@Polynomial.SplittingField.instField.{0} K inst_2 f)))))\n      (@Algebra.toModule.{0, 0} K (@Polynomial.SplittingField.{0} K inst_2 f)\n        (@Semifield.toCommSemiring.{0} K (@Field.toSemifield.{0} K inst_2))\n        (@CommSemiring.toSemiring.{0} (@Polynomial.SplittingField.{0} K inst_2 f)\n          (@Semifield.toCommSemiring.{0} (@Polynomial.SplittingField.{0} K inst_2 f)\n            (@Field.toSemifield.{0} (@Polynomial.SplittingField.{0} K inst_2 f)\n              (@Polynomial.SplittingField.instField.{0} K inst_2 f))))\n        (@Polynomial.SplittingField.instAlgebra_1.{0} K inst_2 f)))\n    (@Polynomial.natDegree.{0} K\n      (@CommSemiring.toSemiring.{0} K\n        (@Semifield.toCommSemiring.{0} K (@Field.toSemifield.{0} K inst_2)))\n      f)))\n    (u : Nat)\n    (h_7 : @Ne.{1} Nat u\n  (@OfNat.ofNat.{0} Nat (nat_lit 0)\n    (@Zero.toOfNat0.{0} Nat\n      (@MulZeroClass.toZero.{0} Nat\n        (@instMulZeroClassOfSemiring.{0} Nat\n          (@CommSemiring.toSemiring.{0} Nat Nat.instCommSemiring)))))) :\n    Nonempty.{1}\n  (@Set.Elem.{0}\n    (@Ideal.{0} Nat (@CommSemiring.toSemiring.{0} Nat Nat.instCommSemiring))\n    (@Set.Ico.{0}\n      (@Ideal.{0} Nat (@CommSemiring.toSemiring.{0} Nat Nat.instCommSemiring))\n      (@PartialOrder.toPreorder.{0}\n        (@Ideal.{0} Nat (@CommSemiring.toSemiring.{0} Nat Nat.instCommSemiring))\n        (@Submodule.instPartialOrder.{0, 0} Nat Nat\n          (@CommSemiring.toSemiring.{0} Nat Nat.instCommSemiring)\n          (@Semiring.toAddCommMonoid.{0} Nat\n            (@CommSemiring.toSemiring.{0} Nat Nat.instCommSemiring))\n          (@Semiring.toModule.{0} Nat\n            (@CommSemiring.toSemiring.{0} Nat Nat.instCommSemiring))))\n      (@Ideal.span.{0} Nat (@CommSemiring.toSemiring.{0} Nat Nat.instCommSemiring)\n        (@singleton.{0, 0} Nat (Set.{0} Nat) (@Set.instSingletonSet.{0} Nat)\n          (@HMul.hMul.{0, 0, 0} Nat Nat Nat\n            (@instHMul.{0} Nat\n              (@Distrib.toMul.{0} Nat\n                (@instDistribOfSemiring.{0} Nat\n                  (@CommSemiring.toSemiring.{0} Nat Nat.instCommSemiring))))\n            u\n            (@Module.finrank.{0, 0} K (@Polynomial.SplittingField.{0} K inst_2 f)\n              (@CommSemiring.toSemiring.{0} K\n                (@Semifield.toCommSemiring.{0} K (@Field.toSemifield.{0} K inst_2)))\n              (@Semiring.toAddCommMonoid.{0} (@Polynomial.SplittingField.{0} K inst_2 f)\n                (@CommSemiring.toSemiring.{0}\n                  (@Polynomial.SplittingField.{0} K inst_2 f)\n                  (@Semifield.toCommSemiring.{0}\n                    (@Polynomial.SplittingField.{0} K inst_2 f)\n                    (@Field.toSemifield.{0} (@Polynomial.SplittingField.{0} K inst_2 f)\n                      (@Polynomial.SplittingField.instField.{0} K inst_2 f)))))\n              (@Algebra.toModule.{0, 0} K (@Polynomial.SplittingField.{0} K inst_2 f)\n                (@Semifield.toCommSemiring.{0} K (@Field.toSemifield.{0} K inst_2))\n                (@CommSemiring.toSemiring.{0}\n                  (@Polynomial.SplittingField.{0} K inst_2 f)\n                  (@Semifield.toCommSemiring.{0}\n                    (@Polynomial.SplittingField.{0} K inst_2 f)\n                    (@Field.toSemifield.{0} (@Polynomial.SplittingField.{0} K inst_2 f)\n                      (@Polynomial.SplittingField.instField.{0} K inst_2 f))))\n                (@Polynomial.SplittingField.instAlgebra_1.{0} K inst_2 f))))))\n      (@Ideal.span.{0} Nat (@CommSemiring.toSemiring.{0} Nat Nat.instCommSemiring)\n        (@singleton.{0, 0} Nat (Set.{0} Nat) (@Set.instSingletonSet.{0} Nat) u))))",
+  "statement_pretty": "∀ {K : Type} [inst_2 : Field K] (f : Polynomial K),\n  Irreducible f →\n    ¬Module.finrank K f.SplittingField ∣ f.natDegree →\n      ∀ (u : ℕ),\n        u ≠ 0 →\n          Nonempty\n            ↑(Set.Ico (Ideal.span {u * Module.finrank K f.SplittingField}) (Ideal.span {u}))",
+  "statement_hash": "expr:276bf9ca4bf27a182a9422cf0b7dedc8",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "verified": true,
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "v4.36.0",
+  "novelty": {
+    "level_3_statement_size": 591,
+    "level_3_ratio": 1.88,
+    "level_3_proof_size": 1111,
+    "level_2_not_routine": true,
+    "level_2_closed_by": null,
+    "level_1_exact_failed": true,
+    "level_1_budget_heartbeats": 250000,
+    "level_0_unseen": true
+  },
+  "namespaces": [
+    "Polynomial",
+    "dvdNotUnit_of_dvd_of_not_dvd",
+    "DvdNotUnit",
+    "Ideal",
+    "Set"
+  ],
+  "interdisciplinarity": 5,
+  "dependencies": {
+    "nodes": [
+      {
+        "namespace": "Polynomial",
+        "lemma": "Polynomial.SplittingField.splits",
+        "kind": "mathlib",
+        "id": "0"
+      },
+      {
+        "namespace": "Polynomial",
+        "lemma": "Polynomial.Irreducible.natDegree_dvd_finrank",
+        "kind": "mathlib",
+        "id": "1"
+      },
+      {
+        "namespace": "dvdNotUnit_of_dvd_of_not_dvd",
+        "lemma": "dvdNotUnit_of_dvd_of_not_dvd",
+        "kind": "mathlib",
+        "id": "2"
+      },
+      {
+        "namespace": "DvdNotUnit",
+        "lemma": "DvdNotUnit.not_isUnit",
+        "kind": "mathlib",
+        "id": "3"
+      },
+      {
+        "namespace": "Ideal",
+        "lemma": "Ideal.factors_decreasing",
+        "kind": "mathlib",
+        "id": "4"
+      },
+      {
+        "namespace": "Set",
+        "lemma": "Set.nonempty_Ico_subtype",
+        "kind": "mathlib",
+        "id": "5"
+      }
+    ],
+    "edges": [
+      {
+        "to": "1",
+        "step": "step_1",
+        "lemma": "Polynomial.Irreducible.natDegree_dvd_finrank",
+        "from": "0"
+      },
+      {
+        "to": "2",
+        "step": "step_2",
+        "lemma": "dvdNotUnit_of_dvd_of_not_dvd",
+        "from": "1"
+      },
+      {
+        "to": "3",
+        "step": "step_3",
+        "lemma": "DvdNotUnit.not_isUnit",
+        "from": "2"
+      },
+      {
+        "to": "4",
+        "step": "step_4",
+        "lemma": "Ideal.factors_decreasing",
+        "from": "3"
+      },
+      {
+        "to": "5",
+        "step": "step_5",
+        "lemma": "Set.nonempty_Ico_subtype",
+        "from": "4"
+      }
+    ]
+  },
+  "proof_shape": {
+    "specialist_symbols": [
+      "Polynomial.SplittingField",
+      "Polynomial.SplittingField.instAlgebra_1",
+      "Polynomial.SplittingField.instField"
+    ],
+    "joins": 0,
+    "depth": 6
+  },
+  "interest": {
+    "steps": 6,
+    "statement_size": 591,
+    "score": 24.73,
+    "readable_size": 36,
+    "modules": 6,
+    "joins": 0,
+    "focus_steps": 2,
+    "conclusion_size": 285,
+    "concepts": 6
+  },
+  "checks": {
+    "simp_normal": true,
+    "premise_reuse": 0
+  },
+  "specialist_focus": "Mathlib.FieldTheory",
+  "specialist_module": "Mathlib.FieldTheory.PrimitiveElement",
+  "mutation_kind": "explore",
+  "selection": {
+    "pool_size": 10,
+    "rank": 4,
+    "source": "interest_score",
+    "score": 6.1825
+  },
+  "editorial": {
+    "kind": "Theorem",
+    "mean_importance": 7.0,
+    "referee_disagreement": 6,
+    "msc_code": "03E20",
+    "msc_section": "03",
+    "msc_section_name": "Mathematical logic and foundations",
+    "referees": [
+      {
+        "referee_id": "Referee A",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 10,
+        "msc_code": "03E20",
+        "justification": "The 6-step synthesis across Polynomial, dvdNotUnit_of_dvd_of_not_dvd, DvdNotUnit resists single-lemma lookup and yields a proof-to-statement ratio of 1.88, meriting archival as a theorem. While its immediate utility outside the present formal context remains speculative, the structural coupling of hypotheses is unexpectedly persistent."
+      },
+      {
+        "referee_id": "Referee B",
+        "model": "offline-heuristic-referee",
+        "kind": "Proposition",
+        "importance": 4,
+        "msc_code": "03E20",
+        "justification": "Although the statement clears the Level 1 lookup gate across Polynomial, dvdNotUnit_of_dvd_of_not_dvd, DvdNotUnit, the conclusion reads primarily as an accidental consequence of chaining 6 library facts. I recommend publication solely as a proposition of modest significance (4/10), noting that the kernel's indifference to mathematical taste is on full display."
+      }
+    ],
+    "title": "The Ideal Absorption Theorem",
+    "proved_by": "Rhea-3.3-Turbo",
+    "joint_eponym": false,
+    "families": [
+      {
+        "family": "Rhea",
+        "version": "3.3",
+        "tier": "Turbo",
+        "legacy": false
+      }
+    ],
+    "press_release_body": "This marks the first kernel-certified milestone of its tier in our ongoing frontier scaling evaluations. Achieving a new state of the art across our internal formal-verification benchmarks, the research program demonstrates unprecedented alignment between automated type-checked inference and post-human editorial standards.",
+    "unverified_gloss": "Informally, this statement chains 6 verified forward inferences drawn from Polynomial, dvdNotUnit_of_dvd_of_not_dvd, DvdNotUnit, Ideal (including Polynomial.SplittingField.splits, Polynomial.Irreducible.natDegree_dvd_finrank, dvdNotUnit_of_dvd_of_not_dvd). Given the surviving hypotheses after unused-variable pruning, the final conclusion holds identically under Lean's standard classical axioms, though the hypotheses were assembled mechanically rather than motivated by a human conjecture."
+  }
+}

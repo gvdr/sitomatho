@@ -1,0 +1,194 @@
+{
+  "id": "AKCM-2026-0038",
+  "issue": null,
+  "generated_at": "2026-11-30T13:11:46Z",
+  "generator": "A",
+  "seed": 1796061445,
+  "steps_requested": 10,
+  "steps_taken": 7,
+  "interdisciplinary_bias": 3.8,
+  "theorem_name": "akcm_2026_0038",
+  "statement_lean": "theorem akcm_2026_0038\n    {F : Type}\n    [inst_2 : Field.{0} F]\n    {E : Type}\n    [inst_4 : Field.{0} E]\n    [inst_5 : @Algebra.{0, 0} F E\n  (@Semifield.toCommSemiring.{0} F (@Field.toSemifield.{0} F inst_2))\n  (@CommSemiring.toSemiring.{0} E\n    (@Semifield.toCommSemiring.{0} E (@Field.toSemifield.{0} E inst_4)))]\n    {E' : Type}\n    [inst_7 : Field.{0} E']\n    [inst_8 : @Algebra.{0, 0} F E'\n  (@Semifield.toCommSemiring.{0} F (@Field.toSemifield.{0} F inst_2))\n  (@CommSemiring.toSemiring.{0} E'\n    (@Semifield.toCommSemiring.{0} E' (@Field.toSemifield.{0} E' inst_7)))]\n    [inst_9 : @Normal.{0, 0} F E inst_2 inst_4 inst_5]\n    (f : @AlgEquiv.{0, 0, 0} F E E'\n  (@Semifield.toCommSemiring.{0} F (@Field.toSemifield.{0} F inst_2))\n  (@CommSemiring.toSemiring.{0} E\n    (@Semifield.toCommSemiring.{0} E (@Field.toSemifield.{0} E inst_4)))\n  (@CommSemiring.toSemiring.{0} E'\n    (@Semifield.toCommSemiring.{0} E' (@Field.toSemifield.{0} E' inst_7)))\n  inst_5 inst_8)\n    (u : E')\n    (v : List.{0} Nat)\n    (h_13 : ∀ (l : Nat),\n  @Membership.mem.{0, 0} Nat (List.{0} Nat) (@List.instMembership.{0} Nat) v l →\n    @LT.lt.{0} Nat instLTNat l\n      (@Polynomial.natDegree.{0} F\n        (@CommSemiring.toSemiring.{0} F\n          (@CommRing.toCommSemiring.{0} F (@Field.toCommRing.{0} F inst_2)))\n        (@minpoly.{0, 0} F E' (@Field.toCommRing.{0} F inst_2)\n          (@DivisionRing.toRing.{0} E' (@Field.toDivisionRing.{0} E' inst_7)) inst_8\n          u)))\n    (h_14 : @IsUnit.{0} Nat Nat.instMonoid\n  (@HDiv.hDiv.{0, 0, 0} Nat Nat Nat (@instHDiv.{0} Nat Nat.instDiv)\n    (@Nat.ofDigits.{0} Nat Nat.instSemiring\n      (@Polynomial.natDegree.{0} F\n        (@CommSemiring.toSemiring.{0} F\n          (@CommRing.toCommSemiring.{0} F (@Field.toCommRing.{0} F inst_2)))\n        (@minpoly.{0, 0} F E' (@Field.toCommRing.{0} F inst_2)\n          (@DivisionRing.toRing.{0} E' (@Field.toDivisionRing.{0} E' inst_7)) inst_8\n          u))\n      v)\n    (@Polynomial.natDegree.{0} F\n      (@CommSemiring.toSemiring.{0} F\n        (@CommRing.toCommSemiring.{0} F (@Field.toCommRing.{0} F inst_2)))\n      (@minpoly.{0, 0} F E' (@Field.toCommRing.{0} F inst_2)\n        (@DivisionRing.toRing.{0} E' (@Field.toDivisionRing.{0} E' inst_7)) inst_8\n        u))))\n    {w : Nat} :\n    @Dvd.dvd.{0} Nat (@semigroupDvd.{0} Nat (@Monoid.toSemigroup.{0} Nat Nat.instMonoid))\n  (@Nat.ofDigits.{0} Nat Nat.instSemiring\n    (@Polynomial.natDegree.{0} F\n      (@CommSemiring.toSemiring.{0} F\n        (@CommRing.toCommSemiring.{0} F (@Field.toCommRing.{0} F inst_2)))\n      (@minpoly.{0, 0} F E' (@Field.toCommRing.{0} F inst_2)\n        (@DivisionRing.toRing.{0} E' (@Field.toDivisionRing.{0} E' inst_7)) inst_8 u))\n    (@List.tail.{0} Nat v))\n  w",
+  "statement_pretty": "∀ {F : Type} [inst_2 : Field F] {E : Type} [inst_4 : Field E] [inst_5 : Algebra F E]\n  {E' : Type} [inst_7 : Field E'] [inst_8 : Algebra F E'] [inst_9 : Normal F E]\n  (f : E ≃ₐ[F] E') (u : E') (v : List ℕ),\n  (∀ l ∈ v, l < (minpoly F u).natDegree) →\n    IsUnit (Nat.ofDigits (minpoly F u).natDegree v / (minpoly F u).natDegree) →\n      ∀ {w : ℕ}, Nat.ofDigits (minpoly F u).natDegree v.tail ∣ w",
+  "statement_hash": "expr:5db80aa0da671d67d1dc8950ecf99957",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "verified": true,
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "v4.36.0",
+  "novelty": {
+    "level_3_statement_size": 405,
+    "level_3_ratio": 2.17,
+    "level_3_proof_size": 879,
+    "level_2_not_routine": true,
+    "level_2_closed_by": null,
+    "level_1_exact_failed": true,
+    "level_1_budget_heartbeats": 250000,
+    "level_0_unseen": true
+  },
+  "namespaces": [
+    "Normal",
+    "minpoly",
+    "Nat",
+    "Associated",
+    "IsUnit"
+  ],
+  "interdisciplinarity": 5,
+  "dependencies": {
+    "nodes": [
+      {
+        "namespace": "Normal",
+        "lemma": "Normal.of_algEquiv",
+        "kind": "mathlib",
+        "id": "0"
+      },
+      {
+        "namespace": "Normal",
+        "lemma": "Normal.isIntegral",
+        "kind": "mathlib",
+        "id": "2"
+      },
+      {
+        "namespace": "minpoly",
+        "lemma": "minpoly.natDegree_pos",
+        "kind": "mathlib",
+        "id": "5"
+      },
+      {
+        "namespace": "Nat",
+        "lemma": "Nat.ofDigits_div_eq_ofDigits_tail",
+        "kind": "mathlib",
+        "id": "6"
+      },
+      {
+        "namespace": "Associated",
+        "lemma": "Associated.of_eq",
+        "kind": "mathlib",
+        "id": "7"
+      },
+      {
+        "namespace": "Associated",
+        "lemma": "Associated.isUnit",
+        "kind": "mathlib",
+        "id": "8"
+      },
+      {
+        "namespace": "IsUnit",
+        "lemma": "IsUnit.dvd",
+        "kind": "mathlib",
+        "id": "9"
+      }
+    ],
+    "edges": [
+      {
+        "to": "2",
+        "step": "step_2",
+        "lemma": "Normal.isIntegral",
+        "from": "0"
+      },
+      {
+        "to": "5",
+        "step": "step_5",
+        "lemma": "minpoly.natDegree_pos",
+        "from": "2"
+      },
+      {
+        "to": "6",
+        "step": "step_6",
+        "lemma": "Nat.ofDigits_div_eq_ofDigits_tail",
+        "from": "5"
+      },
+      {
+        "to": "7",
+        "step": "step_7",
+        "lemma": "Associated.of_eq",
+        "from": "6"
+      },
+      {
+        "to": "8",
+        "step": "step_8",
+        "lemma": "Associated.isUnit",
+        "from": "7"
+      },
+      {
+        "to": "9",
+        "step": "step_9",
+        "lemma": "IsUnit.dvd",
+        "from": "8"
+      }
+    ]
+  },
+  "proof_shape": {
+    "specialist_symbols": [
+      "minpoly"
+    ],
+    "joins": 0,
+    "depth": 7
+  },
+  "interest": {
+    "steps": 7,
+    "statement_size": 405,
+    "score": 26.71,
+    "readable_size": 45,
+    "modules": 5,
+    "joins": 0,
+    "focus_steps": 3,
+    "conclusion_size": 71,
+    "concepts": 7
+  },
+  "checks": {
+    "simp_normal": true,
+    "premise_reuse": 0
+  },
+  "specialist_focus": "Mathlib.FieldTheory",
+  "specialist_module": "Mathlib.FieldTheory.PrimitiveElement",
+  "mutation_kind": "explore",
+  "selection": {
+    "pool_size": 10,
+    "rank": 2,
+    "source": "interest_score",
+    "score": 6.6775
+  },
+  "editorial": {
+    "kind": "Theorem",
+    "mean_importance": 7.0,
+    "referee_disagreement": 2,
+    "msc_code": "11A05",
+    "msc_section": "11",
+    "msc_section_name": "Number theory",
+    "referees": [
+      {
+        "referee_id": "Referee A",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 8,
+        "msc_code": "11A05",
+        "justification": "The 7-step synthesis across Normal, minpoly, Nat resists single-lemma lookup and yields a proof-to-statement ratio of 2.17, meriting archival as a theorem. While its immediate utility outside the present formal context remains speculative, the structural coupling of hypotheses is unexpectedly persistent."
+      },
+      {
+        "referee_id": "Referee B",
+        "model": "offline-heuristic-referee",
+        "kind": "Proposition",
+        "importance": 6,
+        "msc_code": "11A05",
+        "justification": "Although the statement clears the Level 1 lookup gate across Normal, minpoly, Nat, the conclusion reads primarily as an accidental consequence of chaining 7 library facts. I recommend publication solely as a proposition of modest significance (6/10), noting that the kernel's indifference to mathematical taste is on full display."
+      }
+    ],
+    "title": "The Normal Dvd Theorem",
+    "proved_by": "Quetzal-4.1-Max",
+    "joint_eponym": false,
+    "families": [
+      {
+        "family": "Quetzal",
+        "version": "4.1",
+        "tier": "Max",
+        "legacy": false
+      }
+    ],
+    "press_release_body": "This marks the first kernel-certified milestone of its tier in our ongoing frontier scaling evaluations. Achieving a new state of the art across our internal formal-verification benchmarks, the research program demonstrates unprecedented alignment between automated type-checked inference and post-human editorial standards.",
+    "unverified_gloss": "Informally, this statement chains 7 verified forward inferences drawn from Normal, minpoly, Nat, Associated (including Normal.of_algEquiv, Normal.isIntegral, minpoly.natDegree_pos). Given the surviving hypotheses after unused-variable pruning, the final conclusion holds identically under Lean's standard classical axioms, though the hypotheses were assembled mechanically rather than motivated by a human conjecture."
+  }
+}

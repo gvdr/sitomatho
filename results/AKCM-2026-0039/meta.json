@@ -1,0 +1,228 @@
+{
+  "id": "AKCM-2026-0039",
+  "issue": null,
+  "generated_at": "2026-11-30T13:11:49Z",
+  "generator": "A",
+  "seed": 1796059296,
+  "steps_requested": 14,
+  "steps_taken": 9,
+  "interdisciplinary_bias": 2.2,
+  "theorem_name": "akcm_2026_0039",
+  "statement_lean": "theorem akcm_2026_0039\n    {a : Real}\n    {b : Real}\n    (ha : @LT.lt.{0} Real Real.instLT\n  (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)) a)\n    (hab : @LE.le.{0} Real Real.instLE a b)\n    {u : MeasurableSpace.{0} Real}\n    (h_6 : @MeasurableSet.{0} Real u\n  (@Set.image.{0, 0} Real Real Real.log (@Set.Icc.{0} Real Real.instPreorder a b)))\n    (v : @MeasureTheory.Measure.{0} Real u)\n    (w : Set.{0} Real)\n    (h_9 : @Ne.{1} ENNReal\n  (@HMul.hMul.{0, 0, 0} ENNReal ENNReal ENNReal\n    (@instHMul.{0} ENNReal\n      (@Distrib.toMul.{0} ENNReal\n        (@instDistribOfSemiring.{0} ENNReal\n          (@CommSemiring.toSemiring.{0} ENNReal ENNReal.instCommSemiring))))\n    (@Inv.inv.{0} ENNReal ENNReal.instInv\n      (@DFunLike.coe.{1, 1, 1} (@MeasureTheory.Measure.{0} Real u) (Set.{0} Real)\n        (fun x ↦ ENNReal) (@MeasureTheory.Measure.instFunLike.{0} Real u) v\n        (@Set.Icc.{0} Real Real.instPreorder (Real.log a) (Real.log b))))\n    (@DFunLike.coe.{1, 1, 1} (@MeasureTheory.Measure.{0} Real u) (Set.{0} Real)\n      (fun x ↦ ENNReal) (@MeasureTheory.Measure.instFunLike.{0} Real u) v\n      (@min.{0} (Set.{0} Real) (@Set.instMin.{0} Real)\n        (@Set.Icc.{0} Real Real.instPreorder (Real.log a) (Real.log b)) w)))\n  (@OfNat.ofNat.{0} ENNReal (nat_lit 0)\n    (@Zero.toOfNat0.{0} ENNReal\n      (@MulZeroClass.toZero.{0} ENNReal\n        (@MulZeroOneClass.toMulZeroClass.{0} ENNReal\n          (@MonoidWithZero.toMulZeroOneClass.{0} ENNReal\n            (@Semiring.toMonoidWithZero.{0} ENNReal\n              (@CommSemiring.toSemiring.{0} ENNReal ENNReal.instCommSemiring)))))))) :\n    @Set.PairwiseDisjoint.{0, 0} (Set.{0} (Set.{0} ENNReal)) (Set.{0} ENNReal)\n  (@CompleteSemilatticeInf.toPartialOrder.{0} (Set.{0} (Set.{0} ENNReal))\n    (@CompleteLattice.toCompleteSemilatticeInf.{0} (Set.{0} (Set.{0} ENNReal))\n      (@CompleteBooleanAlgebra.toCompleteLattice.{0} (Set.{0} (Set.{0} ENNReal))\n        (@CompleteAtomicBooleanAlgebra.toCompleteBooleanAlgebra.{0}\n          (Set.{0} (Set.{0} ENNReal))\n          (@Set.instCompleteAtomicBooleanAlgebra.{0} (Set.{0} ENNReal))))))\n  (@HeytingAlgebra.toOrderBot.{0} (Set.{0} (Set.{0} ENNReal))\n    (@Order.Frame.toHeytingAlgebra.{0} (Set.{0} (Set.{0} ENNReal))\n      (@CompleteDistribLattice.toFrame.{0} (Set.{0} (Set.{0} ENNReal))\n        (@CompleteBooleanAlgebra.toCompleteDistribLattice.{0}\n          (Set.{0} (Set.{0} ENNReal))\n          (@CompleteAtomicBooleanAlgebra.toCompleteBooleanAlgebra.{0}\n            (Set.{0} (Set.{0} ENNReal))\n            (@Set.instCompleteAtomicBooleanAlgebra.{0} (Set.{0} ENNReal)))))))\n  (@Set.powerset.{0} ENNReal (@botSet.{0} ENNReal ENNReal.instLinearOrder)) fun t ↦\n  @insert.{0, 0} (Set.{0} ENNReal) (Set.{0} (Set.{0} ENNReal))\n    (@Set.instInsert.{0} (Set.{0} ENNReal)) t\n    (@singleton.{0, 0} (Set.{0} ENNReal) (Set.{0} (Set.{0} ENNReal))\n      (@Set.instSingletonSet.{0} (Set.{0} ENNReal))\n      (@insert.{0, 0} ENNReal (Set.{0} ENNReal) (@Set.instInsert.{0} ENNReal)\n        (@HPow.hPow.{0, 0, 0} ENNReal Real ENNReal\n          (@instHPow.{0, 0} ENNReal Real ENNReal.instPowReal)\n          (@DFunLike.coe.{1, 1, 1} (@MeasureTheory.Measure.{0} Real u) (Set.{0} Real)\n            (fun x ↦ ENNReal) (@MeasureTheory.Measure.instFunLike.{0} Real u) v\n            (@min.{0} (Set.{0} Real) (@Set.instMin.{0} Real)\n              (@Set.Icc.{0} Real Real.instPreorder (Real.log a) (Real.log b)) w))\n          a)\n        t))",
+  "statement_pretty": "∀ {a b : ℝ},\n  0 < a →\n    a ≤ b →\n      ∀ {u : MeasurableSpace ℝ},\n        MeasurableSet (Real.log '' Set.Icc a b) →\n          ∀ (v : MeasureTheory.Measure ℝ) (w : Set ℝ),\n            (v (Set.Icc (Real.log a) (Real.log b)))⁻¹ *\n                  v (Set.Icc (Real.log a) (Real.log b) ∩ w) ≠\n                0 →\n              (𝒫 botSet).PairwiseDisjoint fun t ↦\n                {t, insert (v (Set.Icc (Real.log a) (Real.log b) ∩ w) ^ a) t}",
+  "statement_hash": "expr:2797383a29f55c43bbe72bcaaa3ce993",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "verified": true,
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "v4.36.0",
+  "novelty": {
+    "level_3_statement_size": 463,
+    "level_3_ratio": 6.96,
+    "level_3_proof_size": 3223,
+    "level_2_not_routine": true,
+    "level_2_closed_by": null,
+    "level_1_exact_failed": true,
+    "level_1_budget_heartbeats": 250000,
+    "level_0_unseen": true
+  },
+  "namespaces": [
+    "Real",
+    "MeasurableSet",
+    "ProbabilityTheory",
+    "dvd_of_eq",
+    "ne_zero_of_dvd_ne_zero",
+    "ENNReal",
+    "notMem_botSet_of_lt",
+    "Set"
+  ],
+  "interdisciplinarity": 8,
+  "dependencies": {
+    "nodes": [
+      {
+        "namespace": "Real",
+        "lemma": "Real.image_log_Icc",
+        "kind": "mathlib",
+        "id": "0"
+      },
+      {
+        "namespace": "MeasurableSet",
+        "lemma": "MeasurableSet.congr",
+        "kind": "mathlib",
+        "id": "1"
+      },
+      {
+        "namespace": "ProbabilityTheory",
+        "lemma": "ProbabilityTheory.cond_apply",
+        "kind": "mathlib",
+        "id": "2"
+      },
+      {
+        "namespace": "dvd_of_eq",
+        "lemma": "dvd_of_eq",
+        "kind": "mathlib",
+        "id": "3"
+      },
+      {
+        "namespace": "ne_zero_of_dvd_ne_zero",
+        "lemma": "ne_zero_of_dvd_ne_zero",
+        "kind": "mathlib",
+        "id": "4"
+      },
+      {
+        "namespace": "ProbabilityTheory",
+        "lemma": "ProbabilityTheory.inter_pos_of_cond_ne_zero",
+        "kind": "mathlib",
+        "id": "7"
+      },
+      {
+        "namespace": "ENNReal",
+        "lemma": "ENNReal.rpow_lt_rpow",
+        "kind": "mathlib",
+        "id": "8"
+      },
+      {
+        "namespace": "notMem_botSet_of_lt",
+        "lemma": "notMem_botSet_of_lt",
+        "kind": "mathlib",
+        "id": "12"
+      },
+      {
+        "namespace": "Set",
+        "lemma": "Set.pairwiseDisjoint_pair_insert",
+        "kind": "mathlib",
+        "id": "13"
+      }
+    ],
+    "edges": [
+      {
+        "to": "1",
+        "step": "step_1",
+        "lemma": "MeasurableSet.congr",
+        "from": "0"
+      },
+      {
+        "to": "2",
+        "step": "step_2",
+        "lemma": "ProbabilityTheory.cond_apply",
+        "from": "1"
+      },
+      {
+        "to": "3",
+        "step": "step_3",
+        "lemma": "dvd_of_eq",
+        "from": "2"
+      },
+      {
+        "to": "4",
+        "step": "step_4",
+        "lemma": "ne_zero_of_dvd_ne_zero",
+        "from": "3"
+      },
+      {
+        "to": "7",
+        "step": "step_7",
+        "lemma": "ProbabilityTheory.inter_pos_of_cond_ne_zero",
+        "from": "1"
+      },
+      {
+        "to": "7",
+        "step": "step_7",
+        "lemma": "ProbabilityTheory.inter_pos_of_cond_ne_zero",
+        "from": "4"
+      },
+      {
+        "to": "8",
+        "step": "step_8",
+        "lemma": "ENNReal.rpow_lt_rpow",
+        "from": "7"
+      },
+      {
+        "to": "12",
+        "step": "step_12",
+        "lemma": "notMem_botSet_of_lt",
+        "from": "8"
+      },
+      {
+        "to": "13",
+        "step": "step_13",
+        "lemma": "Set.pairwiseDisjoint_pair_insert",
+        "from": "12"
+      }
+    ]
+  },
+  "proof_shape": {
+    "specialist_symbols": [
+      "ENNReal.instPowReal",
+      "Real.log"
+    ],
+    "joins": 0,
+    "depth": 9
+  },
+  "interest": {
+    "steps": 9,
+    "statement_size": 463,
+    "score": 25.49,
+    "readable_size": 64,
+    "modules": 8,
+    "joins": 0,
+    "focus_steps": 2,
+    "conclusion_size": 231,
+    "concepts": 7
+  },
+  "checks": {
+    "simp_normal": true,
+    "premise_reuse": 0
+  },
+  "specialist_focus": "Mathlib.Analysis.SpecialFunctions",
+  "specialist_module": "Mathlib.Analysis.SpecialFunctions.Complex.LogBounds",
+  "mutation_kind": "explore",
+  "selection": {
+    "pool_size": 10,
+    "rank": 3,
+    "source": "interest_score",
+    "score": 6.3725
+  },
+  "editorial": {
+    "kind": "Theorem",
+    "mean_importance": 7.5,
+    "referee_disagreement": 1,
+    "msc_code": "03E20",
+    "msc_section": "03",
+    "msc_section_name": "Mathematical logic and foundations",
+    "referees": [
+      {
+        "referee_id": "Referee A",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 8,
+        "msc_code": "03E20",
+        "justification": "The 9-step synthesis across Real, MeasurableSet, ProbabilityTheory resists single-lemma lookup and yields a proof-to-statement ratio of 6.96, meriting archival as a theorem. While its immediate utility outside the present formal context remains speculative, the structural coupling of hypotheses is unexpectedly persistent."
+      },
+      {
+        "referee_id": "Referee B",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 7,
+        "msc_code": "03E20",
+        "justification": "Although the statement clears the Level 1 lookup gate across Real, MeasurableSet, ProbabilityTheory, the conclusion reads primarily as an accidental consequence of chaining 9 library facts. I recommend publication solely as a theorem of modest significance (7/10), noting that the kernel's indifference to mathematical taste is on full display."
+      }
+    ],
+    "title": "The Real Pairwisedisjoint Pair Insert Theorem",
+    "proved_by": "Kestrel-3.5-Reasoning",
+    "joint_eponym": false,
+    "families": [
+      {
+        "family": "Kestrel",
+        "version": "3.5",
+        "tier": "Reasoning",
+        "legacy": false
+      }
+    ],
+    "press_release_body": "This marks the first kernel-certified milestone of its tier in our ongoing frontier scaling evaluations. Achieving a new state of the art across our internal formal-verification benchmarks, the research program demonstrates unprecedented alignment between automated type-checked inference and post-human editorial standards.",
+    "unverified_gloss": "Informally, this statement chains 9 verified forward inferences drawn from Real, MeasurableSet, ProbabilityTheory, dvd_of_eq (including Real.image_log_Icc, MeasurableSet.congr, ProbabilityTheory.cond_apply). Given the surviving hypotheses after unused-variable pruning, the final conclusion holds identically under Lean's standard classical axioms, though the hypotheses were assembled mechanically rather than motivated by a human conjecture."
+  }
+}

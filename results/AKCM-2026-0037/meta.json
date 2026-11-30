@@ -1,0 +1,202 @@
+{
+  "id": "AKCM-2026-0037",
+  "issue": null,
+  "generated_at": "2026-11-30T13:11:44Z",
+  "generator": "A",
+  "seed": 1796046179,
+  "steps_requested": 14,
+  "steps_taken": 7,
+  "interdisciplinary_bias": 2.2,
+  "theorem_name": "akcm_2026_0037",
+  "statement_lean": "theorem akcm_2026_0037\n    {x : Real}\n    (hx : @LE.le.{0} Real Real.instLE\n  (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)) x)\n    (n : Nat)\n    (z : Real)\n    (h_5 : @Ne.{1} Real\n  (@HPow.hPow.{0, 0, 0} Real Real Real (@instHPow.{0, 0} Real Real Real.instPow)\n    (@HPow.hPow.{0, 0, 0} Real Nat Real\n      (@instHPow.{0, 0} Real Nat\n        (@NPow.toPow.{0} Real (@Monoid.toNPow.{0} Real Real.instMonoid)))\n      x n)\n    z)\n  (@OfNat.ofNat.{0} Real (nat_lit 0)\n    (@Zero.toOfNat0.{0} Real\n      (@MulZeroClass.toZero.{0} Real\n        (@MulZeroOneClass.toMulZeroClass.{0} Real\n          (@MonoidWithZero.toMulZeroOneClass.{0} Real\n            (@CommMonoidWithZero.toMonoidWithZero.{0} Real\n              Real.instCommMonoidWithZero)))))))\n    {u : Set.{0} (Setoid.{1} ENNReal)}\n    (h_7 : @Set.Nontrivial.{0} (Setoid.{1} ENNReal) u) :\n    ∃ x_1 y,\n  And (@Ne.{1} (Setoid.{1} ENNReal) x_1 y)\n    (@LE.le.{0} (Set.{0} (Setoid.{1} ENNReal)) (@Set.instLE.{0} (Setoid.{1} ENNReal))\n      (@insert.{0, 0} (Setoid.{1} ENNReal) (Set.{0} (Setoid.{1} ENNReal))\n        (@Set.instInsert.{0} (Setoid.{1} ENNReal)) x_1\n        (@singleton.{0, 0} (Setoid.{1} ENNReal) (Set.{0} (Setoid.{1} ENNReal))\n          (@Set.instSingletonSet.{0} (Setoid.{1} ENNReal)) y))\n      (@Set.image.{0, 0} (Setoid.{1} ENNReal) (Setoid.{1} ENNReal)\n        (@Setoid.comap.{0, 0} ENNReal ENNReal fun y ↦\n          @HPow.hPow.{0, 0, 0} ENNReal Real ENNReal\n            (@instHPow.{0, 0} ENNReal Real ENNReal.instPowReal) y\n            (@HPow.hPow.{0, 0, 0} Real Real Real\n              (@instHPow.{0, 0} Real Real Real.instPow) x\n              (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul)\n                (@Nat.cast.{0} Real Real.instNatCast n) z)))\n        u))",
+  "statement_pretty": "∀ {x : ℝ},\n  0 ≤ x →\n    ∀ (n : ℕ) (z : ℝ),\n      (x ^ n) ^ z ≠ 0 →\n        ∀ {u : Set (Setoid ENNReal)},\n          u.Nontrivial →\n            ∃ x_1 y, x_1 ≠ y ∧ {x_1, y} ⊆ (Setoid.comap fun y ↦ y ^ x ^ (↑n * z)) '' u",
+  "statement_hash": "expr:1b4c40ea6b62478c020484bb052f7adc",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "verified": true,
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "v4.36.0",
+  "novelty": {
+    "level_3_statement_size": 283,
+    "level_3_ratio": 13.47,
+    "level_3_proof_size": 3811,
+    "level_2_not_routine": true,
+    "level_2_closed_by": null,
+    "level_1_exact_failed": true,
+    "level_1_budget_heartbeats": 250000,
+    "level_0_unseen": true
+  },
+  "namespaces": [
+    "Real",
+    "Eq",
+    "ne_zero_of_dvd_ne_zero",
+    "ENNReal",
+    "Setoid",
+    "Set"
+  ],
+  "interdisciplinarity": 6,
+  "dependencies": {
+    "nodes": [
+      {
+        "namespace": "Real",
+        "lemma": "Real.rpow_natCast_mul",
+        "kind": "mathlib",
+        "id": "0"
+      },
+      {
+        "namespace": "Eq",
+        "lemma": "Eq.dvd",
+        "kind": "mathlib",
+        "id": "1"
+      },
+      {
+        "namespace": "ne_zero_of_dvd_ne_zero",
+        "lemma": "ne_zero_of_dvd_ne_zero",
+        "kind": "mathlib",
+        "id": "6"
+      },
+      {
+        "namespace": "ENNReal",
+        "lemma": "ENNReal.rpow_left_surjective",
+        "kind": "mathlib",
+        "id": "7"
+      },
+      {
+        "namespace": "Setoid",
+        "lemma": "Setoid.comap_injective",
+        "kind": "mathlib",
+        "id": "8"
+      },
+      {
+        "namespace": "Set",
+        "lemma": "Set.Nontrivial.image",
+        "kind": "mathlib",
+        "id": "9"
+      },
+      {
+        "namespace": "Set",
+        "lemma": "Set.Nontrivial.pair_subset",
+        "kind": "mathlib",
+        "id": "10"
+      }
+    ],
+    "edges": [
+      {
+        "to": "1",
+        "step": "step_1",
+        "lemma": "Eq.dvd",
+        "from": "0"
+      },
+      {
+        "to": "6",
+        "step": "step_6",
+        "lemma": "ne_zero_of_dvd_ne_zero",
+        "from": "1"
+      },
+      {
+        "to": "7",
+        "step": "step_7",
+        "lemma": "ENNReal.rpow_left_surjective",
+        "from": "6"
+      },
+      {
+        "to": "8",
+        "step": "step_8",
+        "lemma": "Setoid.comap_injective",
+        "from": "7"
+      },
+      {
+        "to": "9",
+        "step": "step_9",
+        "lemma": "Set.Nontrivial.image",
+        "from": "8"
+      },
+      {
+        "to": "10",
+        "step": "step_10",
+        "lemma": "Set.Nontrivial.pair_subset",
+        "from": "9"
+      }
+    ]
+  },
+  "proof_shape": {
+    "specialist_symbols": [
+      "Real.instPow",
+      "ENNReal.instPowReal"
+    ],
+    "joins": 0,
+    "depth": 7
+  },
+  "interest": {
+    "steps": 7,
+    "statement_size": 283,
+    "score": 27.04,
+    "readable_size": 46,
+    "modules": 7,
+    "joins": 0,
+    "focus_steps": 2,
+    "conclusion_size": 165,
+    "concepts": 7
+  },
+  "checks": {
+    "simp_normal": true,
+    "premise_reuse": 0
+  },
+  "specialist_focus": "Mathlib.Analysis.SpecialFunctions",
+  "specialist_module": "Mathlib.Analysis.SpecialFunctions.Complex.LogBounds",
+  "mutation_kind": "explore",
+  "selection": {
+    "pool_size": 10,
+    "rank": 1,
+    "source": "interest_score",
+    "score": 6.76
+  },
+  "editorial": {
+    "kind": "Theorem",
+    "mean_importance": 9.0,
+    "referee_disagreement": 2,
+    "msc_code": "03E20",
+    "msc_section": "03",
+    "msc_section_name": "Mathematical logic and foundations",
+    "referees": [
+      {
+        "referee_id": "Referee A",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 10,
+        "msc_code": "03E20",
+        "justification": "The 7-step synthesis across Real, Eq, ne_zero_of_dvd_ne_zero resists single-lemma lookup and yields a proof-to-statement ratio of 13.47, meriting archival as a theorem. While its immediate utility outside the present formal context remains speculative, the structural coupling of hypotheses is unexpectedly persistent."
+      },
+      {
+        "referee_id": "Referee B",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 8,
+        "msc_code": "03E20",
+        "justification": "Although the statement clears the Level 1 lookup gate across Real, Eq, ne_zero_of_dvd_ne_zero, the conclusion reads primarily as an accidental consequence of chaining 7 library facts. I recommend publication solely as a theorem of modest significance (8/10), noting that the kernel's indifference to mathematical taste is on full display."
+      }
+    ],
+    "title": "The Real Pair Subset Inequality",
+    "proved_by": "Cassowary-2.0-Pro & Sirocco-5.1-Thinking",
+    "joint_eponym": true,
+    "families": [
+      {
+        "family": "Cassowary",
+        "version": "2.0",
+        "tier": "Pro",
+        "legacy": false
+      },
+      {
+        "family": "Sirocco",
+        "version": "5.1",
+        "tier": "Thinking",
+        "legacy": false
+      }
+    ],
+    "press_release_body": "This marks the first kernel-certified milestone of its tier in our ongoing frontier scaling evaluations. Achieving a new state of the art across our internal formal-verification benchmarks, the research program demonstrates unprecedented alignment between automated type-checked inference and post-human editorial standards.",
+    "unverified_gloss": "Informally, this statement chains 7 verified forward inferences drawn from Real, Eq, ne_zero_of_dvd_ne_zero, ENNReal (including Real.rpow_natCast_mul, Eq.dvd, ne_zero_of_dvd_ne_zero). Given the surviving hypotheses after unused-variable pruning, the final conclusion holds identically under Lean's standard classical axioms, though the hypotheses were assembled mechanically rather than motivated by a human conjecture."
+  }
+}

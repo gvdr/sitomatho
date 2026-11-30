@@ -1,5 +1,11 @@
 {
   "families": {
+    "Cassowary": {
+      "deprecated": false,
+      "major": 2,
+      "minor": 0,
+      "result_count": 1
+    },
     "Chiaroscuro": {
       "deprecated": false,
       "major": 1,
@@ -28,7 +34,7 @@
       "deprecated": false,
       "major": 3,
       "minor": 5,
-      "result_count": 3
+      "result_count": 4
     },
     "Noumenon": {
       "deprecated": false,
@@ -52,19 +58,19 @@
       "deprecated": false,
       "major": 4,
       "minor": 1,
-      "result_count": 1
+      "result_count": 2
     },
     "Rhea": {
       "deprecated": false,
       "major": 3,
       "minor": 3,
-      "result_count": 3
+      "result_count": 4
     },
     "Sirocco": {
       "deprecated": false,
       "major": 5,
       "minor": 1,
-      "result_count": 2
+      "result_count": 3
     },
     "Takahe": {
       "deprecated": false,
