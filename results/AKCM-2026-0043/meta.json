@@ -1,0 +1,187 @@
+{
+  "id": "AKCM-2026-0043",
+  "issue": null,
+  "generated_at": "2026-12-01T20:49:41Z",
+  "generator": "A",
+  "seed": 1796160497,
+  "steps_requested": 12,
+  "steps_taken": 6,
+  "interdisciplinary_bias": 2.1,
+  "theorem_name": "akcm_2026_0043",
+  "statement_lean": "theorem akcm_2026_0043\n    {F : Type}\n    (L : Type)\n    [inst_3 : CommRing.{0} F]\n    {E : Type}\n    [inst_5 : Field.{0} L]\n    [inst_6 : Ring.{0} E]\n    [inst_7 : @Algebra.{0, 0} F L (@CommRing.toCommSemiring.{0} F inst_3)\n  (@CommSemiring.toSemiring.{0} L\n    (@Semifield.toCommSemiring.{0} L (@Field.toSemifield.{0} L inst_5)))]\n    [inst_8 : @Algebra.{0, 0} F E (@CommRing.toCommSemiring.{0} F inst_3)\n  (@Ring.toSemiring.{0} E inst_6)]\n    [inst_9 : @Algebra.{0, 0} L E\n  (@Semifield.toCommSemiring.{0} L (@Field.toSemifield.{0} L inst_5))\n  (@Ring.toSemiring.{0} E inst_6)]\n    [inst_10 : @IsScalarTower.{0, 0, 0} F L E\n  (@Algebra.toSMul.{0, 0} F L (@CommRing.toCommSemiring.{0} F inst_3)\n    (@CommSemiring.toSemiring.{0} L\n      (@Semifield.toCommSemiring.{0} L (@Field.toSemifield.{0} L inst_5)))\n    inst_7)\n  (@Algebra.toSMul.{0, 0} L E\n    (@Semifield.toCommSemiring.{0} L (@Field.toSemifield.{0} L inst_5))\n    (@Ring.toSemiring.{0} E inst_6) inst_9)\n  (@Algebra.toSMul.{0, 0} F E (@CommRing.toCommSemiring.{0} F inst_3)\n    (@Ring.toSemiring.{0} E inst_6) inst_8)]\n    {x : E}\n    (h : @IsSeparable.{0, 0} F E inst_3 inst_6 inst_8 x) :\n    @RightDvd.{0} Nat (@Monoid.toSemigroup.{0} Nat Nat.instMonoid)\n  (@Polynomial.natDegree.{0} L\n    (@CommSemiring.toSemiring.{0} L\n      (@CommRing.toCommSemiring.{0} L (@Field.toCommRing.{0} L inst_5)))\n    (@HMul.hMul.{0, 0, 0}\n      (@Polynomial.{0} L\n        (@CommSemiring.toSemiring.{0} L\n          (@CommRing.toCommSemiring.{0} L (@Field.toCommRing.{0} L inst_5))))\n      (@Polynomial.{0} L\n        (@CommSemiring.toSemiring.{0} L\n          (@CommRing.toCommSemiring.{0} L (@Field.toCommRing.{0} L inst_5))))\n      (@Polynomial.{0} L\n        (@CommSemiring.toSemiring.{0} L\n          (@CommRing.toCommSemiring.{0} L (@Field.toCommRing.{0} L inst_5))))\n      (@instHMul.{0}\n        (@Polynomial.{0} L\n          (@CommSemiring.toSemiring.{0} L\n            (@CommRing.toCommSemiring.{0} L (@Field.toCommRing.{0} L inst_5))))\n        (@AddMonoidAlgebra.instMul.{0, 0} L Nat\n          (@CommSemiring.toSemiring.{0} L\n            (@CommRing.toCommSemiring.{0} L (@Field.toCommRing.{0} L inst_5)))\n          instAddNat))\n      (@minpoly.{0, 0} L E (@Field.toCommRing.{0} L inst_5) inst_6 inst_9 x)\n      (@minpoly.{0, 0} L E (@Field.toCommRing.{0} L inst_5) inst_6 inst_9 x)))\n  (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat)\n    (@Polynomial.natDegree.{0} L\n      (@CommSemiring.toSemiring.{0} L\n        (@CommRing.toCommSemiring.{0} L (@Field.toCommRing.{0} L inst_5)))\n      (@minpoly.{0, 0} L E (@Field.toCommRing.{0} L inst_5) inst_6 inst_9 x))\n    (@Polynomial.natDegree.{0} L\n      (@CommSemiring.toSemiring.{0} L\n        (@CommRing.toCommSemiring.{0} L (@Field.toCommRing.{0} L inst_5)))\n      (@minpoly.{0, 0} L E (@Field.toCommRing.{0} L inst_5) inst_6 inst_9 x)))",
+  "statement_pretty": "∀ {F : Type} (L : Type) [inst_3 : CommRing F] {E : Type} [inst_5 : Field L]\n  [inst_6 : Ring E] [inst_7 : Algebra F L] [inst_8 : Algebra F E] [inst_9 : Algebra L E]\n  [inst_10 : IsScalarTower F L E] {x : E},\n  IsSeparable F x →\n    (minpoly L x * minpoly L x).natDegree ∣ᵣ\n      (minpoly L x).natDegree + (minpoly L x).natDegree",
+  "statement_hash": "expr:c715504580915dde10e51374f31c868e",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "verified": true,
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "v4.36.0",
+  "novelty": {
+    "level_3_statement_size": 427,
+    "level_3_ratio": 1.46,
+    "level_3_proof_size": 625,
+    "level_2_not_routine": true,
+    "level_2_closed_by": null,
+    "level_1_exact_failed": true,
+    "level_1_budget_heartbeats": 250000,
+    "level_0_unseen": true
+  },
+  "namespaces": [
+    "IsSeparable",
+    "minpoly",
+    "Polynomial",
+    "Eq"
+  ],
+  "interdisciplinarity": 4,
+  "dependencies": {
+    "nodes": [
+      {
+        "namespace": "IsSeparable",
+        "lemma": "IsSeparable.tower_top",
+        "kind": "mathlib",
+        "id": "0"
+      },
+      {
+        "namespace": "IsSeparable",
+        "lemma": "IsSeparable.isIntegral",
+        "kind": "mathlib",
+        "id": "1"
+      },
+      {
+        "namespace": "minpoly",
+        "lemma": "minpoly.monic",
+        "kind": "mathlib",
+        "id": "2"
+      },
+      {
+        "namespace": "minpoly",
+        "lemma": "minpoly.ne_zero",
+        "kind": "mathlib",
+        "id": "4"
+      },
+      {
+        "namespace": "Polynomial",
+        "lemma": "Polynomial.Monic.natDegree_mul'",
+        "kind": "mathlib",
+        "id": "10"
+      },
+      {
+        "namespace": "Eq",
+        "lemma": "Eq.rightDvd",
+        "kind": "mathlib",
+        "id": "11"
+      }
+    ],
+    "edges": [
+      {
+        "to": "1",
+        "step": "step_1",
+        "lemma": "IsSeparable.isIntegral",
+        "from": "0"
+      },
+      {
+        "to": "2",
+        "step": "step_2",
+        "lemma": "minpoly.monic",
+        "from": "1"
+      },
+      {
+        "to": "4",
+        "step": "step_4",
+        "lemma": "minpoly.ne_zero",
+        "from": "1"
+      },
+      {
+        "to": "10",
+        "step": "step_10",
+        "lemma": "Polynomial.Monic.natDegree_mul'",
+        "from": "2"
+      },
+      {
+        "to": "10",
+        "step": "step_10",
+        "lemma": "Polynomial.Monic.natDegree_mul'",
+        "from": "4"
+      },
+      {
+        "to": "11",
+        "step": "step_11",
+        "lemma": "Eq.rightDvd",
+        "from": "10"
+      }
+    ]
+  },
+  "proof_shape": {
+    "specialist_symbols": [
+      "minpoly"
+    ],
+    "joins": 1,
+    "depth": 5
+  },
+  "interest": {
+    "steps": 6,
+    "statement_size": 427,
+    "score": 28.27,
+    "readable_size": 24,
+    "modules": 4,
+    "joins": 1,
+    "focus_steps": 4,
+    "conclusion_size": 247,
+    "concepts": 6
+  },
+  "checks": {
+    "simp_normal": true,
+    "premise_reuse": 0
+  },
+  "specialist_focus": "Mathlib.FieldTheory",
+  "specialist_module": "Mathlib.FieldTheory.PerfectClosure",
+  "mutation_kind": "drift",
+  "selection": {
+    "pool_size": 12,
+    "rank": 3,
+    "source": "interest_score",
+    "score": 7.0675
+  },
+  "editorial": {
+    "kind": "Theorem",
+    "mean_importance": 7.5,
+    "referee_disagreement": 1,
+    "msc_code": "13B25",
+    "msc_section": "13",
+    "msc_section_name": "Commutative algebra",
+    "referees": [
+      {
+        "referee_id": "Referee A",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 7,
+        "msc_code": "13B25",
+        "justification": "The 6-step synthesis across IsSeparable, minpoly, Polynomial resists single-lemma lookup and yields a proof-to-statement ratio of 1.46, meriting archival as a theorem. While its immediate utility outside the present formal context remains speculative, the structural coupling of hypotheses is unexpectedly persistent."
+      },
+      {
+        "referee_id": "Referee B",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 8,
+        "msc_code": "13B25",
+        "justification": "Although the statement clears the Level 1 lookup gate across IsSeparable, minpoly, Polynomial, the conclusion reads primarily as an accidental consequence of chaining 6 library facts. I recommend publication solely as a theorem of modest significance (8/10), noting that the kernel's indifference to mathematical taste is on full display."
+      }
+    ],
+    "title": "The IsSeparable Rightdvd Theorem",
+    "proved_by": "Caldera-2.2-Max",
+    "joint_eponym": false,
+    "families": [
+      {
+        "family": "Caldera",
+        "version": "2.2",
+        "tier": "Max",
+        "legacy": false
+      }
+    ],
+    "press_release_body": "This marks the first kernel-certified milestone of its tier in our ongoing frontier scaling evaluations. Achieving a new state of the art across our internal formal-verification benchmarks, the research program demonstrates unprecedented alignment between automated type-checked inference and post-human editorial standards.",
+    "unverified_gloss": "Informally, this statement chains 6 verified forward inferences drawn from IsSeparable, minpoly, Polynomial, Eq (including IsSeparable.tower_top, IsSeparable.isIntegral, minpoly.monic). Given the surviving hypotheses after unused-variable pruning, the final conclusion holds identically under Lean's standard classical axioms, though the hypotheses were assembled mechanically rather than motivated by a human conjecture."
+  }
+}

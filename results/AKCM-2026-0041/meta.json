@@ -1,0 +1,227 @@
+{
+  "id": "AKCM-2026-0041",
+  "issue": null,
+  "generated_at": "2026-12-01T20:49:37Z",
+  "generator": "A",
+  "seed": 1796161637,
+  "steps_requested": 11,
+  "steps_taken": 9,
+  "interdisciplinary_bias": 2.3,
+  "theorem_name": "akcm_2026_0041",
+  "statement_lean": "theorem akcm_2026_0041\n    {α : Type}\n    {β : Type}\n    [inst_3 : CompleteLattice.{0} α]\n    [inst_4 : CompleteLattice.{0} β]\n    {s : Set.{0} α}\n    {f : α → β}\n    (hf : @Monotone.{0, 0} α β\n  (@PartialOrder.toPreorder.{0} α\n    (@CompleteSemilatticeInf.toPartialOrder.{0} α\n      (@CompleteLattice.toCompleteSemilatticeInf.{0} α inst_3)))\n  (@PartialOrder.toPreorder.{0} β\n    (@CompleteSemilatticeInf.toPartialOrder.{0} β\n      (@CompleteLattice.toCompleteSemilatticeInf.{0} β inst_4)))\n  f)\n    {u : β}\n    (h_9 : @Disjoint.{0} β\n  (@SemilatticeInf.toPartialOrder.{0} β\n    (@Lattice.toSemilatticeInf.{0} β (@CompleteLattice.toLattice.{0} β inst_4)))\n  (@BoundedOrder.toOrderBot.{0} β\n    (@Preorder.toLE.{0} β\n      (@PartialOrder.toPreorder.{0} β\n        (@SemilatticeInf.toPartialOrder.{0} β\n          (@Lattice.toSemilatticeInf.{0} β\n            (@CompleteLattice.toLattice.{0} β inst_4)))))\n    (@CompleteLattice.toBoundedOrder.{0} β inst_4))\n  (@min.{0} β\n    (@SemilatticeInf.toMin.{0} β\n      (@Lattice.toSemilatticeInf.{0} β (@CompleteLattice.toLattice.{0} β inst_4)))\n    u\n    (⨆ a,\n      ⨆ (_ : @Membership.mem.{0, 0} α (Set.{0} α) (@Set.instMembership.{0} α) s a),\n        f a))\n  (f\n    (@sSup.{0} α\n      (@CompleteSemilatticeSup.toSupSet.{0} α\n        (@CompleteLattice.toCompleteSemilatticeSup.{0} α inst_3))\n      s)))\n    (h_10 : @Ne.{1} β u\n  (@Bot.bot.{0} β\n    (@OrderBot.toBot.{0} β\n      (@Preorder.toLE.{0} β\n        (@PartialOrder.toPreorder.{0} β\n          (@SemilatticeInf.toPartialOrder.{0} β\n            (@Lattice.toSemilatticeInf.{0} β\n              (@CompleteLattice.toLattice.{0} β inst_4)))))\n      (@BoundedOrder.toOrderBot.{0} β\n        (@Preorder.toLE.{0} β\n          (@PartialOrder.toPreorder.{0} β\n            (@SemilatticeInf.toPartialOrder.{0} β\n              (@Lattice.toSemilatticeInf.{0} β\n                (@CompleteLattice.toLattice.{0} β inst_4)))))\n        (@CompleteLattice.toBoundedOrder.{0} β inst_4)))))\n    (h_11 : @IsTop.{0} β\n  (@Preorder.toLE.{0} β\n    (@PartialOrder.toPreorder.{0} β\n      (@CompleteSemilatticeInf.toPartialOrder.{0} β\n        (@CompleteLattice.toCompleteSemilatticeInf.{0} β inst_4))))\n  u)\n    {v : β}\n    (h_13 : ∃ y,\n  And\n    (@Membership.mem.{0, 0} β (Set.{0} β) (@Set.instMembership.{0} β)\n      (@compl.{0} (Set.{0} β) (@Set.instCompl.{0} β)\n        (@Set.Ico.{0} β\n          (@PartialOrder.toPreorder.{0} β\n            (@CompleteSemilatticeInf.toPartialOrder.{0} β\n              (@CompleteLattice.toCompleteSemilatticeInf.{0} β inst_4)))\n          u v))\n      y)\n    (@Ne.{1} β y\n      (⨆ a,\n        ⨆ (_ :\n          @Membership.mem.{0, 0} α (Set.{0} α) (@Set.instMembership.{0} α) s a),\n          f a))) :\n    Or\n  (∃ a,\n    @Eq.{1} (Set.{0} β)\n      (@compl.{0} (Set.{0} β) (@Set.instCompl.{0} β)\n        (@Set.Ico.{0} β\n          (@PartialOrder.toPreorder.{0} β\n            (@CompleteSemilatticeInf.toPartialOrder.{0} β\n              (@CompleteLattice.toCompleteSemilatticeInf.{0} β inst_4)))\n          u v))\n      (@singleton.{0, 0} β (Set.{0} β) (@Set.instSingletonSet.{0} β) a))\n  (@Set.Nontrivial.{0} β\n    (@compl.{0} (Set.{0} β) (@Set.instCompl.{0} β)\n      (@Set.Ico.{0} β\n        (@PartialOrder.toPreorder.{0} β\n          (@CompleteSemilatticeInf.toPartialOrder.{0} β\n            (@CompleteLattice.toCompleteSemilatticeInf.{0} β inst_4)))\n        u v)))",
+  "statement_pretty": "∀ {α β : Type} [inst_3 : CompleteLattice α] [inst_4 : CompleteLattice β] {s : Set α}\n  {f : α → β},\n  Monotone f →\n    ∀ {u : β},\n      Disjoint (u ⊓ ⨆ a ∈ s, f a) (f (sSup s)) →\n        u ≠ ⊥ →\n          IsTop u →\n            ∀ {v : β},\n              (∃ y ∈ (Set.Ico u v)ᶜ, y ≠ ⨆ a ∈ s, f a) →\n                (∃ a, (Set.Ico u v)ᶜ = {a}) ∨ (Set.Ico u v)ᶜ.Nontrivial",
+  "statement_hash": "expr:8bf6577e50e44b85442b7d0028b8e6f5",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "verified": true,
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "v4.36.0",
+  "novelty": {
+    "level_3_statement_size": 531,
+    "level_3_ratio": 2.18,
+    "level_3_proof_size": 1157,
+    "level_2_not_routine": true,
+    "level_2_closed_by": null,
+    "level_1_exact_failed": true,
+    "level_1_budget_heartbeats": 250000,
+    "level_0_unseen": true
+  },
+  "namespaces": [
+    "Monotone",
+    "Disjoint",
+    "IsTop",
+    "Set"
+  ],
+  "interdisciplinarity": 4,
+  "dependencies": {
+    "nodes": [
+      {
+        "namespace": "Monotone",
+        "lemma": "Monotone.le_map_sSup",
+        "kind": "mathlib",
+        "id": "0"
+      },
+      {
+        "namespace": "Disjoint",
+        "lemma": "Disjoint.of_disjoint_inf_of_le'",
+        "kind": "mathlib",
+        "id": "1"
+      },
+      {
+        "namespace": "Disjoint",
+        "lemma": "Disjoint.ne",
+        "kind": "mathlib",
+        "id": "2"
+      },
+      {
+        "namespace": "IsTop",
+        "lemma": "IsTop.lt_of_ne'",
+        "kind": "mathlib",
+        "id": "3"
+      },
+      {
+        "namespace": "Set",
+        "lemma": "Set.notMem_Ico_of_lt",
+        "kind": "mathlib",
+        "id": "4"
+      },
+      {
+        "namespace": "Set",
+        "lemma": "Set.mem_compl",
+        "kind": "mathlib",
+        "id": "5"
+      },
+      {
+        "namespace": "Set",
+        "lemma": "Set.nontrivial_of_exists_ne",
+        "kind": "mathlib",
+        "id": "6"
+      },
+      {
+        "namespace": "Set",
+        "lemma": "Set.Nontrivial.nonempty",
+        "kind": "mathlib",
+        "id": "7"
+      },
+      {
+        "namespace": "Set",
+        "lemma": "Set.Nonempty.exists_eq_singleton_or_nontrivial",
+        "kind": "mathlib",
+        "id": "8"
+      }
+    ],
+    "edges": [
+      {
+        "to": "1",
+        "step": "step_1",
+        "lemma": "Disjoint.of_disjoint_inf_of_le'",
+        "from": "0"
+      },
+      {
+        "to": "2",
+        "step": "step_2",
+        "lemma": "Disjoint.ne",
+        "from": "1"
+      },
+      {
+        "to": "3",
+        "step": "step_3",
+        "lemma": "IsTop.lt_of_ne'",
+        "from": "2"
+      },
+      {
+        "to": "4",
+        "step": "step_4",
+        "lemma": "Set.notMem_Ico_of_lt",
+        "from": "3"
+      },
+      {
+        "to": "5",
+        "step": "step_5",
+        "lemma": "Set.mem_compl",
+        "from": "4"
+      },
+      {
+        "to": "6",
+        "step": "step_6",
+        "lemma": "Set.nontrivial_of_exists_ne",
+        "from": "5"
+      },
+      {
+        "to": "7",
+        "step": "step_7",
+        "lemma": "Set.Nontrivial.nonempty",
+        "from": "6"
+      },
+      {
+        "to": "8",
+        "step": "step_8",
+        "lemma": "Set.Nonempty.exists_eq_singleton_or_nontrivial",
+        "from": "7"
+      }
+    ]
+  },
+  "proof_shape": {
+    "specialist_symbols": [
+      "Compl.compl",
+      "PartialOrder.toPreorder",
+      "Set.Ico",
+      "CompleteLattice.toCompleteSemilatticeInf",
+      "CompleteSemilatticeInf.toPartialOrder"
+    ],
+    "joins": 0,
+    "depth": 9
+  },
+  "interest": {
+    "steps": 9,
+    "statement_size": 531,
+    "score": 33.07,
+    "readable_size": 56,
+    "modules": 6,
+    "joins": 0,
+    "focus_steps": 6,
+    "conclusion_size": 95,
+    "concepts": 9
+  },
+  "checks": {
+    "simp_normal": true,
+    "premise_reuse": 0
+  },
+  "specialist_focus": "Mathlib.Order",
+  "specialist_module": "Mathlib.Order.Cofinal",
+  "mutation_kind": "explore",
+  "selection": {
+    "pool_size": 12,
+    "rank": 1,
+    "source": "interest_score",
+    "score": 8.2675
+  },
+  "editorial": {
+    "kind": "Theorem",
+    "mean_importance": 9.0,
+    "referee_disagreement": 2,
+    "msc_code": "11A05",
+    "msc_section": "11",
+    "msc_section_name": "Number theory",
+    "referees": [
+      {
+        "referee_id": "Referee A",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 10,
+        "msc_code": "11A05",
+        "justification": "The 9-step synthesis across Monotone, Disjoint, IsTop resists single-lemma lookup and yields a proof-to-statement ratio of 2.18, meriting archival as a theorem. While its immediate utility outside the present formal context remains speculative, the structural coupling of hypotheses is unexpectedly persistent."
+      },
+      {
+        "referee_id": "Referee B",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 8,
+        "msc_code": "11A05",
+        "justification": "Although the statement clears the Level 1 lookup gate across Monotone, Disjoint, IsTop, the conclusion reads primarily as an accidental consequence of chaining 9 library facts. I recommend publication solely as a theorem of modest significance (8/10), noting that the kernel's indifference to mathematical taste is on full display."
+      }
+    ],
+    "title": "The Composed Monotonicity Theorem",
+    "proved_by": "Kestrel-3.5-Pro & Caldera-2.2-Turbo",
+    "joint_eponym": true,
+    "families": [
+      {
+        "family": "Kestrel",
+        "version": "3.5",
+        "tier": "Pro",
+        "legacy": false
+      },
+      {
+        "family": "Caldera",
+        "version": "2.2",
+        "tier": "Turbo",
+        "legacy": false
+      }
+    ],
+    "press_release_body": "This marks the first kernel-certified milestone of its tier in our ongoing frontier scaling evaluations. Achieving a new state of the art across our internal formal-verification benchmarks, the research program demonstrates unprecedented alignment between automated type-checked inference and post-human editorial standards.",
+    "unverified_gloss": "Informally, this statement chains 9 verified forward inferences drawn from Monotone, Disjoint, IsTop, Set (including Monotone.le_map_sSup, Disjoint.of_disjoint_inf_of_le', Disjoint.ne). Given the surviving hypotheses after unused-variable pruning, the final conclusion holds identically under Lean's standard classical axioms, though the hypotheses were assembled mechanically rather than motivated by a human conjecture."
+  }
+}

@@ -1,0 +1,211 @@
+{
+  "id": "AKCM-2026-0044",
+  "issue": null,
+  "generated_at": "2026-12-01T20:49:43Z",
+  "generator": "A",
+  "seed": 1796170587,
+  "steps_requested": 12,
+  "steps_taken": 8,
+  "interdisciplinary_bias": 2.1,
+  "theorem_name": "akcm_2026_0044",
+  "statement_lean": "theorem akcm_2026_0044\n    {K : Type}\n    {L : Type}\n    {L' : Type}\n    [inst_4 : Field.{0} K]\n    [inst_5 : Field.{0} L]\n    [inst_6 : Field.{0} L']\n    [inst_7 : @Algebra.{0, 0} K L\n  (@Semifield.toCommSemiring.{0} K (@Field.toSemifield.{0} K inst_4))\n  (@CommSemiring.toSemiring.{0} L\n    (@Semifield.toCommSemiring.{0} L (@Field.toSemifield.{0} L inst_5)))]\n    [inst_8 : @Algebra.{0, 0} K L'\n  (@Semifield.toCommSemiring.{0} K (@Field.toSemifield.{0} K inst_4))\n  (@CommSemiring.toSemiring.{0} L'\n    (@Semifield.toCommSemiring.{0} L' (@Field.toSemifield.{0} L' inst_6)))]\n    (f : @AlgHom.{0, 0, 0} K L L'\n  (@Semifield.toCommSemiring.{0} K (@Field.toSemifield.{0} K inst_4))\n  (@CommSemiring.toSemiring.{0} L\n    (@Semifield.toCommSemiring.{0} L (@Field.toSemifield.{0} L inst_5)))\n  (@CommSemiring.toSemiring.{0} L'\n    (@Semifield.toCommSemiring.{0} L' (@Field.toSemifield.{0} L' inst_6)))\n  inst_7 inst_8)\n    (u : Set.{0} (@IntermediateField.{0, 0} K L' inst_4 inst_6 inst_8))\n    (h_11 : Not\n  (@LT.lt.{0} (Set.{0} (@IntermediateField.{0, 0} K L inst_4 inst_5 inst_7))\n    (@Preorder.toLT.{0}\n      (Set.{0} (@IntermediateField.{0, 0} K L inst_4 inst_5 inst_7))\n      (@PartialOrder.toPreorder.{0}\n        (Set.{0} (@IntermediateField.{0, 0} K L inst_4 inst_5 inst_7))\n        (@ChainCompletePartialOrder.toPartialOrder.{0}\n          (Set.{0} (@IntermediateField.{0, 0} K L inst_4 inst_5 inst_7))\n          (@ChainCompletePartialOrder.instOfCompleteLattice.{0}\n            (Set.{0} (@IntermediateField.{0, 0} K L inst_4 inst_5 inst_7))\n            (@CompleteBooleanAlgebra.toCompleteLattice.{0}\n              (Set.{0} (@IntermediateField.{0, 0} K L inst_4 inst_5 inst_7))\n              (@CompleteAtomicBooleanAlgebra.toCompleteBooleanAlgebra.{0}\n                (Set.{0} (@IntermediateField.{0, 0} K L inst_4 inst_5 inst_7))\n                (@Set.instCompleteAtomicBooleanAlgebra.{0}\n                  (@IntermediateField.{0, 0} K L inst_4 inst_5 inst_7))))))))\n    (@upperBounds.{0} (@IntermediateField.{0, 0} K L inst_4 inst_5 inst_7)\n      (@Preorder.toLE.{0} (@IntermediateField.{0, 0} K L inst_4 inst_5 inst_7)\n        (@PartialOrder.toPreorder.{0}\n          (@IntermediateField.{0, 0} K L inst_4 inst_5 inst_7)\n          (@IntermediateField.instPartialOrder.{0, 0} K L inst_4 inst_5 inst_7)))\n      (@lowerBounds.{0} (@IntermediateField.{0, 0} K L inst_4 inst_5 inst_7)\n        (@Preorder.toLE.{0} (@IntermediateField.{0, 0} K L inst_4 inst_5 inst_7)\n          (@PartialOrder.toPreorder.{0}\n            (@IntermediateField.{0, 0} K L inst_4 inst_5 inst_7)\n            (@IntermediateField.instPartialOrder.{0, 0} K L inst_4 inst_5 inst_7)))\n        (@Set.image.{0, 0} (@IntermediateField.{0, 0} K L' inst_4 inst_6 inst_8)\n          (@IntermediateField.{0, 0} K L inst_4 inst_5 inst_7)\n          (@IntermediateField.comap.{0, 0, 0} K L L' inst_4 inst_5 inst_6 inst_7\n            inst_8 f)\n          u)))\n    (@upperBounds.{0} (@IntermediateField.{0, 0} K L inst_4 inst_5 inst_7)\n      (@Preorder.toLE.{0} (@IntermediateField.{0, 0} K L inst_4 inst_5 inst_7)\n        (@PartialOrder.toPreorder.{0}\n          (@IntermediateField.{0, 0} K L inst_4 inst_5 inst_7)\n          (@IntermediateField.instPartialOrder.{0, 0} K L inst_4 inst_5 inst_7)))\n      (@Set.preimage.{0, 0} (@IntermediateField.{0, 0} K L inst_4 inst_5 inst_7)\n        (@IntermediateField.{0, 0} K L' inst_4 inst_6 inst_8)\n        (@IntermediateField.map.{0, 0, 0} K L L' inst_4 inst_5 inst_6 inst_7 inst_8\n          f)\n        (@lowerBounds.{0} (@IntermediateField.{0, 0} K L' inst_4 inst_6 inst_8)\n          (@Preorder.toLE.{0} (@IntermediateField.{0, 0} K L' inst_4 inst_6 inst_8)\n            (@PartialOrder.toPreorder.{0}\n              (@IntermediateField.{0, 0} K L' inst_4 inst_6 inst_8)\n              (@IntermediateField.instPartialOrder.{0, 0} K L' inst_4 inst_6\n                inst_8)))\n          u)))))\n    {v : Filter.{0} (@IntermediateField.{0, 0} K L inst_4 inst_5 inst_7)} :\n    @Filter.EventuallySubset.{0} (@IntermediateField.{0, 0} K L inst_4 inst_5 inst_7) v\n  (@upperBounds.{0} (@IntermediateField.{0, 0} K L inst_4 inst_5 inst_7)\n    (@Preorder.toLE.{0} (@IntermediateField.{0, 0} K L inst_4 inst_5 inst_7)\n      (@PartialOrder.toPreorder.{0} (@IntermediateField.{0, 0} K L inst_4 inst_5 inst_7)\n        (@IntermediateField.instPartialOrder.{0, 0} K L inst_4 inst_5 inst_7)))\n    (@Set.preimage.{0, 0} (@IntermediateField.{0, 0} K L inst_4 inst_5 inst_7)\n      (@IntermediateField.{0, 0} K L' inst_4 inst_6 inst_8)\n      (@IntermediateField.map.{0, 0, 0} K L L' inst_4 inst_5 inst_6 inst_7 inst_8 f)\n      (@lowerBounds.{0} (@IntermediateField.{0, 0} K L' inst_4 inst_6 inst_8)\n        (@Preorder.toLE.{0} (@IntermediateField.{0, 0} K L' inst_4 inst_6 inst_8)\n          (@PartialOrder.toPreorder.{0}\n            (@IntermediateField.{0, 0} K L' inst_4 inst_6 inst_8)\n            (@IntermediateField.instPartialOrder.{0, 0} K L' inst_4 inst_6 inst_8)))\n        u)))\n  (@upperBounds.{0} (@IntermediateField.{0, 0} K L inst_4 inst_5 inst_7)\n    (@Preorder.toLE.{0} (@IntermediateField.{0, 0} K L inst_4 inst_5 inst_7)\n      (@PartialOrder.toPreorder.{0} (@IntermediateField.{0, 0} K L inst_4 inst_5 inst_7)\n        (@IntermediateField.instPartialOrder.{0, 0} K L inst_4 inst_5 inst_7)))\n    (@lowerBounds.{0} (@IntermediateField.{0, 0} K L inst_4 inst_5 inst_7)\n      (@Preorder.toLE.{0} (@IntermediateField.{0, 0} K L inst_4 inst_5 inst_7)\n        (@PartialOrder.toPreorder.{0}\n          (@IntermediateField.{0, 0} K L inst_4 inst_5 inst_7)\n          (@IntermediateField.instPartialOrder.{0, 0} K L inst_4 inst_5 inst_7)))\n      (@Set.image.{0, 0} (@IntermediateField.{0, 0} K L' inst_4 inst_6 inst_8)\n        (@IntermediateField.{0, 0} K L inst_4 inst_5 inst_7)\n        (@IntermediateField.comap.{0, 0, 0} K L L' inst_4 inst_5 inst_6 inst_7 inst_8 f)\n        u)))",
+  "statement_pretty": "∀ {K L L' : Type} [inst_4 : Field K] [inst_5 : Field L] [inst_6 : Field L']\n  [inst_7 : Algebra K L] [inst_8 : Algebra K L'] (f : L →ₐ[K] L')\n  (u : Set (IntermediateField K L')),\n  ¬upperBounds (lowerBounds (IntermediateField.comap f '' u)) ⊂\n        upperBounds (IntermediateField.map f ⁻¹' lowerBounds u) →\n    ∀ {v : Filter (IntermediateField K L)},\n      upperBounds (IntermediateField.map f ⁻¹' lowerBounds u) ≤ᶠ[v]\n        upperBounds (lowerBounds (IntermediateField.comap f '' u))",
+  "statement_hash": "expr:0c623feef880af37be487a721b478707",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "verified": true,
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "v4.36.0",
+  "novelty": {
+    "level_3_statement_size": 923,
+    "level_3_ratio": 2.85,
+    "level_3_proof_size": 2629,
+    "level_2_not_routine": true,
+    "level_2_closed_by": null,
+    "level_1_exact_failed": true,
+    "level_1_budget_heartbeats": 250000,
+    "level_0_unseen": true
+  },
+  "namespaces": [
+    "IntermediateField",
+    "GaloisConnection",
+    "Eq",
+    "IsCofinalFor",
+    "upperBounds_mono_of_isCofinalFor",
+    "eq_of_subset_of_not_ssubset",
+    "Filter"
+  ],
+  "interdisciplinarity": 7,
+  "dependencies": {
+    "nodes": [
+      {
+        "namespace": "IntermediateField",
+        "lemma": "IntermediateField.gc_map_comap",
+        "kind": "mathlib",
+        "id": "0"
+      },
+      {
+        "namespace": "GaloisConnection",
+        "lemma": "GaloisConnection.lowerBounds_u_image",
+        "kind": "mathlib",
+        "id": "1"
+      },
+      {
+        "namespace": "Eq",
+        "lemma": "Eq.superset",
+        "kind": "mathlib",
+        "id": "2"
+      },
+      {
+        "namespace": "IsCofinalFor",
+        "lemma": "IsCofinalFor.of_subset",
+        "kind": "mathlib",
+        "id": "4"
+      },
+      {
+        "namespace": "upperBounds_mono_of_isCofinalFor",
+        "lemma": "upperBounds_mono_of_isCofinalFor",
+        "kind": "mathlib",
+        "id": "7"
+      },
+      {
+        "namespace": "eq_of_subset_of_not_ssubset",
+        "lemma": "eq_of_subset_of_not_ssubset",
+        "kind": "mathlib",
+        "id": "8"
+      },
+      {
+        "namespace": "Eq",
+        "lemma": "Eq.eventuallyEqSet",
+        "kind": "mathlib",
+        "id": "9"
+      },
+      {
+        "namespace": "Filter",
+        "lemma": "Filter.EventuallyEqSet.superset",
+        "kind": "mathlib",
+        "id": "10"
+      }
+    ],
+    "edges": [
+      {
+        "to": "1",
+        "step": "step_1",
+        "lemma": "GaloisConnection.lowerBounds_u_image",
+        "from": "0"
+      },
+      {
+        "to": "2",
+        "step": "step_2",
+        "lemma": "Eq.superset",
+        "from": "1"
+      },
+      {
+        "to": "4",
+        "step": "step_4",
+        "lemma": "IsCofinalFor.of_subset",
+        "from": "2"
+      },
+      {
+        "to": "7",
+        "step": "step_7",
+        "lemma": "upperBounds_mono_of_isCofinalFor",
+        "from": "4"
+      },
+      {
+        "to": "8",
+        "step": "step_8",
+        "lemma": "eq_of_subset_of_not_ssubset",
+        "from": "7"
+      },
+      {
+        "to": "9",
+        "step": "step_9",
+        "lemma": "Eq.eventuallyEqSet",
+        "from": "8"
+      },
+      {
+        "to": "10",
+        "step": "step_10",
+        "lemma": "Filter.EventuallyEqSet.superset",
+        "from": "9"
+      }
+    ]
+  },
+  "proof_shape": {
+    "specialist_symbols": [
+      "IntermediateField.instPartialOrder",
+      "IntermediateField",
+      "IntermediateField.comap",
+      "IntermediateField.map"
+    ],
+    "joins": 0,
+    "depth": 8
+  },
+  "interest": {
+    "steps": 8,
+    "statement_size": 923,
+    "score": 23.1,
+    "readable_size": 39,
+    "modules": 5,
+    "joins": 0,
+    "focus_steps": 1,
+    "conclusion_size": 327,
+    "concepts": 6
+  },
+  "checks": {
+    "simp_normal": true,
+    "premise_reuse": 0
+  },
+  "specialist_focus": "Mathlib.FieldTheory",
+  "specialist_module": "Mathlib.FieldTheory.PerfectClosure",
+  "mutation_kind": "drift",
+  "selection": {
+    "pool_size": 12,
+    "rank": 4,
+    "source": "interest_score",
+    "score": 5.775
+  },
+  "editorial": {
+    "kind": "Theorem",
+    "mean_importance": 7.5,
+    "referee_disagreement": 5,
+    "msc_code": "11A05",
+    "msc_section": "11",
+    "msc_section_name": "Number theory",
+    "referees": [
+      {
+        "referee_id": "Referee A",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 10,
+        "msc_code": "11A05",
+        "justification": "The 8-step synthesis across IntermediateField, GaloisConnection, Eq resists single-lemma lookup and yields a proof-to-statement ratio of 2.85, meriting archival as a theorem. While its immediate utility outside the present formal context remains speculative, the structural coupling of hypotheses is unexpectedly persistent."
+      },
+      {
+        "referee_id": "Referee B",
+        "model": "offline-heuristic-referee",
+        "kind": "Lemma",
+        "importance": 5,
+        "msc_code": "11A05",
+        "justification": "Although the statement clears the Level 1 lookup gate across IntermediateField, GaloisConnection, Eq, the conclusion reads primarily as an accidental consequence of chaining 8 library facts. I recommend publication solely as a lemma of modest significance (5/10), noting that the kernel's indifference to mathematical taste is on full display."
+      }
+    ],
+    "title": "The Filter Convergence Theorem",
+    "proved_by": "Caldera-2.2-mini-high",
+    "joint_eponym": false,
+    "families": [
+      {
+        "family": "Caldera",
+        "version": "2.2",
+        "tier": "mini-high",
+        "legacy": false
+      }
+    ],
+    "press_release_body": "This marks the first kernel-certified milestone of its tier in our ongoing frontier scaling evaluations. Achieving a new state of the art across our internal formal-verification benchmarks, the research program demonstrates unprecedented alignment between automated type-checked inference and post-human editorial standards.",
+    "unverified_gloss": "Informally, this statement chains 8 verified forward inferences drawn from IntermediateField, GaloisConnection, Eq, IsCofinalFor (including IntermediateField.gc_map_comap, GaloisConnection.lowerBounds_u_image, Eq.superset). Given the surviving hypotheses after unused-variable pruning, the final conclusion holds identically under Lean's standard classical axioms, though the hypotheses were assembled mechanically rather than motivated by a human conjecture."
+  }
+}

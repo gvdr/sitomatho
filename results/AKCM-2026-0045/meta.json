@@ -1,0 +1,207 @@
+{
+  "id": "AKCM-2026-0045",
+  "issue": null,
+  "generated_at": "2026-12-01T20:49:44Z",
+  "generator": "A",
+  "seed": 1796159750,
+  "steps_requested": 12,
+  "steps_taken": 7,
+  "interdisciplinary_bias": 2.2,
+  "theorem_name": "akcm_2026_0045",
+  "statement_lean": "theorem akcm_2026_0045\n    {F : Type}\n    {α : Type}\n    {β : Type}\n    [inst_4 : Monoid.{0} α]\n    [inst_5 : Monoid.{0} β]\n    [inst_6 : FunLike.{1, 1, 1} F α β]\n    [inst_7 : @MonoidHomClass.{0, 0, 0} F α β\n  (@MulOneClass.toMulOne.{0} α (@Monoid.toMulOneClass.{0} α inst_4))\n  (@MulOneClass.toMulOne.{0} β (@Monoid.toMulOneClass.{0} β inst_5)) inst_6]\n    (f : F)\n    (s : Set.{0} α)\n    (n : Nat)\n    {u : Set.{0} β}\n    (h_12 : @Codisjoint.{0} (Set.{0} β)\n  (@SemilatticeInf.toPartialOrder.{0} (Set.{0} β)\n    (@Lattice.toSemilatticeInf.{0} (Set.{0} β)\n      (@GeneralizedCoheytingAlgebra.toLattice.{0} (Set.{0} β)\n        (@CoheytingAlgebra.toGeneralizedCoheytingAlgebra.{0} (Set.{0} β)\n          (@BiheytingAlgebra.toCoheytingAlgebra.{0} (Set.{0} β)\n            (@BooleanAlgebra.toBiheytingAlgebra.{0} (Set.{0} β)\n              (@Set.instBooleanAlgebra.{0} β)))))))\n  (@CoheytingAlgebra.toOrderTop.{0} (Set.{0} β)\n    (@BiheytingAlgebra.toCoheytingAlgebra.{0} (Set.{0} β)\n      (@BooleanAlgebra.toBiheytingAlgebra.{0} (Set.{0} β)\n        (@Set.instBooleanAlgebra.{0} β))))\n  u\n  (@HPow.hPow.{0, 0, 0} (Set.{0} β) Nat (Set.{0} β)\n    (@instHPow.{0, 0} (Set.{0} β) Nat\n      (@Set.NPow.{0} β\n        (@MulOne.toOne.{0} β\n          (@MulOneClass.toMulOne.{0} β (@Monoid.toMulOneClass.{0} β inst_5)))\n        (@MulOne.toMul.{0} β\n          (@MulOneClass.toMulOne.{0} β (@Monoid.toMulOneClass.{0} β inst_5)))))\n    (@Set.image.{0, 0} α β (@DFunLike.coe.{1, 1, 1} F α (fun x ↦ β) inst_6 f) s) n))\n    {v : Set.{0} β}\n    (h_14 : @Disjoint.{0} (Set.{0} β)\n  (@SemilatticeInf.toPartialOrder.{0} (Set.{0} β)\n    (@Lattice.toSemilatticeInf.{0} (Set.{0} β)\n      (@GeneralizedCoheytingAlgebra.toLattice.{0} (Set.{0} β)\n        (@CoheytingAlgebra.toGeneralizedCoheytingAlgebra.{0} (Set.{0} β)\n          (@BiheytingAlgebra.toCoheytingAlgebra.{0} (Set.{0} β)\n            (@BooleanAlgebra.toBiheytingAlgebra.{0} (Set.{0} β)\n              (@Set.instBooleanAlgebra.{0} β)))))))\n  (@HeytingAlgebra.toOrderBot.{0} (Set.{0} β)\n    (@BiheytingAlgebra.toHeytingAlgebra.{0} (Set.{0} β)\n      (@BooleanAlgebra.toBiheytingAlgebra.{0} (Set.{0} β)\n        (@Set.instBooleanAlgebra.{0} β))))\n  (@min.{0} (Set.{0} β)\n    (@SemilatticeInf.toMin.{0} (Set.{0} β)\n      (@Lattice.toSemilatticeInf.{0} (Set.{0} β)\n        (@GeneralizedCoheytingAlgebra.toLattice.{0} (Set.{0} β)\n          (@CoheytingAlgebra.toGeneralizedCoheytingAlgebra.{0} (Set.{0} β)\n            (@BiheytingAlgebra.toCoheytingAlgebra.{0} (Set.{0} β)\n              (@BooleanAlgebra.toBiheytingAlgebra.{0} (Set.{0} β)\n                (@Set.instBooleanAlgebra.{0} β)))))))\n    (@HPow.hPow.{0, 0, 0} (Set.{0} β) Nat (Set.{0} β)\n      (@instHPow.{0, 0} (Set.{0} β) Nat\n        (@Set.NPow.{0} β\n          (@MulOne.toOne.{0} β\n            (@MulOneClass.toMulOne.{0} β (@Monoid.toMulOneClass.{0} β inst_5)))\n          (@MulOne.toMul.{0} β\n            (@MulOneClass.toMulOne.{0} β (@Monoid.toMulOneClass.{0} β inst_5)))))\n      (@Set.image.{0, 0} α β (@DFunLike.coe.{1, 1, 1} F α (fun x ↦ β) inst_6 f) s)\n      n)\n    v)\n  (@Set.image.{0, 0} α β (@DFunLike.coe.{1, 1, 1} F α (fun x ↦ β) inst_6 f)\n    (@HPow.hPow.{0, 0, 0} (Set.{0} α) Nat (Set.{0} α)\n      (@instHPow.{0, 0} (Set.{0} α) Nat\n        (@NPow.toPow.{0} (Set.{0} α)\n          (@Monoid.toNPow.{0} (Set.{0} α) (@Set.monoid.{0} α inst_4))))\n      s n)))\n    {w : Set.{0} β}\n    (h_16 : @Codisjoint.{0} (Set.{0} β)\n  (@SemilatticeInf.toPartialOrder.{0} (Set.{0} β)\n    (@Lattice.toSemilatticeInf.{0} (Set.{0} β)\n      (@GeneralizedCoheytingAlgebra.toLattice.{0} (Set.{0} β)\n        (@CoheytingAlgebra.toGeneralizedCoheytingAlgebra.{0} (Set.{0} β)\n          (@BiheytingAlgebra.toCoheytingAlgebra.{0} (Set.{0} β)\n            (@BooleanAlgebra.toBiheytingAlgebra.{0} (Set.{0} β)\n              (@Set.instBooleanAlgebra.{0} β)))))))\n  (@CoheytingAlgebra.toOrderTop.{0} (Set.{0} β)\n    (@BiheytingAlgebra.toCoheytingAlgebra.{0} (Set.{0} β)\n      (@BooleanAlgebra.toBiheytingAlgebra.{0} (Set.{0} β)\n        (@Set.instBooleanAlgebra.{0} β))))\n  v w) :\n    @Codisjoint.{0} (Set.{0} β)\n  (@SemilatticeInf.toPartialOrder.{0} (Set.{0} β)\n    (@Lattice.toSemilatticeInf.{0} (Set.{0} β)\n      (@GeneralizedCoheytingAlgebra.toLattice.{0} (Set.{0} β)\n        (@CoheytingAlgebra.toGeneralizedCoheytingAlgebra.{0} (Set.{0} β)\n          (@BiheytingAlgebra.toCoheytingAlgebra.{0} (Set.{0} β)\n            (@BooleanAlgebra.toBiheytingAlgebra.{0} (Set.{0} β)\n              (@Set.instBooleanAlgebra.{0} β)))))))\n  (@CoheytingAlgebra.toOrderTop.{0} (Set.{0} β)\n    (@BiheytingAlgebra.toCoheytingAlgebra.{0} (Set.{0} β)\n      (@BooleanAlgebra.toBiheytingAlgebra.{0} (Set.{0} β)\n        (@Set.instBooleanAlgebra.{0} β))))\n  u\n  (@bihimp.{0} (Set.{0} β)\n    (@SemilatticeInf.toMin.{0} (Set.{0} β)\n      (@Lattice.toSemilatticeInf.{0} (Set.{0} β)\n        (@GeneralizedCoheytingAlgebra.toLattice.{0} (Set.{0} β)\n          (@CoheytingAlgebra.toGeneralizedCoheytingAlgebra.{0} (Set.{0} β)\n            (@BiheytingAlgebra.toCoheytingAlgebra.{0} (Set.{0} β)\n              (@BooleanAlgebra.toBiheytingAlgebra.{0} (Set.{0} β)\n                (@Set.instBooleanAlgebra.{0} β)))))))\n    (@BooleanAlgebra.toHImp.{0} (Set.{0} β) (@Set.instBooleanAlgebra.{0} β))\n    (@Set.image.{0, 0} α β (@DFunLike.coe.{1, 1, 1} F α (fun x ↦ β) inst_6 f)\n      (@HPow.hPow.{0, 0, 0} (Set.{0} α) Nat (Set.{0} α)\n        (@instHPow.{0, 0} (Set.{0} α) Nat\n          (@NPow.toPow.{0} (Set.{0} α)\n            (@Monoid.toNPow.{0} (Set.{0} α) (@Set.monoid.{0} α inst_4))))\n        s n))\n    w)",
+  "statement_pretty": "∀ {F α β : Type} [inst_4 : Monoid α] [inst_5 : Monoid β] [inst_6 : FunLike F α β]\n  [inst_7 : MonoidHomClass F α β] (f : F) (s : Set α) (n : ℕ) {u : Set β},\n  Codisjoint u ((⇑f '' s) ^ n) →\n    ∀ {v : Set β},\n      Disjoint ((⇑f '' s) ^ n ∩ v) (⇑f '' s ^ n) →\n        ∀ {w : Set β}, Codisjoint v w → Codisjoint u (bihimp (⇑f '' s ^ n) w)",
+  "statement_hash": "expr:a8b3753c06bdc62bcd2f5529a9815a1b",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "verified": true,
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "v4.36.0",
+  "novelty": {
+    "level_3_statement_size": 733,
+    "level_3_ratio": 6.42,
+    "level_3_proof_size": 4703,
+    "level_2_not_routine": true,
+    "level_2_closed_by": null,
+    "level_1_exact_failed": true,
+    "level_1_budget_heartbeats": 250000,
+    "level_0_unseen": true
+  },
+  "namespaces": [
+    "Set",
+    "Eq",
+    "Codisjoint",
+    "Disjoint"
+  ],
+  "interdisciplinarity": 4,
+  "dependencies": {
+    "nodes": [
+      {
+        "namespace": "Set",
+        "lemma": "Set.image_pow",
+        "kind": "mathlib",
+        "id": "0"
+      },
+      {
+        "namespace": "Eq",
+        "lemma": "Eq.superset",
+        "kind": "mathlib",
+        "id": "1"
+      },
+      {
+        "namespace": "Codisjoint",
+        "lemma": "Codisjoint.mono_right",
+        "kind": "mathlib",
+        "id": "2"
+      },
+      {
+        "namespace": "Disjoint",
+        "lemma": "Disjoint.of_disjoint_inf_of_le",
+        "kind": "mathlib",
+        "id": "3"
+      },
+      {
+        "namespace": "Codisjoint",
+        "lemma": "Codisjoint.le_of_disjoint",
+        "kind": "mathlib",
+        "id": "4"
+      },
+      {
+        "namespace": "Codisjoint",
+        "lemma": "Codisjoint.mono_left",
+        "kind": "mathlib",
+        "id": "5"
+      },
+      {
+        "namespace": "Codisjoint",
+        "lemma": "Codisjoint.bihimp_right",
+        "kind": "mathlib",
+        "id": "11"
+      }
+    ],
+    "edges": [
+      {
+        "to": "1",
+        "step": "step_1",
+        "lemma": "Eq.superset",
+        "from": "0"
+      },
+      {
+        "to": "2",
+        "step": "step_2",
+        "lemma": "Codisjoint.mono_right",
+        "from": "1"
+      },
+      {
+        "to": "3",
+        "step": "step_3",
+        "lemma": "Disjoint.of_disjoint_inf_of_le",
+        "from": "1"
+      },
+      {
+        "to": "4",
+        "step": "step_4",
+        "lemma": "Codisjoint.le_of_disjoint",
+        "from": "3"
+      },
+      {
+        "to": "5",
+        "step": "step_5",
+        "lemma": "Codisjoint.mono_left",
+        "from": "4"
+      },
+      {
+        "to": "11",
+        "step": "step_11",
+        "lemma": "Codisjoint.bihimp_right",
+        "from": "2"
+      },
+      {
+        "to": "11",
+        "step": "step_11",
+        "lemma": "Codisjoint.bihimp_right",
+        "from": "5"
+      }
+    ]
+  },
+  "proof_shape": {
+    "specialist_symbols": [
+      "Set.monoid",
+      "NPow.toPow",
+      "Monoid.toNPow"
+    ],
+    "joins": 1,
+    "depth": 6
+  },
+  "interest": {
+    "steps": 7,
+    "statement_size": 733,
+    "score": 17.97,
+    "readable_size": 46,
+    "modules": 4,
+    "joins": 1,
+    "focus_steps": 1,
+    "conclusion_size": 189,
+    "concepts": 4
+  },
+  "checks": {
+    "simp_normal": true,
+    "premise_reuse": 0
+  },
+  "specialist_focus": "Mathlib.Algebra.Group",
+  "specialist_module": "Mathlib.Algebra.Group.Pointwise.Set.Basic",
+  "mutation_kind": "explore",
+  "selection": {
+    "pool_size": 12,
+    "rank": 10,
+    "source": "interest_score",
+    "score": 4.4925
+  },
+  "editorial": {
+    "kind": "Theorem",
+    "mean_importance": 9.0,
+    "referee_disagreement": 2,
+    "msc_code": "11A05",
+    "msc_section": "11",
+    "msc_section_name": "Number theory",
+    "referees": [
+      {
+        "referee_id": "Referee A",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 10,
+        "msc_code": "11A05",
+        "justification": "The 7-step synthesis across Set, Eq, Codisjoint resists single-lemma lookup and yields a proof-to-statement ratio of 6.42, meriting archival as a theorem. While its immediate utility outside the present formal context remains speculative, the structural coupling of hypotheses is unexpectedly persistent."
+      },
+      {
+        "referee_id": "Referee B",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 8,
+        "msc_code": "11A05",
+        "justification": "Although the statement clears the Level 1 lookup gate across Set, Eq, Codisjoint, the conclusion reads primarily as an accidental consequence of chaining 7 library facts. I recommend publication solely as a theorem of modest significance (8/10), noting that the kernel's indifference to mathematical taste is on full display."
+      }
+    ],
+    "title": "The Set Bihimp Right Theorem",
+    "proved_by": "Kestrel-3.5-Instruct & Cassowary-2.0-Instruct",
+    "joint_eponym": true,
+    "families": [
+      {
+        "family": "Kestrel",
+        "version": "3.5",
+        "tier": "Instruct",
+        "legacy": false
+      },
+      {
+        "family": "Cassowary",
+        "version": "2.0",
+        "tier": "Instruct",
+        "legacy": false
+      }
+    ],
+    "press_release_body": "This marks the first kernel-certified milestone of its tier in our ongoing frontier scaling evaluations. Achieving a new state of the art across our internal formal-verification benchmarks, the research program demonstrates unprecedented alignment between automated type-checked inference and post-human editorial standards.",
+    "unverified_gloss": "Informally, this statement chains 7 verified forward inferences drawn from Set, Eq, Codisjoint, Disjoint (including Set.image_pow, Eq.superset, Codisjoint.mono_right). Given the surviving hypotheses after unused-variable pruning, the final conclusion holds identically under Lean's standard classical axioms, though the hypotheses were assembled mechanically rather than motivated by a human conjecture."
+  }
+}

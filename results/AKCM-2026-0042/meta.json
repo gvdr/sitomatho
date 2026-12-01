@@ -1,0 +1,232 @@
+{
+  "id": "AKCM-2026-0042",
+  "issue": null,
+  "generated_at": "2026-12-01T20:49:39Z",
+  "generator": "A",
+  "seed": 1796163655,
+  "steps_requested": 11,
+  "steps_taken": 9,
+  "interdisciplinary_bias": 2.3,
+  "theorem_name": "akcm_2026_0042",
+  "statement_lean": "theorem akcm_2026_0042\n    {α : Type}\n    {β : Type}\n    [inst_3 : Preorder.{0} α]\n    [inst_4 : Preorder.{0} β]\n    {x : Prod.{0, 0} α β}\n    (hx : @IsBot.{0} (Prod.{0, 0} α β)\n  (@Prod.instLE_mathlib.{0, 0} α β (@Preorder.toLE.{0} α inst_3)\n    (@Preorder.toLE.{0} β inst_4))\n  x)\n    {u : β}\n    {v : Set.{0} β}\n    (h_9 : @LE.le.{0} (Set.{0} β) (@Set.instLE.{0} β) v\n  (@Set.Ioo.{0} β inst_4 u (@Prod.snd.{0, 0} α β x)))\n    (h_10 : @IsTop.{0} (Set.{0} β)\n  (@Preorder.toLE.{0} (Set.{0} β)\n    (@PartialOrder.toPreorder.{0} (Set.{0} β)\n      (@CompleteSemilatticeInf.toPartialOrder.{0} (Set.{0} β)\n        (@CompleteLattice.toCompleteSemilatticeInf.{0} (Set.{0} β)\n          (@CompleteBooleanAlgebra.toCompleteLattice.{0} (Set.{0} β)\n            (@CompleteAtomicBooleanAlgebra.toCompleteBooleanAlgebra.{0} (Set.{0} β)\n              (@Set.instCompleteAtomicBooleanAlgebra.{0} β)))))))\n  v) :\n    @IsTop.{0} (Prod.{0, 0} (Set.{0} β) (Set.{0} β))\n  (@Preorder.toLE.{0} (Prod.{0, 0} (Set.{0} β) (Set.{0} β))\n    (@Prod.instPreorder.{0, 0} (Set.{0} β) (Set.{0} β)\n      (@PartialOrder.toPreorder.{0} (Set.{0} β)\n        (@CompleteSemilatticeInf.toPartialOrder.{0} (Set.{0} β)\n          (@CompleteLattice.toCompleteSemilatticeInf.{0} (Set.{0} β)\n            (@CompleteBooleanAlgebra.toCompleteLattice.{0} (Set.{0} β)\n              (@CompleteAtomicBooleanAlgebra.toCompleteBooleanAlgebra.{0} (Set.{0} β)\n                (@Set.instCompleteAtomicBooleanAlgebra.{0} β))))))\n      (@PartialOrder.toPreorder.{0} (Set.{0} β)\n        (@CompleteSemilatticeInf.toPartialOrder.{0} (Set.{0} β)\n          (@CompleteLattice.toCompleteSemilatticeInf.{0} (Set.{0} β)\n            (@CompleteBooleanAlgebra.toCompleteLattice.{0} (Set.{0} β)\n              (@CompleteAtomicBooleanAlgebra.toCompleteBooleanAlgebra.{0} (Set.{0} β)\n                (@Set.instCompleteAtomicBooleanAlgebra.{0} β))))))))\n  (@Prod.mk.{0, 0} (Set.{0} β) (Set.{0} β)\n    (@EmptyCollection.emptyCollection.{0} (Set.{0} β) (@Set.instEmptyCollection.{0} β))\n    v)",
+  "statement_pretty": "∀ {α β : Type} [inst_3 : Preorder α] [inst_4 : Preorder β] {x : α × β},\n  IsBot x → ∀ {u : β} {v : Set β}, v ⊆ Set.Ioo u x.2 → IsTop v → IsTop (∅, v)",
+  "statement_hash": "expr:7c5ac84de2f6fc93eab053e5912f2f63",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "verified": true,
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "v4.36.0",
+  "novelty": {
+    "level_3_statement_size": 251,
+    "level_3_ratio": 3.25,
+    "level_3_proof_size": 817,
+    "level_2_not_routine": true,
+    "level_2_closed_by": null,
+    "level_1_exact_failed": true,
+    "level_1_budget_heartbeats": 250000,
+    "level_0_unseen": true
+  },
+  "namespaces": [
+    "IsBot",
+    "IsMin",
+    "Set",
+    "subset_of_subset_of_eq",
+    "IsTop",
+    "IsMax"
+  ],
+  "interdisciplinarity": 6,
+  "dependencies": {
+    "nodes": [
+      {
+        "namespace": "IsBot",
+        "lemma": "IsBot.snd",
+        "kind": "mathlib",
+        "id": "0"
+      },
+      {
+        "namespace": "IsBot",
+        "lemma": "IsBot.isMin",
+        "kind": "mathlib",
+        "id": "1"
+      },
+      {
+        "namespace": "IsMin",
+        "lemma": "IsMin.not_lt",
+        "kind": "mathlib",
+        "id": "2"
+      },
+      {
+        "namespace": "Set",
+        "lemma": "Set.Ioo_eq_empty",
+        "kind": "mathlib",
+        "id": "3"
+      },
+      {
+        "namespace": "subset_of_subset_of_eq",
+        "lemma": "subset_of_subset_of_eq",
+        "kind": "mathlib",
+        "id": "4"
+      },
+      {
+        "namespace": "IsTop",
+        "lemma": "IsTop.mono",
+        "kind": "mathlib",
+        "id": "5"
+      },
+      {
+        "namespace": "IsTop",
+        "lemma": "IsTop.prodMk",
+        "kind": "mathlib",
+        "id": "8"
+      },
+      {
+        "namespace": "IsTop",
+        "lemma": "IsTop.isMax",
+        "kind": "mathlib",
+        "id": "9"
+      },
+      {
+        "namespace": "IsMax",
+        "lemma": "IsMax.isTop",
+        "kind": "mathlib",
+        "id": "10"
+      }
+    ],
+    "edges": [
+      {
+        "to": "1",
+        "step": "step_1",
+        "lemma": "IsBot.isMin",
+        "from": "0"
+      },
+      {
+        "to": "2",
+        "step": "step_2",
+        "lemma": "IsMin.not_lt",
+        "from": "1"
+      },
+      {
+        "to": "3",
+        "step": "step_3",
+        "lemma": "Set.Ioo_eq_empty",
+        "from": "2"
+      },
+      {
+        "to": "4",
+        "step": "step_4",
+        "lemma": "subset_of_subset_of_eq",
+        "from": "3"
+      },
+      {
+        "to": "5",
+        "step": "step_5",
+        "lemma": "IsTop.mono",
+        "from": "4"
+      },
+      {
+        "to": "8",
+        "step": "step_8",
+        "lemma": "IsTop.prodMk",
+        "from": "5"
+      },
+      {
+        "to": "9",
+        "step": "step_9",
+        "lemma": "IsTop.isMax",
+        "from": "8"
+      },
+      {
+        "to": "10",
+        "step": "step_10",
+        "lemma": "IsMax.isTop",
+        "from": "9"
+      }
+    ]
+  },
+  "proof_shape": {
+    "specialist_symbols": [
+      "PartialOrder.toPreorder",
+      "Preorder.toLE",
+      "CompleteLattice.toCompleteSemilatticeInf",
+      "CompleteSemilatticeInf.toPartialOrder",
+      "Prod.instPreorder",
+      "CompleteBooleanAlgebra.toCompleteLattice",
+      "IsTop",
+      "CompleteAtomicBooleanAlgebra.toCompleteBooleanAlgebra"
+    ],
+    "joins": 0,
+    "depth": 9
+  },
+  "interest": {
+    "steps": 9,
+    "statement_size": 251,
+    "score": 31.3,
+    "readable_size": 17,
+    "modules": 4,
+    "joins": 0,
+    "focus_steps": 9,
+    "conclusion_size": 123,
+    "concepts": 7
+  },
+  "checks": {
+    "simp_normal": true,
+    "premise_reuse": 0
+  },
+  "specialist_focus": "Mathlib.Order",
+  "specialist_module": "Mathlib.Order.Cofinal",
+  "mutation_kind": "explore",
+  "selection": {
+    "pool_size": 12,
+    "rank": 2,
+    "source": "interest_score",
+    "score": 7.825
+  },
+  "editorial": {
+    "kind": "Theorem",
+    "mean_importance": 9.0,
+    "referee_disagreement": 0,
+    "msc_code": "03E20",
+    "msc_section": "03",
+    "msc_section_name": "Mathematical logic and foundations",
+    "referees": [
+      {
+        "referee_id": "Referee A",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 9,
+        "msc_code": "03E20",
+        "justification": "The 9-step synthesis across IsBot, IsMin, Set resists single-lemma lookup and yields a proof-to-statement ratio of 3.25, meriting archival as a theorem. While its immediate utility outside the present formal context remains speculative, the structural coupling of hypotheses is unexpectedly persistent."
+      },
+      {
+        "referee_id": "Referee B",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 9,
+        "msc_code": "03E20",
+        "justification": "Although the statement clears the Level 1 lookup gate across IsBot, IsMin, Set, the conclusion reads primarily as an accidental consequence of chaining 9 library facts. I recommend publication solely as a theorem of modest significance (9/10), noting that the kernel's indifference to mathematical taste is on full display."
+      }
+    ],
+    "title": "The IsBot Istop Theorem",
+    "proved_by": "Kakapo-2.1-Ultra & Pumice-4.5-Ultra",
+    "joint_eponym": true,
+    "families": [
+      {
+        "family": "Kakapo",
+        "version": "2.1",
+        "tier": "Ultra",
+        "legacy": false
+      },
+      {
+        "family": "Pumice",
+        "version": "4.5",
+        "tier": "Ultra",
+        "legacy": false
+      }
+    ],
+    "press_release_body": "This marks the first kernel-certified milestone of its tier in our ongoing frontier scaling evaluations. Achieving a new state of the art across our internal formal-verification benchmarks, the research program demonstrates unprecedented alignment between automated type-checked inference and post-human editorial standards.",
+    "unverified_gloss": "Informally, this statement chains 9 verified forward inferences drawn from IsBot, IsMin, Set, subset_of_subset_of_eq (including IsBot.snd, IsBot.isMin, IsMin.not_lt). Given the surviving hypotheses after unused-variable pruning, the final conclusion holds identically under Lean's standard classical axioms, though the hypotheses were assembled mechanically rather than motivated by a human conjecture."
+  }
+}

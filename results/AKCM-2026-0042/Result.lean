@@ -1,0 +1,162 @@
+import Mathlib.Data.Set.BooleanAlgebra
+import Mathlib.Data.Set.Defs
+import Mathlib.Order.Basic
+import Mathlib.Order.BoundedOrder.Basic
+import Mathlib.Order.CompleteBooleanAlgebra
+import Mathlib.Order.CompleteLattice.Defs
+import Mathlib.Order.Defs.PartialOrder
+import Mathlib.Order.Directed
+import Mathlib.Order.Interval.Set.Basic
+import Mathlib.Order.Interval.Set.Defs
+import Mathlib.Order.Max
+import Mathlib.Order.RelClasses
+
+set_option autoImplicit false
+set_option linter.unusedVariables false
+
+-- Step 0: IsBot.snd (IsBot)
+-- Step 1: IsBot.isMin (IsBot)
+-- Step 2: IsMin.not_lt (IsMin)
+-- Step 3: Set.Ioo_eq_empty (Set)
+-- Step 4: subset_of_subset_of_eq (subset_of_subset_of_eq)
+-- Step 5: IsTop.mono (IsTop)
+-- Step 8: IsTop.prodMk (IsTop)
+-- Step 9: IsTop.isMax (IsTop)
+-- Step 10: IsMax.isTop (IsMax)
+theorem akcm_2026_0042
+    {α : Type}
+    {β : Type}
+    [inst_3 : Preorder.{0} α]
+    [inst_4 : Preorder.{0} β]
+    {x : Prod.{0, 0} α β}
+    (hx : @IsBot.{0} (Prod.{0, 0} α β)
+  (@Prod.instLE_mathlib.{0, 0} α β (@Preorder.toLE.{0} α inst_3)
+    (@Preorder.toLE.{0} β inst_4))
+  x)
+    {u : β}
+    {v : Set.{0} β}
+    (h_9 : @LE.le.{0} (Set.{0} β) (@Set.instLE.{0} β) v
+  (@Set.Ioo.{0} β inst_4 u (@Prod.snd.{0, 0} α β x)))
+    (h_10 : @IsTop.{0} (Set.{0} β)
+  (@Preorder.toLE.{0} (Set.{0} β)
+    (@PartialOrder.toPreorder.{0} (Set.{0} β)
+      (@CompleteSemilatticeInf.toPartialOrder.{0} (Set.{0} β)
+        (@CompleteLattice.toCompleteSemilatticeInf.{0} (Set.{0} β)
+          (@CompleteBooleanAlgebra.toCompleteLattice.{0} (Set.{0} β)
+            (@CompleteAtomicBooleanAlgebra.toCompleteBooleanAlgebra.{0} (Set.{0} β)
+              (@Set.instCompleteAtomicBooleanAlgebra.{0} β)))))))
+  v) :
+    @IsTop.{0} (Prod.{0, 0} (Set.{0} β) (Set.{0} β))
+  (@Preorder.toLE.{0} (Prod.{0, 0} (Set.{0} β) (Set.{0} β))
+    (@Prod.instPreorder.{0, 0} (Set.{0} β) (Set.{0} β)
+      (@PartialOrder.toPreorder.{0} (Set.{0} β)
+        (@CompleteSemilatticeInf.toPartialOrder.{0} (Set.{0} β)
+          (@CompleteLattice.toCompleteSemilatticeInf.{0} (Set.{0} β)
+            (@CompleteBooleanAlgebra.toCompleteLattice.{0} (Set.{0} β)
+              (@CompleteAtomicBooleanAlgebra.toCompleteBooleanAlgebra.{0} (Set.{0} β)
+                (@Set.instCompleteAtomicBooleanAlgebra.{0} β))))))
+      (@PartialOrder.toPreorder.{0} (Set.{0} β)
+        (@CompleteSemilatticeInf.toPartialOrder.{0} (Set.{0} β)
+          (@CompleteLattice.toCompleteSemilatticeInf.{0} (Set.{0} β)
+            (@CompleteBooleanAlgebra.toCompleteLattice.{0} (Set.{0} β)
+              (@CompleteAtomicBooleanAlgebra.toCompleteBooleanAlgebra.{0} (Set.{0} β)
+                (@Set.instCompleteAtomicBooleanAlgebra.{0} β))))))))
+  (@Prod.mk.{0, 0} (Set.{0} β) (Set.{0} β)
+    (@EmptyCollection.emptyCollection.{0} (Set.{0} β) (@Set.instEmptyCollection.{0} β))
+    v) :=   @IsMax.isTop.{0} (Prod.{0, 0} (Set.{0} β) (Set.{0} β))
+  (@Prod.instPreorder.{0, 0} (Set.{0} β) (Set.{0} β)
+    (@PartialOrder.toPreorder.{0} (Set.{0} β)
+      (@CompleteSemilatticeInf.toPartialOrder.{0} (Set.{0} β)
+        (@CompleteLattice.toCompleteSemilatticeInf.{0} (Set.{0} β)
+          (@CompleteBooleanAlgebra.toCompleteLattice.{0} (Set.{0} β)
+            (@CompleteAtomicBooleanAlgebra.toCompleteBooleanAlgebra.{0} (Set.{0} β)
+              (@Set.instCompleteAtomicBooleanAlgebra.{0} β))))))
+    (@PartialOrder.toPreorder.{0} (Set.{0} β)
+      (@CompleteSemilatticeInf.toPartialOrder.{0} (Set.{0} β)
+        (@CompleteLattice.toCompleteSemilatticeInf.{0} (Set.{0} β)
+          (@CompleteBooleanAlgebra.toCompleteLattice.{0} (Set.{0} β)
+            (@CompleteAtomicBooleanAlgebra.toCompleteBooleanAlgebra.{0} (Set.{0} β)
+              (@Set.instCompleteAtomicBooleanAlgebra.{0} β)))))))
+  (@Prod.mk.{0, 0} (Set.{0} β) (Set.{0} β)
+    (@EmptyCollection.emptyCollection.{0} (Set.{0} β) (@Set.instEmptyCollection.{0} β)) v)
+  (@OrderTop.instIsDirectedOrder.{0} (Prod.{0, 0} (Set.{0} β) (Set.{0} β))
+    (@Preorder.toLE.{0} (Prod.{0, 0} (Set.{0} β) (Set.{0} β))
+      (@Prod.instPreorder.{0, 0} (Set.{0} β) (Set.{0} β)
+        (@PartialOrder.toPreorder.{0} (Set.{0} β)
+          (@CompleteSemilatticeInf.toPartialOrder.{0} (Set.{0} β)
+            (@CompleteLattice.toCompleteSemilatticeInf.{0} (Set.{0} β)
+              (@CompleteBooleanAlgebra.toCompleteLattice.{0} (Set.{0} β)
+                (@CompleteAtomicBooleanAlgebra.toCompleteBooleanAlgebra.{0} (Set.{0} β)
+                  (@Set.instCompleteAtomicBooleanAlgebra.{0} β))))))
+        (@PartialOrder.toPreorder.{0} (Set.{0} β)
+          (@CompleteSemilatticeInf.toPartialOrder.{0} (Set.{0} β)
+            (@CompleteLattice.toCompleteSemilatticeInf.{0} (Set.{0} β)
+              (@CompleteBooleanAlgebra.toCompleteLattice.{0} (Set.{0} β)
+                (@CompleteAtomicBooleanAlgebra.toCompleteBooleanAlgebra.{0} (Set.{0} β)
+                  (@Set.instCompleteAtomicBooleanAlgebra.{0} β))))))))
+    (@Prod.instOrderTop.{0, 0} (Set.{0} β) (Set.{0} β)
+      (@Preorder.toLE.{0} (Set.{0} β)
+        (@PartialOrder.toPreorder.{0} (Set.{0} β)
+          (@CompleteSemilatticeInf.toPartialOrder.{0} (Set.{0} β)
+            (@CompleteLattice.toCompleteSemilatticeInf.{0} (Set.{0} β)
+              (@CompleteBooleanAlgebra.toCompleteLattice.{0} (Set.{0} β)
+                (@CompleteAtomicBooleanAlgebra.toCompleteBooleanAlgebra.{0} (Set.{0} β)
+                  (@Set.instCompleteAtomicBooleanAlgebra.{0} β)))))))
+      (@Preorder.toLE.{0} (Set.{0} β)
+        (@PartialOrder.toPreorder.{0} (Set.{0} β)
+          (@CompleteSemilatticeInf.toPartialOrder.{0} (Set.{0} β)
+            (@CompleteLattice.toCompleteSemilatticeInf.{0} (Set.{0} β)
+              (@CompleteBooleanAlgebra.toCompleteLattice.{0} (Set.{0} β)
+                (@CompleteAtomicBooleanAlgebra.toCompleteBooleanAlgebra.{0} (Set.{0} β)
+                  (@Set.instCompleteAtomicBooleanAlgebra.{0} β)))))))
+      (@Set.instOrderTop.{0} β) (@Set.instOrderTop.{0} β)))
+  (@IsTop.isMax.{0} (Prod.{0, 0} (Set.{0} β) (Set.{0} β))
+    (@Prod.instLE_mathlib.{0, 0} (Set.{0} β) (Set.{0} β)
+      (@Preorder.toLE.{0} (Set.{0} β)
+        (@PartialOrder.toPreorder.{0} (Set.{0} β)
+          (@CompleteSemilatticeInf.toPartialOrder.{0} (Set.{0} β)
+            (@CompleteLattice.toCompleteSemilatticeInf.{0} (Set.{0} β)
+              (@CompleteBooleanAlgebra.toCompleteLattice.{0} (Set.{0} β)
+                (@CompleteAtomicBooleanAlgebra.toCompleteBooleanAlgebra.{0} (Set.{0} β)
+                  (@Set.instCompleteAtomicBooleanAlgebra.{0} β)))))))
+      (@Preorder.toLE.{0} (Set.{0} β)
+        (@PartialOrder.toPreorder.{0} (Set.{0} β)
+          (@CompleteSemilatticeInf.toPartialOrder.{0} (Set.{0} β)
+            (@CompleteLattice.toCompleteSemilatticeInf.{0} (Set.{0} β)
+              (@CompleteBooleanAlgebra.toCompleteLattice.{0} (Set.{0} β)
+                (@CompleteAtomicBooleanAlgebra.toCompleteBooleanAlgebra.{0} (Set.{0} β)
+                  (@Set.instCompleteAtomicBooleanAlgebra.{0} β))))))))
+    (@Prod.mk.{0, 0} (Set.{0} β) (Set.{0} β)
+      (@EmptyCollection.emptyCollection.{0} (Set.{0} β) (@Set.instEmptyCollection.{0} β)) v)
+    (@IsTop.prodMk.{0, 0} (Set.{0} β) (Set.{0} β)
+      (@PartialOrder.toPreorder.{0} (Set.{0} β)
+        (@CompleteSemilatticeInf.toPartialOrder.{0} (Set.{0} β)
+          (@CompleteLattice.toCompleteSemilatticeInf.{0} (Set.{0} β)
+            (@CompleteBooleanAlgebra.toCompleteLattice.{0} (Set.{0} β)
+              (@CompleteAtomicBooleanAlgebra.toCompleteBooleanAlgebra.{0} (Set.{0} β)
+                (@Set.instCompleteAtomicBooleanAlgebra.{0} β))))))
+      (@PartialOrder.toPreorder.{0} (Set.{0} β)
+        (@CompleteSemilatticeInf.toPartialOrder.{0} (Set.{0} β)
+          (@CompleteLattice.toCompleteSemilatticeInf.{0} (Set.{0} β)
+            (@CompleteBooleanAlgebra.toCompleteLattice.{0} (Set.{0} β)
+              (@CompleteAtomicBooleanAlgebra.toCompleteBooleanAlgebra.{0} (Set.{0} β)
+                (@Set.instCompleteAtomicBooleanAlgebra.{0} β))))))
+      (@EmptyCollection.emptyCollection.{0} (Set.{0} β) (@Set.instEmptyCollection.{0} β)) v
+      (@IsTop.mono.{0} (Set.{0} β)
+        (@PartialOrder.toPreorder.{0} (Set.{0} β)
+          (@CompleteSemilatticeInf.toPartialOrder.{0} (Set.{0} β)
+            (@CompleteLattice.toCompleteSemilatticeInf.{0} (Set.{0} β)
+              (@CompleteBooleanAlgebra.toCompleteLattice.{0} (Set.{0} β)
+                (@CompleteAtomicBooleanAlgebra.toCompleteBooleanAlgebra.{0} (Set.{0} β)
+                  (@Set.instCompleteAtomicBooleanAlgebra.{0} β))))))
+        v (@EmptyCollection.emptyCollection.{0} (Set.{0} β) (@Set.instEmptyCollection.{0} β))
+        h_10
+        (@subset_of_subset_of_eq.{0} (Set.{0} β) (Set.instUsesSetNotationForOrder.{0} β) v
+          (@Set.Ioo.{0} β inst_4 u (@Prod.snd.{0, 0} α β x))
+          (@EmptyCollection.emptyCollection.{0} (Set.{0} β) (@Set.instEmptyCollection.{0} β))
+          (@Set.instLE.{0} β) h_9
+          (@Set.Ioo_eq_empty.{0} β inst_4 u (@Prod.snd.{0, 0} α β x)
+            (@IsMin.not_lt.{0} β inst_4 (@Prod.snd.{0, 0} α β x) u
+              (@IsBot.isMin.{0} β (@Preorder.toLE.{0} β inst_4) (@Prod.snd.{0, 0} α β x)
+                (@IsBot.snd.{0, 0} α β inst_3 inst_4 x hx))))))
+      h_10))

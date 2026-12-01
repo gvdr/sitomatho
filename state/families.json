@@ -1,10 +1,16 @@
 {
   "families": {
+    "Caldera": {
+      "deprecated": false,
+      "major": 2,
+      "minor": 2,
+      "result_count": 3
+    },
     "Cassowary": {
       "deprecated": false,
       "major": 2,
       "minor": 0,
-      "result_count": 1
+      "result_count": 2
     },
     "Chiaroscuro": {
       "deprecated": false,
@@ -28,13 +34,13 @@
       "deprecated": false,
       "major": 2,
       "minor": 1,
-      "result_count": 1
+      "result_count": 2
     },
     "Kestrel": {
       "deprecated": false,
       "major": 3,
       "minor": 5,
-      "result_count": 4
+      "result_count": 6
     },
     "Noumenon": {
       "deprecated": false,
@@ -52,7 +58,7 @@
       "deprecated": false,
       "major": 4,
       "minor": 5,
-      "result_count": 4
+      "result_count": 5
     },
     "Quetzal": {
       "deprecated": false,
