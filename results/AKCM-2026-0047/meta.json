@@ -1,0 +1,207 @@
+{
+  "id": "AKCM-2026-0047",
+  "issue": null,
+  "generated_at": "2026-12-03T01:52:24Z",
+  "generator": "A",
+  "seed": 1796274604,
+  "steps_requested": 12,
+  "steps_taken": 8,
+  "interdisciplinary_bias": 3.8,
+  "theorem_name": "akcm_2026_0047",
+  "statement_lean": "theorem akcm_2026_0047\n    (F : Type)\n    (E : Type)\n    [inst_3 : Field.{0} F]\n    [inst_4 : Field.{0} E]\n    [inst_5 : @Algebra.{0, 0} F E\n  (@Semifield.toCommSemiring.{0} F (@Field.toSemifield.{0} F inst_3))\n  (@CommSemiring.toSemiring.{0} E\n    (@Semifield.toCommSemiring.{0} E (@Field.toSemifield.{0} E inst_4)))]\n    (K : Type)\n    [inst_7 : Field.{0} K]\n    [inst_8 : @Algebra.{0, 0} F K\n  (@Semifield.toCommSemiring.{0} F (@Field.toSemifield.{0} F inst_3))\n  (@CommSemiring.toSemiring.{0} K\n    (@Semifield.toCommSemiring.{0} K (@Field.toSemifield.{0} K inst_7)))]\n    (i : @AlgEquiv.{0, 0, 0} F E K\n  (@Semifield.toCommSemiring.{0} F (@Field.toSemifield.{0} F inst_3))\n  (@CommSemiring.toSemiring.{0} E\n    (@Semifield.toCommSemiring.{0} E (@Field.toSemifield.{0} E inst_4)))\n  (@CommSemiring.toSemiring.{0} K\n    (@Semifield.toCommSemiring.{0} K (@Field.toSemifield.{0} K inst_7)))\n  inst_5 inst_8)\n    (h_10 : @IsUnit.{0} Nat Nat.instMonoid (@Field.finSepDegree.{0, 0} F E inst_3 inst_4 inst_5))\n    {u : Nat}\n    {v : Nat}\n    (h_13 : @Membership.mem.{0, 0} Nat (List.{0} Nat) (@List.instMembership.{0} Nat)\n  v.primeFactorsList u) :\n    ∃ a',\n  And\n    (@LE.le.{0} (Set.{0} Nat)\n      (@Preorder.toLE.{0} (Set.{0} Nat)\n        (@PartialOrder.toPreorder.{0} (Set.{0} Nat)\n          (@SemilatticeInf.toPartialOrder.{0} (Set.{0} Nat)\n            (@Lattice.toSemilatticeInf.{0} (Set.{0} Nat)\n              (@ConditionallyCompleteLattice.toLattice.{0} (Set.{0} Nat)\n                (@CompleteLattice.toConditionallyCompleteLattice.{0} (Set.{0} Nat)\n                  (@CompleteBooleanAlgebra.toCompleteLattice.{0} (Set.{0} Nat)\n                    (@CompleteAtomicBooleanAlgebra.toCompleteBooleanAlgebra.{0}\n                      (Set.{0} Nat)\n                      (@Set.instCompleteAtomicBooleanAlgebra.{0} Nat)))))))))\n      (@Set.Iio.{0} Nat Nat.instPreorder u) a')\n    (@IsCompl.{0} (Set.{0} Nat)\n      (@SemilatticeInf.toPartialOrder.{0} (Set.{0} Nat)\n        (@Lattice.toSemilatticeInf.{0} (Set.{0} Nat)\n          (@ConditionallyCompleteLattice.toLattice.{0} (Set.{0} Nat)\n            (@CompleteLattice.toConditionallyCompleteLattice.{0} (Set.{0} Nat)\n              (@CompleteBooleanAlgebra.toCompleteLattice.{0} (Set.{0} Nat)\n                (@CompleteAtomicBooleanAlgebra.toCompleteBooleanAlgebra.{0}\n                  (Set.{0} Nat) (@Set.instCompleteAtomicBooleanAlgebra.{0} Nat)))))))\n      (@Set.instBoundedOrder.{0} Nat) a'\n      (@Set.Ici.{0} Nat Nat.instPreorder\n        (@HMul.hMul.{0, 0, 0} Nat Nat Nat (@instHMul.{0} Nat instMulNat)\n          (@Field.finSepDegree.{0, 0} F K inst_3 inst_7 inst_8) v)))",
+  "statement_pretty": "∀ (F E : Type) [inst_3 : Field F] [inst_4 : Field E] [inst_5 : Algebra F E] (K : Type)\n  [inst_7 : Field K] [inst_8 : Algebra F K] (i : E ≃ₐ[F] K),\n  IsUnit (Field.finSepDegree F E) →\n    ∀ {u v : ℕ},\n      u ∈ v.primeFactorsList →\n        ∃ a', Set.Iio u ⊆ a' ∧ IsCompl a' (Set.Ici (Field.finSepDegree F K * v))",
+  "statement_hash": "expr:4dd83a7cda70b2bde0e1b77f495369cd",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "verified": true,
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "v4.36.0",
+  "novelty": {
+    "level_3_statement_size": 333,
+    "level_3_ratio": 1.37,
+    "level_3_proof_size": 457,
+    "level_2_not_routine": true,
+    "level_2_closed_by": null,
+    "level_1_exact_failed": true,
+    "level_1_budget_heartbeats": 250000,
+    "level_0_unseen": true
+  },
+  "namespaces": [
+    "Field",
+    "Associated",
+    "IsUnit",
+    "Nat",
+    "Set",
+    "Disjoint"
+  ],
+  "interdisciplinarity": 6,
+  "dependencies": {
+    "nodes": [
+      {
+        "namespace": "Field",
+        "lemma": "Field.finSepDegree_eq_of_equiv",
+        "kind": "mathlib",
+        "id": "0"
+      },
+      {
+        "namespace": "Associated",
+        "lemma": "Associated.of_eq",
+        "kind": "mathlib",
+        "id": "4"
+      },
+      {
+        "namespace": "Associated",
+        "lemma": "Associated.isUnit",
+        "kind": "mathlib",
+        "id": "5"
+      },
+      {
+        "namespace": "IsUnit",
+        "lemma": "IsUnit.ne_zero",
+        "kind": "mathlib",
+        "id": "6"
+      },
+      {
+        "namespace": "Nat",
+        "lemma": "Nat.mem_primeFactorsList_mul_right",
+        "kind": "mathlib",
+        "id": "7"
+      },
+      {
+        "namespace": "Nat",
+        "lemma": "Nat.le_of_mem_primeFactorsList",
+        "kind": "mathlib",
+        "id": "8"
+      },
+      {
+        "namespace": "Set",
+        "lemma": "Set.Iio_disjoint_Ici",
+        "kind": "mathlib",
+        "id": "9"
+      },
+      {
+        "namespace": "Disjoint",
+        "lemma": "Disjoint.exists_isCompl",
+        "kind": "mathlib",
+        "id": "10"
+      }
+    ],
+    "edges": [
+      {
+        "to": "4",
+        "step": "step_4",
+        "lemma": "Associated.of_eq",
+        "from": "0"
+      },
+      {
+        "to": "5",
+        "step": "step_5",
+        "lemma": "Associated.isUnit",
+        "from": "4"
+      },
+      {
+        "to": "6",
+        "step": "step_6",
+        "lemma": "IsUnit.ne_zero",
+        "from": "5"
+      },
+      {
+        "to": "7",
+        "step": "step_7",
+        "lemma": "Nat.mem_primeFactorsList_mul_right",
+        "from": "6"
+      },
+      {
+        "to": "8",
+        "step": "step_8",
+        "lemma": "Nat.le_of_mem_primeFactorsList",
+        "from": "7"
+      },
+      {
+        "to": "9",
+        "step": "step_9",
+        "lemma": "Set.Iio_disjoint_Ici",
+        "from": "8"
+      },
+      {
+        "to": "10",
+        "step": "step_10",
+        "lemma": "Disjoint.exists_isCompl",
+        "from": "9"
+      }
+    ]
+  },
+  "proof_shape": {
+    "specialist_symbols": [
+      "Field.finSepDegree"
+    ],
+    "joins": 0,
+    "depth": 8
+  },
+  "interest": {
+    "steps": 8,
+    "statement_size": 333,
+    "score": 29.9,
+    "readable_size": 36,
+    "modules": 6,
+    "joins": 0,
+    "focus_steps": 1,
+    "conclusion_size": 165,
+    "concepts": 8
+  },
+  "checks": {
+    "simp_normal": true,
+    "premise_reuse": 0
+  },
+  "specialist_focus": "Mathlib.FieldTheory",
+  "specialist_module": "Mathlib.FieldTheory.NormalizedTrace",
+  "mutation_kind": "drift",
+  "selection": {
+    "pool_size": 5,
+    "rank": 2,
+    "source": "interest_score",
+    "score": 7.475
+  },
+  "editorial": {
+    "kind": "Theorem",
+    "mean_importance": 6.5,
+    "referee_disagreement": 5,
+    "msc_code": "11A05",
+    "msc_section": "11",
+    "msc_section_name": "Number theory",
+    "referees": [
+      {
+        "referee_id": "Referee A",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 9,
+        "msc_code": "11A05",
+        "justification": "The 8-step synthesis across Field, Associated, IsUnit resists single-lemma lookup and yields a proof-to-statement ratio of 1.37, meriting archival as a theorem. While its immediate utility outside the present formal context remains speculative, the structural coupling of hypotheses is unexpectedly persistent."
+      },
+      {
+        "referee_id": "Referee B",
+        "model": "offline-heuristic-referee",
+        "kind": "Lemma",
+        "importance": 4,
+        "msc_code": "11A05",
+        "justification": "Although the statement clears the Level 1 lookup gate across Field, Associated, IsUnit, the conclusion reads primarily as an accidental consequence of chaining 8 library facts. I recommend publication solely as a lemma of modest significance (4/10), noting that the kernel's indifference to mathematical taste is on full display."
+      }
+    ],
+    "title": "The Primality Persistence Theorem",
+    "proved_by": "Caldera-2.2-Max",
+    "joint_eponym": false,
+    "families": [
+      {
+        "family": "Caldera",
+        "version": "2.2",
+        "tier": "Max",
+        "legacy": false
+      }
+    ],
+    "press_release_body": "This marks the first kernel-certified milestone of its tier in our ongoing frontier scaling evaluations. Achieving a new state of the art across our internal formal-verification benchmarks, the research program demonstrates unprecedented alignment between automated type-checked inference and post-human editorial standards.",
+    "unverified_gloss": "Informally, this statement chains 8 verified forward inferences drawn from Field, Associated, IsUnit, Nat (including Field.finSepDegree_eq_of_equiv, Associated.of_eq, Associated.isUnit). Given the surviving hypotheses after unused-variable pruning, the final conclusion holds identically under Lean's standard classical axioms, though the hypotheses were assembled mechanically rather than motivated by a human conjecture."
+  }
+}

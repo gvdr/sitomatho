@@ -1,0 +1,237 @@
+{
+  "id": "AKCM-2026-0046",
+  "issue": null,
+  "generated_at": "2026-12-03T01:52:23Z",
+  "generator": "A",
+  "seed": 1796300838,
+  "steps_requested": 12,
+  "steps_taken": 10,
+  "interdisciplinary_bias": 3.8,
+  "theorem_name": "akcm_2026_0046",
+  "statement_lean": "theorem akcm_2026_0046\n    {F : Type}\n    [inst_2 : Field.{0} F]\n    (p : Nat)\n    (n : Nat)\n    (a : F)\n    [inst_6 : @CharP.{0} F\n  (@AddGroupWithOne.toAddMonoidWithOne.{0} F\n    (@Ring.toAddGroupWithOne.{0} F\n      (@DivisionRing.toRing.{0} F (@Field.toDivisionRing.{0} F inst_2))))\n  p]\n    (hn : Not (@Dvd.dvd.{0} Nat Nat.instDvd p n))\n    (ha : @Ne.{1} F a\n  (@OfNat.ofNat.{0} F (nat_lit 0)\n    (@Zero.toOfNat0.{0} F\n      (@MulZeroClass.toZero.{0} F\n        (@instMulZeroClassOfSemiring.{0} F\n          (@CommSemiring.toSemiring.{0} F\n            (@Semifield.toCommSemiring.{0} F (@Field.toSemifield.{0} F inst_2))))))))\n    {u : @Polynomial.{0} F\n  (@CommSemiring.toSemiring.{0} F\n    (@Semifield.toCommSemiring.{0} F (@Field.toSemifield.{0} F inst_2)))}\n    (h_10 : @Dvd.dvd.{0}\n  (@Polynomial.{0} F\n    (@CommSemiring.toSemiring.{0} F\n      (@Semifield.toCommSemiring.{0} F (@Field.toSemifield.{0} F inst_2))))\n  (@semigroupDvd.{0}\n    (@Polynomial.{0} F\n      (@CommSemiring.toSemiring.{0} F\n        (@Semifield.toCommSemiring.{0} F (@Field.toSemifield.{0} F inst_2))))\n    (@SemigroupWithZero.toSemigroup.{0}\n      (@Polynomial.{0} F\n        (@CommSemiring.toSemiring.{0} F\n          (@Semifield.toCommSemiring.{0} F (@Field.toSemifield.{0} F inst_2))))\n      (@NonUnitalSemiring.toSemigroupWithZero.{0}\n        (@Polynomial.{0} F\n          (@CommSemiring.toSemiring.{0} F\n            (@Semifield.toCommSemiring.{0} F (@Field.toSemifield.{0} F inst_2))))\n        (@AddMonoidAlgebra.nonUnitalSemiring.{0, 0} F Nat\n          (@CommSemiring.toSemiring.{0} F\n            (@Semifield.toCommSemiring.{0} F (@Field.toSemifield.{0} F inst_2)))\n          Nat.instAddSemigroup))))\n  (@HMul.hMul.{0, 0, 0}\n    (@Polynomial.{0} F\n      (@CommSemiring.toSemiring.{0} F\n        (@Semifield.toCommSemiring.{0} F (@Field.toSemifield.{0} F inst_2))))\n    (@Polynomial.{0} F\n      (@CommSemiring.toSemiring.{0} F\n        (@Semifield.toCommSemiring.{0} F (@Field.toSemifield.{0} F inst_2))))\n    (@Polynomial.{0} F\n      (@CommSemiring.toSemiring.{0} F\n        (@Semifield.toCommSemiring.{0} F (@Field.toSemifield.{0} F inst_2))))\n    (@instHMul.{0}\n      (@Polynomial.{0} F\n        (@CommSemiring.toSemiring.{0} F\n          (@Semifield.toCommSemiring.{0} F (@Field.toSemifield.{0} F inst_2))))\n      (@AddMonoidAlgebra.instMul.{0, 0} F Nat\n        (@CommSemiring.toSemiring.{0} F\n          (@Semifield.toCommSemiring.{0} F (@Field.toSemifield.{0} F inst_2)))\n        instAddNat))\n    u u)\n  (@HSub.hSub.{0, 0, 0}\n    (@Polynomial.{0} F\n      (@CommSemiring.toSemiring.{0} F\n        (@Semifield.toCommSemiring.{0} F (@Field.toSemifield.{0} F inst_2))))\n    (@Polynomial.{0} F\n      (@CommSemiring.toSemiring.{0} F\n        (@Semifield.toCommSemiring.{0} F (@Field.toSemifield.{0} F inst_2))))\n    (@Polynomial.{0} F\n      (@CommSemiring.toSemiring.{0} F\n        (@Semifield.toCommSemiring.{0} F (@Field.toSemifield.{0} F inst_2))))\n    (@instHSub.{0}\n      (@Polynomial.{0} F\n        (@CommSemiring.toSemiring.{0} F\n          (@Semifield.toCommSemiring.{0} F (@Field.toSemifield.{0} F inst_2))))\n      (@SubNegMonoid.toSub.{0}\n        (@Polynomial.{0} F\n          (@CommSemiring.toSemiring.{0} F\n            (@Semifield.toCommSemiring.{0} F (@Field.toSemifield.{0} F inst_2))))\n        (@AddGroup.toSubNegMonoid.{0}\n          (@Polynomial.{0} F\n            (@CommSemiring.toSemiring.{0} F\n              (@Semifield.toCommSemiring.{0} F (@Field.toSemifield.{0} F inst_2))))\n          (@AddGroupWithOne.toAddGroup.{0}\n            (@Polynomial.{0} F\n              (@CommSemiring.toSemiring.{0} F\n                (@Semifield.toCommSemiring.{0} F\n                  (@Field.toSemifield.{0} F inst_2))))\n            (@Ring.toAddGroupWithOne.{0}\n              (@Polynomial.{0} F\n                (@CommSemiring.toSemiring.{0} F\n                  (@Semifield.toCommSemiring.{0} F\n                    (@Field.toSemifield.{0} F inst_2))))\n              (@AddMonoidAlgebra.ring.{0, 0} F Nat\n                (@DivisionRing.toRing.{0} F (@Field.toDivisionRing.{0} F inst_2))\n                Nat.instAddMonoid))))))\n    (@HPow.hPow.{0, 0, 0}\n      (@Polynomial.{0} F\n        (@CommSemiring.toSemiring.{0} F\n          (@Semifield.toCommSemiring.{0} F (@Field.toSemifield.{0} F inst_2))))\n      Nat\n      (@Polynomial.{0} F\n        (@CommSemiring.toSemiring.{0} F\n          (@Semifield.toCommSemiring.{0} F (@Field.toSemifield.{0} F inst_2))))\n      (@instHPow.{0, 0}\n        (@Polynomial.{0} F\n          (@CommSemiring.toSemiring.{0} F\n            (@Semifield.toCommSemiring.{0} F (@Field.toSemifield.{0} F inst_2))))\n        Nat\n        (@NPow.toPow.{0}\n          (@Polynomial.{0} F\n            (@CommSemiring.toSemiring.{0} F\n              (@Semifield.toCommSemiring.{0} F (@Field.toSemifield.{0} F inst_2))))\n          (@Monoid.toNPow.{0}\n            (@Polynomial.{0} F\n              (@CommSemiring.toSemiring.{0} F\n                (@Semifield.toCommSemiring.{0} F\n                  (@Field.toSemifield.{0} F inst_2))))\n            (@Semiring.toMonoid.{0}\n              (@Polynomial.{0} F\n                (@CommSemiring.toSemiring.{0} F\n                  (@Semifield.toCommSemiring.{0} F\n                    (@Field.toSemifield.{0} F inst_2))))\n              (@AddMonoidAlgebra.semiring.{0, 0} F Nat\n                (@CommSemiring.toSemiring.{0} F\n                  (@Semifield.toCommSemiring.{0} F\n                    (@Field.toSemifield.{0} F inst_2)))\n                Nat.instAddMonoid)))))\n      (@Polynomial.X.{0} F\n        (@CommSemiring.toSemiring.{0} F\n          (@Semifield.toCommSemiring.{0} F (@Field.toSemifield.{0} F inst_2))))\n      n)\n    (@DFunLike.coe.{1, 1, 1}\n      (@RingHom.{0, 0} F\n        (@Polynomial.{0} F\n          (@CommSemiring.toSemiring.{0} F\n            (@Semifield.toCommSemiring.{0} F (@Field.toSemifield.{0} F inst_2))))\n        (@Semiring.toNonAssocSemiring.{0} F\n          (@CommSemiring.toSemiring.{0} F\n            (@Semifield.toCommSemiring.{0} F (@Field.toSemifield.{0} F inst_2))))\n        (@AddMonoidAlgebra.nonAssocSemiring.{0, 0} F Nat\n          (@CommSemiring.toSemiring.{0} F\n            (@Semifield.toCommSemiring.{0} F (@Field.toSemifield.{0} F inst_2)))\n          (@AddMonoid.toAddZeroClass.{0} Nat Nat.instAddMonoid)))\n      F\n      (fun x ↦\n        @Polynomial.{0} F\n          (@CommSemiring.toSemiring.{0} F\n            (@Semifield.toCommSemiring.{0} F (@Field.toSemifield.{0} F inst_2))))\n      (@RingHom.instFunLike.{0, 0} F\n        (@Polynomial.{0} F\n          (@CommSemiring.toSemiring.{0} F\n            (@Semifield.toCommSemiring.{0} F (@Field.toSemifield.{0} F inst_2))))\n        (@Semiring.toNonAssocSemiring.{0} F\n          (@CommSemiring.toSemiring.{0} F\n            (@Semifield.toCommSemiring.{0} F (@Field.toSemifield.{0} F inst_2))))\n        (@AddMonoidAlgebra.nonAssocSemiring.{0, 0} F Nat\n          (@CommSemiring.toSemiring.{0} F\n            (@Semifield.toCommSemiring.{0} F (@Field.toSemifield.{0} F inst_2)))\n          (@AddMonoid.toAddZeroClass.{0} Nat Nat.instAddMonoid)))\n      (@Polynomial.C.{0} F\n        (@CommSemiring.toSemiring.{0} F\n          (@Semifield.toCommSemiring.{0} F (@Field.toSemifield.{0} F inst_2))))\n      a)))\n    (h_11 : @Irreducible.{0}\n  (@Polynomial.{0} F\n    (@CommSemiring.toSemiring.{0} F\n      (@Semifield.toCommSemiring.{0} F (@Field.toSemifield.{0} F inst_2))))\n  (@Semiring.toMonoid.{0}\n    (@Polynomial.{0} F\n      (@CommSemiring.toSemiring.{0} F\n        (@Semifield.toCommSemiring.{0} F (@Field.toSemifield.{0} F inst_2))))\n    (@AddMonoidAlgebra.semiring.{0, 0} F Nat\n      (@CommSemiring.toSemiring.{0} F\n        (@Semifield.toCommSemiring.{0} F (@Field.toSemifield.{0} F inst_2)))\n      Nat.instAddMonoid))\n  u)\n    (h_12 : Nat.Prime\n  (@Polynomial.natDegree.{0} F\n    (@CommSemiring.toSemiring.{0} F\n      (@Semifield.toCommSemiring.{0} F (@Field.toSemifield.{0} F inst_2)))\n    u))\n    (h_13 : @Ne.{1} Nat\n  (@Module.finrank.{0, 0} F\n    (@Polynomial.SplittingFieldAux.{0}\n      (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0))) F inst_2 u)\n    (@CommSemiring.toSemiring.{0} F\n      (@Semifield.toCommSemiring.{0} F (@Field.toSemifield.{0} F inst_2)))\n    (@Semiring.toAddCommMonoid.{0}\n      (@Polynomial.SplittingFieldAux.{0}\n        (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0))) F inst_2 u)\n      (@CommSemiring.toSemiring.{0}\n        (@Polynomial.SplittingFieldAux.{0}\n          (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0))) F inst_2 u)\n        (@Semifield.toCommSemiring.{0}\n          (@Polynomial.SplittingFieldAux.{0}\n            (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0))) F inst_2\n            u)\n          (@Field.toSemifield.{0}\n            (@Polynomial.SplittingFieldAux.{0}\n              (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0))) F inst_2\n              u)\n            (@Polynomial.SplittingFieldAux.field.{0}\n              (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0))) F inst_2\n              u)))))\n    (@Algebra.toModule.{0, 0} F\n      (@Polynomial.SplittingFieldAux.{0}\n        (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0))) F inst_2 u)\n      (@Semifield.toCommSemiring.{0} F (@Field.toSemifield.{0} F inst_2))\n      (@CommSemiring.toSemiring.{0}\n        (@Polynomial.SplittingFieldAux.{0}\n          (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0))) F inst_2 u)\n        (@Semifield.toCommSemiring.{0}\n          (@Polynomial.SplittingFieldAux.{0}\n            (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0))) F inst_2\n            u)\n          (@Field.toSemifield.{0}\n            (@Polynomial.SplittingFieldAux.{0}\n              (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0))) F inst_2\n              u)\n            (@Polynomial.SplittingFieldAux.field.{0}\n              (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0))) F inst_2\n              u))))\n      (@Polynomial.SplittingFieldAux.algebra.{0}\n        (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0))) F inst_2 u)))\n  (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0)))) :\n    Not\n  (@IsMin.{0} (Finset.{0} Nat)\n    (@Preorder.toLE.{0} (Finset.{0} Nat)\n      (@PartialOrder.toPreorder.{0} (Finset.{0} Nat)\n        (@Finset.instPartialOrder.{0} Nat)))\n    (@Module.finrank.{0, 0} F\n        (@Polynomial.SplittingFieldAux.{0}\n          (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0))) F inst_2 u)\n        (@CommSemiring.toSemiring.{0} F\n          (@Semifield.toCommSemiring.{0} F (@Field.toSemifield.{0} F inst_2)))\n        (@Semiring.toAddCommMonoid.{0}\n          (@Polynomial.SplittingFieldAux.{0}\n            (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0))) F inst_2 u)\n          (@CommSemiring.toSemiring.{0}\n            (@Polynomial.SplittingFieldAux.{0}\n              (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0))) F inst_2 u)\n            (@Semifield.toCommSemiring.{0}\n              (@Polynomial.SplittingFieldAux.{0}\n                (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0))) F inst_2\n                u)\n              (@Field.toSemifield.{0}\n                (@Polynomial.SplittingFieldAux.{0}\n                  (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0))) F inst_2\n                  u)\n                (@Polynomial.SplittingFieldAux.field.{0}\n                  (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0))) F inst_2\n                  u)))))\n        (@Algebra.toModule.{0, 0} F\n          (@Polynomial.SplittingFieldAux.{0}\n            (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0))) F inst_2 u)\n          (@Semifield.toCommSemiring.{0} F (@Field.toSemifield.{0} F inst_2))\n          (@CommSemiring.toSemiring.{0}\n            (@Polynomial.SplittingFieldAux.{0}\n              (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0))) F inst_2 u)\n            (@Semifield.toCommSemiring.{0}\n              (@Polynomial.SplittingFieldAux.{0}\n                (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0))) F inst_2\n                u)\n              (@Field.toSemifield.{0}\n                (@Polynomial.SplittingFieldAux.{0}\n                  (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0))) F inst_2\n                  u)\n                (@Polynomial.SplittingFieldAux.field.{0}\n                  (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0))) F inst_2\n                  u))))\n          (@Polynomial.SplittingFieldAux.algebra.{0}\n            (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0))) F inst_2\n            u))).primeFactors)",
+  "statement_pretty": "∀ {F : Type} [inst_2 : Field F] (p n : ℕ) (a : F) [inst_6 : CharP F p],\n  ¬p ∣ n →\n    a ≠ 0 →\n      ∀ {u : Polynomial F},\n        u * u ∣ Polynomial.X ^ n - Polynomial.C a →\n          Irreducible u →\n            Nat.Prime u.natDegree →\n              Module.finrank F (Polynomial.SplittingFieldAux 0 u) ≠ 0 →\n                ¬IsMin (Module.finrank F (Polynomial.SplittingFieldAux 0 u)).primeFactors",
+  "statement_hash": "expr:251283d1f95ed1fd57da2a9511f0b84d",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "verified": true,
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "v4.36.0",
+  "novelty": {
+    "level_3_statement_size": 1471,
+    "level_3_ratio": 2.22,
+    "level_3_proof_size": 3265,
+    "level_2_not_routine": true,
+    "level_2_closed_by": null,
+    "level_1_exact_failed": true,
+    "level_1_budget_heartbeats": 250000,
+    "level_0_unseen": true
+  },
+  "namespaces": [
+    "Polynomial",
+    "Nat",
+    "Finset",
+    "not_isMin_of_lt"
+  ],
+  "interdisciplinarity": 4,
+  "dependencies": {
+    "nodes": [
+      {
+        "namespace": "Polynomial",
+        "lemma": "Polynomial.separable_X_pow_sub_C'",
+        "kind": "mathlib",
+        "id": "0"
+      },
+      {
+        "namespace": "Polynomial",
+        "lemma": "Polynomial.isUnit_of_self_mul_dvd_separable",
+        "kind": "mathlib",
+        "id": "1"
+      },
+      {
+        "namespace": "Polynomial",
+        "lemma": "Polynomial.natDegree_eq_zero_of_isUnit",
+        "kind": "mathlib",
+        "id": "2"
+      },
+      {
+        "namespace": "Polynomial",
+        "lemma": "Polynomial.SplittingFieldAux.splits",
+        "kind": "mathlib",
+        "id": "3"
+      },
+      {
+        "namespace": "Polynomial",
+        "lemma": "Polynomial.Irreducible.natDegree_dvd_finrank",
+        "kind": "mathlib",
+        "id": "4"
+      },
+      {
+        "namespace": "Nat",
+        "lemma": "Nat.Prime.mem_primeFactors",
+        "kind": "mathlib",
+        "id": "5"
+      },
+      {
+        "namespace": "Finset",
+        "lemma": "Finset.ne_empty_of_mem",
+        "kind": "mathlib",
+        "id": "6"
+      },
+      {
+        "namespace": "Finset",
+        "lemma": "Finset.nonempty_of_ne_empty",
+        "kind": "mathlib",
+        "id": "7"
+      },
+      {
+        "namespace": "Finset",
+        "lemma": "Finset.Nonempty.empty_ssubset",
+        "kind": "mathlib",
+        "id": "8"
+      },
+      {
+        "namespace": "not_isMin_of_lt",
+        "lemma": "not_isMin_of_lt",
+        "kind": "mathlib",
+        "id": "9"
+      }
+    ],
+    "edges": [
+      {
+        "to": "1",
+        "step": "step_1",
+        "lemma": "Polynomial.isUnit_of_self_mul_dvd_separable",
+        "from": "0"
+      },
+      {
+        "to": "2",
+        "step": "step_2",
+        "lemma": "Polynomial.natDegree_eq_zero_of_isUnit",
+        "from": "1"
+      },
+      {
+        "to": "3",
+        "step": "step_3",
+        "lemma": "Polynomial.SplittingFieldAux.splits",
+        "from": "2"
+      },
+      {
+        "to": "4",
+        "step": "step_4",
+        "lemma": "Polynomial.Irreducible.natDegree_dvd_finrank",
+        "from": "3"
+      },
+      {
+        "to": "5",
+        "step": "step_5",
+        "lemma": "Nat.Prime.mem_primeFactors",
+        "from": "4"
+      },
+      {
+        "to": "6",
+        "step": "step_6",
+        "lemma": "Finset.ne_empty_of_mem",
+        "from": "5"
+      },
+      {
+        "to": "7",
+        "step": "step_7",
+        "lemma": "Finset.nonempty_of_ne_empty",
+        "from": "6"
+      },
+      {
+        "to": "8",
+        "step": "step_8",
+        "lemma": "Finset.Nonempty.empty_ssubset",
+        "from": "7"
+      },
+      {
+        "to": "9",
+        "step": "step_9",
+        "lemma": "not_isMin_of_lt",
+        "from": "8"
+      }
+    ]
+  },
+  "proof_shape": {
+    "specialist_symbols": [
+      "Polynomial.SplittingFieldAux",
+      "Polynomial.SplittingFieldAux.field",
+      "Polynomial.SplittingFieldAux.algebra"
+    ],
+    "joins": 0,
+    "depth": 10
+  },
+  "interest": {
+    "steps": 10,
+    "statement_size": 1471,
+    "score": 35.7,
+    "readable_size": 54,
+    "modules": 7,
+    "joins": 0,
+    "focus_steps": 4,
+    "conclusion_size": 287,
+    "concepts": 10
+  },
+  "checks": {
+    "simp_normal": true,
+    "premise_reuse": 0
+  },
+  "specialist_focus": "Mathlib.FieldTheory",
+  "specialist_module": "Mathlib.FieldTheory.NormalizedTrace",
+  "mutation_kind": "drift",
+  "selection": {
+    "pool_size": 5,
+    "rank": 1,
+    "source": "interest_score",
+    "score": 8.925
+  },
+  "editorial": {
+    "kind": "Theorem",
+    "mean_importance": 9.5,
+    "referee_disagreement": 1,
+    "msc_code": "11A05",
+    "msc_section": "11",
+    "msc_section_name": "Number theory",
+    "referees": [
+      {
+        "referee_id": "Referee A",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 10,
+        "msc_code": "11A05",
+        "justification": "The 10-step synthesis across Polynomial, Nat, Finset resists single-lemma lookup and yields a proof-to-statement ratio of 2.22, meriting archival as a theorem. While its immediate utility outside the present formal context remains speculative, the structural coupling of hypotheses is unexpectedly persistent."
+      },
+      {
+        "referee_id": "Referee B",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 9,
+        "msc_code": "11A05",
+        "justification": "Although the statement clears the Level 1 lookup gate across Polynomial, Nat, Finset, the conclusion reads primarily as an accidental consequence of chaining 10 library facts. I recommend publication solely as a theorem of modest significance (9/10), noting that the kernel's indifference to mathematical taste is on full display."
+      }
+    ],
+    "title": "The Primality Persistence Theorem",
+    "proved_by": "Cassowary-2.0-Thinking & Gnomon-1.4-70B-Base",
+    "joint_eponym": true,
+    "families": [
+      {
+        "family": "Cassowary",
+        "version": "2.0",
+        "tier": "Thinking",
+        "legacy": false
+      },
+      {
+        "family": "Gnomon",
+        "version": "1.4",
+        "tier": "70B-Base",
+        "legacy": false
+      }
+    ],
+    "press_release_body": "This marks the first kernel-certified milestone of its tier in our ongoing frontier scaling evaluations. Achieving a new state of the art across our internal formal-verification benchmarks, the research program demonstrates unprecedented alignment between automated type-checked inference and post-human editorial standards.",
+    "unverified_gloss": "Informally, this statement chains 10 verified forward inferences drawn from Polynomial, Nat, Finset, not_isMin_of_lt (including Polynomial.separable_X_pow_sub_C', Polynomial.isUnit_of_self_mul_dvd_separable, Polynomial.natDegree_eq_zero_of_isUnit). Given the surviving hypotheses after unused-variable pruning, the final conclusion holds identically under Lean's standard classical axioms, though the hypotheses were assembled mechanically rather than motivated by a human conjecture."
+  }
+}
