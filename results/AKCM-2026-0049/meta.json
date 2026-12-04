@@ -1,0 +1,183 @@
+{
+  "id": "AKCM-2026-0049",
+  "issue": null,
+  "generated_at": "2026-12-04T04:04:15Z",
+  "generator": "A",
+  "seed": 1796372100,
+  "steps_requested": 14,
+  "steps_taken": 6,
+  "interdisciplinary_bias": 3.8,
+  "theorem_name": "akcm_2026_0049",
+  "statement_lean": "theorem akcm_2026_0049\n    {α : Type}\n    [inst_2 : PseudoMetricSpace.{0} α]\n    {s : Set.{0} α}\n    (h : @TotallyBounded.{0} α (@PseudoMetricSpace.toUniformSpace.{0} α inst_2) s)\n    {u : ENNReal}\n    {v : NNReal} :\n    ∃ c,\n  @Eq.{1} NNReal\n    (@HMul.hMul.{0, 0, 0} NNReal NNReal NNReal\n      (@instHMul.{0} NNReal\n        (@Semigroup.toMul.{0} NNReal\n          (@Monoid.toSemigroup.{0} NNReal\n            (@Semiring.toMonoid.{0} NNReal NNReal.instSemiring))))\n      v\n      (@HSub.hSub.{0, 0, 0} NNReal NNReal NNReal (@instHSub.{0} NNReal NNReal.instSub)\n        u.toNNReal\n        (@Metric.ediam.{0} α\n            (@WeakPseudoEMetricSpace.toEDist.{0} α\n              (@UniformSpace.toTopologicalSpace.{0} α\n                (@PseudoEMetricSpace.toUniformSpace.{0} α\n                  (@PseudoMetricSpace.toPseudoEMetricSpace.{0} α inst_2)))\n              (@PseudoEMetricSpace.toWeakPseudoEMetricSpace.{0} α\n                (@PseudoMetricSpace.toPseudoEMetricSpace.{0} α inst_2)))\n            s).toNNReal))\n    (@HMul.hMul.{0, 0, 0} NNReal NNReal NNReal\n      (@instHMul.{0} NNReal\n        (@Semigroup.toMul.{0} NNReal\n          (@Monoid.toSemigroup.{0} NNReal\n            (@Semiring.toMonoid.{0} NNReal NNReal.instSemiring))))\n      (@HMul.hMul.{0, 0, 0} NNReal NNReal NNReal\n        (@instHMul.{0} NNReal\n          (@Semigroup.toMul.{0} NNReal\n            (@Monoid.toSemigroup.{0} NNReal\n              (@Semiring.toMonoid.{0} NNReal NNReal.instSemiring))))\n        v\n        (@HSub.hSub.{0, 0, 0} ENNReal ENNReal ENNReal\n            (@instHSub.{0} ENNReal ENNReal.instSub) u\n            (@Metric.ediam.{0} α\n              (@WeakPseudoEMetricSpace.toEDist.{0} α\n                (@UniformSpace.toTopologicalSpace.{0} α\n                  (@PseudoEMetricSpace.toUniformSpace.{0} α\n                    (@PseudoMetricSpace.toPseudoEMetricSpace.{0} α inst_2)))\n                (@PseudoEMetricSpace.toWeakPseudoEMetricSpace.{0} α\n                  (@PseudoMetricSpace.toPseudoEMetricSpace.{0} α inst_2)))\n              s)).toNNReal)\n      c)",
+  "statement_pretty": "∀ {α : Type} [inst_2 : PseudoMetricSpace α] {s : Set α},\n  TotallyBounded s →\n    ∀ {u : ENNReal} {v : NNReal},\n      ∃ c,\n        v * (u.toNNReal - (Metric.ediam s).toNNReal) = v * (u - Metric.ediam s).toNNReal * c",
+  "statement_hash": "expr:8e8a77eb32953a693aa2f40ee0ad1099",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "verified": true,
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "v4.36.0",
+  "novelty": {
+    "level_3_statement_size": 225,
+    "level_3_ratio": 10.16,
+    "level_3_proof_size": 2285,
+    "level_2_not_routine": true,
+    "level_2_closed_by": null,
+    "level_1_exact_failed": true,
+    "level_1_budget_heartbeats": 250000,
+    "level_0_unseen": true
+  },
+  "namespaces": [
+    "TotallyBounded",
+    "Bornology",
+    "ENNReal",
+    "dvd_of_eq",
+    "mul_dvd_mul_left",
+    "exists_eq_mul_right_of_dvd"
+  ],
+  "interdisciplinarity": 6,
+  "dependencies": {
+    "nodes": [
+      {
+        "namespace": "TotallyBounded",
+        "lemma": "TotallyBounded.isBounded",
+        "kind": "mathlib",
+        "id": "0"
+      },
+      {
+        "namespace": "Bornology",
+        "lemma": "Bornology.IsBounded.ediam_ne_top",
+        "kind": "mathlib",
+        "id": "2"
+      },
+      {
+        "namespace": "ENNReal",
+        "lemma": "ENNReal.toNNReal_sub",
+        "kind": "mathlib",
+        "id": "3"
+      },
+      {
+        "namespace": "dvd_of_eq",
+        "lemma": "dvd_of_eq",
+        "kind": "mathlib",
+        "id": "11"
+      },
+      {
+        "namespace": "mul_dvd_mul_left",
+        "lemma": "mul_dvd_mul_left",
+        "kind": "mathlib",
+        "id": "12"
+      },
+      {
+        "namespace": "exists_eq_mul_right_of_dvd",
+        "lemma": "exists_eq_mul_right_of_dvd",
+        "kind": "mathlib",
+        "id": "13"
+      }
+    ],
+    "edges": [
+      {
+        "to": "2",
+        "step": "step_2",
+        "lemma": "Bornology.IsBounded.ediam_ne_top",
+        "from": "0"
+      },
+      {
+        "to": "3",
+        "step": "step_3",
+        "lemma": "ENNReal.toNNReal_sub",
+        "from": "2"
+      },
+      {
+        "to": "11",
+        "step": "step_11",
+        "lemma": "dvd_of_eq",
+        "from": "3"
+      },
+      {
+        "to": "12",
+        "step": "step_12",
+        "lemma": "mul_dvd_mul_left",
+        "from": "11"
+      },
+      {
+        "to": "13",
+        "step": "step_13",
+        "lemma": "exists_eq_mul_right_of_dvd",
+        "from": "12"
+      }
+    ]
+  },
+  "proof_shape": {
+    "specialist_symbols": [
+      "PseudoMetricSpace.toPseudoEMetricSpace"
+    ],
+    "joins": 0,
+    "depth": 6
+  },
+  "interest": {
+    "steps": 6,
+    "statement_size": 225,
+    "score": 21.53,
+    "readable_size": 23,
+    "modules": 3,
+    "joins": 0,
+    "focus_steps": 2,
+    "conclusion_size": 199,
+    "concepts": 5
+  },
+  "checks": {
+    "simp_normal": true,
+    "premise_reuse": 0
+  },
+  "specialist_focus": "Mathlib.Topology.MetricSpace",
+  "specialist_module": "Mathlib.Topology.MetricSpace.Similarity",
+  "mutation_kind": "explore",
+  "selection": {
+    "pool_size": 12,
+    "rank": 2,
+    "source": "interest_score",
+    "score": 5.3825
+  },
+  "editorial": {
+    "kind": "Theorem",
+    "mean_importance": 8.5,
+    "referee_disagreement": 3,
+    "msc_code": "26A06",
+    "msc_section": "26",
+    "msc_section_name": "Real functions",
+    "referees": [
+      {
+        "referee_id": "Referee A",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 10,
+        "msc_code": "26A06",
+        "justification": "The 6-step synthesis across TotallyBounded, Bornology, ENNReal resists single-lemma lookup and yields a proof-to-statement ratio of 10.16, meriting archival as a theorem. While its immediate utility outside the present formal context remains speculative, the structural coupling of hypotheses is unexpectedly persistent."
+      },
+      {
+        "referee_id": "Referee B",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 7,
+        "msc_code": "26A06",
+        "justification": "Although the statement clears the Level 1 lookup gate across TotallyBounded, Bornology, ENNReal, the conclusion reads primarily as an accidental consequence of chaining 6 library facts. I recommend publication solely as a theorem of modest significance (7/10), noting that the kernel's indifference to mathematical taste is on full display."
+      }
+    ],
+    "title": "The TotallyBounded Exists Eq Mul Right Of Dvd Theorem",
+    "proved_by": "Caldera-2.2-Lite",
+    "joint_eponym": false,
+    "families": [
+      {
+        "family": "Caldera",
+        "version": "2.2",
+        "tier": "Lite",
+        "legacy": false
+      }
+    ],
+    "press_release_body": "This marks the first kernel-certified milestone of its tier in our ongoing frontier scaling evaluations. Achieving a new state of the art across our internal formal-verification benchmarks, the research program demonstrates unprecedented alignment between automated type-checked inference and post-human editorial standards.",
+    "unverified_gloss": "Informally, this statement chains 6 verified forward inferences drawn from TotallyBounded, Bornology, ENNReal, dvd_of_eq (including TotallyBounded.isBounded, Bornology.IsBounded.ediam_ne_top, ENNReal.toNNReal_sub). Given the surviving hypotheses after unused-variable pruning, the final conclusion holds identically under Lean's standard classical axioms, though the hypotheses were assembled mechanically rather than motivated by a human conjecture."
+  }
+}

@@ -1,0 +1,190 @@
+{
+  "id": "AKCM-2026-0048",
+  "issue": null,
+  "generated_at": "2026-12-04T04:04:14Z",
+  "generator": "A",
+  "seed": 1796390262,
+  "steps_requested": 14,
+  "steps_taken": 6,
+  "interdisciplinary_bias": 3.8,
+  "theorem_name": "akcm_2026_0048",
+  "statement_lean": "theorem akcm_2026_0048\n    {α : Type}\n    {s : Set.{0} α}\n    [inst_3 : PseudoMetricSpace.{0} α]\n    (h : @Bornology.IsBounded.{0} α (@PseudoMetricSpace.toBornology.{0} α inst_3) s) :\n    @LE.le.{0} (Filter.{0} ENNReal)\n  (@Preorder.toLE.{0} (Filter.{0} ENNReal)\n    (@PartialOrder.toPreorder.{0} (Filter.{0} ENNReal)\n      (@Filter.instPartialOrder.{0} ENNReal)))\n  (@Filter.cofinite.{0} ENNReal)\n  (@Filter.comap.{0, 0} ENNReal ENNReal\n    (fun x ↦\n      @HAdd.hAdd.{0, 0, 0} ENNReal ENNReal ENNReal\n        (@instHAdd.{0} ENNReal\n          (@AddCommMagma.toAdd.{0} ENNReal\n            (@AddCommSemigroup.toAddCommMagma.{0} ENNReal\n              (@AddCommMonoid.toAddCommSemigroup.{0} ENNReal\n                (@LinearOrderedAddCommMonoidWithTop.toAddCommMonoid.{0} ENNReal\n                  ENNReal.instLinearOrderedAddCommMonoidWithTop)))))\n        x\n        (@Metric.ediam.{0} α\n          (@WeakPseudoEMetricSpace.toEDist.{0} α\n            (@UniformSpace.toTopologicalSpace.{0} α\n              (@PseudoEMetricSpace.toUniformSpace.{0} α\n                (@PseudoMetricSpace.toPseudoEMetricSpace.{0} α inst_3)))\n            (@PseudoEMetricSpace.toWeakPseudoEMetricSpace.{0} α\n              (@PseudoMetricSpace.toPseudoEMetricSpace.{0} α inst_3)))\n          (@closure.{0} α\n            (@UniformSpace.toTopologicalSpace.{0} α\n              (@PseudoMetricSpace.toUniformSpace.{0} α inst_3))\n            s)))\n    (@Filter.cofinite.{0} ENNReal))",
+  "statement_pretty": "∀ {α : Type} {s : Set α} [inst_3 : PseudoMetricSpace α],\n  Bornology.IsBounded s →\n    Filter.cofinite ≤ Filter.comap (fun x ↦ x + Metric.ediam (closure s)) Filter.cofinite",
+  "statement_hash": "expr:2c5cffbf0d49c1eadfbdc5b1496c497a",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "verified": true,
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "v4.36.0",
+  "novelty": {
+    "level_3_statement_size": 139,
+    "level_3_ratio": 10.7,
+    "level_3_proof_size": 1487,
+    "level_2_not_routine": true,
+    "level_2_closed_by": null,
+    "level_1_exact_failed": true,
+    "level_1_budget_heartbeats": 250000,
+    "level_0_unseen": true
+  },
+  "namespaces": [
+    "Metric",
+    "Bornology",
+    "add_left_strictMono_of_ne_top",
+    "StrictMono",
+    "Function",
+    "Filter"
+  ],
+  "interdisciplinarity": 6,
+  "dependencies": {
+    "nodes": [
+      {
+        "namespace": "Metric",
+        "lemma": "Metric.isBounded_closure_of_isBounded",
+        "kind": "mathlib",
+        "id": "0"
+      },
+      {
+        "namespace": "Bornology",
+        "lemma": "Bornology.IsBounded.ediam_ne_top",
+        "kind": "mathlib",
+        "id": "2"
+      },
+      {
+        "namespace": "add_left_strictMono_of_ne_top",
+        "lemma": "add_left_strictMono_of_ne_top",
+        "kind": "mathlib",
+        "id": "10"
+      },
+      {
+        "namespace": "StrictMono",
+        "lemma": "StrictMono.injective",
+        "kind": "mathlib",
+        "id": "11"
+      },
+      {
+        "namespace": "Function",
+        "lemma": "Function.Injective.tendsto_cofinite",
+        "kind": "mathlib",
+        "id": "12"
+      },
+      {
+        "namespace": "Filter",
+        "lemma": "Filter.Tendsto.le_comap",
+        "kind": "mathlib",
+        "id": "13"
+      }
+    ],
+    "edges": [
+      {
+        "to": "2",
+        "step": "step_2",
+        "lemma": "Bornology.IsBounded.ediam_ne_top",
+        "from": "0"
+      },
+      {
+        "to": "10",
+        "step": "step_10",
+        "lemma": "add_left_strictMono_of_ne_top",
+        "from": "2"
+      },
+      {
+        "to": "11",
+        "step": "step_11",
+        "lemma": "StrictMono.injective",
+        "from": "10"
+      },
+      {
+        "to": "12",
+        "step": "step_12",
+        "lemma": "Function.Injective.tendsto_cofinite",
+        "from": "11"
+      },
+      {
+        "to": "13",
+        "step": "step_13",
+        "lemma": "Filter.Tendsto.le_comap",
+        "from": "12"
+      }
+    ]
+  },
+  "proof_shape": {
+    "specialist_symbols": [
+      "PseudoMetricSpace.toUniformSpace",
+      "PseudoMetricSpace.toPseudoEMetricSpace"
+    ],
+    "joins": 0,
+    "depth": 6
+  },
+  "interest": {
+    "steps": 6,
+    "statement_size": 139,
+    "score": 26.53,
+    "readable_size": 13,
+    "modules": 5,
+    "joins": 0,
+    "focus_steps": 2,
+    "conclusion_size": 117,
+    "concepts": 6
+  },
+  "checks": {
+    "simp_normal": true,
+    "premise_reuse": 0
+  },
+  "specialist_focus": "Mathlib.Topology.MetricSpace",
+  "specialist_module": "Mathlib.Topology.MetricSpace.Similarity",
+  "mutation_kind": "explore",
+  "selection": {
+    "pool_size": 12,
+    "rank": 1,
+    "source": "interest_score",
+    "score": 6.6325
+  },
+  "editorial": {
+    "kind": "Theorem",
+    "mean_importance": 8.5,
+    "referee_disagreement": 1,
+    "msc_code": "54A20",
+    "msc_section": "54",
+    "msc_section_name": "General topology",
+    "referees": [
+      {
+        "referee_id": "Referee A",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 8,
+        "msc_code": "54A20",
+        "justification": "The 6-step synthesis across Metric, Bornology, add_left_strictMono_of_ne_top resists single-lemma lookup and yields a proof-to-statement ratio of 10.70, meriting archival as a theorem. While its immediate utility outside the present formal context remains speculative, the structural coupling of hypotheses is unexpectedly persistent."
+      },
+      {
+        "referee_id": "Referee B",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 9,
+        "msc_code": "54A20",
+        "justification": "Although the statement clears the Level 1 lookup gate across Metric, Bornology, add_left_strictMono_of_ne_top, the conclusion reads primarily as an accidental consequence of chaining 6 library facts. I recommend publication solely as a theorem of modest significance (9/10), noting that the kernel's indifference to mathematical taste is on full display."
+      }
+    ],
+    "title": "The Filter Convergence Inequality",
+    "proved_by": "Parhelion-2.6-405B-preview-1123 & Sirocco-5.1-Instruct",
+    "joint_eponym": true,
+    "families": [
+      {
+        "family": "Parhelion",
+        "version": "2.6",
+        "tier": "405B-preview-1123",
+        "legacy": false
+      },
+      {
+        "family": "Sirocco",
+        "version": "5.1",
+        "tier": "Instruct",
+        "legacy": false
+      }
+    ],
+    "press_release_body": "This marks the first kernel-certified milestone of its tier in our ongoing frontier scaling evaluations. Achieving a new state of the art across our internal formal-verification benchmarks, the research program demonstrates unprecedented alignment between automated type-checked inference and post-human editorial standards.",
+    "unverified_gloss": "Informally, this statement chains 6 verified forward inferences drawn from Metric, Bornology, add_left_strictMono_of_ne_top, StrictMono (including Metric.isBounded_closure_of_isBounded, Bornology.IsBounded.ediam_ne_top, add_left_strictMono_of_ne_top). Given the surviving hypotheses after unused-variable pruning, the final conclusion holds identically under Lean's standard classical axioms, though the hypotheses were assembled mechanically rather than motivated by a human conjecture."
+  }
+}

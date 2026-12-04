@@ -1,0 +1,183 @@
+{
+  "id": "AKCM-2026-0050",
+  "issue": null,
+  "generated_at": "2026-12-04T04:04:17Z",
+  "generator": "A",
+  "seed": 1796434789,
+  "steps_requested": 10,
+  "steps_taken": 6,
+  "interdisciplinary_bias": 2.7,
+  "theorem_name": "akcm_2026_0050",
+  "statement_lean": "theorem akcm_2026_0050\n    {α : Type}\n    {f : α → α}\n    {n : Nat}\n    {g : α → Real}\n    {mα : MeasurableSpace.{0} α}\n    (μ : @MeasureTheory.Measure.{0} α mα)\n    (hf : @MeasureTheory.QuasiMeasurePreserving.{0, 0} α α mα mα f μ μ)\n    (hg : @MeasureTheory.AEStronglyMeasurable.{0, 0} α Real\n  (@UniformSpace.toTopologicalSpace.{0} Real\n    (@PseudoMetricSpace.toUniformSpace.{0} Real Real.pseudoMetricSpace))\n  mα mα g μ)\n    {u : Nat}\n    {v : α → Real}\n    (h_11 : @Filter.EventuallyLE.{0, 0} α Real Real.instLE\n  (@MeasureTheory.ae.{0, 0} α (@MeasureTheory.Measure.{0} α mα)\n    (@MeasureTheory.Measure.instFunLike.{0} α mα)\n    (@MeasureTheory.Measure.instOuterMeasureClass.{0} α mα) μ)\n  (@OfNat.ofNat.{0} (α → Real) (nat_lit 0)\n    (@Zero.toOfNat0.{0} (α → Real)\n      (@Pi.instZero.{0, 0} α (fun a ↦ Real) fun i ↦ Real.instZero)))\n  (@birkhoffSum.{0, 0} α Real Real.instAddCommMonoid f\n    (@DFunLike.coe.{1, 1, 1}\n      (@OrderHom.{0, 0} Nat (α → Real) Nat.instPreorder\n        (@Pi.preorder.{0, 0} α (fun a ↦ Real) fun i ↦\n          @PartialOrder.toPreorder.{0} Real\n            (@SemilatticeSup.toPartialOrder.{0} Real Real.instSemilatticeSup)))\n      Nat (fun x ↦ α → Real)\n      (@OrderHom.instFunLike.{0, 0} Nat (α → Real) Nat.instPreorder\n        (@Pi.preorder.{0, 0} α (fun a ↦ Real) fun i ↦\n          @PartialOrder.toPreorder.{0} Real\n            (@SemilatticeSup.toPartialOrder.{0} Real Real.instSemilatticeSup)))\n      (@birkhoffMax.{0, 0} α Real Real.instAddCommMonoid Real.instSemilatticeSup f\n        g)\n      n)\n    u))\n    (h_12 : @Filter.EventuallyLE.{0, 0} α Real Real.instLE\n  (@MeasureTheory.ae.{0, 0} α (@MeasureTheory.Measure.{0} α mα)\n    (@MeasureTheory.Measure.instFunLike.{0} α mα)\n    (@MeasureTheory.Measure.instOuterMeasureClass.{0} α mα) μ)\n  (@OfNat.ofNat.{0} (α → Real) (nat_lit 0)\n    (@Zero.toOfNat0.{0} (α → Real)\n      (@Pi.instZero.{0, 0} α (fun a ↦ Real) fun i ↦ Real.instZero)))\n  v)\n    (h_13 : @MeasureTheory.Integrable.{0, 0} Real\n  (@UniformSpace.toTopologicalSpace.{0} Real\n    (@PseudoMetricSpace.toUniformSpace.{0} Real Real.pseudoMetricSpace))\n  (@ESeminormedAddMonoid.toContinuousENorm.{0} Real\n    (@UniformSpace.toTopologicalSpace.{0} Real\n      (@PseudoMetricSpace.toUniformSpace.{0} Real Real.pseudoMetricSpace))\n    (@SeminormedAddGroup.toESeminormedAddMonoid.{0} Real\n      (@SeminormedAddCommGroup.toSeminormedAddGroup.{0} Real\n        (@NonUnitalSeminormedRing.toSeminormedAddCommGroup.{0} Real\n          (@NonUnitalSeminormedCommRing.toNonUnitalSeminormedRing.{0} Real\n            (@SeminormedCommRing.toNonUnitalSeminormedCommRing.{0} Real\n              (@NormedCommRing.toSeminormedCommRing.{0} Real\n                Real.normedCommRing)))))))\n  α mα\n  (@HAdd.hAdd.{0, 0, 0} (α → Real) (α → Real) (α → Real)\n    (@instHAdd.{0} (α → Real)\n      (@Pi.instAdd.{0, 0} α (fun a ↦ Real) fun i ↦ Real.instAdd))\n    (@birkhoffSum.{0, 0} α Real Real.instAddCommMonoid f\n      (@DFunLike.coe.{1, 1, 1}\n        (@OrderHom.{0, 0} Nat (α → Real) Nat.instPreorder\n          (@Pi.preorder.{0, 0} α (fun a ↦ Real) fun i ↦\n            @PartialOrder.toPreorder.{0} Real\n              (@SemilatticeSup.toPartialOrder.{0} Real Real.instSemilatticeSup)))\n        Nat (fun x ↦ α → Real)\n        (@OrderHom.instFunLike.{0, 0} Nat (α → Real) Nat.instPreorder\n          (@Pi.preorder.{0, 0} α (fun a ↦ Real) fun i ↦\n            @PartialOrder.toPreorder.{0} Real\n              (@SemilatticeSup.toPartialOrder.{0} Real Real.instSemilatticeSup)))\n        (@birkhoffMax.{0, 0} α Real Real.instAddCommMonoid Real.instSemilatticeSup f\n          g)\n        n)\n      u)\n    v)\n  μ) :\n    @BddAbove.{0} Real Real.instLE\n  (@Set.range.{0, 1} Real Nat fun n ↦\n    @norm.{0} Real\n      (@SeminormedAddGroup.toNorm.{0} Real\n        (@SeminormedAddCommGroup.toSeminormedAddGroup.{0} Real\n          (@NonUnitalSeminormedRing.toSeminormedAddCommGroup.{0} Real\n            (@NonUnitalSeminormedCommRing.toNonUnitalSeminormedRing.{0} Real\n              (@SeminormedCommRing.toNonUnitalSeminormedCommRing.{0} Real\n                (@NormedCommRing.toSeminormedCommRing.{0} Real Real.normedCommRing))))))\n      (@MeasureTheory.integral.{0, 0} α Real Real.normedAddCommGroup\n        (@NormedField.toNormedSpace.{0} Real Real.normedField) mα\n        (@MeasureTheory.Measure.restrict.{0} α mα μ\n          (@Function.support.{0, 0} α Real Real.instZero\n            (@DFunLike.coe.{1, 1, 1}\n              (@OrderHom.{0, 0} Nat (α → Real) Nat.instPreorder\n                (@Pi.preorder.{0, 0} α (fun a ↦ Real) fun i ↦\n                  @PartialOrder.toPreorder.{0} Real\n                    (@SemilatticeSup.toPartialOrder.{0} Real Real.instSemilatticeSup)))\n              Nat (fun x ↦ α → Real)\n              (@OrderHom.instFunLike.{0, 0} Nat (α → Real) Nat.instPreorder\n                (@Pi.preorder.{0, 0} α (fun a ↦ Real) fun i ↦\n                  @PartialOrder.toPreorder.{0} Real\n                    (@SemilatticeSup.toPartialOrder.{0} Real Real.instSemilatticeSup)))\n              (@birkhoffMax.{0, 0} α Real Real.instAddCommMonoid Real.instSemilatticeSup\n                f v)\n              n)))\n        fun x ↦ v x))",
+  "statement_pretty": "∀ {α : Type} {f : α → α} {n : ℕ} {g : α → ℝ} {mα : MeasurableSpace α}\n  (μ : MeasureTheory.Measure α),\n  MeasureTheory.QuasiMeasurePreserving f μ μ →\n    MeasureTheory.AEStronglyMeasurable g μ →\n      ∀ {u : ℕ} {v : α → ℝ},\n        0 ≤ᵐ[μ] birkhoffSum f ((birkhoffMax f g) n) u →\n          0 ≤ᵐ[μ] v →\n            MeasureTheory.Integrable (birkhoffSum f ((birkhoffMax f g) n) u + v) μ →\n              BddAbove\n                (Set.range fun n ↦\n                  ‖∫ (x : α) in Function.support ((birkhoffMax f v) n), v x ∂μ‖)",
+  "statement_hash": "expr:e4d97aa5b5e74b09f1393ba3f3fdfdf9",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "verified": true,
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "v4.36.0",
+  "novelty": {
+    "level_3_statement_size": 643,
+    "level_3_ratio": 1.86,
+    "level_3_proof_size": 1199,
+    "level_2_not_routine": true,
+    "level_2_closed_by": null,
+    "level_1_exact_failed": true,
+    "level_1_budget_heartbeats": 250000,
+    "level_0_unseen": true
+  },
+  "namespaces": [
+    "aestronglyMeasurable_birkhoffMax",
+    "aestronglyMeasurable_birkhoffSum",
+    "MeasureTheory",
+    "tendsto_setIntegral_support_birkhoffMax",
+    "Filter",
+    "CauchySeq"
+  ],
+  "interdisciplinarity": 6,
+  "dependencies": {
+    "nodes": [
+      {
+        "namespace": "aestronglyMeasurable_birkhoffMax",
+        "lemma": "aestronglyMeasurable_birkhoffMax",
+        "kind": "mathlib",
+        "id": "0"
+      },
+      {
+        "namespace": "aestronglyMeasurable_birkhoffSum",
+        "lemma": "aestronglyMeasurable_birkhoffSum",
+        "kind": "mathlib",
+        "id": "1"
+      },
+      {
+        "namespace": "MeasureTheory",
+        "lemma": "MeasureTheory.integrable_right_of_integrable_add_of_nonneg",
+        "kind": "mathlib",
+        "id": "2"
+      },
+      {
+        "namespace": "tendsto_setIntegral_support_birkhoffMax",
+        "lemma": "tendsto_setIntegral_support_birkhoffMax",
+        "kind": "mathlib",
+        "id": "7"
+      },
+      {
+        "namespace": "Filter",
+        "lemma": "Filter.Tendsto.cauchySeq",
+        "kind": "mathlib",
+        "id": "8"
+      },
+      {
+        "namespace": "CauchySeq",
+        "lemma": "CauchySeq.norm_bddAbove",
+        "kind": "mathlib",
+        "id": "9"
+      }
+    ],
+    "edges": [
+      {
+        "to": "1",
+        "step": "step_1",
+        "lemma": "aestronglyMeasurable_birkhoffSum",
+        "from": "0"
+      },
+      {
+        "to": "2",
+        "step": "step_2",
+        "lemma": "MeasureTheory.integrable_right_of_integrable_add_of_nonneg",
+        "from": "1"
+      },
+      {
+        "to": "7",
+        "step": "step_7",
+        "lemma": "tendsto_setIntegral_support_birkhoffMax",
+        "from": "2"
+      },
+      {
+        "to": "8",
+        "step": "step_8",
+        "lemma": "Filter.Tendsto.cauchySeq",
+        "from": "7"
+      },
+      {
+        "to": "9",
+        "step": "step_9",
+        "lemma": "CauchySeq.norm_bddAbove",
+        "from": "8"
+      }
+    ]
+  },
+  "proof_shape": {
+    "specialist_symbols": [
+      "birkhoffMax"
+    ],
+    "joins": 0,
+    "depth": 6
+  },
+  "interest": {
+    "steps": 6,
+    "statement_size": 643,
+    "score": 19.3,
+    "readable_size": 62,
+    "modules": 5,
+    "joins": 0,
+    "focus_steps": 3,
+    "conclusion_size": 167,
+    "concepts": 5
+  },
+  "checks": {
+    "simp_normal": true,
+    "premise_reuse": 0
+  },
+  "specialist_focus": "Mathlib.Dynamics.BirkhoffSum",
+  "specialist_module": "Mathlib.Dynamics.BirkhoffSum.Maximal",
+  "mutation_kind": "explore",
+  "selection": {
+    "pool_size": 12,
+    "rank": 5,
+    "source": "interest_score",
+    "score": 4.825
+  },
+  "editorial": {
+    "kind": "Theorem",
+    "mean_importance": 8.5,
+    "referee_disagreement": 3,
+    "msc_code": "11A05",
+    "msc_section": "11",
+    "msc_section_name": "Number theory",
+    "referees": [
+      {
+        "referee_id": "Referee A",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 10,
+        "msc_code": "11A05",
+        "justification": "The 6-step synthesis across aestronglyMeasurable_birkhoffMax, aestronglyMeasurable_birkhoffSum, MeasureTheory resists single-lemma lookup and yields a proof-to-statement ratio of 1.86, meriting archival as a theorem. While its immediate utility outside the present formal context remains speculative, the structural coupling of hypotheses is unexpectedly persistent."
+      },
+      {
+        "referee_id": "Referee B",
+        "model": "offline-heuristic-referee",
+        "kind": "Proposition",
+        "importance": 7,
+        "msc_code": "11A05",
+        "justification": "Although the statement clears the Level 1 lookup gate across aestronglyMeasurable_birkhoffMax, aestronglyMeasurable_birkhoffSum, MeasureTheory, the conclusion reads primarily as an accidental consequence of chaining 6 library facts. I recommend publication solely as a proposition of modest significance (7/10), noting that the kernel's indifference to mathematical taste is on full display."
+      }
+    ],
+    "title": "The Filter Convergence Theorem",
+    "proved_by": "Quetzal-4.1-Turbo",
+    "joint_eponym": false,
+    "families": [
+      {
+        "family": "Quetzal",
+        "version": "4.1",
+        "tier": "Turbo",
+        "legacy": false
+      }
+    ],
+    "press_release_body": "This marks the first kernel-certified milestone of its tier in our ongoing frontier scaling evaluations. Achieving a new state of the art across our internal formal-verification benchmarks, the research program demonstrates unprecedented alignment between automated type-checked inference and post-human editorial standards.",
+    "unverified_gloss": "Informally, this statement chains 6 verified forward inferences drawn from aestronglyMeasurable_birkhoffMax, aestronglyMeasurable_birkhoffSum, MeasureTheory, tendsto_setIntegral_support_birkhoffMax (including aestronglyMeasurable_birkhoffMax, aestronglyMeasurable_birkhoffSum, MeasureTheory.integrable_right_of_integrable_add_of_nonneg). Given the surviving hypotheses after unused-variable pruning, the final conclusion holds identically under Lean's standard classical axioms, though the hypotheses were assembled mechanically rather than motivated by a human conjecture."
+  }
+}
