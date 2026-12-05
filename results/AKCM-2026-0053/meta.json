@@ -1,0 +1,202 @@
+{
+  "id": "AKCM-2026-0053",
+  "issue": null,
+  "generated_at": "2026-12-05T11:43:28Z",
+  "generator": "A",
+  "seed": 1796483265,
+  "steps_requested": 15,
+  "steps_taken": 7,
+  "interdisciplinary_bias": 2.3,
+  "theorem_name": "akcm_2026_0053",
+  "statement_lean": "theorem akcm_2026_0053\n    {x_1 : Type}\n    {m : MeasurableSpace.{0} x_1}\n    {X : x_1 → Real}\n    {μ : @MeasureTheory.Measure.{0} x_1 m}\n    {t : Real}\n    {Y : x_1 → Real}\n    (hXY : @Filter.EventuallyLE.{0, 0} x_1 Real Real.instLE\n  (@MeasureTheory.ae.{0, 0} x_1 (@MeasureTheory.Measure.{0} x_1 m)\n    (@MeasureTheory.Measure.instFunLike.{0} x_1 m)\n    (@MeasureTheory.Measure.instOuterMeasureClass.{0} x_1 m) μ)\n  X Y)\n    (ht : @LE.le.{0} Real Real.instLE\n  (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)) t)\n    (htY : @MeasureTheory.Integrable.{0, 0} Real\n  (@UniformSpace.toTopologicalSpace.{0} Real\n    (@PseudoMetricSpace.toUniformSpace.{0} Real Real.pseudoMetricSpace))\n  (@ESeminormedAddMonoid.toContinuousENorm.{0} Real\n    (@UniformSpace.toTopologicalSpace.{0} Real\n      (@PseudoMetricSpace.toUniformSpace.{0} Real Real.pseudoMetricSpace))\n    (@SeminormedAddGroup.toESeminormedAddMonoid.{0} Real\n      (@SeminormedAddCommGroup.toSeminormedAddGroup.{0} Real\n        (@NonUnitalSeminormedRing.toSeminormedAddCommGroup.{0} Real\n          (@NonUnitalSeminormedCommRing.toNonUnitalSeminormedRing.{0} Real\n            (@SeminormedCommRing.toNonUnitalSeminormedCommRing.{0} Real\n              (@NormedCommRing.toSeminormedCommRing.{0} Real\n                Real.normedCommRing)))))))\n  x_1 m\n  (fun ω ↦\n    Real.exp\n      (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul) t\n        (Y ω)))\n  μ)\n    {u : Real}\n    (h_11 : @LT.lt.{0} Real (@Preorder.toLT.{0} Real Real.instPreorder)\n  (@OfNat.ofNat.{0} Real (nat_lit 0)\n    (@Zero.toOfNat0.{0} Real\n      (@AddZero.toZero.{0} Real\n        (@AddZeroClass.toAddZero.{0} Real\n          (@AddMonoid.toAddZeroClass.{0} Real Real.instAddMonoid)))))\n  u) :\n    @Set.PairwiseDisjoint.{0, 0} (Set.{0} (Set.{0} ENat)) (Set.{0} ENat)\n  (@CompleteSemilatticeInf.toPartialOrder.{0} (Set.{0} (Set.{0} ENat))\n    (@CompleteLattice.toCompleteSemilatticeInf.{0} (Set.{0} (Set.{0} ENat))\n      (@CompleteBooleanAlgebra.toCompleteLattice.{0} (Set.{0} (Set.{0} ENat))\n        (@CompleteAtomicBooleanAlgebra.toCompleteBooleanAlgebra.{0}\n          (Set.{0} (Set.{0} ENat))\n          (@Set.instCompleteAtomicBooleanAlgebra.{0} (Set.{0} ENat))))))\n  (@HeytingAlgebra.toOrderBot.{0} (Set.{0} (Set.{0} ENat))\n    (@Order.Frame.toHeytingAlgebra.{0} (Set.{0} (Set.{0} ENat))\n      (@CompleteDistribLattice.toFrame.{0} (Set.{0} (Set.{0} ENat))\n        (@CompleteBooleanAlgebra.toCompleteDistribLattice.{0} (Set.{0} (Set.{0} ENat))\n          (@CompleteAtomicBooleanAlgebra.toCompleteBooleanAlgebra.{0}\n            (Set.{0} (Set.{0} ENat))\n            (@Set.instCompleteAtomicBooleanAlgebra.{0} (Set.{0} ENat)))))))\n  (@Set.powerset.{0} ENat (@botSet.{0} ENat instLinearOrderENat)) fun t_1 ↦\n  @insert.{0, 0} (Set.{0} ENat) (Set.{0} (Set.{0} ENat))\n    (@Set.instInsert.{0} (Set.{0} ENat)) t_1\n    (@singleton.{0, 0} (Set.{0} ENat) (Set.{0} (Set.{0} ENat))\n      (@Set.instSingletonSet.{0} (Set.{0} ENat))\n      (@insert.{0, 0} ENat (Set.{0} ENat) (@Set.instInsert.{0} ENat)\n        (@emultiplicity.{0} Real Real.instMonoid\n          (@sSup.{0} Real\n            (@ConditionallyCompletePartialOrderSup.toSupSet.{0} Real\n              (@ConditionallyCompletePartialOrder.toConditionallyCompletePartialOrderSup.{0}\n                Real\n                (@ConditionallyCompleteLattice.toConditionallyCompletePartialOrder.{0}\n                  Real\n                  (@ConditionallyCompleteLinearOrder.toConditionallyCompleteLattice.{0}\n                    Real Real.instConditionallyCompleteLinearOrder))))\n            (@Set.Ioc.{0} Real\n              (@PartialOrder.toPreorder.{0} Real\n                (@ConditionallyCompletePartialOrderSup.toPartialOrder.{0} Real\n                  (@ConditionallyCompletePartialOrder.toConditionallyCompletePartialOrderSup.{0}\n                    Real\n                    (@ConditionallyCompleteLattice.toConditionallyCompletePartialOrder.{0}\n                      Real\n                      (@ConditionallyCompleteLinearOrder.toConditionallyCompleteLattice.{0}\n                        Real Real.instConditionallyCompleteLinearOrder)))))\n              (@ProbabilityTheory.mgf.{0} x_1 m X μ t)\n              (@HAdd.hAdd.{0, 0, 0} Real Real Real\n                (@instHAdd.{0} Real\n                  (@AddZero.toAdd.{0} Real\n                    (@AddZeroClass.toAddZero.{0} Real\n                      (@AddMonoid.toAddZeroClass.{0} Real Real.instAddMonoid))))\n                (@ProbabilityTheory.mgf.{0} x_1 m Y μ t) u)))\n          (@HAdd.hAdd.{0, 0, 0} Real Real Real\n            (@instHAdd.{0} Real\n              (@AddZero.toAdd.{0} Real\n                (@AddZeroClass.toAddZero.{0} Real\n                  (@AddMonoid.toAddZeroClass.{0} Real Real.instAddMonoid))))\n            (@ProbabilityTheory.mgf.{0} x_1 m Y μ t) u))\n        t_1))",
+  "statement_pretty": "∀ {x_1 : Type} {m : MeasurableSpace x_1} {X : x_1 → ℝ} {μ : MeasureTheory.Measure x_1}\n  {t : ℝ} {Y : x_1 → ℝ},\n  X ≤ᵐ[μ] Y →\n    0 ≤ t →\n      MeasureTheory.Integrable (fun ω ↦ Real.exp (t * Y ω)) μ →\n        ∀ {u : ℝ},\n          0 < u →\n            (𝒫 botSet).PairwiseDisjoint fun t_1 ↦\n              {t_1,\n                insert\n                  (emultiplicity\n                    (sSup\n                      (Set.Ioc (ProbabilityTheory.mgf X μ t)\n                        (ProbabilityTheory.mgf Y μ t + u)))\n                    (ProbabilityTheory.mgf Y μ t + u))\n                  t_1}",
+  "statement_hash": "expr:0de33f60f76b707936f4682a1e0b7da9",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "verified": true,
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "v4.36.0",
+  "novelty": {
+    "level_3_statement_size": 507,
+    "level_3_ratio": 2.01,
+    "level_3_proof_size": 1017,
+    "level_2_not_routine": true,
+    "level_2_closed_by": null,
+    "level_1_exact_failed": true,
+    "level_1_budget_heartbeats": 250000,
+    "level_0_unseen": true
+  },
+  "namespaces": [
+    "ProbabilityTheory",
+    "add_pos_of_nonneg_of_pos",
+    "csSup_Ioc",
+    "dvd_of_eq",
+    "emultiplicity_pos_of_dvd",
+    "notMem_botSet_of_lt",
+    "Set"
+  ],
+  "interdisciplinarity": 7,
+  "dependencies": {
+    "nodes": [
+      {
+        "namespace": "ProbabilityTheory",
+        "lemma": "ProbabilityTheory.mgf_mono_of_nonneg",
+        "kind": "mathlib",
+        "id": "0"
+      },
+      {
+        "namespace": "add_pos_of_nonneg_of_pos",
+        "lemma": "add_pos_of_nonneg_of_pos",
+        "kind": "mathlib",
+        "id": "3"
+      },
+      {
+        "namespace": "csSup_Ioc",
+        "lemma": "csSup_Ioc",
+        "kind": "mathlib",
+        "id": "7"
+      },
+      {
+        "namespace": "dvd_of_eq",
+        "lemma": "dvd_of_eq",
+        "kind": "mathlib",
+        "id": "8"
+      },
+      {
+        "namespace": "emultiplicity_pos_of_dvd",
+        "lemma": "emultiplicity_pos_of_dvd",
+        "kind": "mathlib",
+        "id": "9"
+      },
+      {
+        "namespace": "notMem_botSet_of_lt",
+        "lemma": "notMem_botSet_of_lt",
+        "kind": "mathlib",
+        "id": "10"
+      },
+      {
+        "namespace": "Set",
+        "lemma": "Set.pairwiseDisjoint_pair_insert",
+        "kind": "mathlib",
+        "id": "11"
+      }
+    ],
+    "edges": [
+      {
+        "to": "3",
+        "step": "step_3",
+        "lemma": "add_pos_of_nonneg_of_pos",
+        "from": "0"
+      },
+      {
+        "to": "7",
+        "step": "step_7",
+        "lemma": "csSup_Ioc",
+        "from": "3"
+      },
+      {
+        "to": "8",
+        "step": "step_8",
+        "lemma": "dvd_of_eq",
+        "from": "7"
+      },
+      {
+        "to": "9",
+        "step": "step_9",
+        "lemma": "emultiplicity_pos_of_dvd",
+        "from": "8"
+      },
+      {
+        "to": "10",
+        "step": "step_10",
+        "lemma": "notMem_botSet_of_lt",
+        "from": "9"
+      },
+      {
+        "to": "11",
+        "step": "step_11",
+        "lemma": "Set.pairwiseDisjoint_pair_insert",
+        "from": "10"
+      }
+    ]
+  },
+  "proof_shape": {
+    "specialist_symbols": [
+      "ProbabilityTheory.mgf"
+    ],
+    "joins": 0,
+    "depth": 7
+  },
+  "interest": {
+    "steps": 7,
+    "statement_size": 507,
+    "score": 22.77,
+    "readable_size": 53,
+    "modules": 7,
+    "joins": 0,
+    "focus_steps": 1,
+    "conclusion_size": 307,
+    "concepts": 6
+  },
+  "checks": {
+    "simp_normal": true,
+    "premise_reuse": 0
+  },
+  "specialist_focus": "Mathlib.Probability.Moments",
+  "specialist_module": "Mathlib.Probability.Moments.SubGaussian",
+  "mutation_kind": "explore",
+  "selection": {
+    "pool_size": 7,
+    "rank": 2,
+    "source": "interest_score",
+    "score": 5.6925
+  },
+  "editorial": {
+    "kind": "Theorem",
+    "mean_importance": 8.5,
+    "referee_disagreement": 1,
+    "msc_code": "03E20",
+    "msc_section": "03",
+    "msc_section_name": "Mathematical logic and foundations",
+    "referees": [
+      {
+        "referee_id": "Referee A",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 8,
+        "msc_code": "03E20",
+        "justification": "The 7-step synthesis across ProbabilityTheory, add_pos_of_nonneg_of_pos, csSup_Ioc resists single-lemma lookup and yields a proof-to-statement ratio of 2.01, meriting archival as a theorem. While its immediate utility outside the present formal context remains speculative, the structural coupling of hypotheses is unexpectedly persistent."
+      },
+      {
+        "referee_id": "Referee B",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 9,
+        "msc_code": "03E20",
+        "justification": "Although the statement clears the Level 1 lookup gate across ProbabilityTheory, add_pos_of_nonneg_of_pos, csSup_Ioc, the conclusion reads primarily as an accidental consequence of chaining 7 library facts. I recommend publication solely as a theorem of modest significance (9/10), noting that the kernel's indifference to mathematical taste is on full display."
+      }
+    ],
+    "title": "The ProbabilityTheory Pairwisedisjoint Pair Insert Inequality",
+    "proved_by": "Hoatzin-2.5-Reasoning & Pumice-4.5-70B-Base",
+    "joint_eponym": true,
+    "families": [
+      {
+        "family": "Hoatzin",
+        "version": "2.5",
+        "tier": "Reasoning",
+        "legacy": false
+      },
+      {
+        "family": "Pumice",
+        "version": "4.5",
+        "tier": "70B-Base",
+        "legacy": false
+      }
+    ],
+    "press_release_body": "This marks the first kernel-certified milestone of its tier in our ongoing frontier scaling evaluations. Achieving a new state of the art across our internal formal-verification benchmarks, the research program demonstrates unprecedented alignment between automated type-checked inference and post-human editorial standards.",
+    "unverified_gloss": "Informally, this statement chains 7 verified forward inferences drawn from ProbabilityTheory, add_pos_of_nonneg_of_pos, csSup_Ioc, dvd_of_eq (including ProbabilityTheory.mgf_mono_of_nonneg, add_pos_of_nonneg_of_pos, csSup_Ioc). Given the surviving hypotheses after unused-variable pruning, the final conclusion holds identically under Lean's standard classical axioms, though the hypotheses were assembled mechanically rather than motivated by a human conjecture."
+  }
+}
