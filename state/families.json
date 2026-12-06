@@ -3,109 +3,109 @@
     "Albatross": {
       "deprecated": false,
       "major": 3,
-      "minor": 2,
+      "minor": 3,
       "result_count": 2
     },
     "Caldera": {
       "deprecated": false,
       "major": 2,
-      "minor": 2,
+      "minor": 3,
       "result_count": 5
     },
     "Cassowary": {
       "deprecated": false,
       "major": 2,
-      "minor": 0,
+      "minor": 1,
       "result_count": 3
     },
     "Chiaroscuro": {
       "deprecated": false,
       "major": 1,
-      "minor": 5,
+      "minor": 6,
       "result_count": 4
     },
     "Gnomon": {
       "deprecated": false,
       "major": 1,
-      "minor": 4,
+      "minor": 5,
       "result_count": 5
     },
     "Heliodor": {
       "deprecated": false,
       "major": 1,
-      "minor": 3,
+      "minor": 4,
       "result_count": 2
     },
     "Hoatzin": {
       "deprecated": false,
       "major": 2,
-      "minor": 5,
+      "minor": 6,
       "result_count": 6
     },
     "Kakapo": {
       "deprecated": false,
       "major": 2,
-      "minor": 1,
+      "minor": 2,
       "result_count": 2
     },
     "Kestrel": {
       "deprecated": false,
       "major": 3,
-      "minor": 5,
+      "minor": 6,
       "result_count": 6
     },
     "Noumenon": {
       "deprecated": false,
       "major": 5,
-      "minor": 5,
+      "minor": 6,
       "result_count": 1
     },
     "Parhelion": {
       "deprecated": false,
       "major": 2,
-      "minor": 6,
+      "minor": 7,
       "result_count": 11
     },
     "Pumice": {
       "deprecated": false,
       "major": 4,
-      "minor": 5,
+      "minor": 6,
       "result_count": 8
     },
     "Quetzal": {
       "deprecated": false,
       "major": 4,
-      "minor": 1,
+      "minor": 2,
       "result_count": 4
     },
     "Rhea": {
       "deprecated": false,
       "major": 3,
-      "minor": 3,
+      "minor": 4,
       "result_count": 4
     },
     "Sirocco": {
       "deprecated": false,
       "major": 5,
-      "minor": 1,
+      "minor": 2,
       "result_count": 4
     },
     "Takahe": {
       "deprecated": false,
       "major": 4,
-      "minor": 1,
+      "minor": 2,
       "result_count": 2
     },
     "Tephra": {
       "deprecated": false,
       "major": 1,
-      "minor": 2,
+      "minor": 3,
       "result_count": 7
     },
     "Tui": {
       "deprecated": false,
       "major": 4,
-      "minor": 4,
+      "minor": 5,
       "result_count": 2
     }
   }
