@@ -1,0 +1,199 @@
+{
+  "id": "AKCM-2026-0057",
+  "issue": null,
+  "generated_at": "2026-12-06T11:34:51Z",
+  "generator": "A",
+  "seed": 1796564849,
+  "steps_requested": 14,
+  "steps_taken": 7,
+  "interdisciplinary_bias": 2.7,
+  "theorem_name": "akcm_2026_0057",
+  "statement_lean": "theorem akcm_2026_0057\n    {α : Type}\n    {β : Type}\n    [inst_3 : PseudoMetricSpace.{0} α]\n    [inst_4 : UniformSpace.{0} β]\n    {f : β → α}\n    {g : β → α}\n    (hf : @UniformContinuous.{0, 0} β α inst_4\n  (@PseudoMetricSpace.toUniformSpace.{0} α inst_3) f)\n    (hg : @UniformContinuous.{0, 0} β α inst_4\n  (@PseudoMetricSpace.toUniformSpace.{0} α inst_3) g)\n    (u : @AbstractCompletion.{0, 0} β inst_4)\n    (v : β)\n    {w : SetRel.{0, 0} NNReal NNReal}\n    (h_12 : @Membership.mem.{0, 0} (SetRel.{0, 0} NNReal NNReal)\n  (Filter.{0} (Prod.{0, 0} NNReal NNReal))\n  (@Filter.instMembership.{0} (Prod.{0, 0} NNReal NNReal))\n  (@uniformity.{0} NNReal\n    (@PseudoMetricSpace.toUniformSpace.{0} NNReal instPseudoMetricSpaceNNReal))\n  w)\n    (h_13 : @IsLUB.{0} (Prod.{0, 0} NNReal NNReal)\n  (@Preorder.toLE.{0} (Prod.{0, 0} NNReal NNReal)\n    (@Prod.instPreorder.{0, 0} NNReal NNReal\n      (@PartialOrder.toPreorder.{0} NNReal NNReal.instPartialOrder)\n      (@PartialOrder.toPreorder.{0} NNReal NNReal.instPartialOrder)))\n  w\n  (@Prod.mk.{0, 0} NNReal NNReal\n    (@AbstractCompletion.extend.{0, 0, 0} β inst_4 u NNReal\n      (@PseudoMetricSpace.toUniformSpace.{0} NNReal instPseudoMetricSpaceNNReal)\n      (fun b ↦ @nndist.{0} α (@PseudoMetricSpace.toNNDist.{0} α inst_3) (f b) (g b))\n      (@AbstractCompletion.coe.{0, 0} β inst_4 u v))\n    (@nndist.{0} α (@PseudoMetricSpace.toNNDist.{0} α inst_3) (f v) (g v)))) :\n    @LE.le.{0} (Set.{0} (Prod.{0, 0} NNReal NNReal))\n  (@Preorder.toLE.{0} (Set.{0} (Prod.{0, 0} NNReal NNReal))\n    (@PartialOrder.toPreorder.{0} (Set.{0} (Prod.{0, 0} NNReal NNReal))\n      (@ChainCompletePartialOrder.toPartialOrder.{0}\n        (Set.{0} (Prod.{0, 0} NNReal NNReal))\n        (@ChainCompletePartialOrder.instOfCompleteLattice.{0}\n          (Set.{0} (Prod.{0, 0} NNReal NNReal))\n          (@CompleteBooleanAlgebra.toCompleteLattice.{0}\n            (Set.{0} (Prod.{0, 0} NNReal NNReal))\n            (@CompleteAtomicBooleanAlgebra.toCompleteBooleanAlgebra.{0}\n              (Set.{0} (Prod.{0, 0} NNReal NNReal))\n              (@Set.instCompleteAtomicBooleanAlgebra.{0}\n                (Prod.{0, 0} NNReal NNReal))))))))\n  (@Set.Iio.{0} (Prod.{0, 0} NNReal NNReal)\n    (@Prod.instPreorder.{0, 0} NNReal NNReal\n      (@PartialOrder.toPreorder.{0} NNReal NNReal.instPartialOrder)\n      (@PartialOrder.toPreorder.{0} NNReal NNReal.instPartialOrder))\n    (@Prod.mk.{0, 0} NNReal NNReal\n      (@AbstractCompletion.extend.{0, 0, 0} β inst_4 u NNReal\n        (@PseudoMetricSpace.toUniformSpace.{0} NNReal instPseudoMetricSpaceNNReal)\n        (fun b ↦ @nndist.{0} α (@PseudoMetricSpace.toNNDist.{0} α inst_3) (f b) (g b))\n        (@AbstractCompletion.coe.{0, 0} β inst_4 u v))\n      (@nndist.{0} α (@PseudoMetricSpace.toNNDist.{0} α inst_3) (f v) (g v))))\n  (⋃ x,\n    ⋃ (_ :\n      @Membership.mem.{0, 0} (Prod.{0, 0} NNReal NNReal)\n        (Set.{0} (Prod.{0, 0} NNReal NNReal))\n        (@Set.instMembership.{0} (Prod.{0, 0} NNReal NNReal)) w x),\n      @Set.Iio.{0} (Prod.{0, 0} NNReal NNReal)\n        (@Prod.instPreorder.{0, 0} NNReal NNReal\n          (@PartialOrder.toPreorder.{0} NNReal NNReal.instPartialOrder)\n          (@PartialOrder.toPreorder.{0} NNReal NNReal.instPartialOrder))\n        x)",
+  "statement_pretty": "∀ {α β : Type} [inst_3 : PseudoMetricSpace α] [inst_4 : UniformSpace β] {f g : β → α},\n  UniformContinuous f →\n    UniformContinuous g →\n      ∀ (u : AbstractCompletion β) (v : β) {w : SetRel NNReal NNReal},\n        w ∈ uniformity NNReal →\n          IsLUB w (u.extend (fun b ↦ nndist (f b) (g b)) (u.coe v), nndist (f v) (g v)) →\n            Set.Iio (u.extend (fun b ↦ nndist (f b) (g b)) (u.coe v), nndist (f v) (g v)) ⊆\n              ⋃ x ∈ w, Set.Iio x",
+  "statement_hash": "expr:3ae6fba483caba7ea36bea364f9c5b4e",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "verified": true,
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "v4.36.0",
+  "novelty": {
+    "level_3_statement_size": 493,
+    "level_3_ratio": 1.95,
+    "level_3_proof_size": 961,
+    "level_2_not_routine": true,
+    "level_2_closed_by": null,
+    "level_1_exact_failed": true,
+    "level_1_budget_heartbeats": 250000,
+    "level_0_unseen": true
+  },
+  "namespaces": [
+    "UniformContinuous",
+    "AbstractCompletion",
+    "T0Space",
+    "mem_uniformity_of_eq",
+    "IsLUB",
+    "IsGreatest",
+    "Eq"
+  ],
+  "interdisciplinarity": 7,
+  "dependencies": {
+    "nodes": [
+      {
+        "namespace": "UniformContinuous",
+        "lemma": "UniformContinuous.nndist",
+        "kind": "mathlib",
+        "id": "0"
+      },
+      {
+        "namespace": "AbstractCompletion",
+        "lemma": "AbstractCompletion.inseparable_extend_coe",
+        "kind": "mathlib",
+        "id": "1"
+      },
+      {
+        "namespace": "T0Space",
+        "lemma": "T0Space.t0",
+        "kind": "mathlib",
+        "id": "2"
+      },
+      {
+        "namespace": "mem_uniformity_of_eq",
+        "lemma": "mem_uniformity_of_eq",
+        "kind": "mathlib",
+        "id": "3"
+      },
+      {
+        "namespace": "IsLUB",
+        "lemma": "IsLUB.isGreatest",
+        "kind": "mathlib",
+        "id": "10"
+      },
+      {
+        "namespace": "IsGreatest",
+        "lemma": "IsGreatest.biUnion_Iio_eq",
+        "kind": "mathlib",
+        "id": "11"
+      },
+      {
+        "namespace": "Eq",
+        "lemma": "Eq.superset",
+        "kind": "mathlib",
+        "id": "12"
+      }
+    ],
+    "edges": [
+      {
+        "to": "1",
+        "step": "step_1",
+        "lemma": "AbstractCompletion.inseparable_extend_coe",
+        "from": "0"
+      },
+      {
+        "to": "2",
+        "step": "step_2",
+        "lemma": "T0Space.t0",
+        "from": "1"
+      },
+      {
+        "to": "3",
+        "step": "step_3",
+        "lemma": "mem_uniformity_of_eq",
+        "from": "2"
+      },
+      {
+        "to": "10",
+        "step": "step_10",
+        "lemma": "IsLUB.isGreatest",
+        "from": "3"
+      },
+      {
+        "to": "11",
+        "step": "step_11",
+        "lemma": "IsGreatest.biUnion_Iio_eq",
+        "from": "10"
+      },
+      {
+        "to": "12",
+        "step": "step_12",
+        "lemma": "Eq.superset",
+        "from": "11"
+      }
+    ]
+  },
+  "proof_shape": {
+    "specialist_symbols": [
+      "NNDist.nndist",
+      "PseudoMetricSpace.toUniformSpace",
+      "PseudoMetricSpace.toNNDist",
+      "instPseudoMetricSpaceNNReal"
+    ],
+    "joins": 0,
+    "depth": 7
+  },
+  "interest": {
+    "steps": 7,
+    "statement_size": 493,
+    "score": 21.97,
+    "readable_size": 61,
+    "modules": 7,
+    "joins": 0,
+    "focus_steps": 1,
+    "conclusion_size": 285,
+    "concepts": 6
+  },
+  "checks": {
+    "simp_normal": true,
+    "premise_reuse": 0
+  },
+  "specialist_focus": "Mathlib.Topology.MetricSpace",
+  "specialist_module": "Mathlib.Topology.MetricSpace.PiNat",
+  "mutation_kind": "drift",
+  "selection": {
+    "pool_size": 12,
+    "rank": 3,
+    "source": "interest_score",
+    "score": 5.4925
+  },
+  "editorial": {
+    "kind": "Theorem",
+    "mean_importance": 7.0,
+    "referee_disagreement": 4,
+    "msc_code": "54C05",
+    "msc_section": "54",
+    "msc_section_name": "General topology",
+    "referees": [
+      {
+        "referee_id": "Referee A",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 9,
+        "msc_code": "54C05",
+        "justification": "The 7-step synthesis across UniformContinuous, AbstractCompletion, T0Space resists single-lemma lookup and yields a proof-to-statement ratio of 1.95, meriting archival as a theorem. While its immediate utility outside the present formal context remains speculative, the structural coupling of hypotheses is unexpectedly persistent."
+      },
+      {
+        "referee_id": "Referee B",
+        "model": "offline-heuristic-referee",
+        "kind": "Proposition",
+        "importance": 5,
+        "msc_code": "54C05",
+        "justification": "Although the statement clears the Level 1 lookup gate across UniformContinuous, AbstractCompletion, T0Space, the conclusion reads primarily as an accidental consequence of chaining 7 library facts. I recommend publication solely as a proposition of modest significance (5/10), noting that the kernel's indifference to mathematical taste is on full display."
+      }
+    ],
+    "title": "The Continuous Composition Theorem",
+    "proved_by": "Albatross-3.2-Pro",
+    "joint_eponym": false,
+    "families": [
+      {
+        "family": "Albatross",
+        "version": "3.2",
+        "tier": "Pro",
+        "legacy": false
+      }
+    ],
+    "press_release_body": "This marks the first kernel-certified milestone of its tier in our ongoing frontier scaling evaluations. Achieving a new state of the art across our internal formal-verification benchmarks, the research program demonstrates unprecedented alignment between automated type-checked inference and post-human editorial standards.",
+    "unverified_gloss": "Informally, this statement chains 7 verified forward inferences drawn from UniformContinuous, AbstractCompletion, T0Space, mem_uniformity_of_eq (including UniformContinuous.nndist, AbstractCompletion.inseparable_extend_coe, T0Space.t0). Given the surviving hypotheses after unused-variable pruning, the final conclusion holds identically under Lean's standard classical axioms, though the hypotheses were assembled mechanically rather than motivated by a human conjecture."
+  }
+}

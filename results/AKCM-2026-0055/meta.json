@@ -1,0 +1,219 @@
+{
+  "id": "AKCM-2026-0055",
+  "issue": null,
+  "generated_at": "2026-12-06T11:34:47Z",
+  "generator": "A",
+  "seed": 1796561822,
+  "steps_requested": 14,
+  "steps_taken": 9,
+  "interdisciplinary_bias": 2.7,
+  "theorem_name": "akcm_2026_0055",
+  "statement_lean": "theorem akcm_2026_0055\n    {α : Type}\n    {β : Type}\n    [inst_3 : PseudoMetricSpace.{0} α]\n    [inst_4 : TopologicalSpace.{0} β]\n    {k : Set.{0} β}\n    {s : Set.{0} β}\n    {f : β → α}\n    (hk : @IsCompact.{0} β inst_4 k)\n    (hs : @IsOpen.{0} β inst_4 s)\n    (hks : @LE.le.{0} (Set.{0} β) (@Set.instLE.{0} β) k s)\n    (hf : @ContinuousOn.{0, 0} β α inst_4\n  (@UniformSpace.toTopologicalSpace.{0} α\n    (@PseudoMetricSpace.toUniformSpace.{0} α inst_3))\n  f s)\n    {u : ENNReal}\n    (v : Set.{0} β → ENNReal)\n    (h_14 : @IsUnit.{0} ENNReal\n  (@Semiring.toMonoid.{0} ENNReal\n    (@CommSemiring.toSemiring.{0} ENNReal ENNReal.instCommSemiring))\n  (⨆ i,\n    ⨆ (_ :\n      And (@LE.le.{0} (Set.{0} β) (@Set.instLE.{0} β) k i)\n        (And (@IsOpen.{0} β inst_4 i)\n          (@Bornology.IsBounded.{0} α (@PseudoMetricSpace.toBornology.{0} α inst_3)\n            (@Set.image.{0, 0} β α f i)))),\n      @HAdd.hAdd.{0, 0, 0} ENNReal ENNReal ENNReal\n        (@instHAdd.{0} ENNReal ENNReal.instAdd) u (v i)))\n    (w : Filter.{0} ENNReal) :\n    @StableUnderGeneralization.{0} (Prod.{0, 0} ENNReal β)\n  (@instTopologicalSpaceProd.{0, 0} ENNReal β\n    (@nhdsAdjoint.{0} ENNReal\n      (@OfNat.ofNat.{0} ENNReal (nat_lit 0)\n        (@Zero.toOfNat0.{0} ENNReal\n          (@MulZeroClass.toZero.{0} ENNReal\n            (@MulZeroOneClass.toMulZeroClass.{0} ENNReal\n              (@MonoidWithZero.toMulZeroOneClass.{0} ENNReal\n                (@Semiring.toMonoidWithZero.{0} ENNReal\n                  (@CommSemiring.toSemiring.{0} ENNReal ENNReal.instCommSemiring)))))))\n      w)\n    inst_4)\n  (@SProd.sprod.{0, 0, 0} (Set.{0} ENNReal) (Set.{0} β)\n    (Set.{0} (Prod.{0, 0} ENNReal β)) (@Set.instSProd.{0, 0} ENNReal β)\n    (@singleton.{0, 0} ENNReal (Set.{0} ENNReal) (@Set.instSingletonSet.{0} ENNReal)\n      (@HAdd.hAdd.{0, 0, 0} ENNReal ENNReal ENNReal\n        (@instHAdd.{0} ENNReal ENNReal.instAdd) u\n        (⨆ i,\n          ⨆ (_ :\n            And (@LE.le.{0} (Set.{0} β) (@Set.instLE.{0} β) k i)\n              (And (@IsOpen.{0} β inst_4 i)\n                (@Bornology.IsBounded.{0} α\n                  (@PseudoMetricSpace.toBornology.{0} α inst_3)\n                  (@Set.image.{0, 0} β α f i)))),\n            v i)))\n    s)",
+  "statement_pretty": "∀ {α β : Type} [inst_3 : PseudoMetricSpace α] [inst_4 : TopologicalSpace β] {k s : Set β}\n  {f : β → α},\n  IsCompact k →\n    IsOpen s →\n      k ⊆ s →\n        ContinuousOn f s →\n          ∀ {u : ENNReal} (v : Set β → ENNReal),\n            IsUnit (⨆ i, ⨆ (_ : k ⊆ i ∧ IsOpen i ∧ Bornology.IsBounded (f '' i)), u + v i) →\n              ∀ (w : Filter ENNReal),\n                StableUnderGeneralization\n                  ({u +\n                        ⨆ i,\n                          ⨆ (_ : k ⊆ i ∧ IsOpen i ∧ Bornology.IsBounded (f '' i)), v i} ×ˢ\n                    s)",
+  "statement_hash": "expr:9641a7bc626a8f18c1a50127ab3a8928",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "verified": true,
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "v4.36.0",
+  "novelty": {
+    "level_3_statement_size": 553,
+    "level_3_ratio": 4.37,
+    "level_3_proof_size": 2417,
+    "level_2_not_routine": true,
+    "level_2_closed_by": null,
+    "level_1_exact_failed": true,
+    "level_1_budget_heartbeats": 250000,
+    "level_0_unseen": true
+  },
+  "namespaces": [
+    "Metric",
+    "ENNReal",
+    "Associated",
+    "IsUnit",
+    "isOpen_singleton_nhdsAdjoint",
+    "IsOpen"
+  ],
+  "interdisciplinarity": 6,
+  "dependencies": {
+    "nodes": [
+      {
+        "namespace": "Metric",
+        "lemma": "Metric.exists_isOpen_isBounded_image_of_isCompact_of_continuousOn",
+        "kind": "mathlib",
+        "id": "0"
+      },
+      {
+        "namespace": "ENNReal",
+        "lemma": "ENNReal.add_biSup'",
+        "kind": "mathlib",
+        "id": "1"
+      },
+      {
+        "namespace": "Associated",
+        "lemma": "Associated.of_eq",
+        "kind": "mathlib",
+        "id": "2"
+      },
+      {
+        "namespace": "Associated",
+        "lemma": "Associated.symm",
+        "kind": "mathlib",
+        "id": "3"
+      },
+      {
+        "namespace": "Associated",
+        "lemma": "Associated.isUnit",
+        "kind": "mathlib",
+        "id": "4"
+      },
+      {
+        "namespace": "IsUnit",
+        "lemma": "IsUnit.ne_zero",
+        "kind": "mathlib",
+        "id": "5"
+      },
+      {
+        "namespace": "isOpen_singleton_nhdsAdjoint",
+        "lemma": "isOpen_singleton_nhdsAdjoint",
+        "kind": "mathlib",
+        "id": "6"
+      },
+      {
+        "namespace": "IsOpen",
+        "lemma": "IsOpen.prod",
+        "kind": "mathlib",
+        "id": "7"
+      },
+      {
+        "namespace": "IsOpen",
+        "lemma": "IsOpen.stableUnderGeneralization",
+        "kind": "mathlib",
+        "id": "13"
+      }
+    ],
+    "edges": [
+      {
+        "to": "1",
+        "step": "step_1",
+        "lemma": "ENNReal.add_biSup'",
+        "from": "0"
+      },
+      {
+        "to": "2",
+        "step": "step_2",
+        "lemma": "Associated.of_eq",
+        "from": "1"
+      },
+      {
+        "to": "3",
+        "step": "step_3",
+        "lemma": "Associated.symm",
+        "from": "2"
+      },
+      {
+        "to": "4",
+        "step": "step_4",
+        "lemma": "Associated.isUnit",
+        "from": "3"
+      },
+      {
+        "to": "5",
+        "step": "step_5",
+        "lemma": "IsUnit.ne_zero",
+        "from": "4"
+      },
+      {
+        "to": "6",
+        "step": "step_6",
+        "lemma": "isOpen_singleton_nhdsAdjoint",
+        "from": "5"
+      },
+      {
+        "to": "7",
+        "step": "step_7",
+        "lemma": "IsOpen.prod",
+        "from": "6"
+      },
+      {
+        "to": "13",
+        "step": "step_13",
+        "lemma": "IsOpen.stableUnderGeneralization",
+        "from": "7"
+      }
+    ]
+  },
+  "proof_shape": {
+    "specialist_symbols": [
+      "PseudoMetricSpace.toBornology"
+    ],
+    "joins": 0,
+    "depth": 9
+  },
+  "interest": {
+    "steps": 9,
+    "statement_size": 553,
+    "score": 26.54,
+    "readable_size": 44,
+    "modules": 7,
+    "joins": 0,
+    "focus_steps": 1,
+    "conclusion_size": 271,
+    "concepts": 7
+  },
+  "checks": {
+    "simp_normal": true,
+    "premise_reuse": 0
+  },
+  "specialist_focus": "Mathlib.Topology.MetricSpace",
+  "specialist_module": "Mathlib.Topology.MetricSpace.PiNat",
+  "mutation_kind": "drift",
+  "selection": {
+    "pool_size": 12,
+    "rank": 1,
+    "source": "interest_score",
+    "score": 6.635
+  },
+  "editorial": {
+    "kind": "Theorem",
+    "mean_importance": 8.5,
+    "referee_disagreement": 3,
+    "msc_code": "11A05",
+    "msc_section": "11",
+    "msc_section_name": "Number theory",
+    "referees": [
+      {
+        "referee_id": "Referee A",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 10,
+        "msc_code": "11A05",
+        "justification": "The 9-step synthesis across Metric, ENNReal, Associated resists single-lemma lookup and yields a proof-to-statement ratio of 4.37, meriting archival as a theorem. While its immediate utility outside the present formal context remains speculative, the structural coupling of hypotheses is unexpectedly persistent."
+      },
+      {
+        "referee_id": "Referee B",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 7,
+        "msc_code": "11A05",
+        "justification": "Although the statement clears the Level 1 lookup gate across Metric, ENNReal, Associated, the conclusion reads primarily as an accidental consequence of chaining 9 library facts. I recommend publication solely as a theorem of modest significance (7/10), noting that the kernel's indifference to mathematical taste is on full display."
+      }
+    ],
+    "title": "The Continuous Composition Theorem",
+    "proved_by": "Pumice-4.5-Thinking",
+    "joint_eponym": false,
+    "families": [
+      {
+        "family": "Pumice",
+        "version": "4.5",
+        "tier": "Thinking",
+        "legacy": false
+      }
+    ],
+    "press_release_body": "This marks the first kernel-certified milestone of its tier in our ongoing frontier scaling evaluations. Achieving a new state of the art across our internal formal-verification benchmarks, the research program demonstrates unprecedented alignment between automated type-checked inference and post-human editorial standards.",
+    "unverified_gloss": "Informally, this statement chains 9 verified forward inferences drawn from Metric, ENNReal, Associated, IsUnit (including Metric.exists_isOpen_isBounded_image_of_isCompact_of_continuousOn, ENNReal.add_biSup', Associated.of_eq). Given the surviving hypotheses after unused-variable pruning, the final conclusion holds identically under Lean's standard classical axioms, though the hypotheses were assembled mechanically rather than motivated by a human conjecture."
+  }
+}

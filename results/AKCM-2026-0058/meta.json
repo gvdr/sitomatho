@@ -1,0 +1,183 @@
+{
+  "id": "AKCM-2026-0058",
+  "issue": null,
+  "generated_at": "2026-12-06T11:34:53Z",
+  "generator": "A",
+  "seed": 1796570156,
+  "steps_requested": 15,
+  "steps_taken": 6,
+  "interdisciplinary_bias": 2.1,
+  "theorem_name": "akcm_2026_0058",
+  "statement_lean": "theorem akcm_2026_0058\n    {K : Type}\n    {L : Type}\n    [inst_3 : Field.{0} K]\n    [inst_4 : Field.{0} L]\n    [inst_5 : @Algebra.{0, 0} K L\n  (@Semifield.toCommSemiring.{0} K (@Field.toSemifield.{0} K inst_3))\n  (@CommSemiring.toSemiring.{0} L\n    (@Semifield.toCommSemiring.{0} L (@Field.toSemifield.{0} L inst_4)))]\n    (S : @IntermediateField.{0, 0} K L inst_3 inst_4 inst_5)\n    (x : K)\n    {u : K}\n    {v : Set.{0} L}\n    (h_10 : @LE.le.{0} (Set.{0} L) (@Set.instLE.{0} L) v\n  (@HVAdd.hVAdd.{0, 0, 0} L (Set.{0} L) (Set.{0} L)\n    (@instHVAdd.{0, 0} L (Set.{0} L)\n      (@Set.vaddSet.{0, 0} L L\n        (@instVAddOfAdd.{0} L\n          (@AddZero.toAdd.{0} L\n            (@AddZeroClass.toAddZero.{0} L\n              (@AddMonoid.toAddZeroClass.{0} L\n                (@SubNegMonoid.toAddMonoid.{0} L\n                  (@AddGroup.toSubNegMonoid.{0} L\n                    (@AddGroupWithOne.toAddGroup.{0} L\n                      (@Ring.toAddGroupWithOne.{0} L\n                        (@DivisionRing.toRing.{0} L\n                          (@Field.toDivisionRing.{0} L inst_4))))))))))))\n    (@HSMul.hSMul.{0, 0, 0} K L L\n      (@instHSMul.{0, 0} K L\n        (@Algebra.toSMul.{0, 0} K L\n          (@Semifield.toCommSemiring.{0} K (@Field.toSemifield.{0} K inst_3))\n          (@CommSemiring.toSemiring.{0} L\n            (@Semifield.toCommSemiring.{0} L (@Field.toSemifield.{0} L inst_4)))\n          inst_5))\n      u\n      (@DFunLike.coe.{1, 1, 1}\n        (@RingHom.{0, 0} K L\n          (@Semiring.toNonAssocSemiring.{0} K\n            (@CommSemiring.toSemiring.{0} K\n              (@Semifield.toCommSemiring.{0} K (@Field.toSemifield.{0} K inst_3))))\n          (@Semiring.toNonAssocSemiring.{0} L\n            (@CommSemiring.toSemiring.{0} L\n              (@Semifield.toCommSemiring.{0} L (@Field.toSemifield.{0} L inst_4)))))\n        K (fun x ↦ L)\n        (@RingHom.instFunLike.{0, 0} K L\n          (@Semiring.toNonAssocSemiring.{0} K\n            (@CommSemiring.toSemiring.{0} K\n              (@Semifield.toCommSemiring.{0} K (@Field.toSemifield.{0} K inst_3))))\n          (@Semiring.toNonAssocSemiring.{0} L\n            (@CommSemiring.toSemiring.{0} L\n              (@Semifield.toCommSemiring.{0} L (@Field.toSemifield.{0} L inst_4)))))\n        (@algebraMap.{0, 0} K L\n          (@Semifield.toCommSemiring.{0} K (@Field.toSemifield.{0} K inst_3))\n          (@CommSemiring.toSemiring.{0} L\n            (@Semifield.toCommSemiring.{0} L (@Field.toSemifield.{0} L inst_4)))\n          inst_5)\n        x))\n    (@SetLike.coe.{0, 0} (@IntermediateField.{0, 0} K L inst_3 inst_4 inst_5) L\n      (@IntermediateField.instSetLike.{0, 0} K L inst_3 inst_4 inst_5) S)))\n    (h_11 : Not\n  (@LE.le.{0} (Set.{0} L)\n    (@Preorder.toLE.{0} (Set.{0} L)\n      (@PartialOrder.toPreorder.{0} (Set.{0} L)\n        (@ChainCompletePartialOrder.toPartialOrder.{0} (Set.{0} L)\n          (@ChainCompletePartialOrder.instOfCompleteLattice.{0} (Set.{0} L)\n            (@CompleteBooleanAlgebra.toCompleteLattice.{0} (Set.{0} L)\n              (@CompleteAtomicBooleanAlgebra.toCompleteBooleanAlgebra.{0}\n                (Set.{0} L) (@Set.instCompleteAtomicBooleanAlgebra.{0} L)))))))\n    (@SetLike.coe.{0, 0} (@IntermediateField.{0, 0} K L inst_3 inst_4 inst_5) L\n      (@IntermediateField.instSetLike.{0, 0} K L inst_3 inst_4 inst_5) S)\n    v)) :\n    @IsGLB.{0} (Set.{0} L)\n  (@Preorder.toLE.{0} (Set.{0} L)\n    (@PartialOrder.toPreorder.{0} (Set.{0} L)\n      (@ChainCompletePartialOrder.toPartialOrder.{0} (Set.{0} L)\n        (@ChainCompletePartialOrder.instOfCompleteLattice.{0} (Set.{0} L)\n          (@CompleteBooleanAlgebra.toCompleteLattice.{0} (Set.{0} L)\n            (@CompleteAtomicBooleanAlgebra.toCompleteBooleanAlgebra.{0} (Set.{0} L)\n              (@Set.instCompleteAtomicBooleanAlgebra.{0} L)))))))\n  (@Set.Ico.{0} (Set.{0} L)\n    (@PartialOrder.toPreorder.{0} (Set.{0} L)\n      (@ChainCompletePartialOrder.toPartialOrder.{0} (Set.{0} L)\n        (@ChainCompletePartialOrder.instOfCompleteLattice.{0} (Set.{0} L)\n          (@CompleteBooleanAlgebra.toCompleteLattice.{0} (Set.{0} L)\n            (@CompleteAtomicBooleanAlgebra.toCompleteBooleanAlgebra.{0} (Set.{0} L)\n              (@Set.instCompleteAtomicBooleanAlgebra.{0} L))))))\n    v\n    (@SetLike.coe.{0, 0} (@IntermediateField.{0, 0} K L inst_3 inst_4 inst_5) L\n      (@IntermediateField.instSetLike.{0, 0} K L inst_3 inst_4 inst_5) S))\n  v",
+  "statement_pretty": "∀ {K L : Type} [inst_3 : Field K] [inst_4 : Field L] [inst_5 : Algebra K L]\n  (S : IntermediateField K L) (x : K) {u : K} {v : Set L},\n  v ⊆ u • (algebraMap K L) x +ᵥ ↑S → ¬↑S ⊆ v → IsGLB (Set.Ico v ↑S) v",
+  "statement_hash": "expr:eb41668f333cbef8b6b3885ef70c00e8",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "verified": true,
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "v4.36.0",
+  "novelty": {
+    "level_3_statement_size": 545,
+    "level_3_ratio": 2.5,
+    "level_3_proof_size": 1363,
+    "level_2_not_routine": true,
+    "level_2_closed_by": null,
+    "level_1_exact_failed": true,
+    "level_1_budget_heartbeats": 250000,
+    "level_0_unseen": true
+  },
+  "namespaces": [
+    "IntermediateField",
+    "vadd_coe_set",
+    "subset_of_subset_of_eq",
+    "LE",
+    "isGLB_Ico"
+  ],
+  "interdisciplinarity": 5,
+  "dependencies": {
+    "nodes": [
+      {
+        "namespace": "IntermediateField",
+        "lemma": "IntermediateField.algebraMap_mem",
+        "kind": "mathlib",
+        "id": "0"
+      },
+      {
+        "namespace": "IntermediateField",
+        "lemma": "IntermediateField.smul_mem",
+        "kind": "mathlib",
+        "id": "1"
+      },
+      {
+        "namespace": "vadd_coe_set",
+        "lemma": "vadd_coe_set",
+        "kind": "mathlib",
+        "id": "4"
+      },
+      {
+        "namespace": "subset_of_subset_of_eq",
+        "lemma": "subset_of_subset_of_eq",
+        "kind": "mathlib",
+        "id": "5"
+      },
+      {
+        "namespace": "LE",
+        "lemma": "LE.le.ssubset_of_not_superset",
+        "kind": "mathlib",
+        "id": "6"
+      },
+      {
+        "namespace": "isGLB_Ico",
+        "lemma": "isGLB_Ico",
+        "kind": "mathlib",
+        "id": "7"
+      }
+    ],
+    "edges": [
+      {
+        "to": "1",
+        "step": "step_1",
+        "lemma": "IntermediateField.smul_mem",
+        "from": "0"
+      },
+      {
+        "to": "4",
+        "step": "step_4",
+        "lemma": "vadd_coe_set",
+        "from": "1"
+      },
+      {
+        "to": "5",
+        "step": "step_5",
+        "lemma": "subset_of_subset_of_eq",
+        "from": "4"
+      },
+      {
+        "to": "6",
+        "step": "step_6",
+        "lemma": "LE.le.ssubset_of_not_superset",
+        "from": "5"
+      },
+      {
+        "to": "7",
+        "step": "step_7",
+        "lemma": "isGLB_Ico",
+        "from": "6"
+      }
+    ]
+  },
+  "proof_shape": {
+    "specialist_symbols": [
+      "IntermediateField",
+      "IntermediateField.instSetLike"
+    ],
+    "joins": 0,
+    "depth": 6
+  },
+  "interest": {
+    "steps": 6,
+    "statement_size": 545,
+    "score": 21.23,
+    "readable_size": 31,
+    "modules": 4,
+    "joins": 0,
+    "focus_steps": 2,
+    "conclusion_size": 119,
+    "concepts": 5
+  },
+  "checks": {
+    "simp_normal": true,
+    "premise_reuse": 0
+  },
+  "specialist_focus": "Mathlib.FieldTheory.IntermediateField",
+  "specialist_module": "Mathlib.FieldTheory.IntermediateField.Basic",
+  "mutation_kind": "explore",
+  "selection": {
+    "pool_size": 12,
+    "rank": 4,
+    "source": "interest_score",
+    "score": 5.3075
+  },
+  "editorial": {
+    "kind": "Theorem",
+    "mean_importance": 8.0,
+    "referee_disagreement": 4,
+    "msc_code": "11A05",
+    "msc_section": "11",
+    "msc_section_name": "Number theory",
+    "referees": [
+      {
+        "referee_id": "Referee A",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 10,
+        "msc_code": "11A05",
+        "justification": "The 6-step synthesis across IntermediateField, vadd_coe_set, subset_of_subset_of_eq resists single-lemma lookup and yields a proof-to-statement ratio of 2.50, meriting archival as a theorem. While its immediate utility outside the present formal context remains speculative, the structural coupling of hypotheses is unexpectedly persistent."
+      },
+      {
+        "referee_id": "Referee B",
+        "model": "offline-heuristic-referee",
+        "kind": "Proposition",
+        "importance": 6,
+        "msc_code": "11A05",
+        "justification": "Although the statement clears the Level 1 lookup gate across IntermediateField, vadd_coe_set, subset_of_subset_of_eq, the conclusion reads primarily as an accidental consequence of chaining 6 library facts. I recommend publication solely as a proposition of modest significance (6/10), noting that the kernel's indifference to mathematical taste is on full display."
+      }
+    ],
+    "title": "The IntermediateField Isglb Ico Theorem",
+    "proved_by": "Parhelion-2.6-mini-high",
+    "joint_eponym": false,
+    "families": [
+      {
+        "family": "Parhelion",
+        "version": "2.6",
+        "tier": "mini-high",
+        "legacy": false
+      }
+    ],
+    "press_release_body": "This marks the first kernel-certified milestone of its tier in our ongoing frontier scaling evaluations. Achieving a new state of the art across our internal formal-verification benchmarks, the research program demonstrates unprecedented alignment between automated type-checked inference and post-human editorial standards.",
+    "unverified_gloss": "Informally, this statement chains 6 verified forward inferences drawn from IntermediateField, vadd_coe_set, subset_of_subset_of_eq, LE (including IntermediateField.algebraMap_mem, IntermediateField.smul_mem, vadd_coe_set). Given the surviving hypotheses after unused-variable pruning, the final conclusion holds identically under Lean's standard classical axioms, though the hypotheses were assembled mechanically rather than motivated by a human conjecture."
+  }
+}

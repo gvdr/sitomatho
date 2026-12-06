@@ -4,7 +4,7 @@
       "deprecated": false,
       "major": 3,
       "minor": 2,
-      "result_count": 1
+      "result_count": 2
     },
     "Caldera": {
       "deprecated": false,
@@ -64,19 +64,19 @@
       "deprecated": false,
       "major": 2,
       "minor": 6,
-      "result_count": 10
+      "result_count": 11
     },
     "Pumice": {
       "deprecated": false,
       "major": 4,
       "minor": 5,
-      "result_count": 7
+      "result_count": 8
     },
     "Quetzal": {
       "deprecated": false,
       "major": 4,
       "minor": 1,
-      "result_count": 3
+      "result_count": 4
     },
     "Rhea": {
       "deprecated": false,
