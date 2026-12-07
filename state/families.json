@@ -10,7 +10,7 @@
       "deprecated": false,
       "major": 2,
       "minor": 3,
-      "result_count": 5
+      "result_count": 6
     },
     "Cassowary": {
       "deprecated": false,
@@ -34,7 +34,7 @@
       "deprecated": false,
       "major": 1,
       "minor": 4,
-      "result_count": 2
+      "result_count": 4
     },
     "Hoatzin": {
       "deprecated": false,
@@ -52,7 +52,7 @@
       "deprecated": false,
       "major": 3,
       "minor": 6,
-      "result_count": 6
+      "result_count": 7
     },
     "Noumenon": {
       "deprecated": false,
@@ -88,7 +88,7 @@
       "deprecated": false,
       "major": 5,
       "minor": 2,
-      "result_count": 4
+      "result_count": 5
     },
     "Takahe": {
       "deprecated": false,
@@ -106,7 +106,7 @@
       "deprecated": false,
       "major": 4,
       "minor": 5,
-      "result_count": 2
+      "result_count": 3
     }
   }
 }

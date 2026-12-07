@@ -1,0 +1,219 @@
+{
+  "id": "AKCM-2026-0061",
+  "issue": null,
+  "generated_at": "2026-12-07T12:56:09Z",
+  "generator": "A",
+  "seed": 1796686679,
+  "steps_requested": 13,
+  "steps_taken": 9,
+  "interdisciplinary_bias": 2.4,
+  "theorem_name": "akcm_2026_0061",
+  "statement_lean": "theorem akcm_2026_0061\n    {B : Type}\n    (M : CoxeterMatrix.{0} B)\n    (i : B)\n    (i' : B)\n    (h_5 : @Ne.{1} Nat (@CoxeterMatrix.M.{0} B M i' i)\n  (@OfNat.ofNat.{0} Nat (nat_lit 0)\n    (@Zero.toOfNat0.{0} Nat\n      (@MulZeroClass.toZero.{0} Nat\n        (@MulZeroOneClass.toMulZeroClass.{0} Nat\n          (@MonoidWithZero.toMulZeroOneClass.{0} Nat Nat.instMonoidWithZero))))))\n    (u : CoxeterMatrix.{0} Nat)\n    {v : Nat}\n    (h_8 : @LE.le.{0} (Set.{0} Nat)\n  (@Preorder.toLE.{0} (Set.{0} Nat)\n    (@PartialOrder.toPreorder.{0} (Set.{0} Nat)\n      (@ChainCompletePartialOrder.toPartialOrder.{0} (Set.{0} Nat)\n        (@ChainCompletePartialOrder.instOfCompleteLattice.{0} (Set.{0} Nat)\n          (@CompleteBooleanAlgebra.toCompleteLattice.{0} (Set.{0} Nat)\n            (@CompleteAtomicBooleanAlgebra.toCompleteBooleanAlgebra.{0}\n              (Set.{0} Nat) (@Set.instCompleteAtomicBooleanAlgebra.{0} Nat)))))))\n  (@singleton.{0, 0} Nat (Set.{0} Nat) (@Set.instSingletonSet.{0} Nat) v)\n  (@insert.{0, 0} Nat (Set.{0} Nat) (@Set.instInsert.{0} Nat)\n    (@CoxeterMatrix.M.{0} Nat u (@CoxeterMatrix.M.{0} B M i i')\n      (@OfNat.ofNat.{0} Nat (nat_lit 0)\n        (@Zero.toOfNat0.{0} Nat\n          (@MulZeroClass.toZero.{0} Nat\n            (@MulZeroOneClass.toMulZeroClass.{0} Nat\n              (@MonoidWithZero.toMulZeroOneClass.{0} Nat\n                Nat.instMonoidWithZero))))))\n    (@singleton.{0, 0} Nat (Set.{0} Nat) (@Set.instSingletonSet.{0} Nat)\n      (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))) :\n    @IsCofinalFor.{0} (Set.{0} Nat)\n  (@Preorder.toLE.{0} (Set.{0} Nat)\n    (@PartialOrder.toPreorder.{0} (Set.{0} Nat)\n      (@ChainCompletePartialOrder.toPartialOrder.{0} (Set.{0} Nat)\n        (@ChainCompletePartialOrder.instOfCompleteLattice.{0} (Set.{0} Nat)\n          (@CompleteBooleanAlgebra.toCompleteLattice.{0} (Set.{0} Nat)\n            (@CompleteAtomicBooleanAlgebra.toCompleteBooleanAlgebra.{0} (Set.{0} Nat)\n              (@Set.instCompleteAtomicBooleanAlgebra.{0} Nat)))))))\n  (@Set.Icc.{0} (Set.{0} Nat)\n    (@PartialOrder.toPreorder.{0} (Set.{0} Nat)\n      (@ChainCompletePartialOrder.toPartialOrder.{0} (Set.{0} Nat)\n        (@ChainCompletePartialOrder.instOfCompleteLattice.{0} (Set.{0} Nat)\n          (@CompleteBooleanAlgebra.toCompleteLattice.{0} (Set.{0} Nat)\n            (@CompleteAtomicBooleanAlgebra.toCompleteBooleanAlgebra.{0} (Set.{0} Nat)\n              (@Set.instCompleteAtomicBooleanAlgebra.{0} Nat))))))\n    (@insert.{0, 0} Nat (Set.{0} Nat) (@Set.instInsert.{0} Nat)\n      (@CoxeterMatrix.M.{0} Nat u (@CoxeterMatrix.M.{0} B M i i')\n        (@OfNat.ofNat.{0} Nat (nat_lit 0)\n          (@Zero.toOfNat0.{0} Nat\n            (@MulZeroClass.toZero.{0} Nat\n              (@MulZeroOneClass.toMulZeroClass.{0} Nat\n                (@MonoidWithZero.toMulZeroOneClass.{0} Nat Nat.instMonoidWithZero))))))\n      (@singleton.{0, 0} Nat (Set.{0} Nat) (@Set.instSingletonSet.{0} Nat)\n        (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))\n    (@singleton.{0, 0} Nat (Set.{0} Nat) (@Set.instSingletonSet.{0} Nat) v))\n  (@Set.Ioc.{0} (Set.{0} Nat)\n    (@PartialOrder.toPreorder.{0} (Set.{0} Nat)\n      (@ChainCompletePartialOrder.toPartialOrder.{0} (Set.{0} Nat)\n        (@ChainCompletePartialOrder.instOfCompleteLattice.{0} (Set.{0} Nat)\n          (@CompleteBooleanAlgebra.toCompleteLattice.{0} (Set.{0} Nat)\n            (@CompleteAtomicBooleanAlgebra.toCompleteBooleanAlgebra.{0} (Set.{0} Nat)\n              (@Set.instCompleteAtomicBooleanAlgebra.{0} Nat))))))\n    (@singleton.{0, 0} Nat (Set.{0} Nat) (@Set.instSingletonSet.{0} Nat) v)\n    (@insert.{0, 0} Nat (Set.{0} Nat) (@Set.instInsert.{0} Nat)\n      (@CoxeterMatrix.M.{0} Nat u (@CoxeterMatrix.M.{0} B M i i')\n        (@OfNat.ofNat.{0} Nat (nat_lit 0)\n          (@Zero.toOfNat0.{0} Nat\n            (@MulZeroClass.toZero.{0} Nat\n              (@MulZeroOneClass.toMulZeroClass.{0} Nat\n                (@MonoidWithZero.toMulZeroOneClass.{0} Nat Nat.instMonoidWithZero))))))\n      (@singleton.{0, 0} Nat (Set.{0} Nat) (@Set.instSingletonSet.{0} Nat)\n        (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1))))))",
+  "statement_pretty": "∀ {B : Type} (M : CoxeterMatrix B) (i i' : B),\n  M.M i' i ≠ 0 →\n    ∀ (u : CoxeterMatrix ℕ) {v : ℕ},\n      {v} ⊆ {u.M (M.M i i') 0, 1} →\n        IsCofinalFor (Set.Icc {u.M (M.M i i') 0, 1} {v}) (Set.Ioc {v} {u.M (M.M i i') 0, 1})",
+  "statement_hash": "expr:34e8bf274fa238dc1d635d78b614726c",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "verified": true,
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "v4.36.0",
+  "novelty": {
+    "level_3_statement_size": 489,
+    "level_3_ratio": 2.19,
+    "level_3_proof_size": 1073,
+    "level_2_not_routine": true,
+    "level_2_closed_by": null,
+    "level_1_exact_failed": true,
+    "level_1_budget_heartbeats": 250000,
+    "level_0_unseen": true
+  },
+  "namespaces": [
+    "CoxeterMatrix",
+    "Eq",
+    "ne_zero_of_dvd_ne_zero",
+    "Set",
+    "LE",
+    "IsCofinalFor"
+  ],
+  "interdisciplinarity": 6,
+  "dependencies": {
+    "nodes": [
+      {
+        "namespace": "CoxeterMatrix",
+        "lemma": "CoxeterMatrix.symmetric",
+        "kind": "mathlib",
+        "id": "0"
+      },
+      {
+        "namespace": "Eq",
+        "lemma": "Eq.dvd",
+        "kind": "mathlib",
+        "id": "1"
+      },
+      {
+        "namespace": "ne_zero_of_dvd_ne_zero",
+        "lemma": "ne_zero_of_dvd_ne_zero",
+        "kind": "mathlib",
+        "id": "2"
+      },
+      {
+        "namespace": "CoxeterMatrix",
+        "lemma": "CoxeterMatrix.off_diagonal",
+        "kind": "mathlib",
+        "id": "3"
+      },
+      {
+        "namespace": "Set",
+        "lemma": "Set.nontrivial_pair",
+        "kind": "mathlib",
+        "id": "4"
+      },
+      {
+        "namespace": "Set",
+        "lemma": "Set.Nontrivial.not_subset_singleton",
+        "kind": "mathlib",
+        "id": "5"
+      },
+      {
+        "namespace": "LE",
+        "lemma": "LE.le.ssubset_of_not_superset",
+        "kind": "mathlib",
+        "id": "6"
+      },
+      {
+        "namespace": "Set",
+        "lemma": "Set.Icc_subset_Ioc",
+        "kind": "mathlib",
+        "id": "10"
+      },
+      {
+        "namespace": "IsCofinalFor",
+        "lemma": "IsCofinalFor.of_subset",
+        "kind": "mathlib",
+        "id": "12"
+      }
+    ],
+    "edges": [
+      {
+        "to": "1",
+        "step": "step_1",
+        "lemma": "Eq.dvd",
+        "from": "0"
+      },
+      {
+        "to": "2",
+        "step": "step_2",
+        "lemma": "ne_zero_of_dvd_ne_zero",
+        "from": "1"
+      },
+      {
+        "to": "3",
+        "step": "step_3",
+        "lemma": "CoxeterMatrix.off_diagonal",
+        "from": "2"
+      },
+      {
+        "to": "4",
+        "step": "step_4",
+        "lemma": "Set.nontrivial_pair",
+        "from": "3"
+      },
+      {
+        "to": "5",
+        "step": "step_5",
+        "lemma": "Set.Nontrivial.not_subset_singleton",
+        "from": "4"
+      },
+      {
+        "to": "6",
+        "step": "step_6",
+        "lemma": "LE.le.ssubset_of_not_superset",
+        "from": "5"
+      },
+      {
+        "to": "10",
+        "step": "step_10",
+        "lemma": "Set.Icc_subset_Ioc",
+        "from": "6"
+      },
+      {
+        "to": "12",
+        "step": "step_12",
+        "lemma": "IsCofinalFor.of_subset",
+        "from": "10"
+      }
+    ]
+  },
+  "proof_shape": {
+    "specialist_symbols": [
+      "CoxeterMatrix.M"
+    ],
+    "joins": 0,
+    "depth": 9
+  },
+  "interest": {
+    "steps": 9,
+    "statement_size": 489,
+    "score": 27.89,
+    "readable_size": 65,
+    "modules": 7,
+    "joins": 0,
+    "focus_steps": 2,
+    "conclusion_size": 301,
+    "concepts": 8
+  },
+  "checks": {
+    "simp_normal": true,
+    "premise_reuse": 0
+  },
+  "specialist_focus": "Mathlib.GroupTheory.Coxeter",
+  "specialist_module": "Mathlib.GroupTheory.Coxeter.Inversion",
+  "mutation_kind": "explore",
+  "selection": {
+    "pool_size": 18,
+    "rank": 3,
+    "source": "interest_score",
+    "score": 6.9725
+  },
+  "editorial": {
+    "kind": "Theorem",
+    "mean_importance": 7.5,
+    "referee_disagreement": 3,
+    "msc_code": "03E20",
+    "msc_section": "03",
+    "msc_section_name": "Mathematical logic and foundations",
+    "referees": [
+      {
+        "referee_id": "Referee A",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 9,
+        "msc_code": "03E20",
+        "justification": "The 9-step synthesis across CoxeterMatrix, Eq, ne_zero_of_dvd_ne_zero resists single-lemma lookup and yields a proof-to-statement ratio of 2.19, meriting archival as a theorem. While its immediate utility outside the present formal context remains speculative, the structural coupling of hypotheses is unexpectedly persistent."
+      },
+      {
+        "referee_id": "Referee B",
+        "model": "offline-heuristic-referee",
+        "kind": "Proposition",
+        "importance": 6,
+        "msc_code": "03E20",
+        "justification": "Although the statement clears the Level 1 lookup gate across CoxeterMatrix, Eq, ne_zero_of_dvd_ne_zero, the conclusion reads primarily as an accidental consequence of chaining 9 library facts. I recommend publication solely as a proposition of modest significance (6/10), noting that the kernel's indifference to mathematical taste is on full display."
+      }
+    ],
+    "title": "The CoxeterMatrix Of Subset Theorem",
+    "proved_by": "Sirocco-5.2-Max",
+    "joint_eponym": false,
+    "families": [
+      {
+        "family": "Sirocco",
+        "version": "5.2",
+        "tier": "Max",
+        "legacy": false
+      }
+    ],
+    "press_release_body": "This marks the first kernel-certified milestone of its tier in our ongoing frontier scaling evaluations. Achieving a new state of the art across our internal formal-verification benchmarks, the research program demonstrates unprecedented alignment between automated type-checked inference and post-human editorial standards.",
+    "unverified_gloss": "Informally, this statement chains 9 verified forward inferences drawn from CoxeterMatrix, Eq, ne_zero_of_dvd_ne_zero, Set (including CoxeterMatrix.symmetric, Eq.dvd, ne_zero_of_dvd_ne_zero). Given the surviving hypotheses after unused-variable pruning, the final conclusion holds identically under Lean's standard classical axioms, though the hypotheses were assembled mechanically rather than motivated by a human conjecture."
+  }
+}

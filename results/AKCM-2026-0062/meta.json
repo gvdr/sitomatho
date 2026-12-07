@@ -1,0 +1,193 @@
+{
+  "id": "AKCM-2026-0062",
+  "issue": null,
+  "generated_at": "2026-12-07T12:56:10Z",
+  "generator": "A",
+  "seed": 1796657156,
+  "steps_requested": 10,
+  "steps_taken": 7,
+  "interdisciplinary_bias": 3.4,
+  "theorem_name": "akcm_2026_0062",
+  "statement_lean": "theorem akcm_2026_0062\n    {α : Type}\n    {β : Type}\n    {G : Graph.{0, 0} α β}\n    {x_4 : Graph.{0, 0} α β}\n    {x_5 : Graph.{0, 0} α β}\n    (h_6 : @Graph.IsInducedSubgraph.{0, 0} α β G x_4)\n    (h_7 : @Graph.IsInducedSubgraph.{0, 0} α β x_4 x_5)\n    (h_8 : @LE.le.{0} (Set.{0} α)\n  (@Preorder.toLE.{0} (Set.{0} α)\n    (@PartialOrder.toPreorder.{0} (Set.{0} α)\n      (@SemilatticeInf.toPartialOrder.{0} (Set.{0} α)\n        (@Lattice.toSemilatticeInf.{0} (Set.{0} α)\n          (@GeneralizedCoheytingAlgebra.toLattice.{0} (Set.{0} α)\n            (@CoheytingAlgebra.toGeneralizedCoheytingAlgebra.{0} (Set.{0} α)\n              (@BiheytingAlgebra.toCoheytingAlgebra.{0} (Set.{0} α)\n                (@BooleanAlgebra.toBiheytingAlgebra.{0} (Set.{0} α)\n                  (@Set.instBooleanAlgebra.{0} α)))))))))\n  (@Graph.vertexSet.{0, 0} α β x_5) (@Graph.vertexSet.{0, 0} α β G))\n    {u : Set.{0} α}\n    (h_10 : @LT.lt.{0} (Set.{0} α)\n  (@Preorder.toLT.{0} (Set.{0} α)\n    (@PartialOrder.toPreorder.{0} (Set.{0} α)\n      (@SemilatticeInf.toPartialOrder.{0} (Set.{0} α)\n        (@Lattice.toSemilatticeInf.{0} (Set.{0} α)\n          (@GeneralizedCoheytingAlgebra.toLattice.{0} (Set.{0} α)\n            (@CoheytingAlgebra.toGeneralizedCoheytingAlgebra.{0} (Set.{0} α)\n              (@BiheytingAlgebra.toCoheytingAlgebra.{0} (Set.{0} α)\n                (@BooleanAlgebra.toBiheytingAlgebra.{0} (Set.{0} α)\n                  (@Set.instBooleanAlgebra.{0} α)))))))))\n  (@Graph.vertexSet.{0, 0} α β x_5) u) :\n    Or\n  (∃ a,\n    @Eq.{1} (Set.{0} α)\n      (@sdiff.{0} (Set.{0} α) (@Set.instSDiff.{0} α) u (@Graph.vertexSet.{0, 0} α β G))\n      (@singleton.{0, 0} α (Set.{0} α) (@Set.instSingletonSet.{0} α) a))\n  (@Set.Nontrivial.{0} α\n    (@sdiff.{0} (Set.{0} α) (@Set.instSDiff.{0} α) u (@Graph.vertexSet.{0, 0} α β G)))",
+  "statement_pretty": "∀ {α β : Type} {G x_4 x_5 : Graph α β},\n  G.IsInducedSubgraph x_4 →\n    x_4.IsInducedSubgraph x_5 →\n      x_5.vertexSet ⊆ G.vertexSet →\n        ∀ {u : Set α},\n          x_5.vertexSet ⊂ u → (∃ a, u \\ G.vertexSet = {a}) ∨ (u \\ G.vertexSet).Nontrivial",
+  "statement_hash": "expr:d7d01ad7eac2350595a18c348311fb15",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "verified": true,
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "v4.36.0",
+  "novelty": {
+    "level_3_statement_size": 259,
+    "level_3_ratio": 1.59,
+    "level_3_proof_size": 411,
+    "level_2_not_routine": true,
+    "level_2_closed_by": null,
+    "level_1_exact_failed": true,
+    "level_1_budget_heartbeats": 250000,
+    "level_0_unseen": true
+  },
+  "namespaces": [
+    "Graph",
+    "subset_antisymm",
+    "ssubset_of_eq_of_ssubset",
+    "Set"
+  ],
+  "interdisciplinarity": 4,
+  "dependencies": {
+    "nodes": [
+      {
+        "namespace": "Graph",
+        "lemma": "Graph.IsInducedSubgraph.trans",
+        "kind": "mathlib",
+        "id": "0"
+      },
+      {
+        "namespace": "Graph",
+        "lemma": "Graph.IsInducedSubgraph.le",
+        "kind": "mathlib",
+        "id": "1"
+      },
+      {
+        "namespace": "Graph",
+        "lemma": "Graph.IsSubgraph.vertexSet_mono",
+        "kind": "mathlib",
+        "id": "2"
+      },
+      {
+        "namespace": "subset_antisymm",
+        "lemma": "subset_antisymm",
+        "kind": "mathlib",
+        "id": "3"
+      },
+      {
+        "namespace": "ssubset_of_eq_of_ssubset",
+        "lemma": "ssubset_of_eq_of_ssubset",
+        "kind": "mathlib",
+        "id": "4"
+      },
+      {
+        "namespace": "Set",
+        "lemma": "Set.nonempty_of_ssubset",
+        "kind": "mathlib",
+        "id": "8"
+      },
+      {
+        "namespace": "Set",
+        "lemma": "Set.Nonempty.exists_eq_singleton_or_nontrivial",
+        "kind": "mathlib",
+        "id": "9"
+      }
+    ],
+    "edges": [
+      {
+        "to": "1",
+        "step": "step_1",
+        "lemma": "Graph.IsInducedSubgraph.le",
+        "from": "0"
+      },
+      {
+        "to": "2",
+        "step": "step_2",
+        "lemma": "Graph.IsSubgraph.vertexSet_mono",
+        "from": "1"
+      },
+      {
+        "to": "3",
+        "step": "step_3",
+        "lemma": "subset_antisymm",
+        "from": "2"
+      },
+      {
+        "to": "4",
+        "step": "step_4",
+        "lemma": "ssubset_of_eq_of_ssubset",
+        "from": "3"
+      },
+      {
+        "to": "8",
+        "step": "step_8",
+        "lemma": "Set.nonempty_of_ssubset",
+        "from": "4"
+      },
+      {
+        "to": "9",
+        "step": "step_9",
+        "lemma": "Set.Nonempty.exists_eq_singleton_or_nontrivial",
+        "from": "8"
+      }
+    ]
+  },
+  "proof_shape": {
+    "specialist_symbols": [
+      "Graph.vertexSet"
+    ],
+    "joins": 0,
+    "depth": 7
+  },
+  "interest": {
+    "steps": 7,
+    "statement_size": 259,
+    "score": 27.31,
+    "readable_size": 34,
+    "modules": 4,
+    "joins": 0,
+    "focus_steps": 3,
+    "conclusion_size": 71,
+    "concepts": 7
+  },
+  "checks": {
+    "simp_normal": true,
+    "premise_reuse": 0
+  },
+  "specialist_focus": "Mathlib.Combinatorics.Graph",
+  "specialist_module": "Mathlib.Combinatorics.Graph.Subgraph",
+  "mutation_kind": "explore",
+  "selection": {
+    "pool_size": 18,
+    "rank": 4,
+    "source": "interest_score",
+    "score": 6.8275
+  },
+  "editorial": {
+    "kind": "Theorem",
+    "mean_importance": 7.0,
+    "referee_disagreement": 0,
+    "msc_code": "03E20",
+    "msc_section": "03",
+    "msc_section_name": "Mathematical logic and foundations",
+    "referees": [
+      {
+        "referee_id": "Referee A",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 7,
+        "msc_code": "03E20",
+        "justification": "The 7-step synthesis across Graph, subset_antisymm, ssubset_of_eq_of_ssubset resists single-lemma lookup and yields a proof-to-statement ratio of 1.59, meriting archival as a theorem. While its immediate utility outside the present formal context remains speculative, the structural coupling of hypotheses is unexpectedly persistent."
+      },
+      {
+        "referee_id": "Referee B",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 7,
+        "msc_code": "03E20",
+        "justification": "Although the statement clears the Level 1 lookup gate across Graph, subset_antisymm, ssubset_of_eq_of_ssubset, the conclusion reads primarily as an accidental consequence of chaining 7 library facts. I recommend publication solely as a theorem of modest significance (7/10), noting that the kernel's indifference to mathematical taste is on full display."
+      }
+    ],
+    "title": "The Graph Exists Eq Singleton Or Nontrivial Theorem",
+    "proved_by": "Caldera-2.3-mini-high",
+    "joint_eponym": false,
+    "families": [
+      {
+        "family": "Caldera",
+        "version": "2.3",
+        "tier": "mini-high",
+        "legacy": false
+      }
+    ],
+    "press_release_body": "This marks the first kernel-certified milestone of its tier in our ongoing frontier scaling evaluations. Achieving a new state of the art across our internal formal-verification benchmarks, the research program demonstrates unprecedented alignment between automated type-checked inference and post-human editorial standards.",
+    "unverified_gloss": "Informally, this statement chains 7 verified forward inferences drawn from Graph, subset_antisymm, ssubset_of_eq_of_ssubset, Set (including Graph.IsInducedSubgraph.trans, Graph.IsInducedSubgraph.le, Graph.IsSubgraph.vertexSet_mono). Given the surviving hypotheses after unused-variable pruning, the final conclusion holds identically under Lean's standard classical axioms, though the hypotheses were assembled mechanically rather than motivated by a human conjecture."
+  }
+}

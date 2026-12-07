@@ -1,0 +1,244 @@
+{
+  "id": "AKCM-2026-0060",
+  "issue": null,
+  "generated_at": "2026-12-07T12:56:07Z",
+  "generator": "A",
+  "seed": 1796745070,
+  "steps_requested": 11,
+  "steps_taken": 10,
+  "interdisciplinary_bias": 2.9,
+  "theorem_name": "akcm_2026_0060",
+  "statement_lean": "theorem akcm_2026_0060\n    {α : Type}\n    {β : Type}\n    (f : Equiv.{1, 1} α β)\n    (u : Set.{0} β)\n    {v : Set.{0} α}\n    (h_6 : @Eq.{1} (Set.{0} α) v\n  (@Set.preimage.{0, 0} α β\n    (@DFunLike.coe.{1, 1, 1} (Equiv.{1, 1} α β) α (fun x ↦ β)\n      (@EquivLike.toFunLike.{1, 1, 1} (Equiv.{1, 1} α β) α β\n        (@Equiv.instEquivLike.{1, 1} α β))\n      f)\n    u))\n    (h_7 : @Ne.{1} (Set.{0} α)\n  (@Set.image.{0, 0} β α\n    (@DFunLike.coe.{1, 1, 1} (Equiv.{1, 1} β α) β (fun x ↦ α)\n      (@EquivLike.toFunLike.{1, 1, 1} (Equiv.{1, 1} β α) β α\n        (@Equiv.instEquivLike.{1, 1} β α))\n      (@Equiv.symm.{1, 1} α β f))\n    u)\n  (@Top.top.{0} (Set.{0} α)\n    (@OrderTop.toTop.{0} (Set.{0} α)\n      (@Preorder.toLE.{0} (Set.{0} α)\n        (@PartialOrder.toPreorder.{0} (Set.{0} α)\n          (@SemilatticeSup.toPartialOrder.{0} (Set.{0} α)\n            (@Lattice.toSemilatticeSup.{0} (Set.{0} α)\n              (@GeneralizedCoheytingAlgebra.toLattice.{0} (Set.{0} α)\n                (@CoheytingAlgebra.toGeneralizedCoheytingAlgebra.{0} (Set.{0} α)\n                  (@BiheytingAlgebra.toCoheytingAlgebra.{0} (Set.{0} α)\n                    (@BooleanAlgebra.toBiheytingAlgebra.{0} (Set.{0} α)\n                      (@Set.instBooleanAlgebra.{0} α)))))))))\n      (@CoheytingAlgebra.toOrderTop.{0} (Set.{0} α)\n        (@BiheytingAlgebra.toCoheytingAlgebra.{0} (Set.{0} α)\n          (@BooleanAlgebra.toBiheytingAlgebra.{0} (Set.{0} α)\n            (@Set.instBooleanAlgebra.{0} α)))))))\n    (h_8 : @Ne.{1} (Set.{0} α)\n  (@Set.preimage.{0, 0} α β\n    (@DFunLike.coe.{1, 1, 1} (Equiv.{1, 1} α β) α (fun x ↦ β)\n      (@EquivLike.toFunLike.{1, 1, 1} (Equiv.{1, 1} α β) α β\n        (@Equiv.instEquivLike.{1, 1} α β))\n      f)\n    u)\n  (@Set.image.{0, 0} β α\n    (@DFunLike.coe.{1, 1, 1} (Equiv.{1, 1} β α) β (fun x ↦ α)\n      (@EquivLike.toFunLike.{1, 1, 1} (Equiv.{1, 1} β α) β α\n        (@Equiv.instEquivLike.{1, 1} β α))\n      (@Equiv.symm.{1, 1} α β f))\n    u)) :\n    Not\n  (@IsMin.{0} (Set.{0} α)\n    (@Preorder.toLE.{0} (Set.{0} α)\n      (@PartialOrder.toPreorder.{0} (Set.{0} α)\n        (@SemilatticeInf.toPartialOrder.{0} (Set.{0} α)\n          (@Lattice.toSemilatticeInf.{0} (Set.{0} α)\n            (@GeneralizedCoheytingAlgebra.toLattice.{0} (Set.{0} α)\n              (@CoheytingAlgebra.toGeneralizedCoheytingAlgebra.{0} (Set.{0} α)\n                (@BiheytingAlgebra.toCoheytingAlgebra.{0} (Set.{0} α)\n                  (@BooleanAlgebra.toBiheytingAlgebra.{0} (Set.{0} α)\n                    (@Set.instBooleanAlgebra.{0} α)))))))))\n    (@DFunLike.coe.{1, 1, 1} (Equiv.Perm.{1} (Set.{0} α)) (Set.{0} α)\n      (fun x ↦ Set.{0} α)\n      (@EquivLike.toFunLike.{1, 1, 1} (Equiv.Perm.{1} (Set.{0} α)) (Set.{0} α)\n        (Set.{0} α) (@Equiv.instEquivLike.{1, 1} (Set.{0} α) (Set.{0} α)))\n      (@Equiv.swap.{1} (Set.{0} α) (@Set.decidableEq.{0} α)\n        (@hnot.{0} (Set.{0} α)\n          (@CoheytingAlgebra.toHNot.{0} (Set.{0} α)\n            (@BiheytingAlgebra.toCoheytingAlgebra.{0} (Set.{0} α)\n              (@BooleanAlgebra.toBiheytingAlgebra.{0} (Set.{0} α)\n                (@Set.instBooleanAlgebra.{0} α))))\n          v)\n        (@Top.top.{0} (Set.{0} α)\n          (@OrderTop.toTop.{0} (Set.{0} α)\n            (@Preorder.toLE.{0} (Set.{0} α)\n              (@PartialOrder.toPreorder.{0} (Set.{0} α)\n                (@SemilatticeSup.toPartialOrder.{0} (Set.{0} α)\n                  (@Lattice.toSemilatticeSup.{0} (Set.{0} α)\n                    (@GeneralizedCoheytingAlgebra.toLattice.{0} (Set.{0} α)\n                      (@CoheytingAlgebra.toGeneralizedCoheytingAlgebra.{0} (Set.{0} α)\n                        (@BiheytingAlgebra.toCoheytingAlgebra.{0} (Set.{0} α)\n                          (@BooleanAlgebra.toBiheytingAlgebra.{0} (Set.{0} α)\n                            (@Set.instBooleanAlgebra.{0} α)))))))))\n            (@CoheytingAlgebra.toOrderTop.{0} (Set.{0} α)\n              (@BiheytingAlgebra.toCoheytingAlgebra.{0} (Set.{0} α)\n                (@BooleanAlgebra.toBiheytingAlgebra.{0} (Set.{0} α)\n                  (@Set.instBooleanAlgebra.{0} α)))))))\n      (@Set.image.{0, 0} β α\n        (@DFunLike.coe.{1, 1, 1} (Equiv.{1, 1} β α) β (fun x ↦ α)\n          (@EquivLike.toFunLike.{1, 1, 1} (Equiv.{1, 1} β α) β α\n            (@Equiv.instEquivLike.{1, 1} β α))\n          (@Equiv.symm.{1, 1} α β f))\n        u)))",
+  "statement_pretty": "∀ {α β : Type} (f : α ≃ β) (u : Set β) {v : Set α},\n  v = ⇑f ⁻¹' u →\n    ⇑f.symm '' u ≠ ⊤ → ⇑f ⁻¹' u ≠ ⇑f.symm '' u → ¬IsMin ((Equiv.swap (￢v) ⊤) (⇑f.symm '' u))",
+  "statement_hash": "expr:d09f11676ae738309d6169a4d1efafe0",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "verified": true,
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "v4.36.0",
+  "novelty": {
+    "level_3_statement_size": 583,
+    "level_3_ratio": 3.66,
+    "level_3_proof_size": 2133,
+    "level_2_not_routine": true,
+    "level_2_closed_by": null,
+    "level_1_exact_failed": true,
+    "level_1_budget_heartbeats": 250000,
+    "level_0_unseen": true
+  },
+  "namespaces": [
+    "Equiv",
+    "Set",
+    "subset_of_eq_of_subset",
+    "LE",
+    "Codisjoint",
+    "superset_of_eq",
+    "ssubset_of_subset_of_ne",
+    "ssubset_of_ssubset_of_subset",
+    "not_isMin_of_lt"
+  ],
+  "interdisciplinarity": 9,
+  "dependencies": {
+    "nodes": [
+      {
+        "namespace": "Equiv",
+        "lemma": "Equiv.leftInverse_symm",
+        "kind": "mathlib",
+        "id": "0"
+      },
+      {
+        "namespace": "Set",
+        "lemma": "Set.preimage_subset_image_of_inverse",
+        "kind": "mathlib",
+        "id": "2"
+      },
+      {
+        "namespace": "subset_of_eq_of_subset",
+        "lemma": "subset_of_eq_of_subset",
+        "kind": "mathlib",
+        "id": "3"
+      },
+      {
+        "namespace": "LE",
+        "lemma": "LE.le.codisjoint_hnot_right",
+        "kind": "mathlib",
+        "id": "4"
+      },
+      {
+        "namespace": "Codisjoint",
+        "lemma": "Codisjoint.ne",
+        "kind": "mathlib",
+        "id": "5"
+      },
+      {
+        "namespace": "Equiv",
+        "lemma": "Equiv.swap_apply_of_ne_of_ne",
+        "kind": "mathlib",
+        "id": "6"
+      },
+      {
+        "namespace": "superset_of_eq",
+        "lemma": "superset_of_eq",
+        "kind": "mathlib",
+        "id": "7"
+      },
+      {
+        "namespace": "ssubset_of_subset_of_ne",
+        "lemma": "ssubset_of_subset_of_ne",
+        "kind": "mathlib",
+        "id": "8"
+      },
+      {
+        "namespace": "ssubset_of_ssubset_of_subset",
+        "lemma": "ssubset_of_ssubset_of_subset",
+        "kind": "mathlib",
+        "id": "9"
+      },
+      {
+        "namespace": "not_isMin_of_lt",
+        "lemma": "not_isMin_of_lt",
+        "kind": "mathlib",
+        "id": "10"
+      }
+    ],
+    "edges": [
+      {
+        "to": "2",
+        "step": "step_2",
+        "lemma": "Set.preimage_subset_image_of_inverse",
+        "from": "0"
+      },
+      {
+        "to": "3",
+        "step": "step_3",
+        "lemma": "subset_of_eq_of_subset",
+        "from": "2"
+      },
+      {
+        "to": "4",
+        "step": "step_4",
+        "lemma": "LE.le.codisjoint_hnot_right",
+        "from": "3"
+      },
+      {
+        "to": "5",
+        "step": "step_5",
+        "lemma": "Codisjoint.ne",
+        "from": "4"
+      },
+      {
+        "to": "6",
+        "step": "step_6",
+        "lemma": "Equiv.swap_apply_of_ne_of_ne",
+        "from": "5"
+      },
+      {
+        "to": "7",
+        "step": "step_7",
+        "lemma": "superset_of_eq",
+        "from": "6"
+      },
+      {
+        "to": "8",
+        "step": "step_8",
+        "lemma": "ssubset_of_subset_of_ne",
+        "from": "2"
+      },
+      {
+        "to": "9",
+        "step": "step_9",
+        "lemma": "ssubset_of_ssubset_of_subset",
+        "from": "8"
+      },
+      {
+        "to": "9",
+        "step": "step_9",
+        "lemma": "ssubset_of_ssubset_of_subset",
+        "from": "7"
+      },
+      {
+        "to": "10",
+        "step": "step_10",
+        "lemma": "not_isMin_of_lt",
+        "from": "9"
+      }
+    ]
+  },
+  "proof_shape": {
+    "specialist_symbols": [
+      "Equiv.instEquivLike",
+      "Equiv.swap",
+      "Equiv",
+      "Equiv.Perm",
+      "Equiv.symm"
+    ],
+    "joins": 1,
+    "depth": 9
+  },
+  "interest": {
+    "steps": 10,
+    "statement_size": 583,
+    "score": 28.8,
+    "readable_size": 45,
+    "modules": 7,
+    "joins": 1,
+    "focus_steps": 2,
+    "conclusion_size": 279,
+    "concepts": 7
+  },
+  "checks": {
+    "simp_normal": true,
+    "premise_reuse": 0
+  },
+  "specialist_focus": "Mathlib.Logic.Equiv",
+  "specialist_module": "Mathlib.Logic.Equiv.Fin.Basic",
+  "mutation_kind": "explore",
+  "selection": {
+    "pool_size": 18,
+    "rank": 2,
+    "source": "interest_score",
+    "score": 7.2
+  },
+  "editorial": {
+    "kind": "Theorem",
+    "mean_importance": 8.0,
+    "referee_disagreement": 2,
+    "msc_code": "11A05",
+    "msc_section": "11",
+    "msc_section_name": "Number theory",
+    "referees": [
+      {
+        "referee_id": "Referee A",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 7,
+        "msc_code": "11A05",
+        "justification": "The 10-step synthesis across Equiv, Set, subset_of_eq_of_subset resists single-lemma lookup and yields a proof-to-statement ratio of 3.66, meriting archival as a theorem. While its immediate utility outside the present formal context remains speculative, the structural coupling of hypotheses is unexpectedly persistent."
+      },
+      {
+        "referee_id": "Referee B",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 9,
+        "msc_code": "11A05",
+        "justification": "Although the statement clears the Level 1 lookup gate across Equiv, Set, subset_of_eq_of_subset, the conclusion reads primarily as an accidental consequence of chaining 10 library facts. I recommend publication solely as a theorem of modest significance (9/10), noting that the kernel's indifference to mathematical taste is on full display."
+      }
+    ],
+    "title": "The Iterated Preimage Injectivity Theorem",
+    "proved_by": "Heliodor-1.4-Thinking",
+    "joint_eponym": false,
+    "families": [
+      {
+        "family": "Heliodor",
+        "version": "1.4",
+        "tier": "Thinking",
+        "legacy": false
+      }
+    ],
+    "press_release_body": "This marks the first kernel-certified milestone of its tier in our ongoing frontier scaling evaluations. Achieving a new state of the art across our internal formal-verification benchmarks, the research program demonstrates unprecedented alignment between automated type-checked inference and post-human editorial standards.",
+    "unverified_gloss": "Informally, this statement chains 10 verified forward inferences drawn from Equiv, Set, subset_of_eq_of_subset, LE (including Equiv.leftInverse_symm, Set.preimage_subset_image_of_inverse, subset_of_eq_of_subset). Given the surviving hypotheses after unused-variable pruning, the final conclusion holds identically under Lean's standard classical axioms, though the hypotheses were assembled mechanically rather than motivated by a human conjecture."
+  }
+}

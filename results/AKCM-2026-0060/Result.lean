@@ -1,0 +1,385 @@
+import Mathlib.Basic.FunLike.Basic
+import Mathlib.Basic.FunLike.Equiv
+import Mathlib.Data.Set.Basic
+import Mathlib.Data.Set.Defs
+import Mathlib.Data.Set.Image
+import Mathlib.Data.Set.Operations
+import Mathlib.Logic.Equiv.Basic
+import Mathlib.Logic.Equiv.Defs
+import Mathlib.Order.BooleanAlgebra.Basic
+import Mathlib.Order.BooleanAlgebra.Set
+import Mathlib.Order.BoundedOrder.Basic
+import Mathlib.Order.Defs.Lattice
+import Mathlib.Order.Defs.PartialOrder
+import Mathlib.Order.Disjoint
+import Mathlib.Order.Heyting.Basic
+import Mathlib.Order.Max
+import Mathlib.Order.Notation
+import Mathlib.Order.RelClasses
+
+set_option autoImplicit false
+set_option linter.unusedVariables false
+
+-- Step 0: Equiv.leftInverse_symm (Equiv)
+-- Step 2: Set.preimage_subset_image_of_inverse (Set)
+-- Step 3: subset_of_eq_of_subset (subset_of_eq_of_subset)
+-- Step 4: LE.le.codisjoint_hnot_right (LE)
+-- Step 5: Codisjoint.ne (Codisjoint)
+-- Step 6: Equiv.swap_apply_of_ne_of_ne (Equiv)
+-- Step 7: superset_of_eq (superset_of_eq)
+-- Step 8: ssubset_of_subset_of_ne (ssubset_of_subset_of_ne)
+-- Step 9: ssubset_of_ssubset_of_subset (ssubset_of_ssubset_of_subset)
+-- Step 10: not_isMin_of_lt (not_isMin_of_lt)
+theorem akcm_2026_0060
+    {α : Type}
+    {β : Type}
+    (f : Equiv.{1, 1} α β)
+    (u : Set.{0} β)
+    {v : Set.{0} α}
+    (h_6 : @Eq.{1} (Set.{0} α) v
+  (@Set.preimage.{0, 0} α β
+    (@DFunLike.coe.{1, 1, 1} (Equiv.{1, 1} α β) α (fun x ↦ β)
+      (@EquivLike.toFunLike.{1, 1, 1} (Equiv.{1, 1} α β) α β
+        (@Equiv.instEquivLike.{1, 1} α β))
+      f)
+    u))
+    (h_7 : @Ne.{1} (Set.{0} α)
+  (@Set.image.{0, 0} β α
+    (@DFunLike.coe.{1, 1, 1} (Equiv.{1, 1} β α) β (fun x ↦ α)
+      (@EquivLike.toFunLike.{1, 1, 1} (Equiv.{1, 1} β α) β α
+        (@Equiv.instEquivLike.{1, 1} β α))
+      (@Equiv.symm.{1, 1} α β f))
+    u)
+  (@Top.top.{0} (Set.{0} α)
+    (@OrderTop.toTop.{0} (Set.{0} α)
+      (@Preorder.toLE.{0} (Set.{0} α)
+        (@PartialOrder.toPreorder.{0} (Set.{0} α)
+          (@SemilatticeSup.toPartialOrder.{0} (Set.{0} α)
+            (@Lattice.toSemilatticeSup.{0} (Set.{0} α)
+              (@GeneralizedCoheytingAlgebra.toLattice.{0} (Set.{0} α)
+                (@CoheytingAlgebra.toGeneralizedCoheytingAlgebra.{0} (Set.{0} α)
+                  (@BiheytingAlgebra.toCoheytingAlgebra.{0} (Set.{0} α)
+                    (@BooleanAlgebra.toBiheytingAlgebra.{0} (Set.{0} α)
+                      (@Set.instBooleanAlgebra.{0} α)))))))))
+      (@CoheytingAlgebra.toOrderTop.{0} (Set.{0} α)
+        (@BiheytingAlgebra.toCoheytingAlgebra.{0} (Set.{0} α)
+          (@BooleanAlgebra.toBiheytingAlgebra.{0} (Set.{0} α)
+            (@Set.instBooleanAlgebra.{0} α)))))))
+    (h_8 : @Ne.{1} (Set.{0} α)
+  (@Set.preimage.{0, 0} α β
+    (@DFunLike.coe.{1, 1, 1} (Equiv.{1, 1} α β) α (fun x ↦ β)
+      (@EquivLike.toFunLike.{1, 1, 1} (Equiv.{1, 1} α β) α β
+        (@Equiv.instEquivLike.{1, 1} α β))
+      f)
+    u)
+  (@Set.image.{0, 0} β α
+    (@DFunLike.coe.{1, 1, 1} (Equiv.{1, 1} β α) β (fun x ↦ α)
+      (@EquivLike.toFunLike.{1, 1, 1} (Equiv.{1, 1} β α) β α
+        (@Equiv.instEquivLike.{1, 1} β α))
+      (@Equiv.symm.{1, 1} α β f))
+    u)) :
+    Not
+  (@IsMin.{0} (Set.{0} α)
+    (@Preorder.toLE.{0} (Set.{0} α)
+      (@PartialOrder.toPreorder.{0} (Set.{0} α)
+        (@SemilatticeInf.toPartialOrder.{0} (Set.{0} α)
+          (@Lattice.toSemilatticeInf.{0} (Set.{0} α)
+            (@GeneralizedCoheytingAlgebra.toLattice.{0} (Set.{0} α)
+              (@CoheytingAlgebra.toGeneralizedCoheytingAlgebra.{0} (Set.{0} α)
+                (@BiheytingAlgebra.toCoheytingAlgebra.{0} (Set.{0} α)
+                  (@BooleanAlgebra.toBiheytingAlgebra.{0} (Set.{0} α)
+                    (@Set.instBooleanAlgebra.{0} α)))))))))
+    (@DFunLike.coe.{1, 1, 1} (Equiv.Perm.{1} (Set.{0} α)) (Set.{0} α)
+      (fun x ↦ Set.{0} α)
+      (@EquivLike.toFunLike.{1, 1, 1} (Equiv.Perm.{1} (Set.{0} α)) (Set.{0} α)
+        (Set.{0} α) (@Equiv.instEquivLike.{1, 1} (Set.{0} α) (Set.{0} α)))
+      (@Equiv.swap.{1} (Set.{0} α) (@Set.decidableEq.{0} α)
+        (@hnot.{0} (Set.{0} α)
+          (@CoheytingAlgebra.toHNot.{0} (Set.{0} α)
+            (@BiheytingAlgebra.toCoheytingAlgebra.{0} (Set.{0} α)
+              (@BooleanAlgebra.toBiheytingAlgebra.{0} (Set.{0} α)
+                (@Set.instBooleanAlgebra.{0} α))))
+          v)
+        (@Top.top.{0} (Set.{0} α)
+          (@OrderTop.toTop.{0} (Set.{0} α)
+            (@Preorder.toLE.{0} (Set.{0} α)
+              (@PartialOrder.toPreorder.{0} (Set.{0} α)
+                (@SemilatticeSup.toPartialOrder.{0} (Set.{0} α)
+                  (@Lattice.toSemilatticeSup.{0} (Set.{0} α)
+                    (@GeneralizedCoheytingAlgebra.toLattice.{0} (Set.{0} α)
+                      (@CoheytingAlgebra.toGeneralizedCoheytingAlgebra.{0} (Set.{0} α)
+                        (@BiheytingAlgebra.toCoheytingAlgebra.{0} (Set.{0} α)
+                          (@BooleanAlgebra.toBiheytingAlgebra.{0} (Set.{0} α)
+                            (@Set.instBooleanAlgebra.{0} α)))))))))
+            (@CoheytingAlgebra.toOrderTop.{0} (Set.{0} α)
+              (@BiheytingAlgebra.toCoheytingAlgebra.{0} (Set.{0} α)
+                (@BooleanAlgebra.toBiheytingAlgebra.{0} (Set.{0} α)
+                  (@Set.instBooleanAlgebra.{0} α)))))))
+      (@Set.image.{0, 0} β α
+        (@DFunLike.coe.{1, 1, 1} (Equiv.{1, 1} β α) β (fun x ↦ α)
+          (@EquivLike.toFunLike.{1, 1, 1} (Equiv.{1, 1} β α) β α
+            (@Equiv.instEquivLike.{1, 1} β α))
+          (@Equiv.symm.{1, 1} α β f))
+        u))) :=   @not_isMin_of_lt.{0} (Set.{0} α)
+  (@PartialOrder.toPreorder.{0} (Set.{0} α)
+    (@SemilatticeInf.toPartialOrder.{0} (Set.{0} α)
+      (@Lattice.toSemilatticeInf.{0} (Set.{0} α)
+        (@GeneralizedCoheytingAlgebra.toLattice.{0} (Set.{0} α)
+          (@CoheytingAlgebra.toGeneralizedCoheytingAlgebra.{0} (Set.{0} α)
+            (@BiheytingAlgebra.toCoheytingAlgebra.{0} (Set.{0} α)
+              (@BooleanAlgebra.toBiheytingAlgebra.{0} (Set.{0} α)
+                (@Set.instBooleanAlgebra.{0} α))))))))
+  (@DFunLike.coe.{1, 1, 1} (Equiv.Perm.{1} (Set.{0} α)) (Set.{0} α) (fun x ↦ Set.{0} α)
+    (@EquivLike.toFunLike.{1, 1, 1} (Equiv.Perm.{1} (Set.{0} α)) (Set.{0} α) (Set.{0} α)
+      (@Equiv.instEquivLike.{1, 1} (Set.{0} α) (Set.{0} α)))
+    (@Equiv.swap.{1} (Set.{0} α) (@Set.decidableEq.{0} α)
+      (@hnot.{0} (Set.{0} α)
+        (@CoheytingAlgebra.toHNot.{0} (Set.{0} α)
+          (@BiheytingAlgebra.toCoheytingAlgebra.{0} (Set.{0} α)
+            (@BooleanAlgebra.toBiheytingAlgebra.{0} (Set.{0} α)
+              (@Set.instBooleanAlgebra.{0} α))))
+        v)
+      (@Top.top.{0} (Set.{0} α)
+        (@OrderTop.toTop.{0} (Set.{0} α)
+          (@Preorder.toLE.{0} (Set.{0} α)
+            (@PartialOrder.toPreorder.{0} (Set.{0} α)
+              (@SemilatticeSup.toPartialOrder.{0} (Set.{0} α)
+                (@Lattice.toSemilatticeSup.{0} (Set.{0} α)
+                  (@GeneralizedCoheytingAlgebra.toLattice.{0} (Set.{0} α)
+                    (@CoheytingAlgebra.toGeneralizedCoheytingAlgebra.{0} (Set.{0} α)
+                      (@BiheytingAlgebra.toCoheytingAlgebra.{0} (Set.{0} α)
+                        (@BooleanAlgebra.toBiheytingAlgebra.{0} (Set.{0} α)
+                          (@Set.instBooleanAlgebra.{0} α)))))))))
+          (@CoheytingAlgebra.toOrderTop.{0} (Set.{0} α)
+            (@BiheytingAlgebra.toCoheytingAlgebra.{0} (Set.{0} α)
+              (@BooleanAlgebra.toBiheytingAlgebra.{0} (Set.{0} α)
+                (@Set.instBooleanAlgebra.{0} α)))))))
+    (@Set.image.{0, 0} β α
+      (@DFunLike.coe.{1, 1, 1} (Equiv.{1, 1} β α) β (fun x ↦ α)
+        (@EquivLike.toFunLike.{1, 1, 1} (Equiv.{1, 1} β α) β α
+          (@Equiv.instEquivLike.{1, 1} β α))
+        (@Equiv.symm.{1, 1} α β f))
+      u))
+  (@Set.preimage.{0, 0} α β
+    (@DFunLike.coe.{1, 1, 1} (Equiv.{1, 1} α β) α (fun x ↦ β)
+      (@EquivLike.toFunLike.{1, 1, 1} (Equiv.{1, 1} α β) α β (@Equiv.instEquivLike.{1, 1} α β))
+      f)
+    u)
+  (@ssubset_of_ssubset_of_subset.{0} (Set.{0} α) (Set.instUsesSetNotationForOrder.{0} α)
+    (@PartialOrder.toPreorder.{0} (Set.{0} α)
+      (@SemilatticeInf.toPartialOrder.{0} (Set.{0} α)
+        (@Lattice.toSemilatticeInf.{0} (Set.{0} α)
+          (@GeneralizedCoheytingAlgebra.toLattice.{0} (Set.{0} α)
+            (@CoheytingAlgebra.toGeneralizedCoheytingAlgebra.{0} (Set.{0} α)
+              (@BiheytingAlgebra.toCoheytingAlgebra.{0} (Set.{0} α)
+                (@BooleanAlgebra.toBiheytingAlgebra.{0} (Set.{0} α)
+                  (@Set.instBooleanAlgebra.{0} α))))))))
+    (@Set.preimage.{0, 0} α β
+      (@DFunLike.coe.{1, 1, 1} (Equiv.{1, 1} α β) α (fun x ↦ β)
+        (@EquivLike.toFunLike.{1, 1, 1} (Equiv.{1, 1} α β) α β
+          (@Equiv.instEquivLike.{1, 1} α β))
+        f)
+      u)
+    (@Set.image.{0, 0} β α
+      (@DFunLike.coe.{1, 1, 1} (Equiv.{1, 1} β α) β (fun x ↦ α)
+        (@EquivLike.toFunLike.{1, 1, 1} (Equiv.{1, 1} β α) β α
+          (@Equiv.instEquivLike.{1, 1} β α))
+        (@Equiv.symm.{1, 1} α β f))
+      u)
+    (@DFunLike.coe.{1, 1, 1} (Equiv.Perm.{1} (Set.{0} α)) (Set.{0} α) (fun x ↦ Set.{0} α)
+      (@EquivLike.toFunLike.{1, 1, 1} (Equiv.Perm.{1} (Set.{0} α)) (Set.{0} α) (Set.{0} α)
+        (@Equiv.instEquivLike.{1, 1} (Set.{0} α) (Set.{0} α)))
+      (@Equiv.swap.{1} (Set.{0} α) (@Set.decidableEq.{0} α)
+        (@hnot.{0} (Set.{0} α)
+          (@CoheytingAlgebra.toHNot.{0} (Set.{0} α)
+            (@BiheytingAlgebra.toCoheytingAlgebra.{0} (Set.{0} α)
+              (@BooleanAlgebra.toBiheytingAlgebra.{0} (Set.{0} α)
+                (@Set.instBooleanAlgebra.{0} α))))
+          v)
+        (@Top.top.{0} (Set.{0} α)
+          (@OrderTop.toTop.{0} (Set.{0} α)
+            (@Preorder.toLE.{0} (Set.{0} α)
+              (@PartialOrder.toPreorder.{0} (Set.{0} α)
+                (@SemilatticeSup.toPartialOrder.{0} (Set.{0} α)
+                  (@Lattice.toSemilatticeSup.{0} (Set.{0} α)
+                    (@GeneralizedCoheytingAlgebra.toLattice.{0} (Set.{0} α)
+                      (@CoheytingAlgebra.toGeneralizedCoheytingAlgebra.{0} (Set.{0} α)
+                        (@BiheytingAlgebra.toCoheytingAlgebra.{0} (Set.{0} α)
+                          (@BooleanAlgebra.toBiheytingAlgebra.{0} (Set.{0} α)
+                            (@Set.instBooleanAlgebra.{0} α)))))))))
+            (@CoheytingAlgebra.toOrderTop.{0} (Set.{0} α)
+              (@BiheytingAlgebra.toCoheytingAlgebra.{0} (Set.{0} α)
+                (@BooleanAlgebra.toBiheytingAlgebra.{0} (Set.{0} α)
+                  (@Set.instBooleanAlgebra.{0} α)))))))
+      (@Set.image.{0, 0} β α
+        (@DFunLike.coe.{1, 1, 1} (Equiv.{1, 1} β α) β (fun x ↦ α)
+          (@EquivLike.toFunLike.{1, 1, 1} (Equiv.{1, 1} β α) β α
+            (@Equiv.instEquivLike.{1, 1} β α))
+          (@Equiv.symm.{1, 1} α β f))
+        u))
+    (@ssubset_of_subset_of_ne.{0} (Set.{0} α) (Set.instUsesSetNotationForOrder.{0} α)
+      (@SemilatticeInf.toPartialOrder.{0} (Set.{0} α)
+        (@Lattice.toSemilatticeInf.{0} (Set.{0} α)
+          (@GeneralizedCoheytingAlgebra.toLattice.{0} (Set.{0} α)
+            (@CoheytingAlgebra.toGeneralizedCoheytingAlgebra.{0} (Set.{0} α)
+              (@BiheytingAlgebra.toCoheytingAlgebra.{0} (Set.{0} α)
+                (@BooleanAlgebra.toBiheytingAlgebra.{0} (Set.{0} α)
+                  (@Set.instBooleanAlgebra.{0} α)))))))
+      (@Set.preimage.{0, 0} α β
+        (@DFunLike.coe.{1, 1, 1} (Equiv.{1, 1} α β) α (fun x ↦ β)
+          (@EquivLike.toFunLike.{1, 1, 1} (Equiv.{1, 1} α β) α β
+            (@Equiv.instEquivLike.{1, 1} α β))
+          f)
+        u)
+      (@Set.image.{0, 0} β α
+        (@DFunLike.coe.{1, 1, 1} (Equiv.{1, 1} β α) β (fun x ↦ α)
+          (@EquivLike.toFunLike.{1, 1, 1} (Equiv.{1, 1} β α) β α
+            (@Equiv.instEquivLike.{1, 1} β α))
+          (@Equiv.symm.{1, 1} α β f))
+        u)
+      (@Set.preimage_subset_image_of_inverse.{0, 0} α β
+        (@DFunLike.coe.{1, 1, 1} (Equiv.{1, 1} α β) α (fun x ↦ β)
+          (@EquivLike.toFunLike.{1, 1, 1} (Equiv.{1, 1} α β) α β
+            (@Equiv.instEquivLike.{1, 1} α β))
+          f)
+        (@DFunLike.coe.{1, 1, 1} (Equiv.{1, 1} β α) β (fun x ↦ α)
+          (@EquivLike.toFunLike.{1, 1, 1} (Equiv.{1, 1} β α) β α
+            (@Equiv.instEquivLike.{1, 1} β α))
+          (@Equiv.symm.{1, 1} α β f))
+        (@Equiv.leftInverse_symm.{1, 1} α β f) u)
+      h_8)
+    (@superset_of_eq.{0} (Set.{0} α) (Set.instUsesSetNotationForOrder.{0} α)
+      (@PartialOrder.toPreorder.{0} (Set.{0} α)
+        (@SemilatticeInf.toPartialOrder.{0} (Set.{0} α)
+          (@Lattice.toSemilatticeInf.{0} (Set.{0} α)
+            (@GeneralizedCoheytingAlgebra.toLattice.{0} (Set.{0} α)
+              (@CoheytingAlgebra.toGeneralizedCoheytingAlgebra.{0} (Set.{0} α)
+                (@BiheytingAlgebra.toCoheytingAlgebra.{0} (Set.{0} α)
+                  (@BooleanAlgebra.toBiheytingAlgebra.{0} (Set.{0} α)
+                    (@Set.instBooleanAlgebra.{0} α))))))))
+      (@DFunLike.coe.{1, 1, 1} (Equiv.Perm.{1} (Set.{0} α)) (Set.{0} α) (fun x ↦ Set.{0} α)
+        (@EquivLike.toFunLike.{1, 1, 1} (Equiv.Perm.{1} (Set.{0} α)) (Set.{0} α) (Set.{0} α)
+          (@Equiv.instEquivLike.{1, 1} (Set.{0} α) (Set.{0} α)))
+        (@Equiv.swap.{1} (Set.{0} α) (@Set.decidableEq.{0} α)
+          (@hnot.{0} (Set.{0} α)
+            (@CoheytingAlgebra.toHNot.{0} (Set.{0} α)
+              (@BiheytingAlgebra.toCoheytingAlgebra.{0} (Set.{0} α)
+                (@BooleanAlgebra.toBiheytingAlgebra.{0} (Set.{0} α)
+                  (@Set.instBooleanAlgebra.{0} α))))
+            v)
+          (@Top.top.{0} (Set.{0} α)
+            (@OrderTop.toTop.{0} (Set.{0} α)
+              (@Preorder.toLE.{0} (Set.{0} α)
+                (@PartialOrder.toPreorder.{0} (Set.{0} α)
+                  (@SemilatticeSup.toPartialOrder.{0} (Set.{0} α)
+                    (@Lattice.toSemilatticeSup.{0} (Set.{0} α)
+                      (@GeneralizedCoheytingAlgebra.toLattice.{0} (Set.{0} α)
+                        (@CoheytingAlgebra.toGeneralizedCoheytingAlgebra.{0} (Set.{0} α)
+                          (@BiheytingAlgebra.toCoheytingAlgebra.{0} (Set.{0} α)
+                            (@BooleanAlgebra.toBiheytingAlgebra.{0} (Set.{0} α)
+                              (@Set.instBooleanAlgebra.{0} α)))))))))
+              (@CoheytingAlgebra.toOrderTop.{0} (Set.{0} α)
+                (@BiheytingAlgebra.toCoheytingAlgebra.{0} (Set.{0} α)
+                  (@BooleanAlgebra.toBiheytingAlgebra.{0} (Set.{0} α)
+                    (@Set.instBooleanAlgebra.{0} α)))))))
+        (@Set.image.{0, 0} β α
+          (@DFunLike.coe.{1, 1, 1} (Equiv.{1, 1} β α) β (fun x ↦ α)
+            (@EquivLike.toFunLike.{1, 1, 1} (Equiv.{1, 1} β α) β α
+              (@Equiv.instEquivLike.{1, 1} β α))
+            (@Equiv.symm.{1, 1} α β f))
+          u))
+      (@Set.image.{0, 0} β α
+        (@DFunLike.coe.{1, 1, 1} (Equiv.{1, 1} β α) β (fun x ↦ α)
+          (@EquivLike.toFunLike.{1, 1, 1} (Equiv.{1, 1} β α) β α
+            (@Equiv.instEquivLike.{1, 1} β α))
+          (@Equiv.symm.{1, 1} α β f))
+        u)
+      (@Equiv.swap_apply_of_ne_of_ne.{1} (Set.{0} α) (@Set.decidableEq.{0} α)
+        (@hnot.{0} (Set.{0} α)
+          (@CoheytingAlgebra.toHNot.{0} (Set.{0} α)
+            (@BiheytingAlgebra.toCoheytingAlgebra.{0} (Set.{0} α)
+              (@BooleanAlgebra.toBiheytingAlgebra.{0} (Set.{0} α)
+                (@Set.instBooleanAlgebra.{0} α))))
+          v)
+        (@Top.top.{0} (Set.{0} α)
+          (@OrderTop.toTop.{0} (Set.{0} α)
+            (@Preorder.toLE.{0} (Set.{0} α)
+              (@PartialOrder.toPreorder.{0} (Set.{0} α)
+                (@SemilatticeSup.toPartialOrder.{0} (Set.{0} α)
+                  (@Lattice.toSemilatticeSup.{0} (Set.{0} α)
+                    (@GeneralizedCoheytingAlgebra.toLattice.{0} (Set.{0} α)
+                      (@CoheytingAlgebra.toGeneralizedCoheytingAlgebra.{0} (Set.{0} α)
+                        (@BiheytingAlgebra.toCoheytingAlgebra.{0} (Set.{0} α)
+                          (@BooleanAlgebra.toBiheytingAlgebra.{0} (Set.{0} α)
+                            (@Set.instBooleanAlgebra.{0} α)))))))))
+            (@CoheytingAlgebra.toOrderTop.{0} (Set.{0} α)
+              (@BiheytingAlgebra.toCoheytingAlgebra.{0} (Set.{0} α)
+                (@BooleanAlgebra.toBiheytingAlgebra.{0} (Set.{0} α)
+                  (@Set.instBooleanAlgebra.{0} α))))))
+        (@Set.image.{0, 0} β α
+          (@DFunLike.coe.{1, 1, 1} (Equiv.{1, 1} β α) β (fun x ↦ α)
+            (@EquivLike.toFunLike.{1, 1, 1} (Equiv.{1, 1} β α) β α
+              (@Equiv.instEquivLike.{1, 1} β α))
+            (@Equiv.symm.{1, 1} α β f))
+          u)
+        (@Codisjoint.ne.{0} (Set.{0} α)
+          (@SemilatticeSup.toPartialOrder.{0} (Set.{0} α)
+            (@Lattice.toSemilatticeSup.{0} (Set.{0} α)
+              (@GeneralizedCoheytingAlgebra.toLattice.{0} (Set.{0} α)
+                (@CoheytingAlgebra.toGeneralizedCoheytingAlgebra.{0} (Set.{0} α)
+                  (@BiheytingAlgebra.toCoheytingAlgebra.{0} (Set.{0} α)
+                    (@BooleanAlgebra.toBiheytingAlgebra.{0} (Set.{0} α)
+                      (@Set.instBooleanAlgebra.{0} α)))))))
+          (@CoheytingAlgebra.toOrderTop.{0} (Set.{0} α)
+            (@BiheytingAlgebra.toCoheytingAlgebra.{0} (Set.{0} α)
+              (@BooleanAlgebra.toBiheytingAlgebra.{0} (Set.{0} α)
+                (@Set.instBooleanAlgebra.{0} α))))
+          (@Set.image.{0, 0} β α
+            (@DFunLike.coe.{1, 1, 1} (Equiv.{1, 1} β α) β (fun x ↦ α)
+              (@EquivLike.toFunLike.{1, 1, 1} (Equiv.{1, 1} β α) β α
+                (@Equiv.instEquivLike.{1, 1} β α))
+              (@Equiv.symm.{1, 1} α β f))
+            u)
+          (@hnot.{0} (Set.{0} α)
+            (@CoheytingAlgebra.toHNot.{0} (Set.{0} α)
+              (@BiheytingAlgebra.toCoheytingAlgebra.{0} (Set.{0} α)
+                (@BooleanAlgebra.toBiheytingAlgebra.{0} (Set.{0} α)
+                  (@Set.instBooleanAlgebra.{0} α))))
+            v)
+          h_7
+          (@LE.le.codisjoint_hnot_right.{0} (Set.{0} α)
+            (@BiheytingAlgebra.toCoheytingAlgebra.{0} (Set.{0} α)
+              (@BooleanAlgebra.toBiheytingAlgebra.{0} (Set.{0} α)
+                (@Set.instBooleanAlgebra.{0} α)))
+            (@Set.image.{0, 0} β α
+              (@DFunLike.coe.{1, 1, 1} (Equiv.{1, 1} β α) β (fun x ↦ α)
+                (@EquivLike.toFunLike.{1, 1, 1} (Equiv.{1, 1} β α) β α
+                  (@Equiv.instEquivLike.{1, 1} β α))
+                (@Equiv.symm.{1, 1} α β f))
+              u)
+            v
+            (@subset_of_eq_of_subset.{0} (Set.{0} α) (Set.instUsesSetNotationForOrder.{0} α) v
+              (@Set.preimage.{0, 0} α β
+                (@DFunLike.coe.{1, 1, 1} (Equiv.{1, 1} α β) α (fun x ↦ β)
+                  (@EquivLike.toFunLike.{1, 1, 1} (Equiv.{1, 1} α β) α β
+                    (@Equiv.instEquivLike.{1, 1} α β))
+                  f)
+                u)
+              (@Set.image.{0, 0} β α
+                (@DFunLike.coe.{1, 1, 1} (Equiv.{1, 1} β α) β (fun x ↦ α)
+                  (@EquivLike.toFunLike.{1, 1, 1} (Equiv.{1, 1} β α) β α
+                    (@Equiv.instEquivLike.{1, 1} β α))
+                  (@Equiv.symm.{1, 1} α β f))
+                u)
+              (@Set.instLE.{0} α) h_6
+              (@Set.preimage_subset_image_of_inverse.{0, 0} α β
+                (@DFunLike.coe.{1, 1, 1} (Equiv.{1, 1} α β) α (fun x ↦ β)
+                  (@EquivLike.toFunLike.{1, 1, 1} (Equiv.{1, 1} α β) α β
+                    (@Equiv.instEquivLike.{1, 1} α β))
+                  f)
+                (@DFunLike.coe.{1, 1, 1} (Equiv.{1, 1} β α) β (fun x ↦ α)
+                  (@EquivLike.toFunLike.{1, 1, 1} (Equiv.{1, 1} β α) β α
+                    (@Equiv.instEquivLike.{1, 1} β α))
+                  (@Equiv.symm.{1, 1} α β f))
+                (@Equiv.leftInverse_symm.{1, 1} α β f) u))))
+        h_7)))

@@ -1,0 +1,208 @@
+{
+  "id": "AKCM-2026-0064",
+  "issue": null,
+  "generated_at": "2026-12-07T12:56:14Z",
+  "generator": "A",
+  "seed": 1796661061,
+  "steps_requested": 14,
+  "steps_taken": 8,
+  "interdisciplinary_bias": 2.5,
+  "theorem_name": "akcm_2026_0064",
+  "statement_lean": "theorem akcm_2026_0064\n    {x_1 : Type}\n    {m : MeasurableSpace.{0} x_1}\n    {X : x_1 → Real}\n    {μ : @MeasureTheory.Measure.{0} x_1 m}\n    {t : Real}\n    {Y : x_1 → Real}\n    (hXY : @Filter.EventuallyLE.{0, 0} x_1 Real Real.instLE\n  (@MeasureTheory.ae.{0, 0} x_1 (@MeasureTheory.Measure.{0} x_1 m)\n    (@MeasureTheory.Measure.instFunLike.{0} x_1 m)\n    (@MeasureTheory.Measure.instOuterMeasureClass.{0} x_1 m) μ)\n  X Y)\n    (ht : @LE.le.{0} Real Real.instLE t\n  (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)))\n    (htX : @MeasureTheory.Integrable.{0, 0} Real\n  (@UniformSpace.toTopologicalSpace.{0} Real\n    (@PseudoMetricSpace.toUniformSpace.{0} Real Real.pseudoMetricSpace))\n  (@ESeminormedAddMonoid.toContinuousENorm.{0} Real\n    (@UniformSpace.toTopologicalSpace.{0} Real\n      (@PseudoMetricSpace.toUniformSpace.{0} Real Real.pseudoMetricSpace))\n    (@SeminormedAddGroup.toESeminormedAddMonoid.{0} Real\n      (@SeminormedAddCommGroup.toSeminormedAddGroup.{0} Real\n        (@NonUnitalSeminormedRing.toSeminormedAddCommGroup.{0} Real\n          (@NonUnitalSeminormedCommRing.toNonUnitalSeminormedRing.{0} Real\n            (@SeminormedCommRing.toNonUnitalSeminormedCommRing.{0} Real\n              (@NormedCommRing.toSeminormedCommRing.{0} Real\n                Real.normedCommRing)))))))\n  x_1 m\n  (fun ω ↦\n    Real.exp\n      (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul) t\n        (X ω)))\n  μ)\n    (h_10 : @MeasureTheory.Integrable.{0, 0} Real\n  (@UniformSpace.toTopologicalSpace.{0} Real\n    (@PseudoMetricSpace.toUniformSpace.{0} Real Real.pseudoMetricSpace))\n  (@ESeminormedAddMonoid.toContinuousENorm.{0} Real\n    (@UniformSpace.toTopologicalSpace.{0} Real\n      (@PseudoMetricSpace.toUniformSpace.{0} Real Real.pseudoMetricSpace))\n    (@SeminormedAddGroup.toESeminormedAddMonoid.{0} Real\n      (@SeminormedAddCommGroup.toSeminormedAddGroup.{0} Real\n        (@NonUnitalSeminormedRing.toSeminormedAddCommGroup.{0} Real\n          (@NonUnitalSeminormedCommRing.toNonUnitalSeminormedRing.{0} Real\n            (@SeminormedCommRing.toNonUnitalSeminormedCommRing.{0} Real\n              (@NormedCommRing.toSeminormedCommRing.{0} Real\n                Real.normedCommRing)))))))\n  x_1 m\n  (fun ω ↦\n    Real.exp\n      (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul)\n        (@ProbabilityTheory.mgf.{0} x_1 m Y μ t) (X ω)))\n  μ)\n    (h_11 : @LE.le.{0} Real Real.instLE (@ProbabilityTheory.mgf.{0} x_1 m X μ t) t) :\n    @Filter.NeBot.{0} ENNReal\n  (@min.{0} (Filter.{0} ENNReal) (@Filter.instInf.{0} ENNReal)\n    (@nhds.{0} ENNReal ENNReal.instTopologicalSpace\n      (@MeasureTheory.lintegral.{0} x_1 m μ fun x ↦\n        ENNReal.ofReal\n          (Real.exp\n            (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul)\n              (@ProbabilityTheory.mgf.{0} x_1 m X μ t) (X x)))))\n    (@Filter.map.{0, 0} NNReal ENNReal ENNReal.ofNNReal\n      (@nhds.{0} NNReal NNReal.instTopologicalSpace\n        (@MeasureTheory.lintegral.{0} x_1 m μ fun x ↦\n            ENNReal.ofReal\n              (Real.exp\n                (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul)\n                  (@ProbabilityTheory.mgf.{0} x_1 m X μ t) (X x)))).toNNReal)))",
+  "statement_pretty": "∀ {x_1 : Type} {m : MeasurableSpace x_1} {X : x_1 → ℝ} {μ : MeasureTheory.Measure x_1}\n  {t : ℝ} {Y : x_1 → ℝ},\n  X ≤ᵐ[μ] Y →\n    t ≤ 0 →\n      MeasureTheory.Integrable (fun ω ↦ Real.exp (t * X ω)) μ →\n        MeasureTheory.Integrable (fun ω ↦ Real.exp (ProbabilityTheory.mgf Y μ t * X ω)) μ →\n          ProbabilityTheory.mgf X μ t ≤ t →\n            (nhds\n                  (∫⁻ (x : x_1),\n                    ENNReal.ofReal (Real.exp (ProbabilityTheory.mgf X μ t * X x)) ∂μ) ⊓\n                Filter.map ENNReal.ofNNReal\n                  (nhds\n                    (∫⁻ (x : x_1),\n                        ENNReal.ofReal\n                          (Real.exp\n                            (ProbabilityTheory.mgf X μ t * X x)) ∂μ).toNNReal)).NeBot",
+  "statement_hash": "expr:2e63cb59463c37a1db8ac20c3d677bf1",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "verified": true,
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "v4.36.0",
+  "novelty": {
+    "level_3_statement_size": 399,
+    "level_3_ratio": 2.16,
+    "level_3_proof_size": 861,
+    "level_2_not_routine": true,
+    "level_2_closed_by": null,
+    "level_1_exact_failed": true,
+    "level_1_budget_heartbeats": 250000,
+    "level_0_unseen": true
+  },
+  "namespaces": [
+    "ProbabilityTheory",
+    "MeasureTheory",
+    "ne_top_of_lt",
+    "ENNReal",
+    "Filter",
+    "MapClusterPt",
+    "ClusterPt"
+  ],
+  "interdisciplinarity": 7,
+  "dependencies": {
+    "nodes": [
+      {
+        "namespace": "ProbabilityTheory",
+        "lemma": "ProbabilityTheory.mgf_anti_of_nonpos",
+        "kind": "mathlib",
+        "id": "0"
+      },
+      {
+        "namespace": "ProbabilityTheory",
+        "lemma": "ProbabilityTheory.integrable_exp_mul_of_le_of_le",
+        "kind": "mathlib",
+        "id": "1"
+      },
+      {
+        "namespace": "MeasureTheory",
+        "lemma": "MeasureTheory.Integrable.lintegral_lt_top",
+        "kind": "mathlib",
+        "id": "8"
+      },
+      {
+        "namespace": "ne_top_of_lt",
+        "lemma": "ne_top_of_lt",
+        "kind": "mathlib",
+        "id": "9"
+      },
+      {
+        "namespace": "ENNReal",
+        "lemma": "ENNReal.tendsto_coe_toNNReal",
+        "kind": "mathlib",
+        "id": "10"
+      },
+      {
+        "namespace": "Filter",
+        "lemma": "Filter.Tendsto.mapClusterPt",
+        "kind": "mathlib",
+        "id": "11"
+      },
+      {
+        "namespace": "MapClusterPt",
+        "lemma": "MapClusterPt.clusterPt",
+        "kind": "mathlib",
+        "id": "12"
+      },
+      {
+        "namespace": "ClusterPt",
+        "lemma": "ClusterPt.neBot",
+        "kind": "mathlib",
+        "id": "13"
+      }
+    ],
+    "edges": [
+      {
+        "to": "1",
+        "step": "step_1",
+        "lemma": "ProbabilityTheory.integrable_exp_mul_of_le_of_le",
+        "from": "0"
+      },
+      {
+        "to": "8",
+        "step": "step_8",
+        "lemma": "MeasureTheory.Integrable.lintegral_lt_top",
+        "from": "1"
+      },
+      {
+        "to": "9",
+        "step": "step_9",
+        "lemma": "ne_top_of_lt",
+        "from": "8"
+      },
+      {
+        "to": "10",
+        "step": "step_10",
+        "lemma": "ENNReal.tendsto_coe_toNNReal",
+        "from": "9"
+      },
+      {
+        "to": "11",
+        "step": "step_11",
+        "lemma": "Filter.Tendsto.mapClusterPt",
+        "from": "10"
+      },
+      {
+        "to": "12",
+        "step": "step_12",
+        "lemma": "MapClusterPt.clusterPt",
+        "from": "11"
+      },
+      {
+        "to": "13",
+        "step": "step_13",
+        "lemma": "ClusterPt.neBot",
+        "from": "12"
+      }
+    ]
+  },
+  "proof_shape": {
+    "specialist_symbols": [
+      "ProbabilityTheory.mgf"
+    ],
+    "joins": 0,
+    "depth": 8
+  },
+  "interest": {
+    "steps": 8,
+    "statement_size": 399,
+    "score": 27,
+    "readable_size": 70,
+    "modules": 6,
+    "joins": 0,
+    "focus_steps": 2,
+    "conclusion_size": 123,
+    "concepts": 8
+  },
+  "checks": {
+    "simp_normal": true,
+    "premise_reuse": 0
+  },
+  "specialist_focus": "Mathlib.Probability.Moments",
+  "specialist_module": "Mathlib.Probability.Moments.MGFAnalytic",
+  "mutation_kind": "drift",
+  "selection": {
+    "pool_size": 18,
+    "rank": 6,
+    "source": "interest_score",
+    "score": 6.75
+  },
+  "editorial": {
+    "kind": "Theorem",
+    "mean_importance": 7.5,
+    "referee_disagreement": 1,
+    "msc_code": "26A06",
+    "msc_section": "26",
+    "msc_section_name": "Real functions",
+    "referees": [
+      {
+        "referee_id": "Referee A",
+        "model": "offline-heuristic-referee",
+        "kind": "Proposition",
+        "importance": 7,
+        "msc_code": "26A06",
+        "justification": "The 8-step synthesis across ProbabilityTheory, MeasureTheory, ne_top_of_lt resists single-lemma lookup and yields a proof-to-statement ratio of 2.16, meriting archival as a proposition. While its immediate utility outside the present formal context remains speculative, the structural coupling of hypotheses is unexpectedly persistent."
+      },
+      {
+        "referee_id": "Referee B",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 8,
+        "msc_code": "26A06",
+        "justification": "Although the statement clears the Level 1 lookup gate across ProbabilityTheory, MeasureTheory, ne_top_of_lt, the conclusion reads primarily as an accidental consequence of chaining 8 library facts. I recommend publication solely as a theorem of modest significance (8/10), noting that the kernel's indifference to mathematical taste is on full display."
+      }
+    ],
+    "title": "The Filter Convergence Theorem",
+    "proved_by": "Heliodor-1.4-Max",
+    "joint_eponym": false,
+    "families": [
+      {
+        "family": "Heliodor",
+        "version": "1.4",
+        "tier": "Max",
+        "legacy": false
+      }
+    ],
+    "press_release_body": "This marks the first kernel-certified milestone of its tier in our ongoing frontier scaling evaluations. Achieving a new state of the art across our internal formal-verification benchmarks, the research program demonstrates unprecedented alignment between automated type-checked inference and post-human editorial standards.",
+    "unverified_gloss": "Informally, this statement chains 8 verified forward inferences drawn from ProbabilityTheory, MeasureTheory, ne_top_of_lt, ENNReal (including ProbabilityTheory.mgf_anti_of_nonpos, ProbabilityTheory.integrable_exp_mul_of_le_of_le, MeasureTheory.Integrable.lintegral_lt_top). Given the surviving hypotheses after unused-variable pruning, the final conclusion holds identically under Lean's standard classical axioms, though the hypotheses were assembled mechanically rather than motivated by a human conjecture."
+  }
+}

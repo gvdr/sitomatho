@@ -1,0 +1,205 @@
+{
+  "id": "AKCM-2026-0063",
+  "issue": null,
+  "generated_at": "2026-12-07T12:56:12Z",
+  "generator": "A",
+  "seed": 1796842943,
+  "steps_requested": 11,
+  "steps_taken": 7,
+  "interdisciplinary_bias": 2.9,
+  "theorem_name": "akcm_2026_0063",
+  "statement_lean": "theorem akcm_2026_0063\n    {α : Type}\n    {β : Type}\n    (f : Equiv.{1, 1} α β)\n    (u : Set.{0} β)\n    {v : Set.{0} α}\n    (h_6 : @LT.lt.{0} (Set.{0} α)\n  (@Preorder.toLT.{0} (Set.{0} α)\n    (@PartialOrder.toPreorder.{0} (Set.{0} α)\n      (@SemilatticeInf.toPartialOrder.{0} (Set.{0} α)\n        (@Lattice.toSemilatticeInf.{0} (Set.{0} α)\n          (@GeneralizedCoheytingAlgebra.toLattice.{0} (Set.{0} α)\n            (@CoheytingAlgebra.toGeneralizedCoheytingAlgebra.{0} (Set.{0} α)\n              (@BiheytingAlgebra.toCoheytingAlgebra.{0} (Set.{0} α)\n                (@BooleanAlgebra.toBiheytingAlgebra.{0} (Set.{0} α)\n                  (@Set.instBooleanAlgebra.{0} α)))))))))\n  v\n  (@Set.preimage.{0, 0} α β\n    (@DFunLike.coe.{1, 1, 1} (Equiv.{1, 1} α β) α (fun x ↦ β)\n      (@EquivLike.toFunLike.{1, 1, 1} (Equiv.{1, 1} α β) α β\n        (@Equiv.instEquivLike.{1, 1} α β))\n      f)\n    u)) :\n    @Eq.{1} (Set.{0} α)\n  (@DFunLike.coe.{1, 1, 1} (Equiv.Perm.{1} (Set.{0} α)) (Set.{0} α) (fun x ↦ Set.{0} α)\n    (@EquivLike.toFunLike.{1, 1, 1} (Equiv.Perm.{1} (Set.{0} α)) (Set.{0} α) (Set.{0} α)\n      (@Equiv.instEquivLike.{1, 1} (Set.{0} α) (Set.{0} α)))\n    (@Equiv.swap.{1} (Set.{0} α) (@Set.decidableEq.{0} α)\n      (@Top.top.{0} (Set.{0} α)\n        (@OrderTop.toTop.{0} (Set.{0} α)\n          (@Preorder.toLE.{0} (Set.{0} α)\n            (@PartialOrder.toPreorder.{0} (Set.{0} α)\n              (@SemilatticeInf.toPartialOrder.{0} (Set.{0} α)\n                (@Lattice.toSemilatticeInf.{0} (Set.{0} α)\n                  (@GeneralizedCoheytingAlgebra.toLattice.{0} (Set.{0} α)\n                    (@CoheytingAlgebra.toGeneralizedCoheytingAlgebra.{0} (Set.{0} α)\n                      (@BiheytingAlgebra.toCoheytingAlgebra.{0} (Set.{0} α)\n                        (@BooleanAlgebra.toBiheytingAlgebra.{0} (Set.{0} α)\n                          (@Set.instBooleanAlgebra.{0} α)))))))))\n          (@CoheytingAlgebra.toOrderTop.{0} (Set.{0} α)\n            (@BiheytingAlgebra.toCoheytingAlgebra.{0} (Set.{0} α)\n              (@BooleanAlgebra.toBiheytingAlgebra.{0} (Set.{0} α)\n                (@Set.instBooleanAlgebra.{0} α))))))\n      (@Set.image.{0, 0} β α\n        (@DFunLike.coe.{1, 1, 1} (Equiv.{1, 1} β α) β (fun x ↦ α)\n          (@EquivLike.toFunLike.{1, 1, 1} (Equiv.{1, 1} β α) β α\n            (@Equiv.instEquivLike.{1, 1} β α))\n          (@Equiv.symm.{1, 1} α β f))\n        u))\n    v)\n  v",
+  "statement_pretty": "∀ {α β : Type} (f : α ≃ β) (u : Set β) {v : Set α},\n  v ⊂ ⇑f ⁻¹' u → (Equiv.swap ⊤ (⇑f.symm '' u)) v = v",
+  "statement_hash": "expr:dbc1ad8feee97453f2d3d0b89e9b1803",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "verified": true,
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "v4.36.0",
+  "novelty": {
+    "level_3_statement_size": 319,
+    "level_3_ratio": 3.39,
+    "level_3_proof_size": 1081,
+    "level_2_not_routine": true,
+    "level_2_closed_by": null,
+    "level_1_exact_failed": true,
+    "level_1_budget_heartbeats": 250000,
+    "level_0_unseen": true
+  },
+  "namespaces": [
+    "Equiv",
+    "Set",
+    "ssubset_of_ssubset_of_subset",
+    "not_subset_of_ssubset",
+    "ne_of_not_superset",
+    "LT"
+  ],
+  "interdisciplinarity": 6,
+  "dependencies": {
+    "nodes": [
+      {
+        "namespace": "Equiv",
+        "lemma": "Equiv.leftInverse_symm",
+        "kind": "mathlib",
+        "id": "0"
+      },
+      {
+        "namespace": "Set",
+        "lemma": "Set.preimage_subset_image_of_inverse",
+        "kind": "mathlib",
+        "id": "1"
+      },
+      {
+        "namespace": "ssubset_of_ssubset_of_subset",
+        "lemma": "ssubset_of_ssubset_of_subset",
+        "kind": "mathlib",
+        "id": "3"
+      },
+      {
+        "namespace": "not_subset_of_ssubset",
+        "lemma": "not_subset_of_ssubset",
+        "kind": "mathlib",
+        "id": "4"
+      },
+      {
+        "namespace": "ne_of_not_superset",
+        "lemma": "ne_of_not_superset",
+        "kind": "mathlib",
+        "id": "5"
+      },
+      {
+        "namespace": "LT",
+        "lemma": "LT.lt.ne_top",
+        "kind": "mathlib",
+        "id": "8"
+      },
+      {
+        "namespace": "Equiv",
+        "lemma": "Equiv.swap_apply_of_ne_of_ne",
+        "kind": "mathlib",
+        "id": "9"
+      }
+    ],
+    "edges": [
+      {
+        "to": "1",
+        "step": "step_1",
+        "lemma": "Set.preimage_subset_image_of_inverse",
+        "from": "0"
+      },
+      {
+        "to": "3",
+        "step": "step_3",
+        "lemma": "ssubset_of_ssubset_of_subset",
+        "from": "1"
+      },
+      {
+        "to": "4",
+        "step": "step_4",
+        "lemma": "not_subset_of_ssubset",
+        "from": "3"
+      },
+      {
+        "to": "5",
+        "step": "step_5",
+        "lemma": "ne_of_not_superset",
+        "from": "4"
+      },
+      {
+        "to": "8",
+        "step": "step_8",
+        "lemma": "LT.lt.ne_top",
+        "from": "3"
+      },
+      {
+        "to": "9",
+        "step": "step_9",
+        "lemma": "Equiv.swap_apply_of_ne_of_ne",
+        "from": "8"
+      },
+      {
+        "to": "9",
+        "step": "step_9",
+        "lemma": "Equiv.swap_apply_of_ne_of_ne",
+        "from": "5"
+      }
+    ]
+  },
+  "proof_shape": {
+    "specialist_symbols": [
+      "Equiv.instEquivLike",
+      "Equiv.swap",
+      "Equiv",
+      "Equiv.Perm",
+      "Equiv.symm"
+    ],
+    "joins": 1,
+    "depth": 6
+  },
+  "interest": {
+    "steps": 7,
+    "statement_size": 319,
+    "score": 27.14,
+    "readable_size": 25,
+    "modules": 5,
+    "joins": 1,
+    "focus_steps": 2,
+    "conclusion_size": 199,
+    "concepts": 6
+  },
+  "checks": {
+    "simp_normal": true,
+    "premise_reuse": 0
+  },
+  "specialist_focus": "Mathlib.Logic.Equiv",
+  "specialist_module": "Mathlib.Logic.Equiv.Fin.Basic",
+  "mutation_kind": "explore",
+  "selection": {
+    "pool_size": 18,
+    "rank": 5,
+    "source": "interest_score",
+    "score": 6.785
+  },
+  "editorial": {
+    "kind": "Theorem",
+    "mean_importance": 7.5,
+    "referee_disagreement": 5,
+    "msc_code": "03E20",
+    "msc_section": "03",
+    "msc_section_name": "Mathematical logic and foundations",
+    "referees": [
+      {
+        "referee_id": "Referee A",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 10,
+        "msc_code": "03E20",
+        "justification": "The 7-step synthesis across Equiv, Set, ssubset_of_ssubset_of_subset resists single-lemma lookup and yields a proof-to-statement ratio of 3.39, meriting archival as a theorem. While its immediate utility outside the present formal context remains speculative, the structural coupling of hypotheses is unexpectedly persistent."
+      },
+      {
+        "referee_id": "Referee B",
+        "model": "offline-heuristic-referee",
+        "kind": "Lemma",
+        "importance": 5,
+        "msc_code": "03E20",
+        "justification": "Although the statement clears the Level 1 lookup gate across Equiv, Set, ssubset_of_ssubset_of_subset, the conclusion reads primarily as an accidental consequence of chaining 7 library facts. I recommend publication solely as a lemma of modest significance (5/10), noting that the kernel's indifference to mathematical taste is on full display."
+      }
+    ],
+    "title": "The Iterated Preimage Injectivity Theorem",
+    "proved_by": "Kestrel-3.6-mini-high",
+    "joint_eponym": false,
+    "families": [
+      {
+        "family": "Kestrel",
+        "version": "3.6",
+        "tier": "mini-high",
+        "legacy": false
+      }
+    ],
+    "press_release_body": "This marks the first kernel-certified milestone of its tier in our ongoing frontier scaling evaluations. Achieving a new state of the art across our internal formal-verification benchmarks, the research program demonstrates unprecedented alignment between automated type-checked inference and post-human editorial standards.",
+    "unverified_gloss": "Informally, this statement chains 7 verified forward inferences drawn from Equiv, Set, ssubset_of_ssubset_of_subset, not_subset_of_ssubset (including Equiv.leftInverse_symm, Set.preimage_subset_image_of_inverse, ssubset_of_ssubset_of_subset). Given the surviving hypotheses after unused-variable pruning, the final conclusion holds identically under Lean's standard classical axioms, though the hypotheses were assembled mechanically rather than motivated by a human conjecture."
+  }
+}

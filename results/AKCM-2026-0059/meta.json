@@ -1,0 +1,243 @@
+{
+  "id": "AKCM-2026-0059",
+  "issue": null,
+  "generated_at": "2026-12-07T12:56:06Z",
+  "generator": "A",
+  "seed": 1796679616,
+  "steps_requested": 13,
+  "steps_taken": 11,
+  "interdisciplinary_bias": 2.4,
+  "theorem_name": "akcm_2026_0059",
+  "statement_lean": "theorem akcm_2026_0059\n    {B : Type}\n    {W : Type}\n    [inst_3 : Group.{0} W]\n    {M : CoxeterMatrix.{0} B}\n    (cs : @CoxeterSystem.{0, 0} B M W inst_3)\n    (ω : List.{0} B)\n    (j : Nat)\n    {u : Set.{0} W}\n    (h_9 : @Set.Nontrivial.{0} W u)\n    {v : W}\n    (w : CoxeterMatrix.{0} (Set.{0} W))\n    {a : Set.{0} Nat}\n    (h_13 : @Set.Nonempty.{0} Nat a) :\n    @LT.lt.{0} (Set.{0} (Prod.{0, 0} Nat Nat))\n  (@Preorder.toLT.{0} (Set.{0} (Prod.{0, 0} Nat Nat))\n    (@PartialOrder.toPreorder.{0} (Set.{0} (Prod.{0, 0} Nat Nat))\n      (@SemilatticeInf.toPartialOrder.{0} (Set.{0} (Prod.{0, 0} Nat Nat))\n        (@Lattice.toSemilatticeInf.{0} (Set.{0} (Prod.{0, 0} Nat Nat))\n          (@DistribLattice.toLattice.{0} (Set.{0} (Prod.{0, 0} Nat Nat))\n            (@Set.instDistribLattice.{0} (Prod.{0, 0} Nat Nat)))))))\n  (@compl.{0} (Set.{0} (Prod.{0, 0} Nat Nat)) (@Set.instCompl.{0} (Prod.{0, 0} Nat Nat))\n    (@Set.offDiag.{0} Nat\n      (@HAdd.hAdd.{0, 0, 0} (Set.{0} Nat) (Set.{0} Nat) (Set.{0} Nat)\n        (@instHAdd.{0} (Set.{0} Nat) (@Set.add.{0} Nat instAddNat)) a\n        (@insert.{0, 0} Nat (Set.{0} Nat) (@Set.instInsert.{0} Nat)\n          (@CoxeterMatrix.M.{0} (Set.{0} W) w\n            (@Set.image.{0, 0} W W\n              (fun x ↦\n                @HMul.hMul.{0, 0, 0} W W W\n                  (@instHMul.{0} W\n                    (@MulOne.toMul.{0} W\n                      (@MulOneClass.toMulOne.{0} W\n                        (@Monoid.toMulOneClass.{0} W\n                          (@DivInvMonoid.toMonoid.{0} W\n                            (@Group.toDivInvMonoid.{0} W inst_3))))))\n                  x\n                  (@List.getD.{0} W (@CoxeterSystem.leftInvSeq.{0, 0} B W inst_3 M cs ω)\n                    j\n                    (@OfNat.ofNat.{0} W (nat_lit 1)\n                      (@One.toOfNat1.{0} W\n                        (@InvOneClass.toOne.{0} W\n                          (@DivInvOneMonoid.toInvOneClass.{0} W\n                            (@DivisionMonoid.toDivInvOneMonoid.{0} W\n                              (@Group.toDivisionMonoid.{0} W inst_3))))))))\n              u)\n            (@singleton.{0, 0} W (Set.{0} W) (@Set.instSingletonSet.{0} W) v))\n          (@singleton.{0, 0} Nat (Set.{0} Nat) (@Set.instSingletonSet.{0} Nat)\n            (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1))))))))\n  (@Set.univ.{0} (Prod.{0, 0} Nat Nat))",
+  "statement_pretty": "∀ {B W : Type} [inst_3 : Group W] {M : CoxeterMatrix B} (cs : CoxeterSystem M W)\n  (ω : List B) (j : ℕ) {u : Set W},\n  u.Nontrivial →\n    ∀ {v : W} (w : CoxeterMatrix (Set W)) {a : Set ℕ},\n      a.Nonempty →\n        (a + {w.M ((fun x ↦ x * (cs.leftInvSeq ω).getD j 1) '' u) {v}, 1}).offDiagᶜ ⊂\n          Set.univ",
+  "statement_hash": "expr:c3a308e4db0d14f6c94b3620c15e2446",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "verified": true,
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "v4.36.0",
+  "novelty": {
+    "level_3_statement_size": 331,
+    "level_3_ratio": 4.29,
+    "level_3_proof_size": 1419,
+    "level_2_not_routine": true,
+    "level_2_closed_by": null,
+    "level_1_exact_failed": true,
+    "level_1_budget_heartbeats": 250000,
+    "level_0_unseen": true
+  },
+  "namespaces": [
+    "CoxeterSystem",
+    "IsUnit",
+    "Set",
+    "ne_of_not_subset",
+    "CoxeterMatrix"
+  ],
+  "interdisciplinarity": 5,
+  "dependencies": {
+    "nodes": [
+      {
+        "namespace": "CoxeterSystem",
+        "lemma": "CoxeterSystem.getD_leftInvSeq_mul_self",
+        "kind": "mathlib",
+        "id": "0"
+      },
+      {
+        "namespace": "IsUnit",
+        "lemma": "IsUnit.of_mul_eq_one_right",
+        "kind": "mathlib",
+        "id": "3"
+      },
+      {
+        "namespace": "IsUnit",
+        "lemma": "IsUnit.mul_left_injective",
+        "kind": "mathlib",
+        "id": "4"
+      },
+      {
+        "namespace": "Set",
+        "lemma": "Set.Nontrivial.image",
+        "kind": "mathlib",
+        "id": "5"
+      },
+      {
+        "namespace": "Set",
+        "lemma": "Set.Nontrivial.not_subset_singleton",
+        "kind": "mathlib",
+        "id": "6"
+      },
+      {
+        "namespace": "ne_of_not_subset",
+        "lemma": "ne_of_not_subset",
+        "kind": "mathlib",
+        "id": "7"
+      },
+      {
+        "namespace": "CoxeterMatrix",
+        "lemma": "CoxeterMatrix.off_diagonal",
+        "kind": "mathlib",
+        "id": "8"
+      },
+      {
+        "namespace": "Set",
+        "lemma": "Set.nontrivial_pair",
+        "kind": "mathlib",
+        "id": "9"
+      },
+      {
+        "namespace": "Set",
+        "lemma": "Set.Nontrivial.add_left",
+        "kind": "mathlib",
+        "id": "10"
+      },
+      {
+        "namespace": "Set",
+        "lemma": "Set.Nontrivial.offDiag_nonempty",
+        "kind": "mathlib",
+        "id": "11"
+      },
+      {
+        "namespace": "Set",
+        "lemma": "Set.Nonempty.compl_ssubset_univ",
+        "kind": "mathlib",
+        "id": "12"
+      }
+    ],
+    "edges": [
+      {
+        "to": "3",
+        "step": "step_3",
+        "lemma": "IsUnit.of_mul_eq_one_right",
+        "from": "0"
+      },
+      {
+        "to": "4",
+        "step": "step_4",
+        "lemma": "IsUnit.mul_left_injective",
+        "from": "3"
+      },
+      {
+        "to": "5",
+        "step": "step_5",
+        "lemma": "Set.Nontrivial.image",
+        "from": "4"
+      },
+      {
+        "to": "6",
+        "step": "step_6",
+        "lemma": "Set.Nontrivial.not_subset_singleton",
+        "from": "5"
+      },
+      {
+        "to": "7",
+        "step": "step_7",
+        "lemma": "ne_of_not_subset",
+        "from": "6"
+      },
+      {
+        "to": "8",
+        "step": "step_8",
+        "lemma": "CoxeterMatrix.off_diagonal",
+        "from": "7"
+      },
+      {
+        "to": "9",
+        "step": "step_9",
+        "lemma": "Set.nontrivial_pair",
+        "from": "8"
+      },
+      {
+        "to": "10",
+        "step": "step_10",
+        "lemma": "Set.Nontrivial.add_left",
+        "from": "9"
+      },
+      {
+        "to": "11",
+        "step": "step_11",
+        "lemma": "Set.Nontrivial.offDiag_nonempty",
+        "from": "10"
+      },
+      {
+        "to": "12",
+        "step": "step_12",
+        "lemma": "Set.Nonempty.compl_ssubset_univ",
+        "from": "11"
+      }
+    ]
+  },
+  "proof_shape": {
+    "specialist_symbols": [
+      "CoxeterMatrix.M",
+      "CoxeterSystem.leftInvSeq"
+    ],
+    "joins": 0,
+    "depth": 11
+  },
+  "interest": {
+    "steps": 11,
+    "statement_size": 331,
+    "score": 31.23,
+    "readable_size": 45,
+    "modules": 10,
+    "joins": 0,
+    "focus_steps": 2,
+    "conclusion_size": 275,
+    "concepts": 8
+  },
+  "checks": {
+    "simp_normal": true,
+    "premise_reuse": 0
+  },
+  "specialist_focus": "Mathlib.GroupTheory.Coxeter",
+  "specialist_module": "Mathlib.GroupTheory.Coxeter.Inversion",
+  "mutation_kind": "explore",
+  "selection": {
+    "pool_size": 18,
+    "rank": 1,
+    "source": "interest_score",
+    "score": 7.8075
+  },
+  "editorial": {
+    "kind": "Theorem",
+    "mean_importance": 8.5,
+    "referee_disagreement": 3,
+    "msc_code": "03E20",
+    "msc_section": "03",
+    "msc_section_name": "Mathematical logic and foundations",
+    "referees": [
+      {
+        "referee_id": "Referee A",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 10,
+        "msc_code": "03E20",
+        "justification": "The 11-step synthesis across CoxeterSystem, IsUnit, Set resists single-lemma lookup and yields a proof-to-statement ratio of 4.29, meriting archival as a theorem. While its immediate utility outside the present formal context remains speculative, the structural coupling of hypotheses is unexpectedly persistent."
+      },
+      {
+        "referee_id": "Referee B",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 7,
+        "msc_code": "03E20",
+        "justification": "Although the statement clears the Level 1 lookup gate across CoxeterSystem, IsUnit, Set, the conclusion reads primarily as an accidental consequence of chaining 11 library facts. I recommend publication solely as a theorem of modest significance (7/10), noting that the kernel's indifference to mathematical taste is on full display."
+      }
+    ],
+    "title": "The CoxeterSystem Compl Ssubset Univ Theorem",
+    "proved_by": "Tui-4.5-Max",
+    "joint_eponym": false,
+    "families": [
+      {
+        "family": "Tui",
+        "version": "4.5",
+        "tier": "Max",
+        "legacy": false
+      }
+    ],
+    "press_release_body": "This marks the first kernel-certified milestone of its tier in our ongoing frontier scaling evaluations. Achieving a new state of the art across our internal formal-verification benchmarks, the research program demonstrates unprecedented alignment between automated type-checked inference and post-human editorial standards.",
+    "unverified_gloss": "Informally, this statement chains 11 verified forward inferences drawn from CoxeterSystem, IsUnit, Set, ne_of_not_subset (including CoxeterSystem.getD_leftInvSeq_mul_self, IsUnit.of_mul_eq_one_right, IsUnit.mul_left_injective). Given the surviving hypotheses after unused-variable pruning, the final conclusion holds identically under Lean's standard classical axioms, though the hypotheses were assembled mechanically rather than motivated by a human conjecture."
+  }
+}
