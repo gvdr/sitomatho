@@ -1,0 +1,188 @@
+{
+  "id": "AKCM-2026-0068",
+  "issue": null,
+  "generated_at": "2026-12-08T14:11:55Z",
+  "generator": "A",
+  "seed": 1796767207,
+  "steps_requested": 14,
+  "steps_taken": 6,
+  "interdisciplinary_bias": 3.3,
+  "theorem_name": "akcm_2026_0068",
+  "statement_lean": "theorem akcm_2026_0068\n    {x : ZFSet.{0}}\n    (h_2 : x.IsTransitive)\n    {u : ZFSet.{0}}\n    (h_4 : x.sUnion.IsOrdinal)\n    (h_5 : u.IsOrdinal)\n    (h_6 : @Membership.mem.{1, 1} ZFSet.{0} ZFSet.{0}\n  (@SetLike.instMembership.{1, 1} ZFSet.{0} ZFSet.{0} ZFSet.instSetLike.{0}) u x)\n    {v : ZFSet.{0}}\n    (h_8 : @Membership.mem.{1, 1} ZFSet.{0} ZFSet.{0}\n  (@SetLike.instMembership.{1, 1} ZFSet.{0} ZFSet.{0} ZFSet.instSetLike.{0}) v u) :\n    @Eq.{2} Cardinal.{0}\n  (@insert.{1, 1} ZFSet.{0} ZFSet.{0} ZFSet.instInsert.{0} x v.sUnion.sInter).card\n  (@HAdd.hAdd.{1, 1, 1} Cardinal.{0} Cardinal.{0} Cardinal.{0}\n    (@instHAdd.{1} Cardinal.{0} Cardinal.instAdd.{0}) v.sUnion.sInter.card\n    (@OfNat.ofNat.{1} Cardinal.{0} (nat_lit 1)\n      (@One.toOfNat1.{1} Cardinal.{0} Cardinal.instOne.{0})))",
+  "statement_pretty": "∀ {x : ZFSet},\n  x.IsTransitive →\n    ∀ {u : ZFSet},\n      x.sUnion.IsOrdinal →\n        u.IsOrdinal →\n          x ∈ u →\n            ∀ {v : ZFSet},\n              u ∈ v → (insert x v.sUnion.sInter).card = v.sUnion.sInter.card + 1",
+  "statement_hash": "expr:4686b7515972e3745b2278644cc7f604",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "verified": true,
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "v4.36.0",
+  "novelty": {
+    "level_3_statement_size": 111,
+    "level_3_ratio": 1.13,
+    "level_3_proof_size": 125,
+    "level_2_not_routine": true,
+    "level_2_closed_by": null,
+    "level_1_exact_failed": true,
+    "level_1_budget_heartbeats": 250000,
+    "level_0_unseen": true
+  },
+  "namespaces": [
+    "ZFSet"
+  ],
+  "interdisciplinarity": 1,
+  "dependencies": {
+    "nodes": [
+      {
+        "namespace": "ZFSet",
+        "lemma": "ZFSet.IsTransitive.sUnion_subset",
+        "kind": "mathlib",
+        "id": "0"
+      },
+      {
+        "namespace": "ZFSet",
+        "lemma": "ZFSet.notMem_of_subset",
+        "kind": "mathlib",
+        "id": "2"
+      },
+      {
+        "namespace": "ZFSet",
+        "lemma": "ZFSet.IsOrdinal.mem_of_subset_of_mem",
+        "kind": "mathlib",
+        "id": "4"
+      },
+      {
+        "namespace": "ZFSet",
+        "lemma": "ZFSet.mem_sUnion_of_mem",
+        "kind": "mathlib",
+        "id": "8"
+      },
+      {
+        "namespace": "ZFSet",
+        "lemma": "ZFSet.notMem_sInter_of_notMem",
+        "kind": "mathlib",
+        "id": "9"
+      },
+      {
+        "namespace": "ZFSet",
+        "lemma": "ZFSet.card_insert",
+        "kind": "mathlib",
+        "id": "10"
+      }
+    ],
+    "edges": [
+      {
+        "to": "2",
+        "step": "step_2",
+        "lemma": "ZFSet.notMem_of_subset",
+        "from": "0"
+      },
+      {
+        "to": "4",
+        "step": "step_4",
+        "lemma": "ZFSet.IsOrdinal.mem_of_subset_of_mem",
+        "from": "0"
+      },
+      {
+        "to": "8",
+        "step": "step_8",
+        "lemma": "ZFSet.mem_sUnion_of_mem",
+        "from": "4"
+      },
+      {
+        "to": "9",
+        "step": "step_9",
+        "lemma": "ZFSet.notMem_sInter_of_notMem",
+        "from": "8"
+      },
+      {
+        "to": "9",
+        "step": "step_9",
+        "lemma": "ZFSet.notMem_sInter_of_notMem",
+        "from": "2"
+      },
+      {
+        "to": "10",
+        "step": "step_10",
+        "lemma": "ZFSet.card_insert",
+        "from": "9"
+      }
+    ]
+  },
+  "proof_shape": {
+    "specialist_symbols": [
+      "ZFSet",
+      "ZFSet.sUnion",
+      "ZFSet.sInter",
+      "ZFSet.card",
+      "ZFSet.instInsert"
+    ],
+    "joins": 1,
+    "depth": 5
+  },
+  "interest": {
+    "steps": 6,
+    "statement_size": 111,
+    "score": 22.3,
+    "readable_size": 32,
+    "modules": 3,
+    "joins": 1,
+    "focus_steps": 6,
+    "conclusion_size": 55,
+    "concepts": 4
+  },
+  "checks": {
+    "simp_normal": true,
+    "premise_reuse": 0
+  },
+  "specialist_focus": "Mathlib.SetTheory.ZFC",
+  "specialist_module": "Mathlib.SetTheory.ZFC.Class",
+  "mutation_kind": "explore",
+  "selection": {
+    "pool_size": 18,
+    "rank": 4,
+    "source": "interest_score",
+    "score": 5.575
+  },
+  "editorial": {
+    "kind": "Lemma",
+    "mean_importance": 3.5,
+    "referee_disagreement": 3,
+    "msc_code": "03E20",
+    "msc_section": "03",
+    "msc_section_name": "Mathematical logic and foundations",
+    "referees": [
+      {
+        "referee_id": "Referee A",
+        "model": "offline-heuristic-referee",
+        "kind": "Lemma",
+        "importance": 5,
+        "msc_code": "03E20",
+        "justification": "The 6-step synthesis across ZFSet resists single-lemma lookup and yields a proof-to-statement ratio of 1.13, meriting archival as a lemma. While its immediate utility outside the present formal context remains speculative, the structural coupling of hypotheses is unexpectedly persistent."
+      },
+      {
+        "referee_id": "Referee B",
+        "model": "offline-heuristic-referee",
+        "kind": "Corollary",
+        "importance": 2,
+        "msc_code": "03E20",
+        "justification": "Although the statement clears the Level 1 lookup gate across ZFSet, the conclusion reads primarily as an accidental consequence of chaining 6 library facts. I recommend publication solely as a corollary of modest significance (2/10), noting that the kernel's indifference to mathematical taste is on full display."
+      }
+    ],
+    "title": "The ZFSet Card Insert Lemma",
+    "proved_by": "Kakapo-2.2-Turbo",
+    "joint_eponym": false,
+    "families": [
+      {
+        "family": "Kakapo",
+        "version": "2.2",
+        "tier": "Turbo",
+        "legacy": false
+      }
+    ],
+    "press_release_body": "This marks the first kernel-certified milestone of its tier in our ongoing frontier scaling evaluations. Achieving a new state of the art across our internal formal-verification benchmarks, the research program demonstrates unprecedented alignment between automated type-checked inference and post-human editorial standards.",
+    "unverified_gloss": "Informally, this statement chains 6 verified forward inferences drawn from ZFSet (including ZFSet.IsTransitive.sUnion_subset, ZFSet.notMem_of_subset, ZFSet.IsOrdinal.mem_of_subset_of_mem). Given the surviving hypotheses after unused-variable pruning, the final conclusion holds identically under Lean's standard classical axioms, though the hypotheses were assembled mechanically rather than motivated by a human conjecture."
+  }
+}

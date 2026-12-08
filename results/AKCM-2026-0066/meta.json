@@ -1,0 +1,187 @@
+{
+  "id": "AKCM-2026-0066",
+  "issue": null,
+  "generated_at": "2026-12-08T14:11:51Z",
+  "generator": "A",
+  "seed": 1796746765,
+  "steps_requested": 11,
+  "steps_taken": 6,
+  "interdisciplinary_bias": 3.5,
+  "theorem_name": "akcm_2026_0066",
+  "statement_lean": "theorem akcm_2026_0066\n    {α : Type}\n    {f : α → α}\n    {x : α}\n    {m : Nat}\n    (hm : @Function.IsPeriodicPt.{0} α f m x)\n    (n : Nat)\n    (h_7 : @LT.lt.{0} Nat instLTNat\n  (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0)))\n  (@HMul.hMul.{0, 0, 0} Nat Nat Nat (@instHMul.{0} Nat instMulNat) m n))\n    (h_8 : @Dvd.dvd.{0} Nat\n  (@semigroupDvd.{0} Nat\n    (@SemigroupWithZero.toSemigroup.{0} Nat\n      (@MonoidWithZero.toSemigroupWithZero.{0} Nat\n        (@CommMonoidWithZero.toMonoidWithZero.{0} Nat Nat.instCommMonoidWithZero))))\n  (@HPow.hPow.{0, 0, 0} Nat Nat Nat\n    (@instHPow.{0, 0} Nat Nat\n      (@NPow.toPow.{0} Nat\n        (@Monoid.toNPow.{0} Nat (@CommMonoid.toMonoid.{0} Nat Nat.instCommMonoid))))\n    (@HMul.hMul.{0, 0, 0} Nat Nat Nat (@instHMul.{0} Nat instMulNat) m n)\n    (@HMul.hMul.{0, 0, 0} Nat Nat Nat (@instHMul.{0} Nat instMulNat) m n))\n  (@HPow.hPow.{0, 0, 0} Nat Nat Nat\n    (@instHPow.{0, 0} Nat Nat\n      (@NPow.toPow.{0} Nat\n        (@Monoid.toNPow.{0} Nat (@CommMonoid.toMonoid.{0} Nat Nat.instCommMonoid))))\n    (@Function.minimalPeriod.{0} α f x) (@Function.minimalPeriod.{0} α f x))) :\n    @Associated.{0} Nat Nat.instMonoid\n  (@HPow.hPow.{0, 0, 0} Nat Nat Nat\n    (@instHPow.{0, 0} Nat Nat\n      (@NPow.toPow.{0} Nat\n        (@Monoid.toNPow.{0} Nat (@CommMonoid.toMonoid.{0} Nat Nat.instCommMonoid))))\n    (@Function.minimalPeriod.{0} α f x) (@Function.minimalPeriod.{0} α f x))\n  (@HPow.hPow.{0, 0, 0} Nat Nat Nat\n    (@instHPow.{0, 0} Nat Nat\n      (@NPow.toPow.{0} Nat\n        (@Monoid.toNPow.{0} Nat (@CommMonoid.toMonoid.{0} Nat Nat.instCommMonoid))))\n    (@HMul.hMul.{0, 0, 0} Nat Nat Nat (@instHMul.{0} Nat instMulNat) m n)\n    (@HMul.hMul.{0, 0, 0} Nat Nat Nat (@instHMul.{0} Nat instMulNat) m n))",
+  "statement_pretty": "∀ {α : Type} {f : α → α} {x : α} {m : ℕ},\n  Function.IsPeriodicPt f m x →\n    ∀ (n : ℕ),\n      0 < m * n →\n        (m * n) ^ (m * n) ∣ Function.minimalPeriod f x ^ Function.minimalPeriod f x →\n          Associated (Function.minimalPeriod f x ^ Function.minimalPeriod f x)\n            ((m * n) ^ (m * n))",
+  "statement_hash": "expr:c854a498692e35cb93ae88274d96967b",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "verified": true,
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "v4.36.0",
+  "novelty": {
+    "level_3_statement_size": 299,
+    "level_3_ratio": 23.24,
+    "level_3_proof_size": 6949,
+    "level_2_not_routine": true,
+    "level_2_closed_by": null,
+    "level_1_exact_failed": true,
+    "level_1_budget_heartbeats": 250000,
+    "level_0_unseen": true
+  },
+  "namespaces": [
+    "Function",
+    "pow_dvd_pow_of_dvd_of_le",
+    "dvd_antisymm",
+    "Associated"
+  ],
+  "interdisciplinarity": 4,
+  "dependencies": {
+    "nodes": [
+      {
+        "namespace": "Function",
+        "lemma": "Function.IsPeriodicPt.mul_const",
+        "kind": "mathlib",
+        "id": "0"
+      },
+      {
+        "namespace": "Function",
+        "lemma": "Function.IsPeriodicPt.minimalPeriod_le",
+        "kind": "mathlib",
+        "id": "1"
+      },
+      {
+        "namespace": "Function",
+        "lemma": "Function.IsPeriodicPt.minimalPeriod_dvd",
+        "kind": "mathlib",
+        "id": "7"
+      },
+      {
+        "namespace": "pow_dvd_pow_of_dvd_of_le",
+        "lemma": "pow_dvd_pow_of_dvd_of_le",
+        "kind": "mathlib",
+        "id": "8"
+      },
+      {
+        "namespace": "dvd_antisymm",
+        "lemma": "dvd_antisymm",
+        "kind": "mathlib",
+        "id": "9"
+      },
+      {
+        "namespace": "Associated",
+        "lemma": "Associated.of_eq",
+        "kind": "mathlib",
+        "id": "10"
+      }
+    ],
+    "edges": [
+      {
+        "to": "1",
+        "step": "step_1",
+        "lemma": "Function.IsPeriodicPt.minimalPeriod_le",
+        "from": "0"
+      },
+      {
+        "to": "7",
+        "step": "step_7",
+        "lemma": "Function.IsPeriodicPt.minimalPeriod_dvd",
+        "from": "0"
+      },
+      {
+        "to": "8",
+        "step": "step_8",
+        "lemma": "pow_dvd_pow_of_dvd_of_le",
+        "from": "7"
+      },
+      {
+        "to": "8",
+        "step": "step_8",
+        "lemma": "pow_dvd_pow_of_dvd_of_le",
+        "from": "1"
+      },
+      {
+        "to": "9",
+        "step": "step_9",
+        "lemma": "dvd_antisymm",
+        "from": "8"
+      },
+      {
+        "to": "10",
+        "step": "step_10",
+        "lemma": "Associated.of_eq",
+        "from": "9"
+      }
+    ]
+  },
+  "proof_shape": {
+    "specialist_symbols": [
+      "Function.minimalPeriod"
+    ],
+    "joins": 1,
+    "depth": 5
+  },
+  "interest": {
+    "steps": 6,
+    "statement_size": 299,
+    "score": 22.5,
+    "readable_size": 45,
+    "modules": 4,
+    "joins": 1,
+    "focus_steps": 3,
+    "conclusion_size": 113,
+    "concepts": 5
+  },
+  "checks": {
+    "simp_normal": true,
+    "premise_reuse": 0
+  },
+  "specialist_focus": "Mathlib.Dynamics.PeriodicPts",
+  "specialist_module": "Mathlib.Dynamics.PeriodicPts.Lemmas",
+  "mutation_kind": "explore",
+  "selection": {
+    "pool_size": 18,
+    "rank": 2,
+    "source": "interest_score",
+    "score": 5.625
+  },
+  "editorial": {
+    "kind": "Theorem",
+    "mean_importance": 7.0,
+    "referee_disagreement": 2,
+    "msc_code": "03E20",
+    "msc_section": "03",
+    "msc_section_name": "Mathematical logic and foundations",
+    "referees": [
+      {
+        "referee_id": "Referee A",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 8,
+        "msc_code": "03E20",
+        "justification": "The 6-step synthesis across Function, pow_dvd_pow_of_dvd_of_le, dvd_antisymm resists single-lemma lookup and yields a proof-to-statement ratio of 23.24, meriting archival as a theorem. While its immediate utility outside the present formal context remains speculative, the structural coupling of hypotheses is unexpectedly persistent."
+      },
+      {
+        "referee_id": "Referee B",
+        "model": "offline-heuristic-referee",
+        "kind": "Proposition",
+        "importance": 6,
+        "msc_code": "03E20",
+        "justification": "Although the statement clears the Level 1 lookup gate across Function, pow_dvd_pow_of_dvd_of_le, dvd_antisymm, the conclusion reads primarily as an accidental consequence of chaining 6 library facts. I recommend publication solely as a proposition of modest significance (6/10), noting that the kernel's indifference to mathematical taste is on full display."
+      }
+    ],
+    "title": "The Function Of Eq Theorem",
+    "proved_by": "Caldera-2.3-Lite",
+    "joint_eponym": false,
+    "families": [
+      {
+        "family": "Caldera",
+        "version": "2.3",
+        "tier": "Lite",
+        "legacy": false
+      }
+    ],
+    "press_release_body": "This marks the first kernel-certified milestone of its tier in our ongoing frontier scaling evaluations. Achieving a new state of the art across our internal formal-verification benchmarks, the research program demonstrates unprecedented alignment between automated type-checked inference and post-human editorial standards.",
+    "unverified_gloss": "Informally, this statement chains 6 verified forward inferences drawn from Function, pow_dvd_pow_of_dvd_of_le, dvd_antisymm, Associated (including Function.IsPeriodicPt.mul_const, Function.IsPeriodicPt.minimalPeriod_le, Function.IsPeriodicPt.minimalPeriod_dvd). Given the surviving hypotheses after unused-variable pruning, the final conclusion holds identically under Lean's standard classical axioms, though the hypotheses were assembled mechanically rather than motivated by a human conjecture."
+  }
+}

@@ -1,0 +1,256 @@
+{
+  "id": "AKCM-2026-0065",
+  "issue": null,
+  "generated_at": "2026-12-08T14:11:49Z",
+  "generator": "A",
+  "seed": 1796742729,
+  "steps_requested": 11,
+  "steps_taken": 11,
+  "interdisciplinary_bias": 3.5,
+  "theorem_name": "akcm_2026_0065",
+  "statement_lean": "theorem akcm_2026_0065\n    {α : Type}\n    {f : α → α}\n    {x : α}\n    {p : Nat}\n    [inst_5 : Fact (Nat.Prime p)]\n    (hper : @Function.IsPeriodicPt.{0} α f p x)\n    (hfix : Not (@Function.IsFixedPt.{0} α f x))\n    (h_8 : @Irreducible.{0} Nat Nat.instMonoid (@Function.minimalPeriod.{0} α f x))\n    {u : Nat}\n    {v : Nat}\n    (h_11 : @Dvd.dvd.{0} Nat\n  (@semigroupDvd.{0} Nat\n    (@SemigroupWithZero.toSemigroup.{0} Nat\n      (@MonoidWithZero.toSemigroupWithZero.{0} Nat\n        (@CommMonoidWithZero.toMonoidWithZero.{0} Nat Nat.instCommMonoidWithZero))))\n  p\n  (@HPow.hPow.{0, 0, 0} Nat Nat Nat\n    (@instHPow.{0, 0} Nat Nat\n      (@NPow.toPow.{0} Nat\n        (@Monoid.toNPow.{0} Nat\n          (@MonoidWithZero.toMonoid.{0} Nat\n            (@CommMonoidWithZero.toMonoidWithZero.{0} Nat\n              Nat.instCommMonoidWithZero)))))\n    u v))\n    (h_12 : @LT.lt.{0} Nat instLTNat\n  (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0)))\n  (@HMod.hMod.{0, 0, 0} Nat Nat Nat (@instHMod.{0} Nat Nat.instMod) u p))\n    (h_13 : @IsTop.{0} (Set.{0} Nat)\n  (@Preorder.toLE.{0} (Set.{0} Nat)\n    (@PartialOrder.toPreorder.{0} (Set.{0} Nat)\n      (@ConditionallyCompletePartialOrderSup.toPartialOrder.{0} (Set.{0} Nat)\n        (@ConditionallyCompletePartialOrder.toConditionallyCompletePartialOrderSup.{0}\n          (Set.{0} Nat)\n          (@ConditionallyCompleteLattice.toConditionallyCompletePartialOrder.{0}\n            (Set.{0} Nat)\n            (@CompleteLattice.toConditionallyCompleteLattice.{0} (Set.{0} Nat)\n              (@CompleteBooleanAlgebra.toCompleteLattice.{0} (Set.{0} Nat)\n                (@CompleteAtomicBooleanAlgebra.toCompleteBooleanAlgebra.{0}\n                  (Set.{0} Nat)\n                  (@Set.instCompleteAtomicBooleanAlgebra.{0} Nat)))))))))\n  (@Set.Icc.{0} Nat Nat.instPreorder\n    (@HMod.hMod.{0, 0, 0} Nat Nat Nat (@instHMod.{0} Nat Nat.instMod) u p)\n    (@Function.minimalPeriod.{0} α f x))) :\n    @IsTop.{0} (Set.{0} Nat)\n  (@Preorder.toLE.{0} (Set.{0} Nat)\n    (@PartialOrder.toPreorder.{0} (Set.{0} Nat)\n      (@ConditionallyCompletePartialOrderSup.toPartialOrder.{0} (Set.{0} Nat)\n        (@ConditionallyCompletePartialOrder.toConditionallyCompletePartialOrderSup.{0}\n          (Set.{0} Nat)\n          (@ConditionallyCompleteLattice.toConditionallyCompletePartialOrder.{0}\n            (Set.{0} Nat)\n            (@CompleteLattice.toConditionallyCompleteLattice.{0} (Set.{0} Nat)\n              (@CompleteBooleanAlgebra.toCompleteLattice.{0} (Set.{0} Nat)\n                (@CompleteAtomicBooleanAlgebra.toCompleteBooleanAlgebra.{0}\n                  (Set.{0} Nat) (@Set.instCompleteAtomicBooleanAlgebra.{0} Nat)))))))))\n  (@Set.Ico.{0} Nat Nat.instPreorder (@Function.minimalPeriod.{0} α f x)\n    (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat\n      (@instHAdd.{0} Nat\n        (@AddZero.toAdd.{0} Nat\n          (@AddZeroClass.toAddZero.{0} Nat\n            (@AddMonoid.toAddZeroClass.{0} Nat Nat.instAddMonoid))))\n      (@HMod.hMod.{0, 0, 0} Nat Nat Nat (@instHMod.{0} Nat Nat.instMod) u p)\n      (@HMod.hMod.{0, 0, 0} Nat Nat Nat (@instHMod.{0} Nat Nat.instMod) u p)))",
+  "statement_pretty": "∀ {α : Type} {f : α → α} {x : α} {p : ℕ} [inst_5 : Fact (Nat.Prime p)],\n  Function.IsPeriodicPt f p x →\n    ¬Function.IsFixedPt f x →\n      Irreducible (Function.minimalPeriod f x) →\n        ∀ {u v : ℕ},\n          p ∣ u ^ v →\n            0 < u % p →\n              IsTop (Set.Icc (u % p) (Function.minimalPeriod f x)) →\n                IsTop (Set.Ico (Function.minimalPeriod f x) (u % p + u % p))",
+  "statement_hash": "expr:54952f23456521a9313f2a5425280c99",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "verified": true,
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "v4.36.0",
+  "novelty": {
+    "level_3_statement_size": 371,
+    "level_3_ratio": 7.42,
+    "level_3_proof_size": 2753,
+    "level_2_not_routine": true,
+    "level_2_closed_by": null,
+    "level_1_exact_failed": true,
+    "level_1_budget_heartbeats": 250000,
+    "level_0_unseen": true
+  },
+  "namespaces": [
+    "Function",
+    "Associated",
+    "Irreducible",
+    "Prime",
+    "lt_add_of_le_of_pos",
+    "Set",
+    "IsTop"
+  ],
+  "interdisciplinarity": 7,
+  "dependencies": {
+    "nodes": [
+      {
+        "namespace": "Function",
+        "lemma": "Function.minimalPeriod_eq_prime",
+        "kind": "mathlib",
+        "id": "0"
+      },
+      {
+        "namespace": "Associated",
+        "lemma": "Associated.of_eq",
+        "kind": "mathlib",
+        "id": "1"
+      },
+      {
+        "namespace": "Associated",
+        "lemma": "Associated.irreducible",
+        "kind": "mathlib",
+        "id": "2"
+      },
+      {
+        "namespace": "Irreducible",
+        "lemma": "Irreducible.prime",
+        "kind": "mathlib",
+        "id": "3"
+      },
+      {
+        "namespace": "Prime",
+        "lemma": "Prime.dvd_of_dvd_pow",
+        "kind": "mathlib",
+        "id": "4"
+      },
+      {
+        "namespace": "Function",
+        "lemma": "Function.IsPeriodicPt.trans_dvd",
+        "kind": "mathlib",
+        "id": "5"
+      },
+      {
+        "namespace": "Function",
+        "lemma": "Function.IsPeriodicPt.mod",
+        "kind": "mathlib",
+        "id": "6"
+      },
+      {
+        "namespace": "Function",
+        "lemma": "Function.IsPeriodicPt.minimalPeriod_le",
+        "kind": "mathlib",
+        "id": "7"
+      },
+      {
+        "namespace": "lt_add_of_le_of_pos",
+        "lemma": "lt_add_of_le_of_pos",
+        "kind": "mathlib",
+        "id": "8"
+      },
+      {
+        "namespace": "Set",
+        "lemma": "Set.Icc_subset_Ico",
+        "kind": "mathlib",
+        "id": "9"
+      },
+      {
+        "namespace": "IsTop",
+        "lemma": "IsTop.mono",
+        "kind": "mathlib",
+        "id": "10"
+      }
+    ],
+    "edges": [
+      {
+        "to": "1",
+        "step": "step_1",
+        "lemma": "Associated.of_eq",
+        "from": "0"
+      },
+      {
+        "to": "2",
+        "step": "step_2",
+        "lemma": "Associated.irreducible",
+        "from": "1"
+      },
+      {
+        "to": "3",
+        "step": "step_3",
+        "lemma": "Irreducible.prime",
+        "from": "2"
+      },
+      {
+        "to": "4",
+        "step": "step_4",
+        "lemma": "Prime.dvd_of_dvd_pow",
+        "from": "3"
+      },
+      {
+        "to": "5",
+        "step": "step_5",
+        "lemma": "Function.IsPeriodicPt.trans_dvd",
+        "from": "4"
+      },
+      {
+        "to": "6",
+        "step": "step_6",
+        "lemma": "Function.IsPeriodicPt.mod",
+        "from": "5"
+      },
+      {
+        "to": "7",
+        "step": "step_7",
+        "lemma": "Function.IsPeriodicPt.minimalPeriod_le",
+        "from": "6"
+      },
+      {
+        "to": "8",
+        "step": "step_8",
+        "lemma": "lt_add_of_le_of_pos",
+        "from": "7"
+      },
+      {
+        "to": "9",
+        "step": "step_9",
+        "lemma": "Set.Icc_subset_Ico",
+        "from": "8"
+      },
+      {
+        "to": "9",
+        "step": "step_9",
+        "lemma": "Set.Icc_subset_Ico",
+        "from": "7"
+      },
+      {
+        "to": "10",
+        "step": "step_10",
+        "lemma": "IsTop.mono",
+        "from": "9"
+      }
+    ]
+  },
+  "proof_shape": {
+    "specialist_symbols": [
+      "Function.minimalPeriod"
+    ],
+    "joins": 0,
+    "depth": 11
+  },
+  "interest": {
+    "steps": 11,
+    "statement_size": 371,
+    "score": 33.05,
+    "readable_size": 49,
+    "modules": 7,
+    "joins": 0,
+    "focus_steps": 4,
+    "conclusion_size": 133,
+    "concepts": 9
+  },
+  "checks": {
+    "simp_normal": true,
+    "premise_reuse": 0
+  },
+  "specialist_focus": "Mathlib.Dynamics.PeriodicPts",
+  "specialist_module": "Mathlib.Dynamics.PeriodicPts.Lemmas",
+  "mutation_kind": "explore",
+  "selection": {
+    "pool_size": 18,
+    "rank": 1,
+    "source": "interest_score",
+    "score": 8.2625
+  },
+  "editorial": {
+    "kind": "Theorem",
+    "mean_importance": 8.5,
+    "referee_disagreement": 1,
+    "msc_code": "11A41",
+    "msc_section": "11",
+    "msc_section_name": "Number theory",
+    "referees": [
+      {
+        "referee_id": "Referee A",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 8,
+        "msc_code": "11A41",
+        "justification": "The 11-step synthesis across Function, Associated, Irreducible resists single-lemma lookup and yields a proof-to-statement ratio of 7.42, meriting archival as a theorem. While its immediate utility outside the present formal context remains speculative, the structural coupling of hypotheses is unexpectedly persistent."
+      },
+      {
+        "referee_id": "Referee B",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 9,
+        "msc_code": "11A41",
+        "justification": "Although the statement clears the Level 1 lookup gate across Function, Associated, Irreducible, the conclusion reads primarily as an accidental consequence of chaining 11 library facts. I recommend publication solely as a theorem of modest significance (9/10), noting that the kernel's indifference to mathematical taste is on full display."
+      }
+    ],
+    "title": "The Primality Persistence Inequality",
+    "proved_by": "Heliodor-1.4-Ultra & Quetzal-4.2-Max",
+    "joint_eponym": true,
+    "families": [
+      {
+        "family": "Heliodor",
+        "version": "1.4",
+        "tier": "Ultra",
+        "legacy": false
+      },
+      {
+        "family": "Quetzal",
+        "version": "4.2",
+        "tier": "Max",
+        "legacy": false
+      }
+    ],
+    "press_release_body": "This marks the first kernel-certified milestone of its tier in our ongoing frontier scaling evaluations. Achieving a new state of the art across our internal formal-verification benchmarks, the research program demonstrates unprecedented alignment between automated type-checked inference and post-human editorial standards.",
+    "unverified_gloss": "Informally, this statement chains 11 verified forward inferences drawn from Function, Associated, Irreducible, Prime (including Function.minimalPeriod_eq_prime, Associated.of_eq, Associated.irreducible). Given the surviving hypotheses after unused-variable pruning, the final conclusion holds identically under Lean's standard classical axioms, though the hypotheses were assembled mechanically rather than motivated by a human conjecture."
+  }
+}

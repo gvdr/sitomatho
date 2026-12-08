@@ -1,0 +1,231 @@
+{
+  "id": "AKCM-2026-0069",
+  "issue": null,
+  "generated_at": "2026-12-08T14:11:57Z",
+  "generator": "A",
+  "seed": 1796829372,
+  "steps_requested": 12,
+  "steps_taken": 9,
+  "interdisciplinary_bias": 2.7,
+  "theorem_name": "akcm_2026_0069",
+  "statement_lean": "theorem akcm_2026_0069\n    {K : Type}\n    {L : Type}\n    [inst_3 : Field.{0} K]\n    [inst_4 : Field.{0} L]\n    [inst_5 : @Algebra.{0, 0} K L\n  (@Semifield.toCommSemiring.{0} K (@Field.toSemifield.{0} K inst_3))\n  (@CommSemiring.toSemiring.{0} L\n    (@Semifield.toCommSemiring.{0} L (@Field.toSemifield.{0} L inst_4)))]\n    (S : @IntermediateField.{0, 0} K L inst_3 inst_4 inst_5)\n    {x : L}\n    (hx : @Membership.mem.{0, 0} L (@IntermediateField.{0, 0} K L inst_3 inst_4 inst_5)\n  (@SetLike.instMembership.{0, 0}\n    (@IntermediateField.{0, 0} K L inst_3 inst_4 inst_5) L\n    (@IntermediateField.instSetLike.{0, 0} K L inst_3 inst_4 inst_5))\n  S x)\n    (u : Int)\n    (v : NNRat)\n    {w : Set.{0} L}\n    (h_12 : @LT.lt.{0} (Set.{0} L)\n  (@Preorder.toLT.{0} (Set.{0} L)\n    (@PartialOrder.toPreorder.{0} (Set.{0} L)\n      (@ChainCompletePartialOrder.toPartialOrder.{0} (Set.{0} L)\n        (@ChainCompletePartialOrder.instOfCompleteLattice.{0} (Set.{0} L)\n          (@CompleteBooleanAlgebra.toCompleteLattice.{0} (Set.{0} L)\n            (@CompleteAtomicBooleanAlgebra.toCompleteBooleanAlgebra.{0} (Set.{0} L)\n              (@Set.instCompleteAtomicBooleanAlgebra.{0} L)))))))\n  (@SetLike.coe.{0, 0} (@IntermediateField.{0, 0} K L inst_3 inst_4 inst_5) L\n    (@IntermediateField.instSetLike.{0, 0} K L inst_3 inst_4 inst_5) S)\n  w)\n    {a : Set.{0} L} :\n    @Set.InjOn.{0, 0} (Set.{0} (Set.{0} (Set.{0} L))) (Set.{0} (Set.{0} (Set.{0} L)))\n  (@Set.image.{0, 0} (Set.{0} (Set.{0} L)) (Set.{0} (Set.{0} L))\n    (@insert.{0, 0} (Set.{0} L) (Set.{0} (Set.{0} L)) (@Set.instInsert.{0} (Set.{0} L))\n      w))\n  (@Set.powerset.{0} (Set.{0} (Set.{0} L))\n    (@Set.powerset.{0} (Set.{0} L)\n      (@Set.Icc.{0} (Set.{0} L)\n        (@PartialOrder.toPreorder.{0} (Set.{0} L)\n          (@ChainCompletePartialOrder.toPartialOrder.{0} (Set.{0} L)\n            (@ChainCompletePartialOrder.instOfCompleteLattice.{0} (Set.{0} L)\n              (@CompleteBooleanAlgebra.toCompleteLattice.{0} (Set.{0} L)\n                (@CompleteAtomicBooleanAlgebra.toCompleteBooleanAlgebra.{0} (Set.{0} L)\n                  (@Set.instCompleteAtomicBooleanAlgebra.{0} L))))))\n        a\n        (@HVAdd.hVAdd.{0, 0, 0} L (Set.{0} L) (Set.{0} L)\n          (@instHVAdd.{0, 0} L (Set.{0} L)\n            (@Set.vaddSet.{0, 0} L L\n              (@instVAddOfAdd.{0} L\n                (@AddZero.toAdd.{0} L\n                  (@AddZeroClass.toAddZero.{0} L\n                    (@AddMonoid.toAddZeroClass.{0} L\n                      (@SubNegMonoid.toAddMonoid.{0} L\n                        (@AddGroup.toSubNegMonoid.{0} L\n                          (@AddGroupWithOne.toAddGroup.{0} L\n                            (@Ring.toAddGroupWithOne.{0} L\n                              (@DivisionRing.toRing.{0} L\n                                (@Field.toDivisionRing.{0} L inst_4))))))))))))\n          (@HSMul.hSMul.{0, 0, 0} NNRat L L\n            (@instHSMul.{0, 0} NNRat L\n              (@NNRat.smulDivisionSemiring.{0} L\n                (@DivisionRing.toDivisionSemiring.{0} L\n                  (@Field.toDivisionRing.{0} L inst_4))))\n            v\n            (@HAdd.hAdd.{0, 0, 0} L L L\n              (@instHAdd.{0} L\n                (@Distrib.toAdd.{0} L\n                  (@instDistribOfSemiring.{0} L\n                    (@CommSemiring.toSemiring.{0} L\n                      (@Semifield.toCommSemiring.{0} L\n                        (@Field.toSemifield.{0} L inst_4))))))\n              (@HPow.hPow.{0, 0, 0} L Int L\n                (@instHPow.{0, 0} L Int\n                  (@ZPow.toPow.{0} L\n                    (@DivInvMonoid.toZPow.{0} L\n                      (@DivisionRing.toDivInvMonoid.{0} L\n                        (@Field.toDivisionRing.{0} L inst_4)))))\n                (@Neg.neg.{0} L\n                  (@NegZeroClass.toNeg.{0} L\n                    (@SubNegZeroMonoid.toNegZeroClass.{0} L\n                      (@SubtractionMonoid.toSubNegZeroMonoid.{0} L\n                        (@SubtractionCommMonoid.toSubtractionMonoid.{0} L\n                          (@AddCommGroup.toDivisionAddCommMonoid.{0} L\n                            (@Ring.toAddCommGroup.{0} L\n                              (@DivisionRing.toRing.{0} L\n                                (@Field.toDivisionRing.{0} L inst_4))))))))\n                  x)\n                u)\n              (@Neg.neg.{0} L\n                (@NegZeroClass.toNeg.{0} L\n                  (@SubNegZeroMonoid.toNegZeroClass.{0} L\n                    (@SubtractionMonoid.toSubNegZeroMonoid.{0} L\n                      (@SubtractionCommMonoid.toSubtractionMonoid.{0} L\n                        (@AddCommGroup.toDivisionAddCommMonoid.{0} L\n                          (@Ring.toAddCommGroup.{0} L\n                            (@DivisionRing.toRing.{0} L\n                              (@Field.toDivisionRing.{0} L inst_4))))))))\n                x)))\n          (@SetLike.coe.{0, 0} (@IntermediateField.{0, 0} K L inst_3 inst_4 inst_5) L\n            (@IntermediateField.instSetLike.{0, 0} K L inst_3 inst_4 inst_5) S)))))",
+  "statement_pretty": "∀ {K L : Type} [inst_3 : Field K] [inst_4 : Field L] [inst_5 : Algebra K L]\n  (S : IntermediateField K L) {x : L},\n  x ∈ S →\n    ∀ (u : ℤ) (v : ℚ≥0) {w : Set L},\n      ↑S ⊂ w →\n        ∀ {a : Set L},\n          Set.InjOn (Set.image (insert w)) (𝒫 𝒫 Set.Icc a (v • ((-x) ^ u + -x) +ᵥ ↑S))",
+  "statement_hash": "expr:6f5181b61d0d814bba8e42897fbc615b",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "verified": true,
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "v4.36.0",
+  "novelty": {
+    "level_3_statement_size": 577,
+    "level_3_ratio": 3.97,
+    "level_3_proof_size": 2289,
+    "level_2_not_routine": true,
+    "level_2_closed_by": null,
+    "level_1_exact_failed": true,
+    "level_1_budget_heartbeats": 250000,
+    "level_0_unseen": true
+  },
+  "namespaces": [
+    "IntermediateField",
+    "SubfieldClass",
+    "vadd_coe_set",
+    "ssubset_of_eq_of_ssubset",
+    "Set"
+  ],
+  "interdisciplinarity": 5,
+  "dependencies": {
+    "nodes": [
+      {
+        "namespace": "IntermediateField",
+        "lemma": "IntermediateField.neg_mem",
+        "kind": "mathlib",
+        "id": "0"
+      },
+      {
+        "namespace": "IntermediateField",
+        "lemma": "IntermediateField.pow_mem",
+        "kind": "mathlib",
+        "id": "1"
+      },
+      {
+        "namespace": "IntermediateField",
+        "lemma": "IntermediateField.add_mem",
+        "kind": "mathlib",
+        "id": "4"
+      },
+      {
+        "namespace": "SubfieldClass",
+        "lemma": "SubfieldClass.nnqsmul_mem",
+        "kind": "mathlib",
+        "id": "6"
+      },
+      {
+        "namespace": "vadd_coe_set",
+        "lemma": "vadd_coe_set",
+        "kind": "mathlib",
+        "id": "7"
+      },
+      {
+        "namespace": "ssubset_of_eq_of_ssubset",
+        "lemma": "ssubset_of_eq_of_ssubset",
+        "kind": "mathlib",
+        "id": "8"
+      },
+      {
+        "namespace": "Set",
+        "lemma": "Set.notMem_Icc_of_gt",
+        "kind": "mathlib",
+        "id": "9"
+      },
+      {
+        "namespace": "Set",
+        "lemma": "Set.powerset_insert_injOn",
+        "kind": "mathlib",
+        "id": "10"
+      },
+      {
+        "namespace": "Set",
+        "lemma": "Set.InjOn.image",
+        "kind": "mathlib",
+        "id": "11"
+      }
+    ],
+    "edges": [
+      {
+        "to": "1",
+        "step": "step_1",
+        "lemma": "IntermediateField.pow_mem",
+        "from": "0"
+      },
+      {
+        "to": "4",
+        "step": "step_4",
+        "lemma": "IntermediateField.add_mem",
+        "from": "1"
+      },
+      {
+        "to": "4",
+        "step": "step_4",
+        "lemma": "IntermediateField.add_mem",
+        "from": "0"
+      },
+      {
+        "to": "6",
+        "step": "step_6",
+        "lemma": "SubfieldClass.nnqsmul_mem",
+        "from": "4"
+      },
+      {
+        "to": "7",
+        "step": "step_7",
+        "lemma": "vadd_coe_set",
+        "from": "6"
+      },
+      {
+        "to": "8",
+        "step": "step_8",
+        "lemma": "ssubset_of_eq_of_ssubset",
+        "from": "7"
+      },
+      {
+        "to": "9",
+        "step": "step_9",
+        "lemma": "Set.notMem_Icc_of_gt",
+        "from": "8"
+      },
+      {
+        "to": "10",
+        "step": "step_10",
+        "lemma": "Set.powerset_insert_injOn",
+        "from": "9"
+      },
+      {
+        "to": "11",
+        "step": "step_11",
+        "lemma": "Set.InjOn.image",
+        "from": "10"
+      }
+    ]
+  },
+  "proof_shape": {
+    "specialist_symbols": [
+      "IntermediateField",
+      "IntermediateField.instSetLike"
+    ],
+    "joins": 0,
+    "depth": 9
+  },
+  "interest": {
+    "steps": 9,
+    "statement_size": 577,
+    "score": 22.13,
+    "readable_size": 37,
+    "modules": 7,
+    "joins": 0,
+    "focus_steps": 3,
+    "conclusion_size": 383,
+    "concepts": 5
+  },
+  "checks": {
+    "simp_normal": true,
+    "premise_reuse": 0
+  },
+  "specialist_focus": "Mathlib.FieldTheory.IntermediateField",
+  "specialist_module": "Mathlib.FieldTheory.IntermediateField.Adjoin.Basic",
+  "mutation_kind": "drift",
+  "selection": {
+    "pool_size": 18,
+    "rank": 5,
+    "source": "interest_score",
+    "score": 5.5325
+  },
+  "editorial": {
+    "kind": "Theorem",
+    "mean_importance": 8.0,
+    "referee_disagreement": 0,
+    "msc_code": "11A05",
+    "msc_section": "11",
+    "msc_section_name": "Number theory",
+    "referees": [
+      {
+        "referee_id": "Referee A",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 8,
+        "msc_code": "11A05",
+        "justification": "The 9-step synthesis across IntermediateField, SubfieldClass, vadd_coe_set resists single-lemma lookup and yields a proof-to-statement ratio of 3.97, meriting archival as a theorem. While its immediate utility outside the present formal context remains speculative, the structural coupling of hypotheses is unexpectedly persistent."
+      },
+      {
+        "referee_id": "Referee B",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 8,
+        "msc_code": "11A05",
+        "justification": "Although the statement clears the Level 1 lookup gate across IntermediateField, SubfieldClass, vadd_coe_set, the conclusion reads primarily as an accidental consequence of chaining 9 library facts. I recommend publication solely as a theorem of modest significance (8/10), noting that the kernel's indifference to mathematical taste is on full display."
+      }
+    ],
+    "title": "The Restricted-Map Injectivity Theorem",
+    "proved_by": "Chiaroscuro-1.6-405B-preview-1123 & Tephra-1.3-Thinking",
+    "joint_eponym": true,
+    "families": [
+      {
+        "family": "Chiaroscuro",
+        "version": "1.6",
+        "tier": "405B-preview-1123",
+        "legacy": false
+      },
+      {
+        "family": "Tephra",
+        "version": "1.3",
+        "tier": "Thinking",
+        "legacy": false
+      }
+    ],
+    "press_release_body": "This marks the first kernel-certified milestone of its tier in our ongoing frontier scaling evaluations. Achieving a new state of the art across our internal formal-verification benchmarks, the research program demonstrates unprecedented alignment between automated type-checked inference and post-human editorial standards.",
+    "unverified_gloss": "Informally, this statement chains 9 verified forward inferences drawn from IntermediateField, SubfieldClass, vadd_coe_set, ssubset_of_eq_of_ssubset (including IntermediateField.neg_mem, IntermediateField.pow_mem, IntermediateField.add_mem). Given the surviving hypotheses after unused-variable pruning, the final conclusion holds identically under Lean's standard classical axioms, though the hypotheses were assembled mechanically rather than motivated by a human conjecture."
+  }
+}

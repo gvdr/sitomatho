@@ -1,0 +1,198 @@
+{
+  "id": "AKCM-2026-0067",
+  "issue": null,
+  "generated_at": "2026-12-08T14:11:53Z",
+  "generator": "A",
+  "seed": 1796770234,
+  "steps_requested": 14,
+  "steps_taken": 7,
+  "interdisciplinary_bias": 3.3,
+  "theorem_name": "akcm_2026_0067",
+  "statement_lean": "theorem akcm_2026_0067\n    (f : ZFSet.{0} → ZFSet.{0})\n    [inst_2 : ZFSet.Definable₁.{0} f]\n    (x : ZFSet.{0})\n    {y : ZFSet.{0}}\n    (h_5 : @Membership.mem.{1, 1} ZFSet.{0} ZFSet.{0}\n  (@SetLike.instMembership.{1, 1} ZFSet.{0} ZFSet.{0} ZFSet.instSetLike.{0}) x y)\n    (h_6 : (@ZFSet.image.{0} f inst_2 x).IsOrdinal) :\n    @Eq.{2} ZFSet.{0}\n  (@min.{1} ZFSet.{0} ZFSet.instMin.{0}\n    (@max.{1} ZFSet.{0} ZFSet.instMax.{0} (f y).powerset (f y))\n    (@max.{1} ZFSet.{0} ZFSet.instMax.{0} (f y).powerset (f y)).powerset)\n  (@max.{1} ZFSet.{0} ZFSet.instMax.{0} (f y).powerset (f y))",
+  "statement_pretty": "∀ (f : ZFSet → ZFSet) [inst_2 : ZFSet.Definable₁ f] (x : ZFSet) {y : ZFSet},\n  y ∈ x →\n    (ZFSet.image f x).IsOrdinal →\n      ((f y).powerset ∪ f y) ∩ ((f y).powerset ∪ f y).powerset = (f y).powerset ∪ f y",
+  "statement_hash": "expr:5657a6fb95031497ea713ed7dc3bd727",
+  "axioms": [
+    "propext",
+    "Quot.sound"
+  ],
+  "verified": true,
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "v4.36.0",
+  "novelty": {
+    "level_3_statement_size": 99,
+    "level_3_ratio": 1.81,
+    "level_3_proof_size": 179,
+    "level_2_not_routine": true,
+    "level_2_closed_by": null,
+    "level_1_exact_failed": true,
+    "level_1_budget_heartbeats": 250000,
+    "level_0_unseen": true
+  },
+  "namespaces": [
+    "ZFSet"
+  ],
+  "interdisciplinarity": 1,
+  "dependencies": {
+    "nodes": [
+      {
+        "namespace": "ZFSet",
+        "lemma": "ZFSet.image.mk",
+        "kind": "mathlib",
+        "id": "0"
+      },
+      {
+        "namespace": "ZFSet",
+        "lemma": "ZFSet.IsOrdinal.mem",
+        "kind": "mathlib",
+        "id": "6"
+      },
+      {
+        "namespace": "ZFSet",
+        "lemma": "ZFSet.IsOrdinal.isTransitive",
+        "kind": "mathlib",
+        "id": "8"
+      },
+      {
+        "namespace": "ZFSet",
+        "lemma": "ZFSet.IsTransitive.powerset",
+        "kind": "mathlib",
+        "id": "9"
+      },
+      {
+        "namespace": "ZFSet",
+        "lemma": "ZFSet.IsTransitive.union",
+        "kind": "mathlib",
+        "id": "10"
+      },
+      {
+        "namespace": "ZFSet",
+        "lemma": "ZFSet.IsTransitive.subset_powerset",
+        "kind": "mathlib",
+        "id": "11"
+      },
+      {
+        "namespace": "ZFSet",
+        "lemma": "ZFSet.inter_eq_left_of_subset",
+        "kind": "mathlib",
+        "id": "13"
+      }
+    ],
+    "edges": [
+      {
+        "to": "6",
+        "step": "step_6",
+        "lemma": "ZFSet.IsOrdinal.mem",
+        "from": "0"
+      },
+      {
+        "to": "8",
+        "step": "step_8",
+        "lemma": "ZFSet.IsOrdinal.isTransitive",
+        "from": "6"
+      },
+      {
+        "to": "9",
+        "step": "step_9",
+        "lemma": "ZFSet.IsTransitive.powerset",
+        "from": "8"
+      },
+      {
+        "to": "10",
+        "step": "step_10",
+        "lemma": "ZFSet.IsTransitive.union",
+        "from": "9"
+      },
+      {
+        "to": "10",
+        "step": "step_10",
+        "lemma": "ZFSet.IsTransitive.union",
+        "from": "8"
+      },
+      {
+        "to": "11",
+        "step": "step_11",
+        "lemma": "ZFSet.IsTransitive.subset_powerset",
+        "from": "10"
+      },
+      {
+        "to": "13",
+        "step": "step_13",
+        "lemma": "ZFSet.inter_eq_left_of_subset",
+        "from": "11"
+      }
+    ]
+  },
+  "proof_shape": {
+    "specialist_symbols": [
+      "ZFSet",
+      "ZFSet.instMin",
+      "ZFSet.instMax",
+      "ZFSet.powerset"
+    ],
+    "joins": 0,
+    "depth": 7
+  },
+  "interest": {
+    "steps": 7,
+    "statement_size": 99,
+    "score": 22.4,
+    "readable_size": 36,
+    "modules": 2,
+    "joins": 0,
+    "focus_steps": 7,
+    "conclusion_size": 59,
+    "concepts": 5
+  },
+  "checks": {
+    "simp_normal": true,
+    "premise_reuse": 0
+  },
+  "specialist_focus": "Mathlib.SetTheory.ZFC",
+  "specialist_module": "Mathlib.SetTheory.ZFC.Class",
+  "mutation_kind": "explore",
+  "selection": {
+    "pool_size": 18,
+    "rank": 3,
+    "source": "interest_score",
+    "score": 5.6
+  },
+  "editorial": {
+    "kind": "Proposition",
+    "mean_importance": 6.5,
+    "referee_disagreement": 1,
+    "msc_code": "03E20",
+    "msc_section": "03",
+    "msc_section_name": "Mathematical logic and foundations",
+    "referees": [
+      {
+        "referee_id": "Referee A",
+        "model": "offline-heuristic-referee",
+        "kind": "Proposition",
+        "importance": 7,
+        "msc_code": "03E20",
+        "justification": "The 7-step synthesis across ZFSet resists single-lemma lookup and yields a proof-to-statement ratio of 1.81, meriting archival as a proposition. While its immediate utility outside the present formal context remains speculative, the structural coupling of hypotheses is unexpectedly persistent."
+      },
+      {
+        "referee_id": "Referee B",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 6,
+        "msc_code": "03E20",
+        "justification": "Although the statement clears the Level 1 lookup gate across ZFSet, the conclusion reads primarily as an accidental consequence of chaining 7 library facts. I recommend publication solely as a theorem of modest significance (6/10), noting that the kernel's indifference to mathematical taste is on full display."
+      }
+    ],
+    "title": "The ZFSet Inter Eq Left Of Subset Proposition",
+    "proved_by": "Hoatzin-2.6-Lite",
+    "joint_eponym": false,
+    "families": [
+      {
+        "family": "Hoatzin",
+        "version": "2.6",
+        "tier": "Lite",
+        "legacy": false
+      }
+    ],
+    "press_release_body": "This marks the first kernel-certified milestone of its tier in our ongoing frontier scaling evaluations. Achieving a new state of the art across our internal formal-verification benchmarks, the research program demonstrates unprecedented alignment between automated type-checked inference and post-human editorial standards.",
+    "unverified_gloss": "Informally, this statement chains 7 verified forward inferences drawn from ZFSet (including ZFSet.image.mk, ZFSet.IsOrdinal.mem, ZFSet.IsOrdinal.isTransitive). Given the surviving hypotheses after unused-variable pruning, the final conclusion holds identically under Lean's standard classical axioms, though the hypotheses were assembled mechanically rather than motivated by a human conjecture."
+  }
+}
