@@ -1,0 +1,194 @@
+{
+  "id": "AKCM-2026-0075",
+  "issue": null,
+  "generated_at": "2026-12-09T16:10:28Z",
+  "generator": "A",
+  "seed": 1796990110,
+  "steps_requested": 12,
+  "steps_taken": 7,
+  "interdisciplinary_bias": 3.5,
+  "theorem_name": "akcm_2026_0075",
+  "statement_lean": "theorem akcm_2026_0075\n    {C : Type}\n    [inst_2 : CategoryTheory.Category.{0, 0} C]\n    {D : Type}\n    [inst_4 : CategoryTheory.Category.{0, 0} D]\n    (P : @CategoryTheory.MorphismProperty.{0, 0} D\n  (@CategoryTheory.Category.toCategoryStruct.{0, 0} D inst_4))\n    (F : @CategoryTheory.Functor.{0, 0, 0, 0} C inst_2 D inst_4)\n    (h_7 : @IsTop.{0}\n  (@CategoryTheory.MorphismProperty.{0, 0} D\n    (@CategoryTheory.Category.toCategoryStruct.{0, 0} D inst_4))\n  (@Preorder.toLE.{0}\n    (@CategoryTheory.MorphismProperty.{0, 0} D\n      (@CategoryTheory.Category.toCategoryStruct.{0, 0} D inst_4))\n    (@PartialOrder.toPreorder.{0}\n      (@CategoryTheory.MorphismProperty.{0, 0} D\n        (@CategoryTheory.Category.toCategoryStruct.{0, 0} D inst_4))\n      (@CompleteSemilatticeInf.toPartialOrder.{0}\n        (@CategoryTheory.MorphismProperty.{0, 0} D\n          (@CategoryTheory.Category.toCategoryStruct.{0, 0} D inst_4))\n        (@CompleteLattice.toCompleteSemilatticeInf.{0}\n          (@CategoryTheory.MorphismProperty.{0, 0} D\n            (@CategoryTheory.Category.toCategoryStruct.{0, 0} D inst_4))\n          (@CompleteBooleanAlgebra.toCompleteLattice.{0}\n            (@CategoryTheory.MorphismProperty.{0, 0} D\n              (@CategoryTheory.Category.toCategoryStruct.{0, 0} D inst_4))\n            (@CategoryTheory.MorphismProperty.instCompleteBooleanAlgebra.{0, 0} D\n              (@CategoryTheory.Category.toCategoryStruct.{0, 0} D inst_4)))))))\n  (@CategoryTheory.MorphismProperty.colimitsOfShape.{0, 0, 0, 0} D inst_4\n    (@CategoryTheory.MorphismProperty.map.{0, 0, 0, 0} C inst_2 D inst_4\n      (@CategoryTheory.MorphismProperty.inverseImage.{0, 0, 0, 0} C inst_2 D inst_4\n        P F)\n      F)\n    C inst_2))\n    {u : @CategoryTheory.MorphismProperty.{0, 0} D\n  (@CategoryTheory.Category.toCategoryStruct.{0, 0} D inst_4)}\n    (h_9 : @Ne.{1}\n  (@CategoryTheory.MorphismProperty.{0, 0} D\n    (@CategoryTheory.Category.toCategoryStruct.{0, 0} D inst_4))\n  u\n  (@CategoryTheory.MorphismProperty.colimitsOfShape.{0, 0, 0, 0} D inst_4\n    (@CategoryTheory.MorphismProperty.isoClosure.{0, 0} D inst_4 P) C inst_2))\n    {v : @CategoryTheory.MorphismProperty.{0, 0} D\n  (@CategoryTheory.Category.toCategoryStruct.{0, 0} D inst_4)}\n    (h_11 : @Ne.{1}\n  (Set.{0}\n    (@CategoryTheory.MorphismProperty.{0, 0} D\n      (@CategoryTheory.Category.toCategoryStruct.{0, 0} D inst_4)))\n  (@Bot.bot.{0}\n    (Set.{0}\n      (@CategoryTheory.MorphismProperty.{0, 0} D\n        (@CategoryTheory.Category.toCategoryStruct.{0, 0} D inst_4)))\n    (@OrderBot.toBot.{0}\n      (Set.{0}\n        (@CategoryTheory.MorphismProperty.{0, 0} D\n          (@CategoryTheory.Category.toCategoryStruct.{0, 0} D inst_4)))\n      (@Preorder.toLE.{0}\n        (Set.{0}\n          (@CategoryTheory.MorphismProperty.{0, 0} D\n            (@CategoryTheory.Category.toCategoryStruct.{0, 0} D inst_4)))\n        (@PartialOrder.toPreorder.{0}\n          (Set.{0}\n            (@CategoryTheory.MorphismProperty.{0, 0} D\n              (@CategoryTheory.Category.toCategoryStruct.{0, 0} D inst_4)))\n          (@SemilatticeInf.toPartialOrder.{0}\n            (Set.{0}\n              (@CategoryTheory.MorphismProperty.{0, 0} D\n                (@CategoryTheory.Category.toCategoryStruct.{0, 0} D inst_4)))\n            (@Lattice.toSemilatticeInf.{0}\n              (Set.{0}\n                (@CategoryTheory.MorphismProperty.{0, 0} D\n                  (@CategoryTheory.Category.toCategoryStruct.{0, 0} D inst_4)))\n              (@GeneralizedCoheytingAlgebra.toLattice.{0}\n                (Set.{0}\n                  (@CategoryTheory.MorphismProperty.{0, 0} D\n                    (@CategoryTheory.Category.toCategoryStruct.{0, 0} D inst_4)))\n                (@CoheytingAlgebra.toGeneralizedCoheytingAlgebra.{0}\n                  (Set.{0}\n                    (@CategoryTheory.MorphismProperty.{0, 0} D\n                      (@CategoryTheory.Category.toCategoryStruct.{0, 0} D inst_4)))\n                  (@BiheytingAlgebra.toCoheytingAlgebra.{0}\n                    (Set.{0}\n                      (@CategoryTheory.MorphismProperty.{0, 0} D\n                        (@CategoryTheory.Category.toCategoryStruct.{0, 0} D\n                          inst_4)))\n                    (@BooleanAlgebra.toBiheytingAlgebra.{0}\n                      (Set.{0}\n                        (@CategoryTheory.MorphismProperty.{0, 0} D\n                          (@CategoryTheory.Category.toCategoryStruct.{0, 0} D\n                            inst_4)))\n                      (@Set.instBooleanAlgebra.{0}\n                        (@CategoryTheory.MorphismProperty.{0, 0} D\n                          (@CategoryTheory.Category.toCategoryStruct.{0, 0} D\n                            inst_4)))))))))))\n      (@HeytingAlgebra.toOrderBot.{0}\n        (Set.{0}\n          (@CategoryTheory.MorphismProperty.{0, 0} D\n            (@CategoryTheory.Category.toCategoryStruct.{0, 0} D inst_4)))\n        (@BiheytingAlgebra.toHeytingAlgebra.{0}\n          (Set.{0}\n            (@CategoryTheory.MorphismProperty.{0, 0} D\n              (@CategoryTheory.Category.toCategoryStruct.{0, 0} D inst_4)))\n          (@BooleanAlgebra.toBiheytingAlgebra.{0}\n            (Set.{0}\n              (@CategoryTheory.MorphismProperty.{0, 0} D\n                (@CategoryTheory.Category.toCategoryStruct.{0, 0} D inst_4)))\n            (@Set.instBooleanAlgebra.{0}\n              (@CategoryTheory.MorphismProperty.{0, 0} D\n                (@CategoryTheory.Category.toCategoryStruct.{0, 0} D inst_4))))))))\n  (@Set.Icc.{0}\n    (@CategoryTheory.MorphismProperty.{0, 0} D\n      (@CategoryTheory.Category.toCategoryStruct.{0, 0} D inst_4))\n    (@PartialOrder.toPreorder.{0}\n      (@CategoryTheory.MorphismProperty.{0, 0} D\n        (@CategoryTheory.Category.toCategoryStruct.{0, 0} D inst_4))\n      (@CompleteSemilatticeInf.toPartialOrder.{0}\n        (@CategoryTheory.MorphismProperty.{0, 0} D\n          (@CategoryTheory.Category.toCategoryStruct.{0, 0} D inst_4))\n        (@CompleteLattice.toCompleteSemilatticeInf.{0}\n          (@CategoryTheory.MorphismProperty.{0, 0} D\n            (@CategoryTheory.Category.toCategoryStruct.{0, 0} D inst_4))\n          (@CompleteBooleanAlgebra.toCompleteLattice.{0}\n            (@CategoryTheory.MorphismProperty.{0, 0} D\n              (@CategoryTheory.Category.toCategoryStruct.{0, 0} D inst_4))\n            (@CategoryTheory.MorphismProperty.instCompleteBooleanAlgebra.{0, 0} D\n              (@CategoryTheory.Category.toCategoryStruct.{0, 0} D inst_4))))))\n    (@CategoryTheory.MorphismProperty.colimitsOfShape.{0, 0, 0, 0} D inst_4\n      (@CategoryTheory.MorphismProperty.isoClosure.{0, 0} D inst_4 P) C inst_2)\n    v)) :\n    @Set.Nontrivial.{0}\n  (Set.{0}\n    (@CategoryTheory.MorphismProperty.{0, 0} D\n      (@CategoryTheory.Category.toCategoryStruct.{0, 0} D inst_4)))\n  (@insert.{0, 0}\n    (Set.{0}\n      (@CategoryTheory.MorphismProperty.{0, 0} D\n        (@CategoryTheory.Category.toCategoryStruct.{0, 0} D inst_4)))\n    (Set.{0}\n      (Set.{0}\n        (@CategoryTheory.MorphismProperty.{0, 0} D\n          (@CategoryTheory.Category.toCategoryStruct.{0, 0} D inst_4))))\n    (@Set.instInsert.{0}\n      (Set.{0}\n        (@CategoryTheory.MorphismProperty.{0, 0} D\n          (@CategoryTheory.Category.toCategoryStruct.{0, 0} D inst_4))))\n    (@Bot.bot.{0}\n      (Set.{0}\n        (@CategoryTheory.MorphismProperty.{0, 0} D\n          (@CategoryTheory.Category.toCategoryStruct.{0, 0} D inst_4)))\n      (@OrderBot.toBot.{0}\n        (Set.{0}\n          (@CategoryTheory.MorphismProperty.{0, 0} D\n            (@CategoryTheory.Category.toCategoryStruct.{0, 0} D inst_4)))\n        (@Preorder.toLE.{0}\n          (Set.{0}\n            (@CategoryTheory.MorphismProperty.{0, 0} D\n              (@CategoryTheory.Category.toCategoryStruct.{0, 0} D inst_4)))\n          (@PartialOrder.toPreorder.{0}\n            (Set.{0}\n              (@CategoryTheory.MorphismProperty.{0, 0} D\n                (@CategoryTheory.Category.toCategoryStruct.{0, 0} D inst_4)))\n            (@SemilatticeInf.toPartialOrder.{0}\n              (Set.{0}\n                (@CategoryTheory.MorphismProperty.{0, 0} D\n                  (@CategoryTheory.Category.toCategoryStruct.{0, 0} D inst_4)))\n              (@Lattice.toSemilatticeInf.{0}\n                (Set.{0}\n                  (@CategoryTheory.MorphismProperty.{0, 0} D\n                    (@CategoryTheory.Category.toCategoryStruct.{0, 0} D inst_4)))\n                (@GeneralizedCoheytingAlgebra.toLattice.{0}\n                  (Set.{0}\n                    (@CategoryTheory.MorphismProperty.{0, 0} D\n                      (@CategoryTheory.Category.toCategoryStruct.{0, 0} D inst_4)))\n                  (@CoheytingAlgebra.toGeneralizedCoheytingAlgebra.{0}\n                    (Set.{0}\n                      (@CategoryTheory.MorphismProperty.{0, 0} D\n                        (@CategoryTheory.Category.toCategoryStruct.{0, 0} D inst_4)))\n                    (@BiheytingAlgebra.toCoheytingAlgebra.{0}\n                      (Set.{0}\n                        (@CategoryTheory.MorphismProperty.{0, 0} D\n                          (@CategoryTheory.Category.toCategoryStruct.{0, 0} D inst_4)))\n                      (@BooleanAlgebra.toBiheytingAlgebra.{0}\n                        (Set.{0}\n                          (@CategoryTheory.MorphismProperty.{0, 0} D\n                            (@CategoryTheory.Category.toCategoryStruct.{0, 0} D\n                              inst_4)))\n                        (@Set.instBooleanAlgebra.{0}\n                          (@CategoryTheory.MorphismProperty.{0, 0} D\n                            (@CategoryTheory.Category.toCategoryStruct.{0, 0} D\n                              inst_4)))))))))))\n        (@HeytingAlgebra.toOrderBot.{0}\n          (Set.{0}\n            (@CategoryTheory.MorphismProperty.{0, 0} D\n              (@CategoryTheory.Category.toCategoryStruct.{0, 0} D inst_4)))\n          (@BiheytingAlgebra.toHeytingAlgebra.{0}\n            (Set.{0}\n              (@CategoryTheory.MorphismProperty.{0, 0} D\n                (@CategoryTheory.Category.toCategoryStruct.{0, 0} D inst_4)))\n            (@BooleanAlgebra.toBiheytingAlgebra.{0}\n              (Set.{0}\n                (@CategoryTheory.MorphismProperty.{0, 0} D\n                  (@CategoryTheory.Category.toCategoryStruct.{0, 0} D inst_4)))\n              (@Set.instBooleanAlgebra.{0}\n                (@CategoryTheory.MorphismProperty.{0, 0} D\n                  (@CategoryTheory.Category.toCategoryStruct.{0, 0} D inst_4))))))))\n    (@singleton.{0, 0}\n      (Set.{0}\n        (@CategoryTheory.MorphismProperty.{0, 0} D\n          (@CategoryTheory.Category.toCategoryStruct.{0, 0} D inst_4)))\n      (Set.{0}\n        (Set.{0}\n          (@CategoryTheory.MorphismProperty.{0, 0} D\n            (@CategoryTheory.Category.toCategoryStruct.{0, 0} D inst_4))))\n      (@Set.instSingletonSet.{0}\n        (Set.{0}\n          (@CategoryTheory.MorphismProperty.{0, 0} D\n            (@CategoryTheory.Category.toCategoryStruct.{0, 0} D inst_4))))\n      (@Set.Ioc.{0}\n        (@CategoryTheory.MorphismProperty.{0, 0} D\n          (@CategoryTheory.Category.toCategoryStruct.{0, 0} D inst_4))\n        (@PartialOrder.toPreorder.{0}\n          (@CategoryTheory.MorphismProperty.{0, 0} D\n            (@CategoryTheory.Category.toCategoryStruct.{0, 0} D inst_4))\n          (@CompleteSemilatticeInf.toPartialOrder.{0}\n            (@CategoryTheory.MorphismProperty.{0, 0} D\n              (@CategoryTheory.Category.toCategoryStruct.{0, 0} D inst_4))\n            (@CompleteLattice.toCompleteSemilatticeInf.{0}\n              (@CategoryTheory.MorphismProperty.{0, 0} D\n                (@CategoryTheory.Category.toCategoryStruct.{0, 0} D inst_4))\n              (@CompleteBooleanAlgebra.toCompleteLattice.{0}\n                (@CategoryTheory.MorphismProperty.{0, 0} D\n                  (@CategoryTheory.Category.toCategoryStruct.{0, 0} D inst_4))\n                (@CategoryTheory.MorphismProperty.instCompleteBooleanAlgebra.{0, 0} D\n                  (@CategoryTheory.Category.toCategoryStruct.{0, 0} D inst_4))))))\n        u v)))",
+  "statement_pretty": "∀ {C : Type} [inst_2 : CategoryTheory.Category C] {D : Type}\n  [inst_4 : CategoryTheory.Category D] (P : CategoryTheory.MorphismProperty D)\n  (F : CategoryTheory.Functor C D),\n  IsTop (((P.inverseImage F).map F).colimitsOfShape C) →\n    ∀ {u : CategoryTheory.MorphismProperty D},\n      u ≠ P.isoClosure.colimitsOfShape C →\n        ∀ {v : CategoryTheory.MorphismProperty D},\n          ⊥ ≠ Set.Icc (P.isoClosure.colimitsOfShape C) v → {⊥, Set.Ioc u v}.Nontrivial",
+  "statement_hash": "expr:68de7caa9522108ed464c88417378ade",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "verified": true,
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "v4.36.0",
+  "novelty": {
+    "level_3_statement_size": 889,
+    "level_3_ratio": 1.68,
+    "level_3_proof_size": 1491,
+    "level_2_not_routine": true,
+    "level_2_closed_by": null,
+    "level_1_exact_failed": true,
+    "level_1_budget_heartbeats": 250000,
+    "level_0_unseen": true
+  },
+  "namespaces": [
+    "CategoryTheory",
+    "IsTop",
+    "Set",
+    "bot_ne_mono"
+  ],
+  "interdisciplinarity": 4,
+  "dependencies": {
+    "nodes": [
+      {
+        "namespace": "CategoryTheory",
+        "lemma": "CategoryTheory.MorphismProperty.map_inverseImage_le",
+        "kind": "mathlib",
+        "id": "0"
+      },
+      {
+        "namespace": "CategoryTheory",
+        "lemma": "CategoryTheory.MorphismProperty.colimitsOfShape_monotone",
+        "kind": "mathlib",
+        "id": "1"
+      },
+      {
+        "namespace": "IsTop",
+        "lemma": "IsTop.mono",
+        "kind": "mathlib",
+        "id": "2"
+      },
+      {
+        "namespace": "IsTop",
+        "lemma": "IsTop.lt_of_ne",
+        "kind": "mathlib",
+        "id": "3"
+      },
+      {
+        "namespace": "Set",
+        "lemma": "Set.Icc_subset_Ioc_left",
+        "kind": "mathlib",
+        "id": "4"
+      },
+      {
+        "namespace": "bot_ne_mono",
+        "lemma": "bot_ne_mono",
+        "kind": "mathlib",
+        "id": "6"
+      },
+      {
+        "namespace": "Set",
+        "lemma": "Set.nontrivial_pair",
+        "kind": "mathlib",
+        "id": "8"
+      }
+    ],
+    "edges": [
+      {
+        "to": "1",
+        "step": "step_1",
+        "lemma": "CategoryTheory.MorphismProperty.colimitsOfShape_monotone",
+        "from": "0"
+      },
+      {
+        "to": "2",
+        "step": "step_2",
+        "lemma": "IsTop.mono",
+        "from": "1"
+      },
+      {
+        "to": "3",
+        "step": "step_3",
+        "lemma": "IsTop.lt_of_ne",
+        "from": "2"
+      },
+      {
+        "to": "4",
+        "step": "step_4",
+        "lemma": "Set.Icc_subset_Ioc_left",
+        "from": "3"
+      },
+      {
+        "to": "6",
+        "step": "step_6",
+        "lemma": "bot_ne_mono",
+        "from": "4"
+      },
+      {
+        "to": "8",
+        "step": "step_8",
+        "lemma": "Set.nontrivial_pair",
+        "from": "6"
+      }
+    ]
+  },
+  "proof_shape": {
+    "specialist_symbols": [
+      "CategoryTheory.MorphismProperty",
+      "CategoryTheory.MorphismProperty.instCompleteBooleanAlgebra"
+    ],
+    "joins": 0,
+    "depth": 7
+  },
+  "interest": {
+    "steps": 7,
+    "statement_size": 889,
+    "score": 21.24,
+    "readable_size": 39,
+    "modules": 6,
+    "joins": 0,
+    "focus_steps": 2,
+    "conclusion_size": 377,
+    "concepts": 5
+  },
+  "checks": {
+    "simp_normal": true,
+    "premise_reuse": 0
+  },
+  "specialist_focus": "Mathlib.CategoryTheory.MorphismProperty",
+  "specialist_module": "Mathlib.CategoryTheory.MorphismProperty.Limits",
+  "mutation_kind": "explore",
+  "selection": {
+    "pool_size": 13,
+    "rank": 7,
+    "source": "interest_score",
+    "score": 5.31
+  },
+  "editorial": {
+    "kind": "Theorem",
+    "mean_importance": 7.0,
+    "referee_disagreement": 4,
+    "msc_code": "03E20",
+    "msc_section": "03",
+    "msc_section_name": "Mathematical logic and foundations",
+    "referees": [
+      {
+        "referee_id": "Referee A",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 9,
+        "msc_code": "03E20",
+        "justification": "The 7-step synthesis across CategoryTheory, IsTop, Set resists single-lemma lookup and yields a proof-to-statement ratio of 1.68, meriting archival as a theorem. While its immediate utility outside the present formal context remains speculative, the structural coupling of hypotheses is unexpectedly persistent."
+      },
+      {
+        "referee_id": "Referee B",
+        "model": "offline-heuristic-referee",
+        "kind": "Proposition",
+        "importance": 5,
+        "msc_code": "03E20",
+        "justification": "Although the statement clears the Level 1 lookup gate across CategoryTheory, IsTop, Set, the conclusion reads primarily as an accidental consequence of chaining 7 library facts. I recommend publication solely as a proposition of modest significance (5/10), noting that the kernel's indifference to mathematical taste is on full display."
+      }
+    ],
+    "title": "The Composed Monotonicity Theorem",
+    "proved_by": "Chiaroscuro-1.6-Pro",
+    "joint_eponym": false,
+    "families": [
+      {
+        "family": "Chiaroscuro",
+        "version": "1.6",
+        "tier": "Pro",
+        "legacy": false
+      }
+    ],
+    "press_release_body": "This marks the first kernel-certified milestone of its tier in our ongoing frontier scaling evaluations. Achieving a new state of the art across our internal formal-verification benchmarks, the research program demonstrates unprecedented alignment between automated type-checked inference and post-human editorial standards.",
+    "unverified_gloss": "Informally, this statement chains 7 verified forward inferences drawn from CategoryTheory, IsTop, Set, bot_ne_mono (including CategoryTheory.MorphismProperty.map_inverseImage_le, CategoryTheory.MorphismProperty.colimitsOfShape_monotone, IsTop.mono). Given the surviving hypotheses after unused-variable pruning, the final conclusion holds identically under Lean's standard classical axioms, though the hypotheses were assembled mechanically rather than motivated by a human conjecture."
+  }
+}

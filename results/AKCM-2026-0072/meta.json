@@ -1,0 +1,230 @@
+{
+  "id": "AKCM-2026-0072",
+  "issue": null,
+  "generated_at": "2026-12-09T16:10:23Z",
+  "generator": "A",
+  "seed": 1796834593,
+  "steps_requested": 12,
+  "steps_taken": 9,
+  "interdisciplinary_bias": 2.2,
+  "theorem_name": "akcm_2026_0072",
+  "statement_lean": "theorem akcm_2026_0072\n    {V : Type}\n    (G : SimpleGraph.{0} V)\n    {s : V}\n    {t : V}\n    [inst_5 : DecidableEq.{1} V]\n    (hn : Not (@SimpleGraph.Adj.{0} V G s t))\n    ⦃u : Sym2.{0} V⦄\n    ⦃v : Sym2.{0} V⦄\n    (h_9 : @LE.le.{0} (Sym2.{0} V)\n  (@Preorder.toLE.{0} (Sym2.{0} V)\n    (@PartialOrder.toPreorder.{0} (Sym2.{0} V) (@Sym2.instPartialOrder.{0} V)))\n  v u)\n    (h_10 : @Membership.mem.{0, 0} (Sym2.{0} V) (Set.{0} (Sym2.{0} V))\n  (@Set.instMembership.{0} (Sym2.{0} V))\n  (@lowerBounds.{0} (Sym2.{0} V)\n    (@Preorder.toLE.{0} (Sym2.{0} V)\n      (@PartialOrder.toPreorder.{0} (Sym2.{0} V) (@Sym2.instPartialOrder.{0} V)))\n    (@SimpleGraph.edgeSet.{0} V (@SimpleGraph.replaceVertex.{0} V G s t inst_5)))\n  u)\n    (h_11 : @IsLowerSet.{0} (Sym2.{0} V)\n  (@Preorder.toLE.{0} (Sym2.{0} V)\n    (@PartialOrder.toPreorder.{0} (Sym2.{0} V) (@Sym2.instPartialOrder.{0} V)))\n  (@lowerBounds.{0} (Sym2.{0} V)\n    (@Preorder.toLE.{0} (Sym2.{0} V)\n      (@PartialOrder.toPreorder.{0} (Sym2.{0} V) (@Sym2.instPartialOrder.{0} V)))\n    (@max.{0} (Set.{0} (Sym2.{0} V)) (@Set.instMax.{0} (Sym2.{0} V))\n      (@sdiff.{0} (Set.{0} (Sym2.{0} V)) (@Set.instSDiff.{0} (Sym2.{0} V))\n        (@SimpleGraph.edgeSet.{0} V G) (@SimpleGraph.incidenceSet.{0} V G t))\n      (@Set.image.{0, 0} V (Sym2.{0} V) (fun x ↦ @Sym2.mk.{0} V x t)\n        (@SimpleGraph.neighborSet.{0} V G s))))) :\n    @Ne.{1} (Set.{0} (Set.{0} (Sym2.{0} V)))\n  (@Set.Icc.{0} (Set.{0} (Sym2.{0} V))\n    (@PartialOrder.toPreorder.{0} (Set.{0} (Sym2.{0} V))\n      (@ChainCompletePartialOrder.toPartialOrder.{0} (Set.{0} (Sym2.{0} V))\n        (@ChainCompletePartialOrder.instOfCompleteLattice.{0} (Set.{0} (Sym2.{0} V))\n          (@CompleteBooleanAlgebra.toCompleteLattice.{0} (Set.{0} (Sym2.{0} V))\n            (@CompleteAtomicBooleanAlgebra.toCompleteBooleanAlgebra.{0}\n              (Set.{0} (Sym2.{0} V))\n              (@Set.instCompleteAtomicBooleanAlgebra.{0} (Sym2.{0} V)))))))\n    (@Set.Iic.{0} (Sym2.{0} V)\n      (@PartialOrder.toPreorder.{0} (Sym2.{0} V) (@Sym2.instPartialOrder.{0} V)) v)\n    (@lowerBounds.{0} (Sym2.{0} V)\n      (@Preorder.toLE.{0} (Sym2.{0} V)\n        (@PartialOrder.toPreorder.{0} (Sym2.{0} V) (@Sym2.instPartialOrder.{0} V)))\n      (@max.{0} (Set.{0} (Sym2.{0} V)) (@Set.instMax.{0} (Sym2.{0} V))\n        (@sdiff.{0} (Set.{0} (Sym2.{0} V)) (@Set.instSDiff.{0} (Sym2.{0} V))\n          (@SimpleGraph.edgeSet.{0} V G) (@SimpleGraph.incidenceSet.{0} V G t))\n        (@Set.image.{0, 0} V (Sym2.{0} V) (fun x ↦ @Sym2.mk.{0} V x t)\n          (@SimpleGraph.neighborSet.{0} V G s)))))\n  (@EmptyCollection.emptyCollection.{0} (Set.{0} (Set.{0} (Sym2.{0} V)))\n    (@Set.instEmptyCollection.{0} (Set.{0} (Sym2.{0} V))))",
+  "statement_pretty": "∀ {V : Type} (G : SimpleGraph V) {s t : V} [inst_5 : DecidableEq V],\n  ¬G.Adj s t →\n    ∀ ⦃u v : Sym2 V⦄,\n      v ≤ u →\n        u ∈ lowerBounds (G.replaceVertex s t).edgeSet →\n          IsLowerSet\n              (lowerBounds\n                (G.edgeSet \\ G.incidenceSet t ∪ (fun x ↦ s(x, t)) '' G.neighborSet s)) →\n            Set.Icc (Set.Iic v)\n                (lowerBounds\n                  (G.edgeSet \\ G.incidenceSet t ∪ (fun x ↦ s(x, t)) '' G.neighborSet s)) ≠\n              ∅",
+  "statement_hash": "expr:716ad28b450d4f0afdf7267ea9689dda",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "verified": true,
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "v4.36.0",
+  "novelty": {
+    "level_3_statement_size": 419,
+    "level_3_ratio": 6.38,
+    "level_3_proof_size": 2675,
+    "level_2_not_routine": true,
+    "level_2_closed_by": null,
+    "level_1_exact_failed": true,
+    "level_1_budget_heartbeats": 250000,
+    "level_0_unseen": true
+  },
+  "namespaces": [
+    "SimpleGraph",
+    "superset_of_eq",
+    "lowerBounds_mono",
+    "IsLowerSet",
+    "isLeast_Icc",
+    "IsLeast",
+    "Set",
+    "not_subset_of_ssuperset",
+    "ne_of_not_subset"
+  ],
+  "interdisciplinarity": 9,
+  "dependencies": {
+    "nodes": [
+      {
+        "namespace": "SimpleGraph",
+        "lemma": "SimpleGraph.edgeSet_replaceVertex_of_not_adj",
+        "kind": "mathlib",
+        "id": "0"
+      },
+      {
+        "namespace": "superset_of_eq",
+        "lemma": "superset_of_eq",
+        "kind": "mathlib",
+        "id": "1"
+      },
+      {
+        "namespace": "lowerBounds_mono",
+        "lemma": "lowerBounds_mono",
+        "kind": "mathlib",
+        "id": "2"
+      },
+      {
+        "namespace": "IsLowerSet",
+        "lemma": "IsLowerSet.Iic_subset",
+        "kind": "mathlib",
+        "id": "6"
+      },
+      {
+        "namespace": "isLeast_Icc",
+        "lemma": "isLeast_Icc",
+        "kind": "mathlib",
+        "id": "7"
+      },
+      {
+        "namespace": "IsLeast",
+        "lemma": "IsLeast.nonempty",
+        "kind": "mathlib",
+        "id": "8"
+      },
+      {
+        "namespace": "Set",
+        "lemma": "Set.Nonempty.empty_ssubset",
+        "kind": "mathlib",
+        "id": "9"
+      },
+      {
+        "namespace": "not_subset_of_ssuperset",
+        "lemma": "not_subset_of_ssuperset",
+        "kind": "mathlib",
+        "id": "10"
+      },
+      {
+        "namespace": "ne_of_not_subset",
+        "lemma": "ne_of_not_subset",
+        "kind": "mathlib",
+        "id": "11"
+      }
+    ],
+    "edges": [
+      {
+        "to": "1",
+        "step": "step_1",
+        "lemma": "superset_of_eq",
+        "from": "0"
+      },
+      {
+        "to": "2",
+        "step": "step_2",
+        "lemma": "lowerBounds_mono",
+        "from": "1"
+      },
+      {
+        "to": "6",
+        "step": "step_6",
+        "lemma": "IsLowerSet.Iic_subset",
+        "from": "2"
+      },
+      {
+        "to": "7",
+        "step": "step_7",
+        "lemma": "isLeast_Icc",
+        "from": "6"
+      },
+      {
+        "to": "8",
+        "step": "step_8",
+        "lemma": "IsLeast.nonempty",
+        "from": "7"
+      },
+      {
+        "to": "9",
+        "step": "step_9",
+        "lemma": "Set.Nonempty.empty_ssubset",
+        "from": "8"
+      },
+      {
+        "to": "10",
+        "step": "step_10",
+        "lemma": "not_subset_of_ssuperset",
+        "from": "9"
+      },
+      {
+        "to": "11",
+        "step": "step_11",
+        "lemma": "ne_of_not_subset",
+        "from": "10"
+      }
+    ]
+  },
+  "proof_shape": {
+    "specialist_symbols": [
+      "SimpleGraph.incidenceSet",
+      "SimpleGraph.neighborSet",
+      "SimpleGraph.edgeSet"
+    ],
+    "joins": 0,
+    "depth": 9
+  },
+  "interest": {
+    "steps": 9,
+    "statement_size": 419,
+    "score": 26.84,
+    "readable_size": 61,
+    "modules": 5,
+    "joins": 0,
+    "focus_steps": 1,
+    "conclusion_size": 189,
+    "concepts": 8
+  },
+  "checks": {
+    "simp_normal": true,
+    "premise_reuse": 0
+  },
+  "specialist_focus": "Mathlib.Combinatorics.SimpleGraph",
+  "specialist_module": "Mathlib.Combinatorics.SimpleGraph.Diam",
+  "mutation_kind": "explore",
+  "selection": {
+    "pool_size": 13,
+    "rank": 2,
+    "source": "interest_score",
+    "score": 6.71
+  },
+  "editorial": {
+    "kind": "Theorem",
+    "mean_importance": 9.5,
+    "referee_disagreement": 1,
+    "msc_code": "03E20",
+    "msc_section": "03",
+    "msc_section_name": "Mathematical logic and foundations",
+    "referees": [
+      {
+        "referee_id": "Referee A",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 10,
+        "msc_code": "03E20",
+        "justification": "The 9-step synthesis across SimpleGraph, superset_of_eq, lowerBounds_mono resists single-lemma lookup and yields a proof-to-statement ratio of 6.38, meriting archival as a theorem. While its immediate utility outside the present formal context remains speculative, the structural coupling of hypotheses is unexpectedly persistent."
+      },
+      {
+        "referee_id": "Referee B",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 9,
+        "msc_code": "03E20",
+        "justification": "Although the statement clears the Level 1 lookup gate across SimpleGraph, superset_of_eq, lowerBounds_mono, the conclusion reads primarily as an accidental consequence of chaining 9 library facts. I recommend publication solely as a theorem of modest significance (9/10), noting that the kernel's indifference to mathematical taste is on full display."
+      }
+    ],
+    "title": "The SimpleGraph Ne Of Not Subset Inequality",
+    "proved_by": "Sirocco-5.2-70B-Base & Gnomon-1.5-Lite",
+    "joint_eponym": true,
+    "families": [
+      {
+        "family": "Sirocco",
+        "version": "5.2",
+        "tier": "70B-Base",
+        "legacy": false
+      },
+      {
+        "family": "Gnomon",
+        "version": "1.5",
+        "tier": "Lite",
+        "legacy": false
+      }
+    ],
+    "press_release_body": "This marks the first kernel-certified milestone of its tier in our ongoing frontier scaling evaluations. Achieving a new state of the art across our internal formal-verification benchmarks, the research program demonstrates unprecedented alignment between automated type-checked inference and post-human editorial standards.",
+    "unverified_gloss": "Informally, this statement chains 9 verified forward inferences drawn from SimpleGraph, superset_of_eq, lowerBounds_mono, IsLowerSet (including SimpleGraph.edgeSet_replaceVertex_of_not_adj, superset_of_eq, lowerBounds_mono). Given the surviving hypotheses after unused-variable pruning, the final conclusion holds identically under Lean's standard classical axioms, though the hypotheses were assembled mechanically rather than motivated by a human conjecture."
+  }
+}

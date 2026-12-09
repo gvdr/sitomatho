@@ -1,0 +1,244 @@
+{
+  "id": "AKCM-2026-0071",
+  "issue": null,
+  "generated_at": "2026-12-09T16:10:21Z",
+  "generator": "A",
+  "seed": 1796837620,
+  "steps_requested": 12,
+  "steps_taken": 10,
+  "interdisciplinary_bias": 2.2,
+  "theorem_name": "akcm_2026_0071",
+  "statement_lean": "theorem akcm_2026_0071\n    {V : Type}\n    (G : SimpleGraph.{0} V)\n    (v : V)\n    (w : V)\n    {u : Set.{0} V}\n    (h_6 : @Membership.mem.{0, 0} (Set.{0} V) (Set.{0} (Set.{0} V))\n  (@Set.instMembership.{0} (Set.{0} V))\n  (⋃ i,\n    ⋃ (_ :\n      @Membership.mem.{0, 0} (Set.{0} V) (Set.{0} (Set.{0} V))\n        (@Set.instMembership.{0} (Set.{0} V))\n        (@Set.powerset.{0} V (@SimpleGraph.commonNeighbors.{0} V G v w)) i),\n      @insert.{0, 0} (Set.{0} V) (Set.{0} (Set.{0} V))\n        (@Set.instInsert.{0} (Set.{0} V)) i\n        (@singleton.{0, 0} (Set.{0} V) (Set.{0} (Set.{0} V))\n          (@Set.instSingletonSet.{0} (Set.{0} V))\n          (@insert.{0, 0} V (Set.{0} V) (@Set.instInsert.{0} V) w i)))\n  u)\n    {a : Set.{0} (Set.{0} V)}\n    (h_8 : @LE.le.{0} (Set.{0} (Set.{0} V)) (@Set.instLE.{0} (Set.{0} V)) a\n  (@Set.ofPred.{0} (Set.{0} V) fun x ↦\n    And\n      (@Membership.mem.{0, 0} (Set.{0} V) (Set.{0} (Set.{0} V))\n        (@Set.instMembership.{0} (Set.{0} V))\n        (@Set.powerset.{0} V (@SimpleGraph.commonNeighbors.{0} V G v w)) x)\n      (@Membership.mem.{0, 0} (Set.{0} V) (Set.{0} (Set.{0} V))\n        (@Set.instMembership.{0} (Set.{0} V))\n        (@insert.{0, 0} (Set.{0} V) (Set.{0} (Set.{0} V))\n          (@Set.instInsert.{0} (Set.{0} V)) x\n          (@singleton.{0, 0} (Set.{0} V) (Set.{0} (Set.{0} V))\n            (@Set.instSingletonSet.{0} (Set.{0} V))\n            (@insert.{0, 0} V (Set.{0} V) (@Set.instInsert.{0} V) w x)))\n        u)))\n    (h_9 : @Even.{0} Nat\n  (@Distrib.toAdd.{0} Nat (@instDistribOfSemiring.{0} Nat Nat.instSemiring))\n  (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat)\n    (@Set.ncard.{0} (Set.{0} V)\n      (@sdiff.{0} (Set.{0} (Set.{0} V)) (@Set.instSDiff.{0} (Set.{0} V))\n        (@Set.ofPred.{0} (Set.{0} V) fun x ↦\n          And\n            (@Membership.mem.{0, 0} (Set.{0} V) (Set.{0} (Set.{0} V))\n              (@Set.instMembership.{0} (Set.{0} V))\n              (@Set.powerset.{0} V (@SimpleGraph.commonNeighbors.{0} V G v w)) x)\n            (@Membership.mem.{0, 0} (Set.{0} V) (Set.{0} (Set.{0} V))\n              (@Set.instMembership.{0} (Set.{0} V))\n              (@insert.{0, 0} (Set.{0} V) (Set.{0} (Set.{0} V))\n                (@Set.instInsert.{0} (Set.{0} V)) x\n                (@singleton.{0, 0} (Set.{0} V) (Set.{0} (Set.{0} V))\n                  (@Set.instSingletonSet.{0} (Set.{0} V))\n                  (@insert.{0, 0} V (Set.{0} V) (@Set.instInsert.{0} V) w x)))\n              u))\n        a))\n    (@Set.ncard.{0} (Set.{0} V) a)))\n    (h_10 : autoParam.{0}\n  (@Set.Nonempty.{0} (Set.{0} V)\n    (@Set.ofPred.{0} (Set.{0} V) fun x ↦\n      And\n        (@Membership.mem.{0, 0} (Set.{0} V) (Set.{0} (Set.{0} V))\n          (@Set.instMembership.{0} (Set.{0} V))\n          (@Set.powerset.{0} V (@SimpleGraph.commonNeighbors.{0} V G v w)) x)\n        (@Membership.mem.{0, 0} (Set.{0} V) (Set.{0} (Set.{0} V))\n          (@Set.instMembership.{0} (Set.{0} V))\n          (@insert.{0, 0} (Set.{0} V) (Set.{0} (Set.{0} V))\n            (@Set.instInsert.{0} (Set.{0} V)) x\n            (@singleton.{0, 0} (Set.{0} V) (Set.{0} (Set.{0} V))\n              (@Set.instSingletonSet.{0} (Set.{0} V))\n              (@insert.{0, 0} V (Set.{0} V) (@Set.instInsert.{0} V) w x)))\n          u)))\n  Set.one_lt_ncard_of_nonempty_of_even._auto_1) :\n    @Ne.{1} Nat\n  (@Set.ncard.{0} (Set.{0} V)\n    (@Set.ofPred.{0} (Set.{0} V) fun x ↦\n      And\n        (@Membership.mem.{0, 0} (Set.{0} V) (Set.{0} (Set.{0} V))\n          (@Set.instMembership.{0} (Set.{0} V))\n          (@Set.powerset.{0} V (@SimpleGraph.commonNeighbors.{0} V G v w)) x)\n        (@Membership.mem.{0, 0} (Set.{0} V) (Set.{0} (Set.{0} V))\n          (@Set.instMembership.{0} (Set.{0} V))\n          (@insert.{0, 0} (Set.{0} V) (Set.{0} (Set.{0} V))\n            (@Set.instInsert.{0} (Set.{0} V)) x\n            (@singleton.{0, 0} (Set.{0} V) (Set.{0} (Set.{0} V))\n              (@Set.instSingletonSet.{0} (Set.{0} V))\n              (@insert.{0, 0} V (Set.{0} V) (@Set.instInsert.{0} V) w x)))\n          u)))\n  (@OfNat.ofNat.{0} Nat (nat_lit 0)\n    (@Zero.toOfNat0.{0} Nat (@MulZeroClass.toZero.{0} Nat Nat.instMulZeroClass)))",
+  "statement_pretty": "∀ {V : Type} (G : SimpleGraph V) (v w : V) {u : Set V},\n  u ∈ ⋃ i ∈ 𝒫 G.commonNeighbors v w, {i, insert w i} →\n    ∀ {a : Set (Set V)},\n      a ⊆ {x | x ∈ 𝒫 G.commonNeighbors v w ∧ u ∈ {x, insert w x}} →\n        Even\n            (({x | x ∈ 𝒫 G.commonNeighbors v w ∧ u ∈ {x, insert w x}} \\ a).ncard +\n              a.ncard) →\n          autoParam {x | x ∈ 𝒫 G.commonNeighbors v w ∧ u ∈ {x, insert w x}}.Nonempty\n              Set.one_lt_ncard_of_nonempty_of_even._auto_1 →\n            {x | x ∈ 𝒫 G.commonNeighbors v w ∧ u ∈ {x, insert w x}}.ncard ≠ 0",
+  "statement_hash": "expr:1e216aad41c79f1d3e44d45d05af38cd",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "verified": true,
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "v4.36.0",
+  "novelty": {
+    "level_3_statement_size": 771,
+    "level_3_ratio": 7.19,
+    "level_3_proof_size": 5545,
+    "level_2_not_routine": true,
+    "level_2_closed_by": null,
+    "level_1_exact_failed": true,
+    "level_1_budget_heartbeats": 250000,
+    "level_0_unseen": true
+  },
+  "namespaces": [
+    "SimpleGraph",
+    "Set",
+    "pairwiseDisjoint_unique",
+    "ExistsUnique",
+    "Eq",
+    "Even",
+    "LT"
+  ],
+  "interdisciplinarity": 7,
+  "dependencies": {
+    "nodes": [
+      {
+        "namespace": "SimpleGraph",
+        "lemma": "SimpleGraph.notMem_commonNeighbors_right",
+        "kind": "mathlib",
+        "id": "0"
+      },
+      {
+        "namespace": "Set",
+        "lemma": "Set.pairwiseDisjoint_pair_insert",
+        "kind": "mathlib",
+        "id": "1"
+      },
+      {
+        "namespace": "pairwiseDisjoint_unique",
+        "lemma": "pairwiseDisjoint_unique",
+        "kind": "mathlib",
+        "id": "2"
+      },
+      {
+        "namespace": "ExistsUnique",
+        "lemma": "ExistsUnique.setSubsingleton",
+        "kind": "mathlib",
+        "id": "3"
+      },
+      {
+        "namespace": "Set",
+        "lemma": "Set.Subsingleton.finite",
+        "kind": "mathlib",
+        "id": "4"
+      },
+      {
+        "namespace": "Set",
+        "lemma": "Set.ncard_sdiff_add_ncard_of_subset",
+        "kind": "mathlib",
+        "id": "5"
+      },
+      {
+        "namespace": "Eq",
+        "lemma": "Eq.dvd",
+        "kind": "mathlib",
+        "id": "6"
+      },
+      {
+        "namespace": "Even",
+        "lemma": "Even.trans_dvd",
+        "kind": "mathlib",
+        "id": "7"
+      },
+      {
+        "namespace": "Set",
+        "lemma": "Set.one_lt_ncard_of_nonempty_of_even",
+        "kind": "mathlib",
+        "id": "10"
+      },
+      {
+        "namespace": "LT",
+        "lemma": "LT.lt.ne_zero",
+        "kind": "mathlib",
+        "id": "11"
+      }
+    ],
+    "edges": [
+      {
+        "to": "1",
+        "step": "step_1",
+        "lemma": "Set.pairwiseDisjoint_pair_insert",
+        "from": "0"
+      },
+      {
+        "to": "2",
+        "step": "step_2",
+        "lemma": "pairwiseDisjoint_unique",
+        "from": "1"
+      },
+      {
+        "to": "3",
+        "step": "step_3",
+        "lemma": "ExistsUnique.setSubsingleton",
+        "from": "2"
+      },
+      {
+        "to": "4",
+        "step": "step_4",
+        "lemma": "Set.Subsingleton.finite",
+        "from": "3"
+      },
+      {
+        "to": "5",
+        "step": "step_5",
+        "lemma": "Set.ncard_sdiff_add_ncard_of_subset",
+        "from": "4"
+      },
+      {
+        "to": "6",
+        "step": "step_6",
+        "lemma": "Eq.dvd",
+        "from": "5"
+      },
+      {
+        "to": "7",
+        "step": "step_7",
+        "lemma": "Even.trans_dvd",
+        "from": "6"
+      },
+      {
+        "to": "10",
+        "step": "step_10",
+        "lemma": "Set.one_lt_ncard_of_nonempty_of_even",
+        "from": "7"
+      },
+      {
+        "to": "10",
+        "step": "step_10",
+        "lemma": "Set.one_lt_ncard_of_nonempty_of_even",
+        "from": "4"
+      },
+      {
+        "to": "11",
+        "step": "step_11",
+        "lemma": "LT.lt.ne_zero",
+        "from": "10"
+      }
+    ]
+  },
+  "proof_shape": {
+    "specialist_symbols": [
+      "SimpleGraph.commonNeighbors"
+    ],
+    "joins": 0,
+    "depth": 10
+  },
+  "interest": {
+    "steps": 10,
+    "statement_size": 771,
+    "score": 29.3,
+    "readable_size": 111,
+    "modules": 8,
+    "joins": 0,
+    "focus_steps": 1,
+    "conclusion_size": 145,
+    "concepts": 10
+  },
+  "checks": {
+    "simp_normal": true,
+    "premise_reuse": 0
+  },
+  "specialist_focus": "Mathlib.Combinatorics.SimpleGraph",
+  "specialist_module": "Mathlib.Combinatorics.SimpleGraph.Diam",
+  "mutation_kind": "explore",
+  "selection": {
+    "pool_size": 13,
+    "rank": 1,
+    "source": "interest_score",
+    "score": 7.325
+  },
+  "editorial": {
+    "kind": "Theorem",
+    "mean_importance": 9.5,
+    "referee_disagreement": 1,
+    "msc_code": "11A05",
+    "msc_section": "11",
+    "msc_section_name": "Number theory",
+    "referees": [
+      {
+        "referee_id": "Referee A",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 10,
+        "msc_code": "11A05",
+        "justification": "The 10-step synthesis across SimpleGraph, Set, pairwiseDisjoint_unique resists single-lemma lookup and yields a proof-to-statement ratio of 7.19, meriting archival as a theorem. While its immediate utility outside the present formal context remains speculative, the structural coupling of hypotheses is unexpectedly persistent."
+      },
+      {
+        "referee_id": "Referee B",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 9,
+        "msc_code": "11A05",
+        "justification": "Although the statement clears the Level 1 lookup gate across SimpleGraph, Set, pairwiseDisjoint_unique, the conclusion reads primarily as an accidental consequence of chaining 10 library facts. I recommend publication solely as a theorem of modest significance (9/10), noting that the kernel's indifference to mathematical taste is on full display."
+      }
+    ],
+    "title": "The SimpleGraph Ne Zero Theorem",
+    "proved_by": "Kestrel-3.6-Pro & Tephra-1.3-Thinking",
+    "joint_eponym": true,
+    "families": [
+      {
+        "family": "Kestrel",
+        "version": "3.6",
+        "tier": "Pro",
+        "legacy": false
+      },
+      {
+        "family": "Tephra",
+        "version": "1.3",
+        "tier": "Thinking",
+        "legacy": false
+      }
+    ],
+    "press_release_body": "This marks the first kernel-certified milestone of its tier in our ongoing frontier scaling evaluations. Achieving a new state of the art across our internal formal-verification benchmarks, the research program demonstrates unprecedented alignment between automated type-checked inference and post-human editorial standards.",
+    "unverified_gloss": "Informally, this statement chains 10 verified forward inferences drawn from SimpleGraph, Set, pairwiseDisjoint_unique, ExistsUnique (including SimpleGraph.notMem_commonNeighbors_right, Set.pairwiseDisjoint_pair_insert, pairwiseDisjoint_unique). Given the surviving hypotheses after unused-variable pruning, the final conclusion holds identically under Lean's standard classical axioms, though the hypotheses were assembled mechanically rather than motivated by a human conjecture."
+  }
+}

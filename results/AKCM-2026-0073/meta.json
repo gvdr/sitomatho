@@ -1,0 +1,227 @@
+{
+  "id": "AKCM-2026-0073",
+  "issue": null,
+  "generated_at": "2026-12-09T16:10:25Z",
+  "generator": "A",
+  "seed": 1797049248,
+  "steps_requested": 15,
+  "steps_taken": 9,
+  "interdisciplinary_bias": 2.5,
+  "theorem_name": "akcm_2026_0073",
+  "statement_lean": "theorem akcm_2026_0073\n    {α : Type}\n    {β : Type}\n    {γ : Type}\n    [inst_4 : MeasurableSpace.{0} α]\n    [inst_5 : MeasurableSpace.{0} β]\n    [inst_6 : MeasurableSpace.{0} γ]\n    {e : @MeasurableEquiv.{0, 0} α β inst_4 inst_5}\n    {e' : @MeasurableEquiv.{0, 0} β γ inst_5 inst_6}\n    {μa : @MeasureTheory.Measure.{0} α inst_4}\n    {μb : @MeasureTheory.Measure.{0} β inst_5}\n    {μc : @MeasureTheory.Measure.{0} γ inst_6}\n    (h : @MeasureTheory.MeasurePreserving.{0, 0} α β inst_4 inst_5\n  (@DFunLike.coe.{1, 1, 1} (@MeasurableEquiv.{0, 0} α β inst_4 inst_5) α (fun x ↦ β)\n    (@EquivLike.toFunLike.{1, 1, 1} (@MeasurableEquiv.{0, 0} α β inst_4 inst_5) α β\n      (@MeasurableEquiv.instEquivLike.{0, 0} α β inst_4 inst_5))\n    e)\n  μa μb)\n    (h' : @MeasureTheory.MeasurePreserving.{0, 0} β γ inst_5 inst_6\n  (@DFunLike.coe.{1, 1, 1} (@MeasurableEquiv.{0, 0} β γ inst_5 inst_6) β (fun x ↦ γ)\n    (@EquivLike.toFunLike.{1, 1, 1} (@MeasurableEquiv.{0, 0} β γ inst_5 inst_6) β γ\n      (@MeasurableEquiv.instEquivLike.{0, 0} β γ inst_5 inst_6))\n    e')\n  μb μc)\n    ⦃u : Set.{0} γ⦄\n    (h_15 : @Eq.{1} ENNReal\n  (@DFunLike.coe.{1, 1, 1} (@MeasureTheory.Measure.{0} γ inst_6) (Set.{0} γ)\n    (fun x ↦ ENNReal) (@MeasureTheory.Measure.instFunLike.{0} γ inst_6)\n    (@MeasureTheory.Measure.map.{0, 0} α γ inst_4 inst_6\n      (@DFunLike.coe.{1, 1, 1} (@MeasurableEquiv.{0, 0} α γ inst_4 inst_6) α\n        (fun x ↦ γ)\n        (@EquivLike.toFunLike.{1, 1, 1} (@MeasurableEquiv.{0, 0} α γ inst_4 inst_6)\n          α γ (@MeasurableEquiv.instEquivLike.{0, 0} α γ inst_4 inst_6))\n        (@MeasurableEquiv.trans.{0, 0, 0} α β γ inst_4 inst_5 inst_6 e e'))\n      μa)\n    u)\n  (@OfNat.ofNat.{0} ENNReal (nat_lit 0)\n    (@Zero.toOfNat0.{0} ENNReal ENNReal.instZero)))\n    (h_16 : @MeasureTheory.Measure.IsComplete.{0} γ inst_6\n  (@MeasureTheory.Measure.map.{0, 0} α γ inst_4 inst_6\n    (@DFunLike.coe.{1, 1, 1} (@MeasurableEquiv.{0, 0} α γ inst_4 inst_6) α\n      (fun x ↦ γ)\n      (@EquivLike.toFunLike.{1, 1, 1} (@MeasurableEquiv.{0, 0} α γ inst_4 inst_6) α\n        γ (@MeasurableEquiv.instEquivLike.{0, 0} α γ inst_4 inst_6))\n      (@MeasurableEquiv.trans.{0, 0, 0} α β γ inst_4 inst_5 inst_6 e e'))\n    μa)) :\n    @MeasureTheory.MeasurePreserving.{0, 0} γ α inst_6 inst_4\n  (@DFunLike.coe.{1, 1, 1} (@MeasurableEquiv.{0, 0} γ α inst_6 inst_4) γ (fun x ↦ α)\n    (@EquivLike.toFunLike.{1, 1, 1} (@MeasurableEquiv.{0, 0} γ α inst_6 inst_4) γ α\n      (@MeasurableEquiv.instEquivLike.{0, 0} γ α inst_6 inst_4))\n    (@MeasurableEquiv.symm.{0, 0} α γ inst_4 inst_6\n      (@MeasurableEquiv.trans.{0, 0, 0} α β γ inst_4 inst_5 inst_6 e e')))\n  (@HAdd.hAdd.{0, 0, 0} (@MeasureTheory.Measure.{0} γ inst_6)\n    (@MeasureTheory.Measure.{0} γ inst_6) (@MeasureTheory.Measure.{0} γ inst_6)\n    (@instHAdd.{0} (@MeasureTheory.Measure.{0} γ inst_6)\n      (@MeasureTheory.Measure.instAdd.{0} γ inst_6))\n    (@MeasureTheory.Measure.restrict.{0} γ inst_6 μc u) μc)\n  (@HAdd.hAdd.{0, 0, 0} (@MeasureTheory.Measure.{0} α inst_4)\n    (@MeasureTheory.Measure.{0} α inst_4) (@MeasureTheory.Measure.{0} α inst_4)\n    (@instHAdd.{0} (@MeasureTheory.Measure.{0} α inst_4)\n      (@MeasureTheory.Measure.instAdd.{0} α inst_4))\n    (@MeasureTheory.Measure.restrict.{0} α inst_4 μa\n      (@Set.preimage.{0, 0} α γ\n        (@DFunLike.coe.{1, 1, 1} (@MeasurableEquiv.{0, 0} α γ inst_4 inst_6) α\n          (fun x ↦ γ)\n          (@EquivLike.toFunLike.{1, 1, 1} (@MeasurableEquiv.{0, 0} α γ inst_4 inst_6) α\n            γ (@MeasurableEquiv.instEquivLike.{0, 0} α γ inst_4 inst_6))\n          (@MeasurableEquiv.trans.{0, 0, 0} α β γ inst_4 inst_5 inst_6 e e'))\n        u))\n    μa)",
+  "statement_pretty": "∀ {α β γ : Type} [inst_4 : MeasurableSpace α] [inst_5 : MeasurableSpace β]\n  [inst_6 : MeasurableSpace γ] {e : α ≃ᵐ β} {e' : β ≃ᵐ γ} {μa : MeasureTheory.Measure α}\n  {μb : MeasureTheory.Measure β} {μc : MeasureTheory.Measure γ},\n  MeasureTheory.MeasurePreserving (⇑e) μa μb →\n    MeasureTheory.MeasurePreserving (⇑e') μb μc →\n      ∀ ⦃u : Set γ⦄,\n        (MeasureTheory.Measure.map (⇑(e.trans e')) μa) u = 0 →\n          (MeasureTheory.Measure.map (⇑(e.trans e')) μa).IsComplete →\n            MeasureTheory.MeasurePreserving (⇑(e.trans e').symm) (μc.restrict u + μc)\n              (μa.restrict (⇑(e.trans e') ⁻¹' u) + μa)",
+  "statement_hash": "expr:524bbffc1bd844dd2f0e2b602ec5f8ed",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "verified": true,
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "v4.36.0",
+  "novelty": {
+    "level_3_statement_size": 617,
+    "level_3_ratio": 2.32,
+    "level_3_proof_size": 1429,
+    "level_2_not_routine": true,
+    "level_2_closed_by": null,
+    "level_1_exact_failed": true,
+    "level_1_budget_heartbeats": 250000,
+    "level_0_unseen": true
+  },
+  "namespaces": [
+    "MeasureTheory",
+    "Measurable"
+  ],
+  "interdisciplinarity": 2,
+  "dependencies": {
+    "nodes": [
+      {
+        "namespace": "MeasureTheory",
+        "lemma": "MeasureTheory.MeasurePreserving.trans",
+        "kind": "mathlib",
+        "id": "0"
+      },
+      {
+        "namespace": "MeasureTheory",
+        "lemma": "MeasureTheory.MeasurePreserving.measurable",
+        "kind": "mathlib",
+        "id": "2"
+      },
+      {
+        "namespace": "Measurable",
+        "lemma": "Measurable.quasiMeasurePreserving",
+        "kind": "mathlib",
+        "id": "3"
+      },
+      {
+        "namespace": "MeasureTheory",
+        "lemma": "MeasureTheory.QuasiMeasurePreserving.absolutelyContinuous",
+        "kind": "mathlib",
+        "id": "4"
+      },
+      {
+        "namespace": "MeasureTheory",
+        "lemma": "MeasureTheory.Measure.AbsolutelyContinuous.null_mono",
+        "kind": "mathlib",
+        "id": "5"
+      },
+      {
+        "namespace": "MeasureTheory",
+        "lemma": "MeasureTheory.Measure.IsComplete.out",
+        "kind": "mathlib",
+        "id": "6"
+      },
+      {
+        "namespace": "MeasureTheory",
+        "lemma": "MeasureTheory.MeasurePreserving.restrict_preimage",
+        "kind": "mathlib",
+        "id": "9"
+      },
+      {
+        "namespace": "MeasureTheory",
+        "lemma": "MeasureTheory.MeasurePreserving.add_measure",
+        "kind": "mathlib",
+        "id": "10"
+      },
+      {
+        "namespace": "MeasureTheory",
+        "lemma": "MeasureTheory.MeasurePreserving.symm",
+        "kind": "mathlib",
+        "id": "11"
+      }
+    ],
+    "edges": [
+      {
+        "to": "2",
+        "step": "step_2",
+        "lemma": "MeasureTheory.MeasurePreserving.measurable",
+        "from": "0"
+      },
+      {
+        "to": "3",
+        "step": "step_3",
+        "lemma": "Measurable.quasiMeasurePreserving",
+        "from": "2"
+      },
+      {
+        "to": "4",
+        "step": "step_4",
+        "lemma": "MeasureTheory.QuasiMeasurePreserving.absolutelyContinuous",
+        "from": "3"
+      },
+      {
+        "to": "5",
+        "step": "step_5",
+        "lemma": "MeasureTheory.Measure.AbsolutelyContinuous.null_mono",
+        "from": "4"
+      },
+      {
+        "to": "6",
+        "step": "step_6",
+        "lemma": "MeasureTheory.Measure.IsComplete.out",
+        "from": "5"
+      },
+      {
+        "to": "9",
+        "step": "step_9",
+        "lemma": "MeasureTheory.MeasurePreserving.restrict_preimage",
+        "from": "6"
+      },
+      {
+        "to": "9",
+        "step": "step_9",
+        "lemma": "MeasureTheory.MeasurePreserving.restrict_preimage",
+        "from": "0"
+      },
+      {
+        "to": "10",
+        "step": "step_10",
+        "lemma": "MeasureTheory.MeasurePreserving.add_measure",
+        "from": "9"
+      },
+      {
+        "to": "10",
+        "step": "step_10",
+        "lemma": "MeasureTheory.MeasurePreserving.add_measure",
+        "from": "0"
+      },
+      {
+        "to": "11",
+        "step": "step_11",
+        "lemma": "MeasureTheory.MeasurePreserving.symm",
+        "from": "10"
+      }
+    ]
+  },
+  "proof_shape": {
+    "specialist_symbols": [
+      "MeasureTheory.MeasurePreserving"
+    ],
+    "joins": 0,
+    "depth": 9
+  },
+  "interest": {
+    "steps": 9,
+    "statement_size": 617,
+    "score": 22.92,
+    "readable_size": 53,
+    "modules": 4,
+    "joins": 0,
+    "focus_steps": 5,
+    "conclusion_size": 241,
+    "concepts": 6
+  },
+  "checks": {
+    "simp_normal": true,
+    "premise_reuse": 0
+  },
+  "specialist_focus": "Mathlib.Dynamics.Ergodic",
+  "specialist_module": "Mathlib.Dynamics.Ergodic.MeasurePreserving",
+  "mutation_kind": "drift",
+  "selection": {
+    "pool_size": 13,
+    "rank": 5,
+    "source": "interest_score",
+    "score": 5.73
+  },
+  "editorial": {
+    "kind": "Theorem",
+    "mean_importance": 5.0,
+    "referee_disagreement": 2,
+    "msc_code": "28A05",
+    "msc_section": "28",
+    "msc_section_name": "Measure and integration",
+    "referees": [
+      {
+        "referee_id": "Referee A",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 6,
+        "msc_code": "28A05",
+        "justification": "The 9-step synthesis across MeasureTheory, Measurable resists single-lemma lookup and yields a proof-to-statement ratio of 2.32, meriting archival as a theorem. While its immediate utility outside the present formal context remains speculative, the structural coupling of hypotheses is unexpectedly persistent."
+      },
+      {
+        "referee_id": "Referee B",
+        "model": "offline-heuristic-referee",
+        "kind": "Proposition",
+        "importance": 4,
+        "msc_code": "28A05",
+        "justification": "Although the statement clears the Level 1 lookup gate across MeasureTheory, Measurable, the conclusion reads primarily as an accidental consequence of chaining 9 library facts. I recommend publication solely as a proposition of modest significance (4/10), noting that the kernel's indifference to mathematical taste is on full display."
+      }
+    ],
+    "title": "The Iterated Preimage Injectivity Theorem",
+    "proved_by": "Boreal-3.2-Thinking",
+    "joint_eponym": false,
+    "families": [
+      {
+        "family": "Boreal",
+        "version": "3.2",
+        "tier": "Thinking",
+        "legacy": false
+      }
+    ],
+    "press_release_body": "This marks the first kernel-certified milestone of its tier in our ongoing frontier scaling evaluations. Achieving a new state of the art across our internal formal-verification benchmarks, the research program demonstrates unprecedented alignment between automated type-checked inference and post-human editorial standards.",
+    "unverified_gloss": "Informally, this statement chains 9 verified forward inferences drawn from MeasureTheory, Measurable (including MeasureTheory.MeasurePreserving.trans, MeasureTheory.MeasurePreserving.measurable, Measurable.quasiMeasurePreserving). Given the surviving hypotheses after unused-variable pruning, the final conclusion holds identically under Lean's standard classical axioms, though the hypotheses were assembled mechanically rather than motivated by a human conjecture."
+  }
+}

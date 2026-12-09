@@ -6,6 +6,12 @@
       "minor": 3,
       "result_count": 2
     },
+    "Boreal": {
+      "deprecated": false,
+      "major": 3,
+      "minor": 2,
+      "result_count": 1
+    },
     "Caldera": {
       "deprecated": false,
       "major": 2,
@@ -22,13 +28,13 @@
       "deprecated": false,
       "major": 1,
       "minor": 6,
-      "result_count": 5
+      "result_count": 6
     },
     "Gnomon": {
       "deprecated": false,
       "major": 1,
       "minor": 5,
-      "result_count": 5
+      "result_count": 7
     },
     "Heliodor": {
       "deprecated": false,
@@ -52,7 +58,7 @@
       "deprecated": false,
       "major": 3,
       "minor": 6,
-      "result_count": 7
+      "result_count": 8
     },
     "Noumenon": {
       "deprecated": false,
@@ -88,7 +94,7 @@
       "deprecated": false,
       "major": 5,
       "minor": 2,
-      "result_count": 5
+      "result_count": 6
     },
     "Takahe": {
       "deprecated": false,
@@ -100,7 +106,7 @@
       "deprecated": false,
       "major": 1,
       "minor": 3,
-      "result_count": 8
+      "result_count": 9
     },
     "Tui": {
       "deprecated": false,
