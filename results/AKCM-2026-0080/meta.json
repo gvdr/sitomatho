@@ -1,0 +1,184 @@
+{
+  "id": "AKCM-2026-0080",
+  "issue": null,
+  "generated_at": "2026-12-10T17:56:56Z",
+  "generator": "A",
+  "seed": 1796943419,
+  "steps_requested": 10,
+  "steps_taken": 6,
+  "interdisciplinary_bias": 3.5,
+  "theorem_name": "akcm_2026_0080",
+  "statement_lean": "theorem akcm_2026_0080\n    {x_1 : Type}\n    [inst_2 : NontriviallyNormedField.{0} x_1]\n    {f : x_1 → x_1}\n    {g : x_1 → x_1}\n    {a : x_1}\n    (hf : @HasDerivAt.{0, 0} x_1 inst_2 x_1\n  (@Ring.toAddCommGroup.{0} x_1\n    (@DivisionRing.toRing.{0} x_1\n      (@Field.toDivisionRing.{0} x_1\n        (@NormedField.toField.{0} x_1\n          (@NontriviallyNormedField.toNormedField.{0} x_1 inst_2)))))\n  (@Semiring.toModule.{0} x_1\n    (@CommSemiring.toSemiring.{0} x_1\n      (@Semifield.toCommSemiring.{0} x_1\n        (@Field.toSemifield.{0} x_1\n          (@NormedField.toField.{0} x_1\n            (@NontriviallyNormedField.toNormedField.{0} x_1 inst_2))))))\n  (@UniformSpace.toTopologicalSpace.{0} x_1\n    (@PseudoMetricSpace.toUniformSpace.{0} x_1\n      (@SeminormedRing.toPseudoMetricSpace.{0} x_1\n        (@SeminormedCommRing.toSeminormedRing.{0} x_1\n          (@NormedCommRing.toSeminormedCommRing.{0} x_1\n            (@NormedField.toNormedCommRing.{0} x_1\n              (@NontriviallyNormedField.toNormedField.{0} x_1 inst_2)))))))\n  (@PolynormableSpace.continuousSMul.{0, 0} x_1 x_1\n    (@NontriviallyNormedField.toNormedField.{0} x_1 inst_2)\n    (@Ring.toAddCommGroup.{0} x_1\n      (@DivisionRing.toRing.{0} x_1\n        (@Field.toDivisionRing.{0} x_1\n          (@NormedField.toField.{0} x_1\n            (@NontriviallyNormedField.toNormedField.{0} x_1 inst_2)))))\n    (@Semiring.toModule.{0} x_1\n      (@CommSemiring.toSemiring.{0} x_1\n        (@Semifield.toCommSemiring.{0} x_1\n          (@Field.toSemifield.{0} x_1\n            (@NormedField.toField.{0} x_1\n              (@NontriviallyNormedField.toNormedField.{0} x_1 inst_2))))))\n    (@UniformSpace.toTopologicalSpace.{0} x_1\n      (@PseudoMetricSpace.toUniformSpace.{0} x_1\n        (@SeminormedRing.toPseudoMetricSpace.{0} x_1\n          (@SeminormedCommRing.toSeminormedRing.{0} x_1\n            (@NormedCommRing.toSeminormedCommRing.{0} x_1\n              (@NormedField.toNormedCommRing.{0} x_1\n                (@NontriviallyNormedField.toNormedField.{0} x_1 inst_2)))))))\n    (@instPolynormableSpaceOfIsNormableSpace.{0, 0} x_1 x_1\n      (@NontriviallyNormedField.toNormedField.{0} x_1 inst_2)\n      (@Ring.toAddCommGroup.{0} x_1\n        (@DivisionRing.toRing.{0} x_1\n          (@Field.toDivisionRing.{0} x_1\n            (@NormedField.toField.{0} x_1\n              (@NontriviallyNormedField.toNormedField.{0} x_1 inst_2)))))\n      (@Semiring.toModule.{0} x_1\n        (@CommSemiring.toSemiring.{0} x_1\n          (@Semifield.toCommSemiring.{0} x_1\n            (@Field.toSemifield.{0} x_1\n              (@NormedField.toField.{0} x_1\n                (@NontriviallyNormedField.toNormedField.{0} x_1 inst_2))))))\n      (@UniformSpace.toTopologicalSpace.{0} x_1\n        (@PseudoMetricSpace.toUniformSpace.{0} x_1\n          (@SeminormedRing.toPseudoMetricSpace.{0} x_1\n            (@SeminormedCommRing.toSeminormedRing.{0} x_1\n              (@NormedCommRing.toSeminormedCommRing.{0} x_1\n                (@NormedField.toNormedCommRing.{0} x_1\n                  (@NontriviallyNormedField.toNormedField.{0} x_1 inst_2)))))))\n      (@instIsNormableSpace.{0, 0} x_1 x_1\n        (@NontriviallyNormedField.toNormedField.{0} x_1 inst_2)\n        (@NonUnitalSeminormedRing.toSeminormedAddCommGroup.{0} x_1\n          (@NonUnitalSeminormedCommRing.toNonUnitalSeminormedRing.{0} x_1\n            (@SeminormedCommRing.toNonUnitalSeminormedCommRing.{0} x_1\n              (@NormedCommRing.toSeminormedCommRing.{0} x_1\n                (@NormedField.toNormedCommRing.{0} x_1\n                  (@NontriviallyNormedField.toNormedField.{0} x_1 inst_2))))))\n        (@NormedField.toNormedSpace.{0} x_1\n          (@NontriviallyNormedField.toNormedField.{0} x_1 inst_2)))))\n  f\n  (@OfNat.ofNat.{0} x_1 (nat_lit 0)\n    (@Zero.toOfNat0.{0} x_1\n      (@MulZeroClass.toZero.{0} x_1\n        (@instMulZeroClassOfSemiring.{0} x_1\n          (@CommSemiring.toSemiring.{0} x_1\n            (@Semifield.toCommSemiring.{0} x_1\n              (@Field.toSemifield.{0} x_1\n                (@NormedField.toField.{0} x_1\n                  (@NontriviallyNormedField.toNormedField.{0} x_1 inst_2)))))))))\n  (g a))\n    (hfg : @Filter.EventuallyEq.{0, 0} x_1 x_1\n  (@nhds.{0} x_1\n    (@UniformSpace.toTopologicalSpace.{0} x_1\n      (@PseudoMetricSpace.toUniformSpace.{0} x_1\n        (@SeminormedRing.toPseudoMetricSpace.{0} x_1\n          (@SeminormedCommRing.toSeminormedRing.{0} x_1\n            (@NormedCommRing.toSeminormedCommRing.{0} x_1\n              (@NormedField.toNormedCommRing.{0} x_1\n                (@NontriviallyNormedField.toNormedField.{0} x_1 inst_2)))))))\n    a)\n  (@Function.comp.{1, 1, 1} x_1 x_1 x_1 f g) (@id.{1} x_1))\n    {u : SetRel.{0, 0} x_1 x_1}\n    (h_9 : @Membership.mem.{0, 0} (SetRel.{0, 0} x_1 x_1) (Filter.{0} (Prod.{0, 0} x_1 x_1))\n  (@Filter.instMembership.{0} (Prod.{0, 0} x_1 x_1))\n  (@uniformity.{0} x_1\n    (@PseudoMetricSpace.toUniformSpace.{0} x_1\n      (@SeminormedRing.toPseudoMetricSpace.{0} x_1\n        (@SeminormedCommRing.toSeminormedRing.{0} x_1\n          (@NormedCommRing.toSeminormedCommRing.{0} x_1\n            (@NormedField.toNormedCommRing.{0} x_1\n              (@NontriviallyNormedField.toNormedField.{0} x_1 inst_2)))))))\n  u)\n    {v : Set.{0} (Prod.{0, 0} x_1 x_1)}\n    (h_11 : @Membership.mem.{0, 0} (Set.{0} (Prod.{0, 0} x_1 x_1))\n  (Filter.{0} (Prod.{0, 0} x_1 x_1))\n  (@Filter.instMembership.{0} (Prod.{0, 0} x_1 x_1))\n  (@nhdsWithin.{0} (Prod.{0, 0} x_1 x_1)\n    (@instTopologicalSpaceProd.{0, 0} x_1 x_1\n      (@UniformSpace.toTopologicalSpace.{0} x_1\n        (@PseudoMetricSpace.toUniformSpace.{0} x_1\n          (@SeminormedRing.toPseudoMetricSpace.{0} x_1\n            (@SeminormedCommRing.toSeminormedRing.{0} x_1\n              (@NormedCommRing.toSeminormedCommRing.{0} x_1\n                (@NormedField.toNormedCommRing.{0} x_1\n                  (@NontriviallyNormedField.toNormedField.{0} x_1 inst_2)))))))\n      (@UniformSpace.toTopologicalSpace.{0} x_1\n        (@PseudoMetricSpace.toUniformSpace.{0} x_1\n          (@SeminormedRing.toPseudoMetricSpace.{0} x_1\n            (@SeminormedCommRing.toSeminormedRing.{0} x_1\n              (@NormedCommRing.toSeminormedCommRing.{0} x_1\n                (@NormedField.toNormedCommRing.{0} x_1\n                  (@NontriviallyNormedField.toNormedField.{0} x_1 inst_2))))))))\n    (@Prod.mk.{0, 0} x_1 x_1\n      (@deriv.{0, 0} x_1 inst_2 x_1\n        (@Ring.toAddCommGroup.{0} x_1\n          (@DivisionRing.toRing.{0} x_1\n            (@Field.toDivisionRing.{0} x_1\n              (@NormedField.toField.{0} x_1\n                (@NontriviallyNormedField.toNormedField.{0} x_1 inst_2)))))\n        (@Semiring.toModule.{0} x_1\n          (@CommSemiring.toSemiring.{0} x_1\n            (@Semifield.toCommSemiring.{0} x_1\n              (@Field.toSemifield.{0} x_1\n                (@NormedField.toField.{0} x_1\n                  (@NontriviallyNormedField.toNormedField.{0} x_1 inst_2))))))\n        (@UniformSpace.toTopologicalSpace.{0} x_1\n          (@PseudoMetricSpace.toUniformSpace.{0} x_1\n            (@SeminormedRing.toPseudoMetricSpace.{0} x_1\n              (@SeminormedCommRing.toSeminormedRing.{0} x_1\n                (@NormedCommRing.toSeminormedCommRing.{0} x_1\n                  (@NormedField.toNormedCommRing.{0} x_1\n                    (@NontriviallyNormedField.toNormedField.{0} x_1 inst_2)))))))\n        g a)\n      (@OfNat.ofNat.{0} x_1 (nat_lit 0)\n        (@Zero.toOfNat0.{0} x_1\n          (@NegZeroClass.toZero.{0} x_1\n            (@SubNegZeroMonoid.toNegZeroClass.{0} x_1\n              (@SubtractionMonoid.toSubNegZeroMonoid.{0} x_1\n                (@SubtractionCommMonoid.toSubtractionMonoid.{0} x_1\n                  (@AddCommGroup.toDivisionAddCommMonoid.{0} x_1\n                    (@Ring.toAddCommGroup.{0} x_1\n                      (@DivisionRing.toRing.{0} x_1\n                        (@Field.toDivisionRing.{0} x_1\n                          (@NormedField.toField.{0} x_1\n                            (@NontriviallyNormedField.toNormedField.{0} x_1\n                              inst_2)))))))))))))\n    u)\n  v) :\n    @Eq.{1} (Set.{0} (Prod.{0, 0} x_1 x_1))\n  (@HMul.hMul.{0, 0, 0} (Set.{0} (Prod.{0, 0} x_1 x_1)) (Set.{0} (Prod.{0, 0} x_1 x_1))\n    (Set.{0} (Prod.{0, 0} x_1 x_1))\n    (@instHMul.{0} (Set.{0} (Prod.{0, 0} x_1 x_1))\n      (@Set.mul.{0} (Prod.{0, 0} x_1 x_1)\n        (@MulZeroClass.toMul.{0} (Prod.{0, 0} x_1 x_1)\n          (@Prod.instMulZeroClass.{0, 0} x_1 x_1\n            (@instMulZeroClassOfSemiring.{0} x_1\n              (@CommSemiring.toSemiring.{0} x_1\n                (@Semifield.toCommSemiring.{0} x_1\n                  (@Field.toSemifield.{0} x_1\n                    (@NormedField.toField.{0} x_1\n                      (@NontriviallyNormedField.toNormedField.{0} x_1 inst_2))))))\n            (@instMulZeroClassOfSemiring.{0} x_1\n              (@CommSemiring.toSemiring.{0} x_1\n                (@Semifield.toCommSemiring.{0} x_1\n                  (@Field.toSemifield.{0} x_1\n                    (@NormedField.toField.{0} x_1\n                      (@NontriviallyNormedField.toNormedField.{0} x_1 inst_2))))))))))\n    (@OfNat.ofNat.{0} (Set.{0} (Prod.{0, 0} x_1 x_1)) (nat_lit 0)\n      (@Zero.toOfNat0.{0} (Set.{0} (Prod.{0, 0} x_1 x_1))\n        (@Set.zero.{0} (Prod.{0, 0} x_1 x_1)\n          (@MulZeroClass.toZero.{0} (Prod.{0, 0} x_1 x_1)\n            (@Prod.instMulZeroClass.{0, 0} x_1 x_1\n              (@instMulZeroClassOfSemiring.{0} x_1\n                (@CommSemiring.toSemiring.{0} x_1\n                  (@Semifield.toCommSemiring.{0} x_1\n                    (@Field.toSemifield.{0} x_1\n                      (@NormedField.toField.{0} x_1\n                        (@NontriviallyNormedField.toNormedField.{0} x_1 inst_2))))))\n              (@instMulZeroClassOfSemiring.{0} x_1\n                (@CommSemiring.toSemiring.{0} x_1\n                  (@Semifield.toCommSemiring.{0} x_1\n                    (@Field.toSemifield.{0} x_1\n                      (@NormedField.toField.{0} x_1\n                        (@NontriviallyNormedField.toNormedField.{0} x_1\n                          inst_2)))))))))))\n    v)\n  (@OfNat.ofNat.{0} (Set.{0} (Prod.{0, 0} x_1 x_1)) (nat_lit 0)\n    (@Zero.toOfNat0.{0} (Set.{0} (Prod.{0, 0} x_1 x_1))\n      (@Set.zero.{0} (Prod.{0, 0} x_1 x_1)\n        (@MulZeroClass.toZero.{0} (Prod.{0, 0} x_1 x_1)\n          (@Prod.instMulZeroClass.{0, 0} x_1 x_1\n            (@instMulZeroClassOfSemiring.{0} x_1\n              (@CommSemiring.toSemiring.{0} x_1\n                (@Semifield.toCommSemiring.{0} x_1\n                  (@Field.toSemifield.{0} x_1\n                    (@NormedField.toField.{0} x_1\n                      (@NontriviallyNormedField.toNormedField.{0} x_1 inst_2))))))\n            (@instMulZeroClassOfSemiring.{0} x_1\n              (@CommSemiring.toSemiring.{0} x_1\n                (@Semifield.toCommSemiring.{0} x_1\n                  (@Field.toSemifield.{0} x_1\n                    (@NormedField.toField.{0} x_1\n                      (@NontriviallyNormedField.toNormedField.{0} x_1 inst_2)))))))))))",
+  "statement_pretty": "∀ {x_1 : Type} [inst_2 : NontriviallyNormedField x_1] {f g : x_1 → x_1} {a : x_1},\n  HasDerivAt f 0 (g a) →\n    f ∘ g =ᶠ[nhds a] id →\n      ∀ {u : SetRel x_1 x_1},\n        u ∈ uniformity x_1 →\n          ∀ {v : Set (x_1 × x_1)}, v ∈ nhdsWithin (deriv g a, 0) u → 0 * v = 0",
+  "statement_hash": "expr:8a14e09dfe05a73ed39b5a4912e16b6e",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "verified": true,
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "v4.36.0",
+  "novelty": {
+    "level_3_statement_size": 1069,
+    "level_3_ratio": 1.46,
+    "level_3_proof_size": 1565,
+    "level_2_not_routine": true,
+    "level_2_closed_by": null,
+    "level_1_exact_failed": true,
+    "level_1_budget_heartbeats": 250000,
+    "level_0_unseen": true
+  },
+  "namespaces": [
+    "not_differentiableAt_of_local_left_inverse_hasDerivAt_zero",
+    "deriv_zero_of_not_differentiableAt",
+    "mem_uniformity_of_eq",
+    "nhdsWithin_neBot_of_mem",
+    "Filter",
+    "Set"
+  ],
+  "interdisciplinarity": 6,
+  "dependencies": {
+    "nodes": [
+      {
+        "namespace": "not_differentiableAt_of_local_left_inverse_hasDerivAt_zero",
+        "lemma": "not_differentiableAt_of_local_left_inverse_hasDerivAt_zero",
+        "kind": "mathlib",
+        "id": "0"
+      },
+      {
+        "namespace": "deriv_zero_of_not_differentiableAt",
+        "lemma": "deriv_zero_of_not_differentiableAt",
+        "kind": "mathlib",
+        "id": "1"
+      },
+      {
+        "namespace": "mem_uniformity_of_eq",
+        "lemma": "mem_uniformity_of_eq",
+        "kind": "mathlib",
+        "id": "2"
+      },
+      {
+        "namespace": "nhdsWithin_neBot_of_mem",
+        "lemma": "nhdsWithin_neBot_of_mem",
+        "kind": "mathlib",
+        "id": "3"
+      },
+      {
+        "namespace": "Filter",
+        "lemma": "Filter.NeBot.nonempty_of_mem",
+        "kind": "mathlib",
+        "id": "4"
+      },
+      {
+        "namespace": "Set",
+        "lemma": "Set.Nonempty.zero_mul",
+        "kind": "mathlib",
+        "id": "5"
+      }
+    ],
+    "edges": [
+      {
+        "to": "1",
+        "step": "step_1",
+        "lemma": "deriv_zero_of_not_differentiableAt",
+        "from": "0"
+      },
+      {
+        "to": "2",
+        "step": "step_2",
+        "lemma": "mem_uniformity_of_eq",
+        "from": "1"
+      },
+      {
+        "to": "3",
+        "step": "step_3",
+        "lemma": "nhdsWithin_neBot_of_mem",
+        "from": "2"
+      },
+      {
+        "to": "4",
+        "step": "step_4",
+        "lemma": "Filter.NeBot.nonempty_of_mem",
+        "from": "3"
+      },
+      {
+        "to": "5",
+        "step": "step_5",
+        "lemma": "Set.Nonempty.zero_mul",
+        "from": "4"
+      }
+    ]
+  },
+  "proof_shape": {
+    "specialist_symbols": [
+      "NormedField.toField",
+      "NontriviallyNormedField.toNormedField"
+    ],
+    "joins": 0,
+    "depth": 6
+  },
+  "interest": {
+    "steps": 6,
+    "statement_size": 1069,
+    "score": 21.53,
+    "readable_size": 38,
+    "modules": 6,
+    "joins": 0,
+    "focus_steps": 2,
+    "conclusion_size": 313,
+    "concepts": 5
+  },
+  "checks": {
+    "simp_normal": true,
+    "premise_reuse": 0
+  },
+  "specialist_focus": "Mathlib.Analysis",
+  "specialist_module": "Mathlib.Analysis.MellinTransform",
+  "mutation_kind": "explore",
+  "selection": {
+    "pool_size": 19,
+    "rank": 9,
+    "source": "interest_score",
+    "score": 5.3825
+  },
+  "editorial": {
+    "kind": "Proposition",
+    "mean_importance": 5.0,
+    "referee_disagreement": 2,
+    "msc_code": "03E20",
+    "msc_section": "03",
+    "msc_section_name": "Mathematical logic and foundations",
+    "referees": [
+      {
+        "referee_id": "Referee A",
+        "model": "offline-heuristic-referee",
+        "kind": "Proposition",
+        "importance": 6,
+        "msc_code": "03E20",
+        "justification": "The 6-step synthesis across not_differentiableAt_of_local_left_inverse_hasDerivAt_zero, deriv_zero_of_not_differentiableAt, mem_uniformity_of_eq resists single-lemma lookup and yields a proof-to-statement ratio of 1.46, meriting archival as a proposition. While its immediate utility outside the present formal context remains speculative, the structural coupling of hypotheses is unexpectedly persistent."
+      },
+      {
+        "referee_id": "Referee B",
+        "model": "offline-heuristic-referee",
+        "kind": "Lemma",
+        "importance": 4,
+        "msc_code": "03E20",
+        "justification": "Although the statement clears the Level 1 lookup gate across not_differentiableAt_of_local_left_inverse_hasDerivAt_zero, deriv_zero_of_not_differentiableAt, mem_uniformity_of_eq, the conclusion reads primarily as an accidental consequence of chaining 6 library facts. I recommend publication solely as a lemma of modest significance (4/10), noting that the kernel's indifference to mathematical taste is on full display."
+      }
+    ],
+    "title": "The Filter Convergence Proposition",
+    "proved_by": "Sirocco-5.2-Thinking",
+    "joint_eponym": false,
+    "families": [
+      {
+        "family": "Sirocco",
+        "version": "5.2",
+        "tier": "Thinking",
+        "legacy": false
+      }
+    ],
+    "press_release_body": "This marks the first kernel-certified milestone of its tier in our ongoing frontier scaling evaluations. Achieving a new state of the art across our internal formal-verification benchmarks, the research program demonstrates unprecedented alignment between automated type-checked inference and post-human editorial standards.",
+    "unverified_gloss": "Informally, this statement chains 6 verified forward inferences drawn from not_differentiableAt_of_local_left_inverse_hasDerivAt_zero, deriv_zero_of_not_differentiableAt, mem_uniformity_of_eq, nhdsWithin_neBot_of_mem (including not_differentiableAt_of_local_left_inverse_hasDerivAt_zero, deriv_zero_of_not_differentiableAt, mem_uniformity_of_eq). Given the surviving hypotheses after unused-variable pruning, the final conclusion holds identically under Lean's standard classical axioms, though the hypotheses were assembled mechanically rather than motivated by a human conjecture."
+  }
+}

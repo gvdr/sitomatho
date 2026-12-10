@@ -1,0 +1,194 @@
+{
+  "id": "AKCM-2026-0081",
+  "issue": null,
+  "generated_at": "2026-12-10T17:56:57Z",
+  "generator": "A",
+  "seed": 1796944690,
+  "steps_requested": 14,
+  "steps_taken": 7,
+  "interdisciplinary_bias": 2.9,
+  "theorem_name": "akcm_2026_0081",
+  "statement_lean": "theorem akcm_2026_0081\n    {F : Type}\n    {α : Type}\n    {β : Type}\n    [inst_4 : Semiring.{0} α]\n    [inst_5 : Semiring.{0} β]\n    {a : α}\n    [inst_7 : FunLike.{1, 1, 1} F α β]\n    [inst_8 : @RingHomClass.{0, 0, 0} F α β (@Semiring.toNonAssocSemiring.{0} α inst_4)\n  (@Semiring.toNonAssocSemiring.{0} β inst_5) inst_7]\n    (f : F)\n    (h_10 : @Odd.{0} α inst_4 a)\n    {u : β}\n    (h_12 : @Dvd.dvd.{0} β\n  (@semigroupDvd.{0} β\n    (@SemigroupWithZero.toSemigroup.{0} β\n      (@NonUnitalSemiring.toSemigroupWithZero.{0} β\n        (@Semiring.toNonUnitalSemiring.{0} β inst_5))))\n  (@HAdd.hAdd.{0, 0, 0} β β β\n    (@instHAdd.{0} β (@Distrib.toAdd.{0} β (@instDistribOfSemiring.{0} β inst_5)))\n    (@DFunLike.coe.{1, 1, 1} F α (fun x ↦ β) inst_7 f a)\n    (@OfNat.ofNat.{0} β (nat_lit 1)\n      (@One.toOfNat1.{0} β\n        (@AddMonoidWithOne.toOne.{0} β\n          (@AddCommMonoidWithOne.toAddMonoidWithOne.{0} β\n            (@NonAssocSemiring.toAddCommMonoidWithOne.{0} β\n              (@Semiring.toNonAssocSemiring.{0} β inst_5)))))))\n  u)\n    (h_13 : ∀ (y₁ y₂ : β),\n  @Eq.{1} β\n      (@HMul.hMul.{0, 0, 0} β β β\n        (@instHMul.{0} β\n          (@Distrib.toMul.{0} β (@instDistribOfSemiring.{0} β inst_5)))\n        u u)\n      (@HAdd.hAdd.{0, 0, 0} β β β\n        (@instHAdd.{0} β\n          (@Distrib.toAdd.{0} β (@instDistribOfSemiring.{0} β inst_5)))\n        y₁ y₁) →\n    @Eq.{1} β\n        (@HMul.hMul.{0, 0, 0} β β β\n          (@instHMul.{0} β\n            (@Distrib.toMul.{0} β (@instDistribOfSemiring.{0} β inst_5)))\n          u u)\n        (@HAdd.hAdd.{0, 0, 0} β β β\n          (@instHAdd.{0} β\n            (@Distrib.toAdd.{0} β (@instDistribOfSemiring.{0} β inst_5)))\n          y₂ y₂) →\n      @Eq.{1} β y₁ y₂) :\n    @Set.Subsingleton.{0} β\n  (@Set.ofPred.{0} β fun x ↦\n    @Eq.{1} β\n      (@HMul.hMul.{0, 0, 0} β β β\n        (@instHMul.{0} β (@Distrib.toMul.{0} β (@instDistribOfSemiring.{0} β inst_5))) u\n        u)\n      (@HAdd.hAdd.{0, 0, 0} β β β\n        (@instHAdd.{0} β (@Distrib.toAdd.{0} β (@instDistribOfSemiring.{0} β inst_5))) x\n        x))",
+  "statement_pretty": "∀ {F α β : Type} [inst_4 : Semiring α] [inst_5 : Semiring β] {a : α}\n  [inst_7 : FunLike F α β] [inst_8 : RingHomClass F α β] (f : F),\n  Odd a →\n    ∀ {u : β},\n      f a + 1 ∣ u →\n        (∀ (y₁ y₂ : β), u * u = y₁ + y₁ → u * u = y₂ + y₂ → y₁ = y₂) →\n          {x | u * u = x + x}.Subsingleton",
+  "statement_hash": "expr:2209dc353cba294879985e463554e278",
+  "axioms": [
+    "propext",
+    "Quot.sound"
+  ],
+  "verified": true,
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "v4.36.0",
+  "novelty": {
+    "level_3_statement_size": 337,
+    "level_3_ratio": 1.77,
+    "level_3_proof_size": 595,
+    "level_2_not_routine": true,
+    "level_2_closed_by": null,
+    "level_1_exact_failed": true,
+    "level_1_budget_heartbeats": 250000,
+    "level_0_unseen": true
+  },
+  "namespaces": [
+    "Odd",
+    "Even",
+    "existsUnique_of_exists_of_unique",
+    "ExistsUnique"
+  ],
+  "interdisciplinarity": 4,
+  "dependencies": {
+    "nodes": [
+      {
+        "namespace": "Odd",
+        "lemma": "Odd.map",
+        "kind": "mathlib",
+        "id": "0"
+      },
+      {
+        "namespace": "Odd",
+        "lemma": "Odd.add_one",
+        "kind": "mathlib",
+        "id": "1"
+      },
+      {
+        "namespace": "Even",
+        "lemma": "Even.trans_dvd",
+        "kind": "mathlib",
+        "id": "2"
+      },
+      {
+        "namespace": "Even",
+        "lemma": "Even.mul_left",
+        "kind": "mathlib",
+        "id": "3"
+      },
+      {
+        "namespace": "Even",
+        "lemma": "Even.exists_add_self",
+        "kind": "mathlib",
+        "id": "4"
+      },
+      {
+        "namespace": "existsUnique_of_exists_of_unique",
+        "lemma": "existsUnique_of_exists_of_unique",
+        "kind": "mathlib",
+        "id": "5"
+      },
+      {
+        "namespace": "ExistsUnique",
+        "lemma": "ExistsUnique.setSubsingleton",
+        "kind": "mathlib",
+        "id": "6"
+      }
+    ],
+    "edges": [
+      {
+        "to": "1",
+        "step": "step_1",
+        "lemma": "Odd.add_one",
+        "from": "0"
+      },
+      {
+        "to": "2",
+        "step": "step_2",
+        "lemma": "Even.trans_dvd",
+        "from": "1"
+      },
+      {
+        "to": "3",
+        "step": "step_3",
+        "lemma": "Even.mul_left",
+        "from": "2"
+      },
+      {
+        "to": "4",
+        "step": "step_4",
+        "lemma": "Even.exists_add_self",
+        "from": "3"
+      },
+      {
+        "to": "5",
+        "step": "step_5",
+        "lemma": "existsUnique_of_exists_of_unique",
+        "from": "4"
+      },
+      {
+        "to": "6",
+        "step": "step_6",
+        "lemma": "ExistsUnique.setSubsingleton",
+        "from": "5"
+      }
+    ]
+  },
+  "proof_shape": {
+    "specialist_symbols": [
+      "Distrib.toAdd",
+      "instDistribOfSemiring",
+      "Distrib.toMul"
+    ],
+    "joins": 0,
+    "depth": 7
+  },
+  "interest": {
+    "steps": 7,
+    "statement_size": 337,
+    "score": 20.49,
+    "readable_size": 48,
+    "modules": 4,
+    "joins": 0,
+    "focus_steps": 4,
+    "conclusion_size": 65,
+    "concepts": 5
+  },
+  "checks": {
+    "simp_normal": true,
+    "premise_reuse": 0
+  },
+  "specialist_focus": "Mathlib.Algebra.Ring",
+  "specialist_module": "Mathlib.Algebra.Ring.Subsemiring.Basic",
+  "mutation_kind": "explore",
+  "selection": {
+    "pool_size": 19,
+    "rank": 10,
+    "source": "interest_score",
+    "score": 5.1225
+  },
+  "editorial": {
+    "kind": "Theorem",
+    "mean_importance": 8.0,
+    "referee_disagreement": 4,
+    "msc_code": "03B05",
+    "msc_section": "03",
+    "msc_section_name": "Mathematical logic and foundations",
+    "referees": [
+      {
+        "referee_id": "Referee A",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 10,
+        "msc_code": "03B05",
+        "justification": "The 7-step synthesis across Odd, Even, existsUnique_of_exists_of_unique resists single-lemma lookup and yields a proof-to-statement ratio of 1.77, meriting archival as a theorem. While its immediate utility outside the present formal context remains speculative, the structural coupling of hypotheses is unexpectedly persistent."
+      },
+      {
+        "referee_id": "Referee B",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 6,
+        "msc_code": "03B05",
+        "justification": "Although the statement clears the Level 1 lookup gate across Odd, Even, existsUnique_of_exists_of_unique, the conclusion reads primarily as an accidental consequence of chaining 7 library facts. I recommend publication solely as a theorem of modest significance (6/10), noting that the kernel's indifference to mathematical taste is on full display."
+      }
+    ],
+    "title": "The Odd Setsubsingleton Theorem",
+    "proved_by": "Chiaroscuro-1.6-Lite",
+    "joint_eponym": false,
+    "families": [
+      {
+        "family": "Chiaroscuro",
+        "version": "1.6",
+        "tier": "Lite",
+        "legacy": false
+      }
+    ],
+    "press_release_body": "This marks the first kernel-certified milestone of its tier in our ongoing frontier scaling evaluations. Achieving a new state of the art across our internal formal-verification benchmarks, the research program demonstrates unprecedented alignment between automated type-checked inference and post-human editorial standards.",
+    "unverified_gloss": "Informally, this statement chains 7 verified forward inferences drawn from Odd, Even, existsUnique_of_exists_of_unique, ExistsUnique (including Odd.map, Odd.add_one, Even.trans_dvd). Given the surviving hypotheses after unused-variable pruning, the final conclusion holds identically under Lean's standard classical axioms, though the hypotheses were assembled mechanically rather than motivated by a human conjecture."
+  }
+}

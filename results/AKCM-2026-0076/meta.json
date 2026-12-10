@@ -1,0 +1,208 @@
+{
+  "id": "AKCM-2026-0076",
+  "issue": null,
+  "generated_at": "2026-12-10T17:56:48Z",
+  "generator": "A",
+  "seed": 1796937365,
+  "steps_requested": 10,
+  "steps_taken": 8,
+  "interdisciplinary_bias": 3.5,
+  "theorem_name": "akcm_2026_0076",
+  "statement_lean": "theorem akcm_2026_0076\n    {x : Real}\n    (h_2 : @LT.lt.{0} Real Real.instLT\n  (@Neg.neg.{0} Real Real.instNeg\n    (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne)))\n  x)\n    (h_3 : @LT.lt.{0} Real Real.instLT x\n  (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne)))\n    {u : SetRel.{0, 0} Real Real}\n    (h_5 : @Membership.mem.{0, 0} (SetRel.{0, 0} Real Real)\n  (Filter.{0} (Prod.{0, 0} Real Real))\n  (@Filter.instMembership.{0} (Prod.{0, 0} Real Real))\n  (@uniformity.{0} Real\n    (@PseudoMetricSpace.toUniformSpace.{0} Real Real.pseudoMetricSpace))\n  u)\n    {v : Real}\n    (h_7 : @LE.le.{0} Real Real.instLE\n  (@Neg.neg.{0} Real Real.instNeg\n    (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne)))\n  v)\n    (h_8 : @LT.lt.{0} Real Real.instLT v\n  (@gauge.{0} (Prod.{0, 0} Real Real)\n    (@Prod.instAddCommGroup.{0, 0} Real Real Real.instAddCommGroup\n      Real.instAddCommGroup)\n    (@Prod.instModule.{0, 0, 0} Real Real Real Real.semiring Real.instAddCommMonoid\n      Real.instAddCommMonoid (@Semiring.toModule.{0} Real Real.semiring)\n      (@Semiring.toModule.{0} Real Real.semiring))\n    u\n    (@Prod.mk.{0, 0} Real Real\n      (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul)\n        (@OfNat.ofNat.{0} Real (nat_lit 2)\n          (@instOfNatAtLeastTwo.{0} Real (nat_lit 2) Real.instNatCast\n            (@Nat.instAtLeastTwoHAddOfNat\n              (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))\n              (@Nat.instNeZeroSucc\n                (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0)))))))\n        (Real.arctan x))\n      (Real.arctan\n        (@HDiv.hDiv.{0, 0, 0} Real Real Real\n          (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))\n          (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul)\n            (@OfNat.ofNat.{0} Real (nat_lit 2)\n              (@instOfNatAtLeastTwo.{0} Real (nat_lit 2) Real.instNatCast\n                (@Nat.instAtLeastTwoHAddOfNat\n                  (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))\n                  (@Nat.instNeZeroSucc\n                    (@OfNat.ofNat.{0} Nat (nat_lit 0)\n                      (instOfNatNat (nat_lit 0)))))))\n            x)\n          (@HSub.hSub.{0, 0, 0} Real Real Real (@instHSub.{0} Real Real.instSub)\n            (@OfNat.ofNat.{0} Real (nat_lit 1)\n              (@One.toOfNat1.{0} Real Real.instOne))\n            (@HPow.hPow.{0, 0, 0} Real Nat Real\n              (@instHPow.{0, 0} Real Nat\n                (@NPow.toPow.{0} Real (@Monoid.toNPow.{0} Real Real.instMonoid)))\n              x (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))))))))\n    {w : Real} :\n    @Ne.{1} (Set.{0} Real)\n  (@singleton.{0, 0} Real (Set.{0} Real) (@Set.instSingletonSet.{0} Real) w)\n  (@Set.Ioc.{0} Real Real.instPreorder\n    (Real.arccos\n      (@gauge.{0} (Prod.{0, 0} Real Real)\n        (@Prod.instAddCommGroup.{0, 0} Real Real Real.instAddCommGroup\n          Real.instAddCommGroup)\n        (@Prod.instModule.{0, 0, 0} Real Real Real Real.semiring Real.instAddCommMonoid\n          Real.instAddCommMonoid (@Semiring.toModule.{0} Real Real.semiring)\n          (@Semiring.toModule.{0} Real Real.semiring))\n        u\n        (@Prod.mk.{0, 0} Real Real\n          (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul)\n            (@OfNat.ofNat.{0} Real (nat_lit 2)\n              (@instOfNatAtLeastTwo.{0} Real (nat_lit 2) Real.instNatCast\n                (@Nat.instAtLeastTwoHAddOfNat\n                  (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))\n                  (@Nat.instNeZeroSucc\n                    (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0)))))))\n            (Real.arctan x))\n          (Real.arctan\n            (@HDiv.hDiv.{0, 0, 0} Real Real Real\n              (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))\n              (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul)\n                (@OfNat.ofNat.{0} Real (nat_lit 2)\n                  (@instOfNatAtLeastTwo.{0} Real (nat_lit 2) Real.instNatCast\n                    (@Nat.instAtLeastTwoHAddOfNat\n                      (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))\n                      (@Nat.instNeZeroSucc\n                        (@OfNat.ofNat.{0} Nat (nat_lit 0)\n                          (instOfNatNat (nat_lit 0)))))))\n                x)\n              (@HSub.hSub.{0, 0, 0} Real Real Real (@instHSub.{0} Real Real.instSub)\n                (@OfNat.ofNat.{0} Real (nat_lit 1)\n                  (@One.toOfNat1.{0} Real Real.instOne))\n                (@HPow.hPow.{0, 0, 0} Real Nat Real\n                  (@instHPow.{0, 0} Real Nat\n                    (@NPow.toPow.{0} Real (@Monoid.toNPow.{0} Real Real.instMonoid)))\n                  x (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))))))))\n    (Real.arccos v))",
+  "statement_pretty": "∀ {x : ℝ},\n  -1 < x →\n    x < 1 →\n      ∀ {u : SetRel ℝ ℝ},\n        u ∈ uniformity ℝ →\n          ∀ {v : ℝ},\n            -1 ≤ v →\n              v < gauge u (2 * Real.arctan x, Real.arctan (2 * x / (1 - x ^ 2))) →\n                ∀ {w : ℝ},\n                  {w} ≠\n                    Set.Ioc\n                      (Real.arccos\n                        (gauge u (2 * Real.arctan x, Real.arctan (2 * x / (1 - x ^ 2)))))\n                      (Real.arccos v)",
+  "statement_hash": "expr:e8cb451d92615b487df55925ca2590b8",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "verified": true,
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "v4.36.0",
+  "novelty": {
+    "level_3_statement_size": 647,
+    "level_3_ratio": 3.45,
+    "level_3_proof_size": 2235,
+    "level_2_not_routine": true,
+    "level_2_closed_by": null,
+    "level_1_exact_failed": true,
+    "level_1_budget_heartbeats": 250000,
+    "level_0_unseen": true
+  },
+  "namespaces": [
+    "Real",
+    "mem_uniformity_of_eq",
+    "gauge_le_one_of_mem",
+    "Set",
+    "ne_of_not_superset"
+  ],
+  "interdisciplinarity": 5,
+  "dependencies": {
+    "nodes": [
+      {
+        "namespace": "Real",
+        "lemma": "Real.two_mul_arctan",
+        "kind": "mathlib",
+        "id": "0"
+      },
+      {
+        "namespace": "mem_uniformity_of_eq",
+        "lemma": "mem_uniformity_of_eq",
+        "kind": "mathlib",
+        "id": "1"
+      },
+      {
+        "namespace": "gauge_le_one_of_mem",
+        "lemma": "gauge_le_one_of_mem",
+        "kind": "mathlib",
+        "id": "2"
+      },
+      {
+        "namespace": "Real",
+        "lemma": "Real.arccos_lt_arccos",
+        "kind": "mathlib",
+        "id": "3"
+      },
+      {
+        "namespace": "Set",
+        "lemma": "Set.Ioc_infinite",
+        "kind": "mathlib",
+        "id": "4"
+      },
+      {
+        "namespace": "Set",
+        "lemma": "Set.Infinite.nontrivial",
+        "kind": "mathlib",
+        "id": "6"
+      },
+      {
+        "namespace": "Set",
+        "lemma": "Set.Nontrivial.not_subset_singleton",
+        "kind": "mathlib",
+        "id": "7"
+      },
+      {
+        "namespace": "ne_of_not_superset",
+        "lemma": "ne_of_not_superset",
+        "kind": "mathlib",
+        "id": "8"
+      }
+    ],
+    "edges": [
+      {
+        "to": "1",
+        "step": "step_1",
+        "lemma": "mem_uniformity_of_eq",
+        "from": "0"
+      },
+      {
+        "to": "2",
+        "step": "step_2",
+        "lemma": "gauge_le_one_of_mem",
+        "from": "1"
+      },
+      {
+        "to": "3",
+        "step": "step_3",
+        "lemma": "Real.arccos_lt_arccos",
+        "from": "2"
+      },
+      {
+        "to": "4",
+        "step": "step_4",
+        "lemma": "Set.Ioc_infinite",
+        "from": "3"
+      },
+      {
+        "to": "6",
+        "step": "step_6",
+        "lemma": "Set.Infinite.nontrivial",
+        "from": "4"
+      },
+      {
+        "to": "7",
+        "step": "step_7",
+        "lemma": "Set.Nontrivial.not_subset_singleton",
+        "from": "6"
+      },
+      {
+        "to": "8",
+        "step": "step_8",
+        "lemma": "ne_of_not_superset",
+        "from": "7"
+      }
+    ]
+  },
+  "proof_shape": {
+    "specialist_symbols": [
+      "gauge",
+      "Real.arctan",
+      "Real.arccos"
+    ],
+    "joins": 0,
+    "depth": 8
+  },
+  "interest": {
+    "steps": 8,
+    "statement_size": 647,
+    "score": 28.1,
+    "readable_size": 74,
+    "modules": 8,
+    "joins": 0,
+    "focus_steps": 3,
+    "conclusion_size": 275,
+    "concepts": 8
+  },
+  "checks": {
+    "simp_normal": true,
+    "premise_reuse": 0
+  },
+  "specialist_focus": "Mathlib.Analysis",
+  "specialist_module": "Mathlib.Analysis.MellinTransform",
+  "mutation_kind": "explore",
+  "selection": {
+    "pool_size": 19,
+    "rank": 1,
+    "source": "interest_score",
+    "score": 7.025
+  },
+  "editorial": {
+    "kind": "Proposition",
+    "mean_importance": 6.0,
+    "referee_disagreement": 2,
+    "msc_code": "03E20",
+    "msc_section": "03",
+    "msc_section_name": "Mathematical logic and foundations",
+    "referees": [
+      {
+        "referee_id": "Referee A",
+        "model": "offline-heuristic-referee",
+        "kind": "Proposition",
+        "importance": 7,
+        "msc_code": "03E20",
+        "justification": "The 8-step synthesis across Real, mem_uniformity_of_eq, gauge_le_one_of_mem resists single-lemma lookup and yields a proof-to-statement ratio of 3.45, meriting archival as a proposition. While its immediate utility outside the present formal context remains speculative, the structural coupling of hypotheses is unexpectedly persistent."
+      },
+      {
+        "referee_id": "Referee B",
+        "model": "offline-heuristic-referee",
+        "kind": "Lemma",
+        "importance": 5,
+        "msc_code": "03E20",
+        "justification": "Although the statement clears the Level 1 lookup gate across Real, mem_uniformity_of_eq, gauge_le_one_of_mem, the conclusion reads primarily as an accidental consequence of chaining 8 library facts. I recommend publication solely as a lemma of modest significance (5/10), noting that the kernel's indifference to mathematical taste is on full display."
+      }
+    ],
+    "title": "The Real Ne Of Not Superset Proposition",
+    "proved_by": "Aletheia-5.2-405B-preview-1123",
+    "joint_eponym": false,
+    "families": [
+      {
+        "family": "Aletheia",
+        "version": "5.2",
+        "tier": "405B-preview-1123",
+        "legacy": false
+      }
+    ],
+    "press_release_body": "This marks the first kernel-certified milestone of its tier in our ongoing frontier scaling evaluations. Achieving a new state of the art across our internal formal-verification benchmarks, the research program demonstrates unprecedented alignment between automated type-checked inference and post-human editorial standards.",
+    "unverified_gloss": "Informally, this statement chains 8 verified forward inferences drawn from Real, mem_uniformity_of_eq, gauge_le_one_of_mem, Set (including Real.two_mul_arctan, mem_uniformity_of_eq, gauge_le_one_of_mem). Given the surviving hypotheses after unused-variable pruning, the final conclusion holds identically under Lean's standard classical axioms, though the hypotheses were assembled mechanically rather than motivated by a human conjecture."
+  }
+}

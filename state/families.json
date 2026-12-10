@@ -4,6 +4,12 @@
       "deprecated": false,
       "major": 3,
       "minor": 3,
+      "result_count": 3
+    },
+    "Aletheia": {
+      "deprecated": false,
+      "major": 5,
+      "minor": 2,
       "result_count": 2
     },
     "Boreal": {
@@ -28,7 +34,7 @@
       "deprecated": false,
       "major": 1,
       "minor": 6,
-      "result_count": 6
+      "result_count": 8
     },
     "Gnomon": {
       "deprecated": false,
@@ -47,6 +53,12 @@
       "major": 2,
       "minor": 6,
       "result_count": 7
+    },
+    "Kagu": {
+      "deprecated": false,
+      "major": 2,
+      "minor": 4,
+      "result_count": 1
     },
     "Kakapo": {
       "deprecated": false,
@@ -94,7 +106,7 @@
       "deprecated": false,
       "major": 5,
       "minor": 2,
-      "result_count": 6
+      "result_count": 7
     },
     "Takahe": {
       "deprecated": false,

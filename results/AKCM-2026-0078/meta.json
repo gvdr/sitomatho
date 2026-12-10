@@ -1,0 +1,229 @@
+{
+  "id": "AKCM-2026-0078",
+  "issue": null,
+  "generated_at": "2026-12-10T17:56:52Z",
+  "generator": "A",
+  "seed": 1797021243,
+  "steps_requested": 12,
+  "steps_taken": 9,
+  "interdisciplinary_bias": 2.9,
+  "theorem_name": "akcm_2026_0078",
+  "statement_lean": "theorem akcm_2026_0078\n    {K : Type}\n    [inst_2 : Field.{0} K]\n    [inst_3 : @NumberField.{0} K inst_2]\n    (x : @NumberField.mixedEmbedding.realSpace.{0} K inst_2)\n    (h_5 : @IsCoprime.{0} (@NumberField.mixedEmbedding.realSpace.{0} K inst_2)\n  (@Pi.commSemiring.{0, 0} (@NumberField.InfinitePlace.{0} K inst_2) (fun a ↦ Real)\n    fun i ↦ Real.instCommSemiring)\n  (@OpenPartialHomeomorph.toFun'.{0, 0}\n    (@NumberField.mixedEmbedding.realSpace.{0} K inst_2)\n    (@NumberField.mixedEmbedding.realSpace.{0} K inst_2)\n    (@Pi.topologicalSpace.{0, 0} (@NumberField.InfinitePlace.{0} K inst_2)\n      (fun a ↦ Real) fun i ↦\n      @UniformSpace.toTopologicalSpace.{0} Real\n        (@PseudoMetricSpace.toUniformSpace.{0} Real Real.pseudoMetricSpace))\n    (@Pi.topologicalSpace.{0, 0} (@NumberField.InfinitePlace.{0} K inst_2)\n      (fun a ↦ Real) fun i ↦\n      @UniformSpace.toTopologicalSpace.{0} Real\n        (@PseudoMetricSpace.toUniformSpace.{0} Real Real.pseudoMetricSpace))\n    (@NumberField.mixedEmbedding.fundamentalCone.expMapBasis.{0} K inst_2 inst_3) x)\n  (@HSMul.hSMul.{0, 0, 0} Real (@NumberField.mixedEmbedding.realSpace.{0} K inst_2)\n    (@NumberField.mixedEmbedding.realSpace.{0} K inst_2)\n    (@instHSMul.{0, 0} Real (@NumberField.mixedEmbedding.realSpace.{0} K inst_2)\n      (@Function.hasSMul.{0, 0, 0} (@NumberField.InfinitePlace.{0} K inst_2) Real\n        Real (@instSMulOfMul.{0} Real Real.instMul)))\n    (Real.exp (x (@NumberField.Units.dirichletUnitTheorem.w₀.{0} K inst_2 inst_3)))\n    (@OpenPartialHomeomorph.toFun'.{0, 0}\n      (@NumberField.mixedEmbedding.realSpace.{0} K inst_2)\n      (@NumberField.mixedEmbedding.realSpace.{0} K inst_2)\n      (@Pi.topologicalSpace.{0, 0} (@NumberField.InfinitePlace.{0} K inst_2)\n        (fun a ↦ Real) fun i ↦\n        @UniformSpace.toTopologicalSpace.{0} Real\n          (@PseudoMetricSpace.toUniformSpace.{0} Real Real.pseudoMetricSpace))\n      (@Pi.topologicalSpace.{0, 0} (@NumberField.InfinitePlace.{0} K inst_2)\n        (fun a ↦ Real) fun i ↦\n        @UniformSpace.toTopologicalSpace.{0} Real\n          (@PseudoMetricSpace.toUniformSpace.{0} Real Real.pseudoMetricSpace))\n      (@NumberField.mixedEmbedding.fundamentalCone.expMapBasis.{0} K inst_2 inst_3)\n      fun i ↦\n      @ite.{1} Real\n        (@Eq.{1} (@NumberField.InfinitePlace.{0} K inst_2) i\n          (@NumberField.Units.dirichletUnitTheorem.w₀.{0} K inst_2 inst_3))\n        (Classical.propDecidable\n          (@Eq.{1} (@NumberField.InfinitePlace.{0} K inst_2) i\n            (@NumberField.Units.dirichletUnitTheorem.w₀.{0} K inst_2 inst_3)))\n        (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))\n        (x i))))\n    (h_6 : @Membership.mem.{0, 0} (@NumberField.mixedEmbedding.realSpace.{0} K inst_2)\n  (Set.{0} (@NumberField.mixedEmbedding.realSpace.{0} K inst_2))\n  (@Set.instMembership.{0} (@NumberField.mixedEmbedding.realSpace.{0} K inst_2))\n  (@NumberField.mixedEmbedding.fundamentalCone.compactSet.{0} K inst_2 inst_3)\n  (@OpenPartialHomeomorph.toFun'.{0, 0}\n    (@NumberField.mixedEmbedding.realSpace.{0} K inst_2)\n    (@NumberField.mixedEmbedding.realSpace.{0} K inst_2)\n    (@Pi.topologicalSpace.{0, 0} (@NumberField.InfinitePlace.{0} K inst_2)\n      (fun a ↦ Real) fun i ↦\n      @UniformSpace.toTopologicalSpace.{0} Real\n        (@PseudoMetricSpace.toUniformSpace.{0} Real Real.pseudoMetricSpace))\n    (@Pi.topologicalSpace.{0, 0} (@NumberField.InfinitePlace.{0} K inst_2)\n      (fun a ↦ Real) fun i ↦\n      @UniformSpace.toTopologicalSpace.{0} Real\n        (@PseudoMetricSpace.toUniformSpace.{0} Real Real.pseudoMetricSpace))\n    (@NumberField.mixedEmbedding.fundamentalCone.expMapBasis.{0} K inst_2 inst_3) x))\n    (h_7 : @DirectedOn.{0} (@NumberField.mixedEmbedding.realSpace.{0} K inst_2)\n  (fun x1 x2 ↦\n    @LE.le.{0} (@NumberField.mixedEmbedding.realSpace.{0} K inst_2)\n      (@Preorder.toLE.{0} (@NumberField.mixedEmbedding.realSpace.{0} K inst_2)\n        (@Pi.preorder.{0, 0} (@NumberField.InfinitePlace.{0} K inst_2)\n          (fun a ↦ Real) fun i ↦ Real.instPreorder))\n      x2 x1)\n  (@Set.image.{0, 0} (@NumberField.mixedEmbedding.realSpace.{0} K inst_2)\n    (@NumberField.mixedEmbedding.realSpace.{0} K inst_2)\n    (@OpenPartialHomeomorph.toFun'.{0, 0}\n      (@NumberField.mixedEmbedding.realSpace.{0} K inst_2)\n      (@NumberField.mixedEmbedding.realSpace.{0} K inst_2)\n      (@Pi.topologicalSpace.{0, 0} (@NumberField.InfinitePlace.{0} K inst_2)\n        (fun a ↦ Real) fun i ↦\n        @UniformSpace.toTopologicalSpace.{0} Real\n          (@PseudoMetricSpace.toUniformSpace.{0} Real Real.pseudoMetricSpace))\n      (@Pi.topologicalSpace.{0, 0} (@NumberField.InfinitePlace.{0} K inst_2)\n        (fun a ↦ Real) fun i ↦\n        @UniformSpace.toTopologicalSpace.{0} Real\n          (@PseudoMetricSpace.toUniformSpace.{0} Real Real.pseudoMetricSpace))\n      (@NumberField.mixedEmbedding.fundamentalCone.expMapBasis.{0} K inst_2 inst_3))\n    (@closure.{0} (@NumberField.mixedEmbedding.realSpace.{0} K inst_2)\n      (@Pi.topologicalSpace.{0, 0} (@NumberField.InfinitePlace.{0} K inst_2)\n        (fun a ↦ Real) fun i ↦\n        @UniformSpace.toTopologicalSpace.{0} Real\n          (@PseudoMetricSpace.toUniformSpace.{0} Real Real.pseudoMetricSpace))\n      (@NumberField.mixedEmbedding.fundamentalCone.paramSet.{0} K inst_2 inst_3))))\n    (h_8 : ∀ (a : @NumberField.mixedEmbedding.realSpace.{0} K inst_2),\n  @Membership.mem.{0, 0} (@NumberField.mixedEmbedding.realSpace.{0} K inst_2)\n      (Set.{0} (@NumberField.mixedEmbedding.realSpace.{0} K inst_2))\n      (@Set.instMembership.{0} (@NumberField.mixedEmbedding.realSpace.{0} K inst_2))\n      (@Set.image.{0, 0} (@NumberField.mixedEmbedding.realSpace.{0} K inst_2)\n        (@NumberField.mixedEmbedding.realSpace.{0} K inst_2)\n        (@OpenPartialHomeomorph.toFun'.{0, 0}\n          (@NumberField.mixedEmbedding.realSpace.{0} K inst_2)\n          (@NumberField.mixedEmbedding.realSpace.{0} K inst_2)\n          (@Pi.topologicalSpace.{0, 0} (@NumberField.InfinitePlace.{0} K inst_2)\n            (fun a ↦ Real) fun i ↦\n            @UniformSpace.toTopologicalSpace.{0} Real\n              (@PseudoMetricSpace.toUniformSpace.{0} Real Real.pseudoMetricSpace))\n          (@Pi.topologicalSpace.{0, 0} (@NumberField.InfinitePlace.{0} K inst_2)\n            (fun a ↦ Real) fun i ↦\n            @UniformSpace.toTopologicalSpace.{0} Real\n              (@PseudoMetricSpace.toUniformSpace.{0} Real Real.pseudoMetricSpace))\n          (@NumberField.mixedEmbedding.fundamentalCone.expMapBasis.{0} K inst_2\n            inst_3))\n        (@closure.{0} (@NumberField.mixedEmbedding.realSpace.{0} K inst_2)\n          (@Pi.topologicalSpace.{0, 0} (@NumberField.InfinitePlace.{0} K inst_2)\n            (fun a ↦ Real) fun i ↦\n            @UniformSpace.toTopologicalSpace.{0} Real\n              (@PseudoMetricSpace.toUniformSpace.{0} Real Real.pseudoMetricSpace))\n          (@NumberField.mixedEmbedding.fundamentalCone.paramSet.{0} K inst_2\n            inst_3)))\n      a →\n    @LE.le.{0} (@NumberField.mixedEmbedding.realSpace.{0} K inst_2)\n        (@Preorder.toLE.{0} (@NumberField.mixedEmbedding.realSpace.{0} K inst_2)\n          (@Pi.preorder.{0, 0} (@NumberField.InfinitePlace.{0} K inst_2)\n            (fun a ↦ Real) fun i ↦ Real.instPreorder))\n        a\n        (@OpenPartialHomeomorph.toFun'.{0, 0}\n          (@NumberField.mixedEmbedding.realSpace.{0} K inst_2)\n          (@NumberField.mixedEmbedding.realSpace.{0} K inst_2)\n          (@Pi.topologicalSpace.{0, 0} (@NumberField.InfinitePlace.{0} K inst_2)\n            (fun a ↦ Real) fun i ↦\n            @UniformSpace.toTopologicalSpace.{0} Real\n              (@PseudoMetricSpace.toUniformSpace.{0} Real Real.pseudoMetricSpace))\n          (@Pi.topologicalSpace.{0, 0} (@NumberField.InfinitePlace.{0} K inst_2)\n            (fun a ↦ Real) fun i ↦\n            @UniformSpace.toTopologicalSpace.{0} Real\n              (@PseudoMetricSpace.toUniformSpace.{0} Real Real.pseudoMetricSpace))\n          (@NumberField.mixedEmbedding.fundamentalCone.expMapBasis.{0} K inst_2\n            inst_3)\n          x) →\n      @LE.le.{0} (@NumberField.mixedEmbedding.realSpace.{0} K inst_2)\n        (@Preorder.toLE.{0} (@NumberField.mixedEmbedding.realSpace.{0} K inst_2)\n          (@Pi.preorder.{0, 0} (@NumberField.InfinitePlace.{0} K inst_2)\n            (fun a ↦ Real) fun i ↦ Real.instPreorder))\n        (@OpenPartialHomeomorph.toFun'.{0, 0}\n          (@NumberField.mixedEmbedding.realSpace.{0} K inst_2)\n          (@NumberField.mixedEmbedding.realSpace.{0} K inst_2)\n          (@Pi.topologicalSpace.{0, 0} (@NumberField.InfinitePlace.{0} K inst_2)\n            (fun a ↦ Real) fun i ↦\n            @UniformSpace.toTopologicalSpace.{0} Real\n              (@PseudoMetricSpace.toUniformSpace.{0} Real Real.pseudoMetricSpace))\n          (@Pi.topologicalSpace.{0, 0} (@NumberField.InfinitePlace.{0} K inst_2)\n            (fun a ↦ Real) fun i ↦\n            @UniformSpace.toTopologicalSpace.{0} Real\n              (@PseudoMetricSpace.toUniformSpace.{0} Real Real.pseudoMetricSpace))\n          (@NumberField.mixedEmbedding.fundamentalCone.expMapBasis.{0} K inst_2\n            inst_3)\n          x)\n        a)\n    (h_9 : @Membership.mem.{0, 0} (@NumberField.mixedEmbedding.realSpace.{0} K inst_2)\n  (Set.{0} (@NumberField.mixedEmbedding.realSpace.{0} K inst_2))\n  (@Set.instMembership.{0} (@NumberField.mixedEmbedding.realSpace.{0} K inst_2))\n  (@Set.image.{0, 0} (@NumberField.mixedEmbedding.realSpace.{0} K inst_2)\n    (@NumberField.mixedEmbedding.realSpace.{0} K inst_2)\n    (@OpenPartialHomeomorph.toFun'.{0, 0}\n      (@NumberField.mixedEmbedding.realSpace.{0} K inst_2)\n      (@NumberField.mixedEmbedding.realSpace.{0} K inst_2)\n      (@Pi.topologicalSpace.{0, 0} (@NumberField.InfinitePlace.{0} K inst_2)\n        (fun a ↦ Real) fun i ↦\n        @UniformSpace.toTopologicalSpace.{0} Real\n          (@PseudoMetricSpace.toUniformSpace.{0} Real Real.pseudoMetricSpace))\n      (@Pi.topologicalSpace.{0, 0} (@NumberField.InfinitePlace.{0} K inst_2)\n        (fun a ↦ Real) fun i ↦\n        @UniformSpace.toTopologicalSpace.{0} Real\n          (@PseudoMetricSpace.toUniformSpace.{0} Real Real.pseudoMetricSpace))\n      (@NumberField.mixedEmbedding.fundamentalCone.expMapBasis.{0} K inst_2 inst_3))\n    (@closure.{0} (@NumberField.mixedEmbedding.realSpace.{0} K inst_2)\n      (@Pi.topologicalSpace.{0, 0} (@NumberField.InfinitePlace.{0} K inst_2)\n        (fun a ↦ Real) fun i ↦\n        @UniformSpace.toTopologicalSpace.{0} Real\n          (@PseudoMetricSpace.toUniformSpace.{0} Real Real.pseudoMetricSpace))\n      (@NumberField.mixedEmbedding.fundamentalCone.paramSet.{0} K inst_2 inst_3)))\n  x) :\n    @IsCofinalFor.{0} (@NumberField.mixedEmbedding.realSpace.{0} K inst_2)\n  (@Preorder.toLE.{0} (@NumberField.mixedEmbedding.realSpace.{0} K inst_2)\n    (@Pi.preorder.{0, 0} (@NumberField.InfinitePlace.{0} K inst_2) (fun a ↦ Real)\n      fun i ↦ Real.instPreorder))\n  (@Set.Iic.{0} (@NumberField.mixedEmbedding.realSpace.{0} K inst_2)\n    (@Pi.preorder.{0, 0} (@NumberField.InfinitePlace.{0} K inst_2) (fun a ↦ Real)\n      fun i ↦ Real.instPreorder)\n    (@OpenPartialHomeomorph.toFun'.{0, 0}\n      (@NumberField.mixedEmbedding.realSpace.{0} K inst_2)\n      (@NumberField.mixedEmbedding.realSpace.{0} K inst_2)\n      (@Pi.topologicalSpace.{0, 0} (@NumberField.InfinitePlace.{0} K inst_2)\n        (fun a ↦ Real) fun i ↦\n        @UniformSpace.toTopologicalSpace.{0} Real\n          (@PseudoMetricSpace.toUniformSpace.{0} Real Real.pseudoMetricSpace))\n      (@Pi.topologicalSpace.{0, 0} (@NumberField.InfinitePlace.{0} K inst_2)\n        (fun a ↦ Real) fun i ↦\n        @UniformSpace.toTopologicalSpace.{0} Real\n          (@PseudoMetricSpace.toUniformSpace.{0} Real Real.pseudoMetricSpace))\n      (@NumberField.mixedEmbedding.fundamentalCone.expMapBasis.{0} K inst_2 inst_3) x))\n  (@compl.{0} (Set.{0} (@NumberField.mixedEmbedding.realSpace.{0} K inst_2))\n    (@HeytingAlgebra.toCompl.{0}\n      (Set.{0} (@NumberField.mixedEmbedding.realSpace.{0} K inst_2))\n      (@Order.Frame.toHeytingAlgebra.{0}\n        (Set.{0} (@NumberField.mixedEmbedding.realSpace.{0} K inst_2))\n        (@CompleteDistribLattice.toFrame.{0}\n          (Set.{0} (@NumberField.mixedEmbedding.realSpace.{0} K inst_2))\n          (@CompleteBooleanAlgebra.toCompleteDistribLattice.{0}\n            (Set.{0} (@NumberField.mixedEmbedding.realSpace.{0} K inst_2))\n            (@CompleteAtomicBooleanAlgebra.toCompleteBooleanAlgebra.{0}\n              (Set.{0} (@NumberField.mixedEmbedding.realSpace.{0} K inst_2))\n              (@Set.instCompleteAtomicBooleanAlgebra.{0}\n                (@NumberField.mixedEmbedding.realSpace.{0} K inst_2)))))))\n    (@Set.Ioi.{0} (@NumberField.mixedEmbedding.realSpace.{0} K inst_2)\n      (@Pi.preorder.{0, 0} (@NumberField.InfinitePlace.{0} K inst_2) (fun a ↦ Real)\n        fun i ↦ Real.instPreorder)\n      x))",
+  "statement_pretty": "∀ {K : Type} [inst_2 : Field K] [inst_3 : NumberField K]\n  (x : NumberField.mixedEmbedding.realSpace K),\n  IsCoprime (↑NumberField.mixedEmbedding.fundamentalCone.expMapBasis x)\n      (Real.exp (x NumberField.Units.dirichletUnitTheorem.w₀) •\n        ↑NumberField.mixedEmbedding.fundamentalCone.expMapBasis fun i ↦\n          if i = NumberField.Units.dirichletUnitTheorem.w₀ then 0 else x i) →\n    ↑NumberField.mixedEmbedding.fundamentalCone.expMapBasis x ∈\n        NumberField.mixedEmbedding.fundamentalCone.compactSet K →\n      DirectedOn (fun x1 x2 ↦ x2 ≤ x1)\n          (↑NumberField.mixedEmbedding.fundamentalCone.expMapBasis ''\n            closure (NumberField.mixedEmbedding.fundamentalCone.paramSet K)) →\n        (∀\n            a ∈\n              ↑NumberField.mixedEmbedding.fundamentalCone.expMapBasis ''\n                closure (NumberField.mixedEmbedding.fundamentalCone.paramSet K),\n            a ≤ ↑NumberField.mixedEmbedding.fundamentalCone.expMapBasis x →\n              ↑NumberField.mixedEmbedding.fundamentalCone.expMapBasis x ≤ a) →\n          x ∈\n              ↑NumberField.mixedEmbedding.fundamentalCone.expMapBasis ''\n                closure (NumberField.mixedEmbedding.fundamentalCone.paramSet K) →\n            IsCofinalFor\n              (Set.Iic (↑NumberField.mixedEmbedding.fundamentalCone.expMapBasis x))\n              (Set.Ioi x)ᶜ",
+  "statement_hash": "expr:87ec2214ec3e4ee46a682caf63debad4",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "verified": true,
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "v4.36.0",
+  "novelty": {
+    "level_3_statement_size": 1551,
+    "level_3_ratio": 2.8,
+    "level_3_proof_size": 4349,
+    "level_2_not_routine": true,
+    "level_2_closed_by": null,
+    "level_1_exact_failed": true,
+    "level_1_budget_heartbeats": 250000,
+    "level_0_unseen": true
+  },
+  "namespaces": [
+    "NumberField",
+    "dvd_of_eq",
+    "IsCoprime",
+    "IsUnit",
+    "DirectedOn",
+    "Set",
+    "Disjoint",
+    "LE"
+  ],
+  "interdisciplinarity": 8,
+  "dependencies": {
+    "nodes": [
+      {
+        "namespace": "NumberField",
+        "lemma": "NumberField.mixedEmbedding.fundamentalCone.expMapBasis_apply''",
+        "kind": "mathlib",
+        "id": "0"
+      },
+      {
+        "namespace": "dvd_of_eq",
+        "lemma": "dvd_of_eq",
+        "kind": "mathlib",
+        "id": "1"
+      },
+      {
+        "namespace": "IsCoprime",
+        "lemma": "IsCoprime.isUnit_of_dvd",
+        "kind": "mathlib",
+        "id": "2"
+      },
+      {
+        "namespace": "IsUnit",
+        "lemma": "IsUnit.ne_zero",
+        "kind": "mathlib",
+        "id": "3"
+      },
+      {
+        "namespace": "NumberField",
+        "lemma": "NumberField.mixedEmbedding.fundamentalCone.compactSet_eq_union_aux₁",
+        "kind": "mathlib",
+        "id": "4"
+      },
+      {
+        "namespace": "DirectedOn",
+        "lemma": "DirectedOn.is_bot_of_is_min",
+        "kind": "mathlib",
+        "id": "5"
+      },
+      {
+        "namespace": "Set",
+        "lemma": "Set.Iic_disjoint_Ioi",
+        "kind": "mathlib",
+        "id": "6"
+      },
+      {
+        "namespace": "Disjoint",
+        "lemma": "Disjoint.le_compl_right",
+        "kind": "mathlib",
+        "id": "10"
+      },
+      {
+        "namespace": "LE",
+        "lemma": "LE.le.isCofinalFor",
+        "kind": "mathlib",
+        "id": "11"
+      }
+    ],
+    "edges": [
+      {
+        "to": "1",
+        "step": "step_1",
+        "lemma": "dvd_of_eq",
+        "from": "0"
+      },
+      {
+        "to": "2",
+        "step": "step_2",
+        "lemma": "IsCoprime.isUnit_of_dvd",
+        "from": "1"
+      },
+      {
+        "to": "3",
+        "step": "step_3",
+        "lemma": "IsUnit.ne_zero",
+        "from": "2"
+      },
+      {
+        "to": "4",
+        "step": "step_4",
+        "lemma": "NumberField.mixedEmbedding.fundamentalCone.compactSet_eq_union_aux₁",
+        "from": "3"
+      },
+      {
+        "to": "5",
+        "step": "step_5",
+        "lemma": "DirectedOn.is_bot_of_is_min",
+        "from": "4"
+      },
+      {
+        "to": "6",
+        "step": "step_6",
+        "lemma": "Set.Iic_disjoint_Ioi",
+        "from": "5"
+      },
+      {
+        "to": "10",
+        "step": "step_10",
+        "lemma": "Disjoint.le_compl_right",
+        "from": "6"
+      },
+      {
+        "to": "11",
+        "step": "step_11",
+        "lemma": "LE.le.isCofinalFor",
+        "from": "10"
+      }
+    ]
+  },
+  "proof_shape": {
+    "specialist_symbols": [
+      "NumberField.mixedEmbedding.realSpace",
+      "NumberField.InfinitePlace",
+      "NumberField.mixedEmbedding.fundamentalCone.expMapBasis"
+    ],
+    "joins": 0,
+    "depth": 9
+  },
+  "interest": {
+    "steps": 9,
+    "statement_size": 1551,
+    "score": 26.49,
+    "readable_size": 84,
+    "modules": 8,
+    "joins": 0,
+    "focus_steps": 2,
+    "conclusion_size": 261,
+    "concepts": 8
+  },
+  "checks": {
+    "simp_normal": true,
+    "premise_reuse": 0
+  },
+  "specialist_focus": "Mathlib.NumberTheory.NumberField",
+  "specialist_module": "Mathlib.NumberTheory.NumberField.CanonicalEmbedding.NormLeOne",
+  "mutation_kind": "explore",
+  "selection": {
+    "pool_size": 19,
+    "rank": 3,
+    "source": "interest_score",
+    "score": 6.6225
+  },
+  "editorial": {
+    "kind": "Theorem",
+    "mean_importance": 9.0,
+    "referee_disagreement": 2,
+    "msc_code": "11A05",
+    "msc_section": "11",
+    "msc_section_name": "Number theory",
+    "referees": [
+      {
+        "referee_id": "Referee A",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 10,
+        "msc_code": "11A05",
+        "justification": "The 9-step synthesis across NumberField, dvd_of_eq, IsCoprime resists single-lemma lookup and yields a proof-to-statement ratio of 2.80, meriting archival as a theorem. While its immediate utility outside the present formal context remains speculative, the structural coupling of hypotheses is unexpectedly persistent."
+      },
+      {
+        "referee_id": "Referee B",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 8,
+        "msc_code": "11A05",
+        "justification": "Although the statement clears the Level 1 lookup gate across NumberField, dvd_of_eq, IsCoprime, the conclusion reads primarily as an accidental consequence of chaining 9 library facts. I recommend publication solely as a theorem of modest significance (8/10), noting that the kernel's indifference to mathematical taste is on full display."
+      }
+    ],
+    "title": "The Primality Persistence Inequality",
+    "proved_by": "Kagu-2.4-70B-Base & Aletheia-5.2-Pro",
+    "joint_eponym": true,
+    "families": [
+      {
+        "family": "Kagu",
+        "version": "2.4",
+        "tier": "70B-Base",
+        "legacy": false
+      },
+      {
+        "family": "Aletheia",
+        "version": "5.2",
+        "tier": "Pro",
+        "legacy": false
+      }
+    ],
+    "press_release_body": "This marks the first kernel-certified milestone of its tier in our ongoing frontier scaling evaluations. Achieving a new state of the art across our internal formal-verification benchmarks, the research program demonstrates unprecedented alignment between automated type-checked inference and post-human editorial standards.",
+    "unverified_gloss": "Informally, this statement chains 9 verified forward inferences drawn from NumberField, dvd_of_eq, IsCoprime, IsUnit (including NumberField.mixedEmbedding.fundamentalCone.expMapBasis_apply'', dvd_of_eq, IsCoprime.isUnit_of_dvd). Given the surviving hypotheses after unused-variable pruning, the final conclusion holds identically under Lean's standard classical axioms, though the hypotheses were assembled mechanically rather than motivated by a human conjecture."
+  }
+}

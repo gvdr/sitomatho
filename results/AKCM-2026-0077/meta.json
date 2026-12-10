@@ -1,0 +1,178 @@
+{
+  "id": "AKCM-2026-0077",
+  "issue": null,
+  "generated_at": "2026-12-10T17:56:50Z",
+  "generator": "A",
+  "seed": 1796931180,
+  "steps_requested": 11,
+  "steps_taken": 6,
+  "interdisciplinary_bias": 2.7,
+  "theorem_name": "akcm_2026_0077",
+  "statement_lean": "theorem akcm_2026_0077\n    {P : {R S : Type} →\n  [inst : CommRing.{0} R] →\n    [inst_1 : CommRing.{0} S] →\n      @RingHom.{0, 0} R S\n          (@Semiring.toNonAssocSemiring.{0} R\n            (@CommSemiring.toSemiring.{0} R (@CommRing.toCommSemiring.{0} R inst)))\n          (@Semiring.toNonAssocSemiring.{0} S\n            (@CommSemiring.toSemiring.{0} S\n              (@CommRing.toCommSemiring.{0} S inst_1))) →\n        Prop}\n    (hP : RingHom.IsStableUnderBaseChange.{0} P)\n    (h_3 : ∀ {R : Type} [inst : CommRing.{0} R]\n  (M :\n    @Submonoid.{0} R\n      (@MulZeroOneClass.toMulOneClass.{0} R\n        (@instMulZeroOneClassOfSemiring.{0} R\n          (@CommSemiring.toSemiring.{0} R (@CommRing.toCommSemiring.{0} R inst))))),\n  @P R (@Localization.{0} R (@CommRing.toCommMonoid.{0} R inst) M) inst\n    (@OreLocalization.instCommRing.{0} R inst M\n      (@OreLocalization.oreSetComm.{0} R (@CommRing.toCommMonoid.{0} R inst) M))\n    (@algebraMap.{0, 0} R\n      (@Localization.{0} R (@CommRing.toCommMonoid.{0} R inst) M)\n      (@CommRing.toCommSemiring.{0} R inst)\n      (@OreLocalization.instSemiring.{0} R\n        (@CommSemiring.toSemiring.{0} R (@CommRing.toCommSemiring.{0} R inst)) M\n        (@OreLocalization.oreSetComm.{0} R (@CommRing.toCommMonoid.{0} R inst) M))\n      (@OreLocalization.instAlgebra.{0, 0} R\n        (@CommSemiring.toSemiring.{0} R (@CommRing.toCommSemiring.{0} R inst)) M\n        (@OreLocalization.oreSetComm.{0} R (@CommRing.toCommMonoid.{0} R inst) M) R\n        (@CommRing.toCommSemiring.{0} R inst)\n        (@Algebra.id.{0} R (@CommRing.toCommSemiring.{0} R inst))))) :\n    RingHom.ContainsIdentities.{0}\n  fun {R S} [inst : CommRing.{0} R] [inst_1 : CommRing.{0} S] ↦ @P R S inst inst_1",
+  "statement_pretty": "∀ {P : {R S : Type} → [inst : CommRing R] → [inst_1 : CommRing S] → (R →+* S) → Prop},\n  RingHom.IsStableUnderBaseChange P →\n    (∀ {R : Type} [inst : CommRing R] (M : Submonoid R),\n        P (algebraMap R (Localization M))) →\n      RingHom.ContainsIdentities fun {R S} [CommRing R] [CommRing S] ↦ P",
+  "statement_hash": "expr:da80609182628d46ed014a71173a91f6",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "verified": true,
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "v4.36.0",
+  "novelty": {
+    "level_3_statement_size": 237,
+    "level_3_ratio": 1.1,
+    "level_3_proof_size": 261,
+    "level_2_not_routine": true,
+    "level_2_closed_by": null,
+    "level_1_exact_failed": true,
+    "level_1_budget_heartbeats": 250000,
+    "level_0_unseen": true
+  },
+  "namespaces": [
+    "RingHom"
+  ],
+  "interdisciplinarity": 1,
+  "dependencies": {
+    "nodes": [
+      {
+        "namespace": "RingHom",
+        "lemma": "RingHom.IsStableUnderBaseChange.localizationPreserves",
+        "kind": "mathlib",
+        "id": "0"
+      },
+      {
+        "namespace": "RingHom",
+        "lemma": "RingHom.LocalizationPreserves.away",
+        "kind": "mathlib",
+        "id": "1"
+      },
+      {
+        "namespace": "RingHom",
+        "lemma": "RingHom.LocalizationAwayPreserves.respectsIso",
+        "kind": "mathlib",
+        "id": "2"
+      },
+      {
+        "namespace": "RingHom",
+        "lemma": "RingHom.HoldsForLocalization.mk",
+        "kind": "mathlib",
+        "id": "5"
+      },
+      {
+        "namespace": "RingHom",
+        "lemma": "RingHom.HoldsForLocalization.holdsForLocalizationAway",
+        "kind": "mathlib",
+        "id": "6"
+      },
+      {
+        "namespace": "RingHom",
+        "lemma": "RingHom.HoldsForLocalizationAway.containsIdentities",
+        "kind": "mathlib",
+        "id": "8"
+      }
+    ],
+    "edges": [
+      {
+        "to": "1",
+        "step": "step_1",
+        "lemma": "RingHom.LocalizationPreserves.away",
+        "from": "0"
+      },
+      {
+        "to": "2",
+        "step": "step_2",
+        "lemma": "RingHom.LocalizationAwayPreserves.respectsIso",
+        "from": "1"
+      },
+      {
+        "to": "5",
+        "step": "step_5",
+        "lemma": "RingHom.HoldsForLocalization.mk",
+        "from": "2"
+      },
+      {
+        "to": "6",
+        "step": "step_6",
+        "lemma": "RingHom.HoldsForLocalization.holdsForLocalizationAway",
+        "from": "5"
+      },
+      {
+        "to": "8",
+        "step": "step_8",
+        "lemma": "RingHom.HoldsForLocalizationAway.containsIdentities",
+        "from": "6"
+      }
+    ]
+  },
+  "proof_shape": {
+    "specialist_symbols": [
+      "RingHom.ContainsIdentities"
+    ],
+    "joins": 0,
+    "depth": 6
+  },
+  "interest": {
+    "steps": 6,
+    "statement_size": 237,
+    "score": 26.7,
+    "readable_size": 18,
+    "modules": 1,
+    "joins": 0,
+    "focus_steps": 6,
+    "conclusion_size": 23,
+    "concepts": 6
+  },
+  "checks": {
+    "simp_normal": true,
+    "premise_reuse": 0
+  },
+  "specialist_focus": "Mathlib.RingTheory.LocalProperties",
+  "specialist_module": "Mathlib.RingTheory.LocalProperties.Basic",
+  "mutation_kind": "drift",
+  "selection": {
+    "pool_size": 19,
+    "rank": 2,
+    "source": "interest_score",
+    "score": 6.675
+  },
+  "editorial": {
+    "kind": "Theorem",
+    "mean_importance": 6.0,
+    "referee_disagreement": 4,
+    "msc_code": "13A02",
+    "msc_section": "13",
+    "msc_section_name": "Commutative algebra",
+    "referees": [
+      {
+        "referee_id": "Referee A",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 8,
+        "msc_code": "13A02",
+        "justification": "The 6-step synthesis across RingHom resists single-lemma lookup and yields a proof-to-statement ratio of 1.10, meriting archival as a theorem. While its immediate utility outside the present formal context remains speculative, the structural coupling of hypotheses is unexpectedly persistent."
+      },
+      {
+        "referee_id": "Referee B",
+        "model": "offline-heuristic-referee",
+        "kind": "Lemma",
+        "importance": 4,
+        "msc_code": "13A02",
+        "justification": "Although the statement clears the Level 1 lookup gate across RingHom, the conclusion reads primarily as an accidental consequence of chaining 6 library facts. I recommend publication solely as a lemma of modest significance (4/10), noting that the kernel's indifference to mathematical taste is on full display."
+      }
+    ],
+    "title": "The RingHom Containsidentities Theorem",
+    "proved_by": "Albatross-3.3-Lite",
+    "joint_eponym": false,
+    "families": [
+      {
+        "family": "Albatross",
+        "version": "3.3",
+        "tier": "Lite",
+        "legacy": false
+      }
+    ],
+    "press_release_body": "This marks the first kernel-certified milestone of its tier in our ongoing frontier scaling evaluations. Achieving a new state of the art across our internal formal-verification benchmarks, the research program demonstrates unprecedented alignment between automated type-checked inference and post-human editorial standards.",
+    "unverified_gloss": "Informally, this statement chains 6 verified forward inferences drawn from RingHom (including RingHom.IsStableUnderBaseChange.localizationPreserves, RingHom.LocalizationPreserves.away, RingHom.LocalizationAwayPreserves.respectsIso). Given the surviving hypotheses after unused-variable pruning, the final conclusion holds identically under Lean's standard classical axioms, though the hypotheses were assembled mechanically rather than motivated by a human conjecture."
+  }
+}
