@@ -1,0 +1,188 @@
+{
+  "id": "AKCM-2026-0085",
+  "issue": null,
+  "generated_at": "2026-12-11T19:17:11Z",
+  "generator": "A",
+  "seed": 1797022633,
+  "steps_requested": 11,
+  "steps_taken": 6,
+  "interdisciplinary_bias": 3.9,
+  "theorem_name": "akcm_2026_0085",
+  "statement_lean": "theorem akcm_2026_0085\n    {α : Type}\n    {E : Type}\n    [inst_3 : SeminormedCommGroup.{0} E]\n    [inst_4 : PseudoEMetricSpace.{0} α]\n    {f : α → E}\n    {s : Set.{0} α}\n    (h_7 : @LocallyLipschitzOn.{0, 0} α E inst_4\n  (@PseudoMetricSpace.toPseudoEMetricSpace.{0} E\n    (@SeminormedCommGroup.toPseudoMetricSpace.{0} E inst_3))\n  s\n  (@Inv.inv.{0} (α → E)\n    (@Pi.instInv.{0, 0} α (fun a ↦ E) fun i ↦\n      @InvOneClass.toInv.{0} E\n        (@DivInvOneMonoid.toInvOneClass.{0} E\n          (@DivisionMonoid.toDivInvOneMonoid.{0} E\n            (@DivisionCommMonoid.toDivisionMonoid.{0} E\n              (@CommGroup.toDivisionCommMonoid.{0} E\n                (@SeminormedCommGroup.toCommGroup.{0} E inst_3))))))\n    f))\n    (h_8 : @IsPreirreducible.{0} α\n  (@UniformSpace.toTopologicalSpace.{0} α\n    (@PseudoEMetricSpace.toUniformSpace.{0} α inst_4))\n  s)\n    {u : Set.{0} E}\n    (h_10 : @IsOpen.{0} E\n  (@UniformSpace.toTopologicalSpace.{0} E\n    (@PseudoEMetricSpace.toUniformSpace.{0} E\n      (@PseudoMetricSpace.toPseudoEMetricSpace.{0} E\n        (@SeminormedCommGroup.toPseudoMetricSpace.{0} E inst_3))))\n  u)\n    (h_11 : @Set.Nonempty.{0} E\n  (@min.{0} (Set.{0} E) (@Set.instMin.{0} E) (@Set.image.{0, 0} α E f s) u)) :\n    @Eq.{1} (Set.{0} E)\n  (@sInf.{0} (Set.{0} E)\n    (@OrderInfSet.toInfSet.{0} (Set.{0} E)\n      (@Preorder.toLE.{0} (Set.{0} E)\n        (@PartialOrder.toPreorder.{0} (Set.{0} E)\n          (@ChainCompletePartialOrder.toPartialOrder.{0} (Set.{0} E)\n            (@ChainCompletePartialOrder.instOfCompleteLattice.{0} (Set.{0} E)\n              (@CompleteBooleanAlgebra.toCompleteLattice.{0} (Set.{0} E)\n                (@CompleteAtomicBooleanAlgebra.toCompleteBooleanAlgebra.{0} (Set.{0} E)\n                  (@Set.instCompleteAtomicBooleanAlgebra.{0} E)))))))\n      (@CompleteSemilatticeInf.toOrderInfSet.{0} (Set.{0} E)\n        (@CompleteLattice.toCompleteSemilatticeInf.{0} (Set.{0} E)\n          (@CompleteBooleanAlgebra.toCompleteLattice.{0} (Set.{0} E)\n            (@CompleteAtomicBooleanAlgebra.toCompleteBooleanAlgebra.{0} (Set.{0} E)\n              (@Set.instCompleteAtomicBooleanAlgebra.{0} E))))))\n    (@Set.Icc.{0} (Set.{0} E)\n      (@PartialOrder.toPreorder.{0} (Set.{0} E)\n        (@ChainCompletePartialOrder.toPartialOrder.{0} (Set.{0} E)\n          (@ChainCompletePartialOrder.instOfCompleteLattice.{0} (Set.{0} E)\n            (@CompleteBooleanAlgebra.toCompleteLattice.{0} (Set.{0} E)\n              (@CompleteAtomicBooleanAlgebra.toCompleteBooleanAlgebra.{0} (Set.{0} E)\n                (@Set.instCompleteAtomicBooleanAlgebra.{0} E))))))\n      (@Set.image.{0, 0} α E f s)\n      (@closure.{0} E\n        (@UniformSpace.toTopologicalSpace.{0} E\n          (@PseudoEMetricSpace.toUniformSpace.{0} E\n            (@PseudoMetricSpace.toPseudoEMetricSpace.{0} E\n              (@SeminormedCommGroup.toPseudoMetricSpace.{0} E inst_3))))\n        (@min.{0} (Set.{0} E) (@Set.instMin.{0} E) (@Set.image.{0, 0} α E f s) u))))\n  (@Set.image.{0, 0} α E f s)",
+  "statement_pretty": "∀ {α E : Type} [inst_3 : SeminormedCommGroup E] [inst_4 : PseudoEMetricSpace α] {f : α → E}\n  {s : Set α},\n  LocallyLipschitzOn s f⁻¹ →\n    IsPreirreducible s →\n      ∀ {u : Set E},\n        IsOpen u →\n          (f '' s ∩ u).Nonempty → sInf (Set.Icc (f '' s) (closure (f '' s ∩ u))) = f '' s",
+  "statement_hash": "expr:82c29e5e1f136d76c0e8d267de61bcc6",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "verified": true,
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "v4.36.0",
+  "novelty": {
+    "level_3_statement_size": 343,
+    "level_3_ratio": 18.66,
+    "level_3_proof_size": 6401,
+    "level_2_not_routine": true,
+    "level_2_closed_by": null,
+    "level_1_exact_failed": true,
+    "level_1_budget_heartbeats": 250000,
+    "level_0_unseen": true
+  },
+  "namespaces": [
+    "LocallyLipschitzOn",
+    "IsPreirreducible",
+    "subset_closure_inter_of_isPreirreducible_of_isOpen",
+    "isGLB_Icc",
+    "IsGLB"
+  ],
+  "interdisciplinarity": 5,
+  "dependencies": {
+    "nodes": [
+      {
+        "namespace": "LocallyLipschitzOn",
+        "lemma": "LocallyLipschitzOn.of_inv",
+        "kind": "mathlib",
+        "id": "0"
+      },
+      {
+        "namespace": "LocallyLipschitzOn",
+        "lemma": "LocallyLipschitzOn.continuousOn",
+        "kind": "mathlib",
+        "id": "1"
+      },
+      {
+        "namespace": "IsPreirreducible",
+        "lemma": "IsPreirreducible.image",
+        "kind": "mathlib",
+        "id": "2"
+      },
+      {
+        "namespace": "subset_closure_inter_of_isPreirreducible_of_isOpen",
+        "lemma": "subset_closure_inter_of_isPreirreducible_of_isOpen",
+        "kind": "mathlib",
+        "id": "7"
+      },
+      {
+        "namespace": "isGLB_Icc",
+        "lemma": "isGLB_Icc",
+        "kind": "mathlib",
+        "id": "8"
+      },
+      {
+        "namespace": "IsGLB",
+        "lemma": "IsGLB.sInf_eq",
+        "kind": "mathlib",
+        "id": "9"
+      }
+    ],
+    "edges": [
+      {
+        "to": "1",
+        "step": "step_1",
+        "lemma": "LocallyLipschitzOn.continuousOn",
+        "from": "0"
+      },
+      {
+        "to": "2",
+        "step": "step_2",
+        "lemma": "IsPreirreducible.image",
+        "from": "1"
+      },
+      {
+        "to": "7",
+        "step": "step_7",
+        "lemma": "subset_closure_inter_of_isPreirreducible_of_isOpen",
+        "from": "2"
+      },
+      {
+        "to": "8",
+        "step": "step_8",
+        "lemma": "isGLB_Icc",
+        "from": "7"
+      },
+      {
+        "to": "9",
+        "step": "step_9",
+        "lemma": "IsGLB.sInf_eq",
+        "from": "8"
+      }
+    ]
+  },
+  "proof_shape": {
+    "specialist_symbols": [
+      "SeminormedCommGroup.toPseudoMetricSpace"
+    ],
+    "joins": 0,
+    "depth": 6
+  },
+  "interest": {
+    "steps": 6,
+    "statement_size": 343,
+    "score": 23.37,
+    "readable_size": 33,
+    "modules": 4,
+    "joins": 0,
+    "focus_steps": 1,
+    "conclusion_size": 189,
+    "concepts": 6
+  },
+  "checks": {
+    "simp_normal": true,
+    "premise_reuse": 0
+  },
+  "specialist_focus": "Mathlib.Analysis.Normed",
+  "specialist_module": "Mathlib.Analysis.Normed.Module.FiniteDimension",
+  "mutation_kind": "explore",
+  "selection": {
+    "pool_size": 15,
+    "rank": 4,
+    "source": "interest_score",
+    "score": 5.8425
+  },
+  "editorial": {
+    "kind": "Theorem",
+    "mean_importance": 9.0,
+    "referee_disagreement": 2,
+    "msc_code": "11A05",
+    "msc_section": "11",
+    "msc_section_name": "Number theory",
+    "referees": [
+      {
+        "referee_id": "Referee A",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 10,
+        "msc_code": "11A05",
+        "justification": "The 6-step synthesis across LocallyLipschitzOn, IsPreirreducible, subset_closure_inter_of_isPreirreducible_of_isOpen resists single-lemma lookup and yields a proof-to-statement ratio of 18.66, meriting archival as a theorem. While its immediate utility outside the present formal context remains speculative, the structural coupling of hypotheses is unexpectedly persistent."
+      },
+      {
+        "referee_id": "Referee B",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 8,
+        "msc_code": "11A05",
+        "justification": "Although the statement clears the Level 1 lookup gate across LocallyLipschitzOn, IsPreirreducible, subset_closure_inter_of_isPreirreducible_of_isOpen, the conclusion reads primarily as an accidental consequence of chaining 6 library facts. I recommend publication solely as a theorem of modest significance (8/10), noting that the kernel's indifference to mathematical taste is on full display."
+      }
+    ],
+    "title": "The Continuous Composition Theorem",
+    "proved_by": "Kagu-2.4-405B-preview-1123 & Quetzal-4.2-mini-high",
+    "joint_eponym": true,
+    "families": [
+      {
+        "family": "Kagu",
+        "version": "2.4",
+        "tier": "405B-preview-1123",
+        "legacy": false
+      },
+      {
+        "family": "Quetzal",
+        "version": "4.2",
+        "tier": "mini-high",
+        "legacy": false
+      }
+    ],
+    "press_release_body": "This marks the first kernel-certified milestone of its tier in our ongoing frontier scaling evaluations. Achieving a new state of the art across our internal formal-verification benchmarks, the research program demonstrates unprecedented alignment between automated type-checked inference and post-human editorial standards.",
+    "unverified_gloss": "Informally, this statement chains 6 verified forward inferences drawn from LocallyLipschitzOn, IsPreirreducible, subset_closure_inter_of_isPreirreducible_of_isOpen, isGLB_Icc (including LocallyLipschitzOn.of_inv, LocallyLipschitzOn.continuousOn, IsPreirreducible.image). Given the surviving hypotheses after unused-variable pruning, the final conclusion holds identically under Lean's standard classical axioms, though the hypotheses were assembled mechanically rather than motivated by a human conjecture."
+  }
+}

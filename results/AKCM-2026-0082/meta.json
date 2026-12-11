@@ -1,0 +1,230 @@
+{
+  "id": "AKCM-2026-0082",
+  "issue": null,
+  "generated_at": "2026-12-11T19:17:06Z",
+  "generator": "A",
+  "seed": 1797020615,
+  "steps_requested": 11,
+  "steps_taken": 9,
+  "interdisciplinary_bias": 3.9,
+  "theorem_name": "akcm_2026_0082",
+  "statement_lean": "theorem akcm_2026_0082\n    {x_1 : Type}\n    [inst_2 : NontriviallyNormedField.{0} x_1]\n    {E : Type}\n    [inst_4 : NormedAddCommGroup.{0} E]\n    [inst_5 : @NormedSpace.{0, 0} x_1 E (@NontriviallyNormedField.toNormedField.{0} x_1 inst_2)\n  (@NormedAddCommGroup.toSeminormedAddCommGroup.{0} E inst_4)]\n    {F : Type}\n    [inst_7 : NormedAddCommGroup.{0} F]\n    [inst_8 : @NormedSpace.{0, 0} x_1 F (@NontriviallyNormedField.toNormedField.{0} x_1 inst_2)\n  (@NormedAddCommGroup.toSeminormedAddCommGroup.{0} F inst_7)]\n    [inst_9 : @CompleteSpace.{0} x_1\n  (@PseudoMetricSpace.toUniformSpace.{0} x_1\n    (@SeminormedRing.toPseudoMetricSpace.{0} x_1\n      (@SeminormedCommRing.toSeminormedRing.{0} x_1\n        (@NormedCommRing.toSeminormedCommRing.{0} x_1\n          (@NormedField.toNormedCommRing.{0} x_1\n            (@NontriviallyNormedField.toNormedField.{0} x_1 inst_2))))))]\n    {PE : Type}\n    {PF : Type}\n    [inst_12 : MetricSpace.{0} PE]\n    [inst_13 : @NormedAddTorsor.{0, 0} E PE\n  (@NormedAddCommGroup.toSeminormedAddCommGroup.{0} E inst_4)\n  (@MetricSpace.toPseudoMetricSpace.{0} PE inst_12)]\n    [inst_14 : MetricSpace.{0} PF]\n    [inst_15 : @NormedAddTorsor.{0, 0} F PF\n  (@NormedAddCommGroup.toSeminormedAddCommGroup.{0} F inst_7)\n  (@MetricSpace.toPseudoMetricSpace.{0} PF inst_14)]\n    [inst_16 : @FiniteDimensional.{0, 0} x_1 E\n  (@Field.toDivisionRing.{0} x_1\n    (@NormedField.toField.{0} x_1\n      (@NontriviallyNormedField.toNormedField.{0} x_1 inst_2)))\n  (@NormedAddCommGroup.toAddCommGroup.{0} E inst_4)\n  (@NormedSpace.toModule.{0, 0} x_1 E\n    (@NontriviallyNormedField.toNormedField.{0} x_1 inst_2)\n    (@NormedAddCommGroup.toSeminormedAddCommGroup.{0} E inst_4) inst_5)]\n    (f : @AffineMap.{0, 0, 0, 0, 0} x_1 E PE F PF\n  (@DivisionRing.toRing.{0} x_1\n    (@Field.toDivisionRing.{0} x_1\n      (@NormedField.toField.{0} x_1\n        (@NontriviallyNormedField.toNormedField.{0} x_1 inst_2))))\n  (@NormedAddCommGroup.toAddCommGroup.{0} E inst_4)\n  (@NormedSpace.toModule.{0, 0} x_1 E\n    (@NontriviallyNormedField.toNormedField.{0} x_1 inst_2)\n    (@NormedAddCommGroup.toSeminormedAddCommGroup.{0} E inst_4) inst_5)\n  (@NormedAddTorsor.toAddTorsor.{0, 0} E PE\n    (@NormedAddCommGroup.toSeminormedAddCommGroup.{0} E inst_4)\n    (@MetricSpace.toPseudoMetricSpace.{0} PE inst_12) inst_13)\n  (@NormedAddCommGroup.toAddCommGroup.{0} F inst_7)\n  (@NormedSpace.toModule.{0, 0} x_1 F\n    (@NontriviallyNormedField.toNormedField.{0} x_1 inst_2)\n    (@NormedAddCommGroup.toSeminormedAddCommGroup.{0} F inst_7) inst_8)\n  (@NormedAddTorsor.toAddTorsor.{0, 0} F PF\n    (@NormedAddCommGroup.toSeminormedAddCommGroup.{0} F inst_7)\n    (@MetricSpace.toPseudoMetricSpace.{0} PF inst_14) inst_15))\n    (h_18 : ∀ (x : PF),\n  @Membership.mem.{0, 0} PF (Set.{0} PF) (@Set.instMembership.{0} PF)\n    (@closure.{0} PF\n      (@UniformSpace.toTopologicalSpace.{0} PF\n        (@PseudoMetricSpace.toUniformSpace.{0} PF\n          (@MetricSpace.toPseudoMetricSpace.{0} PF inst_14)))\n      (@Set.range.{0, 1} PF PE\n        (@DFunLike.coe.{1, 1, 1}\n          (@AffineMap.{0, 0, 0, 0, 0} x_1 E PE F PF\n            (@DivisionRing.toRing.{0} x_1\n              (@Field.toDivisionRing.{0} x_1\n                (@NormedField.toField.{0} x_1\n                  (@NontriviallyNormedField.toNormedField.{0} x_1 inst_2))))\n            (@NormedAddCommGroup.toAddCommGroup.{0} E inst_4)\n            (@NormedSpace.toModule.{0, 0} x_1 E\n              (@NontriviallyNormedField.toNormedField.{0} x_1 inst_2)\n              (@NormedAddCommGroup.toSeminormedAddCommGroup.{0} E inst_4) inst_5)\n            (@NormedAddTorsor.toAddTorsor.{0, 0} E PE\n              (@NormedAddCommGroup.toSeminormedAddCommGroup.{0} E inst_4)\n              (@MetricSpace.toPseudoMetricSpace.{0} PE inst_12) inst_13)\n            (@NormedAddCommGroup.toAddCommGroup.{0} F inst_7)\n            (@NormedSpace.toModule.{0, 0} x_1 F\n              (@NontriviallyNormedField.toNormedField.{0} x_1 inst_2)\n              (@NormedAddCommGroup.toSeminormedAddCommGroup.{0} F inst_7) inst_8)\n            (@NormedAddTorsor.toAddTorsor.{0, 0} F PF\n              (@NormedAddCommGroup.toSeminormedAddCommGroup.{0} F inst_7)\n              (@MetricSpace.toPseudoMetricSpace.{0} PF inst_14) inst_15))\n          PE (fun x ↦ PF)\n          (@AffineMap.instFunLike.{0, 0, 0, 0, 0} x_1 E PE F PF\n            (@DivisionRing.toRing.{0} x_1\n              (@Field.toDivisionRing.{0} x_1\n                (@NormedField.toField.{0} x_1\n                  (@NontriviallyNormedField.toNormedField.{0} x_1 inst_2))))\n            (@NormedAddCommGroup.toAddCommGroup.{0} E inst_4)\n            (@NormedSpace.toModule.{0, 0} x_1 E\n              (@NontriviallyNormedField.toNormedField.{0} x_1 inst_2)\n              (@NormedAddCommGroup.toSeminormedAddCommGroup.{0} E inst_4) inst_5)\n            (@NormedAddTorsor.toAddTorsor.{0, 0} E PE\n              (@NormedAddCommGroup.toSeminormedAddCommGroup.{0} E inst_4)\n              (@MetricSpace.toPseudoMetricSpace.{0} PE inst_12) inst_13)\n            (@NormedAddCommGroup.toAddCommGroup.{0} F inst_7)\n            (@NormedSpace.toModule.{0, 0} x_1 F\n              (@NontriviallyNormedField.toNormedField.{0} x_1 inst_2)\n              (@NormedAddCommGroup.toSeminormedAddCommGroup.{0} F inst_7) inst_8)\n            (@NormedAddTorsor.toAddTorsor.{0, 0} F PF\n              (@NormedAddCommGroup.toSeminormedAddCommGroup.{0} F inst_7)\n              (@MetricSpace.toPseudoMetricSpace.{0} PF inst_14) inst_15))\n          f)))\n    x)\n    (h_19 : ∀ (a : PE) (s : Set.{0} PE),\n  @Membership.mem.{0, 0} (Set.{0} PE) (Filter.{0} PE)\n      (@Filter.instMembership.{0} PE)\n      (@nhds.{0} PE\n        (@UniformSpace.toTopologicalSpace.{0} PE\n          (@PseudoMetricSpace.toUniformSpace.{0} PE\n            (@MetricSpace.toPseudoMetricSpace.{0} PE inst_12)))\n        a)\n      s →\n    ∃ t,\n      And\n        (@Membership.mem.{0, 0} (Set.{0} PF) (Filter.{0} PF)\n          (@Filter.instMembership.{0} PF)\n          (@nhds.{0} PF\n            (@UniformSpace.toTopologicalSpace.{0} PF\n              (@PseudoMetricSpace.toUniformSpace.{0} PF\n                (@MetricSpace.toPseudoMetricSpace.{0} PF inst_14)))\n            (@DFunLike.coe.{1, 1, 1}\n              (@AffineMap.{0, 0, 0, 0, 0} x_1 E PE F PF\n                (@DivisionRing.toRing.{0} x_1\n                  (@Field.toDivisionRing.{0} x_1\n                    (@NormedField.toField.{0} x_1\n                      (@NontriviallyNormedField.toNormedField.{0} x_1 inst_2))))\n                (@NormedAddCommGroup.toAddCommGroup.{0} E inst_4)\n                (@NormedSpace.toModule.{0, 0} x_1 E\n                  (@NontriviallyNormedField.toNormedField.{0} x_1 inst_2)\n                  (@NormedAddCommGroup.toSeminormedAddCommGroup.{0} E inst_4)\n                  inst_5)\n                (@NormedAddTorsor.toAddTorsor.{0, 0} E PE\n                  (@NormedAddCommGroup.toSeminormedAddCommGroup.{0} E inst_4)\n                  (@MetricSpace.toPseudoMetricSpace.{0} PE inst_12) inst_13)\n                (@NormedAddCommGroup.toAddCommGroup.{0} F inst_7)\n                (@NormedSpace.toModule.{0, 0} x_1 F\n                  (@NontriviallyNormedField.toNormedField.{0} x_1 inst_2)\n                  (@NormedAddCommGroup.toSeminormedAddCommGroup.{0} F inst_7)\n                  inst_8)\n                (@NormedAddTorsor.toAddTorsor.{0, 0} F PF\n                  (@NormedAddCommGroup.toSeminormedAddCommGroup.{0} F inst_7)\n                  (@MetricSpace.toPseudoMetricSpace.{0} PF inst_14) inst_15))\n              PE (fun x ↦ PF)\n              (@AffineMap.instFunLike.{0, 0, 0, 0, 0} x_1 E PE F PF\n                (@DivisionRing.toRing.{0} x_1\n                  (@Field.toDivisionRing.{0} x_1\n                    (@NormedField.toField.{0} x_1\n                      (@NontriviallyNormedField.toNormedField.{0} x_1 inst_2))))\n                (@NormedAddCommGroup.toAddCommGroup.{0} E inst_4)\n                (@NormedSpace.toModule.{0, 0} x_1 E\n                  (@NontriviallyNormedField.toNormedField.{0} x_1 inst_2)\n                  (@NormedAddCommGroup.toSeminormedAddCommGroup.{0} E inst_4)\n                  inst_5)\n                (@NormedAddTorsor.toAddTorsor.{0, 0} E PE\n                  (@NormedAddCommGroup.toSeminormedAddCommGroup.{0} E inst_4)\n                  (@MetricSpace.toPseudoMetricSpace.{0} PE inst_12) inst_13)\n                (@NormedAddCommGroup.toAddCommGroup.{0} F inst_7)\n                (@NormedSpace.toModule.{0, 0} x_1 F\n                  (@NontriviallyNormedField.toNormedField.{0} x_1 inst_2)\n                  (@NormedAddCommGroup.toSeminormedAddCommGroup.{0} F inst_7)\n                  inst_8)\n                (@NormedAddTorsor.toAddTorsor.{0, 0} F PF\n                  (@NormedAddCommGroup.toSeminormedAddCommGroup.{0} F inst_7)\n                  (@MetricSpace.toPseudoMetricSpace.{0} PF inst_14) inst_15))\n              f a))\n          t)\n        (∀ (b : PE),\n          @Membership.mem.{0, 0} PF (Set.{0} PF) (@Set.instMembership.{0} PF) t\n              (@DFunLike.coe.{1, 1, 1}\n                (@AffineMap.{0, 0, 0, 0, 0} x_1 E PE F PF\n                  (@DivisionRing.toRing.{0} x_1\n                    (@Field.toDivisionRing.{0} x_1\n                      (@NormedField.toField.{0} x_1\n                        (@NontriviallyNormedField.toNormedField.{0} x_1 inst_2))))\n                  (@NormedAddCommGroup.toAddCommGroup.{0} E inst_4)\n                  (@NormedSpace.toModule.{0, 0} x_1 E\n                    (@NontriviallyNormedField.toNormedField.{0} x_1 inst_2)\n                    (@NormedAddCommGroup.toSeminormedAddCommGroup.{0} E inst_4)\n                    inst_5)\n                  (@NormedAddTorsor.toAddTorsor.{0, 0} E PE\n                    (@NormedAddCommGroup.toSeminormedAddCommGroup.{0} E inst_4)\n                    (@MetricSpace.toPseudoMetricSpace.{0} PE inst_12) inst_13)\n                  (@NormedAddCommGroup.toAddCommGroup.{0} F inst_7)\n                  (@NormedSpace.toModule.{0, 0} x_1 F\n                    (@NontriviallyNormedField.toNormedField.{0} x_1 inst_2)\n                    (@NormedAddCommGroup.toSeminormedAddCommGroup.{0} F inst_7)\n                    inst_8)\n                  (@NormedAddTorsor.toAddTorsor.{0, 0} F PF\n                    (@NormedAddCommGroup.toSeminormedAddCommGroup.{0} F inst_7)\n                    (@MetricSpace.toPseudoMetricSpace.{0} PF inst_14) inst_15))\n                PE (fun x ↦ PF)\n                (@AffineMap.instFunLike.{0, 0, 0, 0, 0} x_1 E PE F PF\n                  (@DivisionRing.toRing.{0} x_1\n                    (@Field.toDivisionRing.{0} x_1\n                      (@NormedField.toField.{0} x_1\n                        (@NontriviallyNormedField.toNormedField.{0} x_1 inst_2))))\n                  (@NormedAddCommGroup.toAddCommGroup.{0} E inst_4)\n                  (@NormedSpace.toModule.{0, 0} x_1 E\n                    (@NontriviallyNormedField.toNormedField.{0} x_1 inst_2)\n                    (@NormedAddCommGroup.toSeminormedAddCommGroup.{0} E inst_4)\n                    inst_5)\n                  (@NormedAddTorsor.toAddTorsor.{0, 0} E PE\n                    (@NormedAddCommGroup.toSeminormedAddCommGroup.{0} E inst_4)\n                    (@MetricSpace.toPseudoMetricSpace.{0} PE inst_12) inst_13)\n                  (@NormedAddCommGroup.toAddCommGroup.{0} F inst_7)\n                  (@NormedSpace.toModule.{0, 0} x_1 F\n                    (@NontriviallyNormedField.toNormedField.{0} x_1 inst_2)\n                    (@NormedAddCommGroup.toSeminormedAddCommGroup.{0} F inst_7)\n                    inst_8)\n                  (@NormedAddTorsor.toAddTorsor.{0, 0} F PF\n                    (@NormedAddCommGroup.toSeminormedAddCommGroup.{0} F inst_7)\n                    (@MetricSpace.toPseudoMetricSpace.{0} PF inst_14) inst_15))\n                f b) →\n            @Membership.mem.{0, 0} PE (Set.{0} PE) (@Set.instMembership.{0} PE) s b))\n    (u : PF)\n    {v : Set.{0} PF}\n    (h_22 : @Membership.mem.{0, 0} (Set.{0} PF) (Filter.{0} PF) (@Filter.instMembership.{0} PF)\n  (@nhdsWithin.{0} PF\n    (@UniformSpace.toTopologicalSpace.{0} PF\n      (@PseudoMetricSpace.toUniformSpace.{0} PF\n        (@MetricSpace.toPseudoMetricSpace.{0} PF inst_14)))\n    u\n    (@Set.range.{0, 1} PF PE\n      (@DFunLike.coe.{1, 1, 1}\n        (@AffineMap.{0, 0, 0, 0, 0} x_1 E PE F PF\n          (@DivisionRing.toRing.{0} x_1\n            (@Field.toDivisionRing.{0} x_1\n              (@NormedField.toField.{0} x_1\n                (@NontriviallyNormedField.toNormedField.{0} x_1 inst_2))))\n          (@NormedAddCommGroup.toAddCommGroup.{0} E inst_4)\n          (@NormedSpace.toModule.{0, 0} x_1 E\n            (@NontriviallyNormedField.toNormedField.{0} x_1 inst_2)\n            (@NormedAddCommGroup.toSeminormedAddCommGroup.{0} E inst_4) inst_5)\n          (@NormedAddTorsor.toAddTorsor.{0, 0} E PE\n            (@NormedAddCommGroup.toSeminormedAddCommGroup.{0} E inst_4)\n            (@MetricSpace.toPseudoMetricSpace.{0} PE inst_12) inst_13)\n          (@NormedAddCommGroup.toAddCommGroup.{0} F inst_7)\n          (@NormedSpace.toModule.{0, 0} x_1 F\n            (@NontriviallyNormedField.toNormedField.{0} x_1 inst_2)\n            (@NormedAddCommGroup.toSeminormedAddCommGroup.{0} F inst_7) inst_8)\n          (@NormedAddTorsor.toAddTorsor.{0, 0} F PF\n            (@NormedAddCommGroup.toSeminormedAddCommGroup.{0} F inst_7)\n            (@MetricSpace.toPseudoMetricSpace.{0} PF inst_14) inst_15))\n        PE (fun x ↦ PF)\n        (@AffineMap.instFunLike.{0, 0, 0, 0, 0} x_1 E PE F PF\n          (@DivisionRing.toRing.{0} x_1\n            (@Field.toDivisionRing.{0} x_1\n              (@NormedField.toField.{0} x_1\n                (@NontriviallyNormedField.toNormedField.{0} x_1 inst_2))))\n          (@NormedAddCommGroup.toAddCommGroup.{0} E inst_4)\n          (@NormedSpace.toModule.{0, 0} x_1 E\n            (@NontriviallyNormedField.toNormedField.{0} x_1 inst_2)\n            (@NormedAddCommGroup.toSeminormedAddCommGroup.{0} E inst_4) inst_5)\n          (@NormedAddTorsor.toAddTorsor.{0, 0} E PE\n            (@NormedAddCommGroup.toSeminormedAddCommGroup.{0} E inst_4)\n            (@MetricSpace.toPseudoMetricSpace.{0} PE inst_12) inst_13)\n          (@NormedAddCommGroup.toAddCommGroup.{0} F inst_7)\n          (@NormedSpace.toModule.{0, 0} x_1 F\n            (@NontriviallyNormedField.toNormedField.{0} x_1 inst_2)\n            (@NormedAddCommGroup.toSeminormedAddCommGroup.{0} F inst_7) inst_8)\n          (@NormedAddTorsor.toAddTorsor.{0, 0} F PF\n            (@NormedAddCommGroup.toSeminormedAddCommGroup.{0} F inst_7)\n            (@MetricSpace.toPseudoMetricSpace.{0} PF inst_14) inst_15))\n        f)))\n  v)\n    (h_23 : @Function.Surjective.{1, 1} PE PF\n  (@DFunLike.coe.{1, 1, 1}\n    (@AffineMap.{0, 0, 0, 0, 0} x_1 E PE F PF\n      (@DivisionRing.toRing.{0} x_1\n        (@Field.toDivisionRing.{0} x_1\n          (@NormedField.toField.{0} x_1\n            (@NontriviallyNormedField.toNormedField.{0} x_1 inst_2))))\n      (@NormedAddCommGroup.toAddCommGroup.{0} E inst_4)\n      (@NormedSpace.toModule.{0, 0} x_1 E\n        (@NontriviallyNormedField.toNormedField.{0} x_1 inst_2)\n        (@NormedAddCommGroup.toSeminormedAddCommGroup.{0} E inst_4) inst_5)\n      (@NormedAddTorsor.toAddTorsor.{0, 0} E PE\n        (@NormedAddCommGroup.toSeminormedAddCommGroup.{0} E inst_4)\n        (@MetricSpace.toPseudoMetricSpace.{0} PE inst_12) inst_13)\n      (@NormedAddCommGroup.toAddCommGroup.{0} F inst_7)\n      (@NormedSpace.toModule.{0, 0} x_1 F\n        (@NontriviallyNormedField.toNormedField.{0} x_1 inst_2)\n        (@NormedAddCommGroup.toSeminormedAddCommGroup.{0} F inst_7) inst_8)\n      (@NormedAddTorsor.toAddTorsor.{0, 0} F PF\n        (@NormedAddCommGroup.toSeminormedAddCommGroup.{0} F inst_7)\n        (@MetricSpace.toPseudoMetricSpace.{0} PF inst_14) inst_15))\n    PE (fun x ↦ PF)\n    (@AffineMap.instFunLike.{0, 0, 0, 0, 0} x_1 E PE F PF\n      (@DivisionRing.toRing.{0} x_1\n        (@Field.toDivisionRing.{0} x_1\n          (@NormedField.toField.{0} x_1\n            (@NontriviallyNormedField.toNormedField.{0} x_1 inst_2))))\n      (@NormedAddCommGroup.toAddCommGroup.{0} E inst_4)\n      (@NormedSpace.toModule.{0, 0} x_1 E\n        (@NontriviallyNormedField.toNormedField.{0} x_1 inst_2)\n        (@NormedAddCommGroup.toSeminormedAddCommGroup.{0} E inst_4) inst_5)\n      (@NormedAddTorsor.toAddTorsor.{0, 0} E PE\n        (@NormedAddCommGroup.toSeminormedAddCommGroup.{0} E inst_4)\n        (@MetricSpace.toPseudoMetricSpace.{0} PE inst_12) inst_13)\n      (@NormedAddCommGroup.toAddCommGroup.{0} F inst_7)\n      (@NormedSpace.toModule.{0, 0} x_1 F\n        (@NontriviallyNormedField.toNormedField.{0} x_1 inst_2)\n        (@NormedAddCommGroup.toSeminormedAddCommGroup.{0} F inst_7) inst_8)\n      (@NormedAddTorsor.toAddTorsor.{0, 0} F PF\n        (@NormedAddCommGroup.toSeminormedAddCommGroup.{0} F inst_7)\n        (@MetricSpace.toPseudoMetricSpace.{0} PF inst_14) inst_15))\n    f)) :\n    Nonempty.{1}\n  (@Set.Elem.{0} PE\n    (@Set.preimage.{0, 0} PE PF\n      (@DFunLike.coe.{1, 1, 1}\n        (@AffineMap.{0, 0, 0, 0, 0} x_1 E PE F PF\n          (@DivisionRing.toRing.{0} x_1\n            (@Field.toDivisionRing.{0} x_1\n              (@NormedField.toField.{0} x_1\n                (@NontriviallyNormedField.toNormedField.{0} x_1 inst_2))))\n          (@NormedAddCommGroup.toAddCommGroup.{0} E inst_4)\n          (@NormedSpace.toModule.{0, 0} x_1 E\n            (@NontriviallyNormedField.toNormedField.{0} x_1 inst_2)\n            (@NormedAddCommGroup.toSeminormedAddCommGroup.{0} E inst_4) inst_5)\n          (@NormedAddTorsor.toAddTorsor.{0, 0} E PE\n            (@NormedAddCommGroup.toSeminormedAddCommGroup.{0} E inst_4)\n            (@MetricSpace.toPseudoMetricSpace.{0} PE inst_12) inst_13)\n          (@NormedAddCommGroup.toAddCommGroup.{0} F inst_7)\n          (@NormedSpace.toModule.{0, 0} x_1 F\n            (@NontriviallyNormedField.toNormedField.{0} x_1 inst_2)\n            (@NormedAddCommGroup.toSeminormedAddCommGroup.{0} F inst_7) inst_8)\n          (@NormedAddTorsor.toAddTorsor.{0, 0} F PF\n            (@NormedAddCommGroup.toSeminormedAddCommGroup.{0} F inst_7)\n            (@MetricSpace.toPseudoMetricSpace.{0} PF inst_14) inst_15))\n        PE (fun x ↦ PF)\n        (@AffineMap.instFunLike.{0, 0, 0, 0, 0} x_1 E PE F PF\n          (@DivisionRing.toRing.{0} x_1\n            (@Field.toDivisionRing.{0} x_1\n              (@NormedField.toField.{0} x_1\n                (@NontriviallyNormedField.toNormedField.{0} x_1 inst_2))))\n          (@NormedAddCommGroup.toAddCommGroup.{0} E inst_4)\n          (@NormedSpace.toModule.{0, 0} x_1 E\n            (@NontriviallyNormedField.toNormedField.{0} x_1 inst_2)\n            (@NormedAddCommGroup.toSeminormedAddCommGroup.{0} E inst_4) inst_5)\n          (@NormedAddTorsor.toAddTorsor.{0, 0} E PE\n            (@NormedAddCommGroup.toSeminormedAddCommGroup.{0} E inst_4)\n            (@MetricSpace.toPseudoMetricSpace.{0} PE inst_12) inst_13)\n          (@NormedAddCommGroup.toAddCommGroup.{0} F inst_7)\n          (@NormedSpace.toModule.{0, 0} x_1 F\n            (@NontriviallyNormedField.toNormedField.{0} x_1 inst_2)\n            (@NormedAddCommGroup.toSeminormedAddCommGroup.{0} F inst_7) inst_8)\n          (@NormedAddTorsor.toAddTorsor.{0, 0} F PF\n            (@NormedAddCommGroup.toSeminormedAddCommGroup.{0} F inst_7)\n            (@MetricSpace.toPseudoMetricSpace.{0} PF inst_14) inst_15))\n        f)\n      v))",
+  "statement_pretty": "∀ {x_1 : Type} [inst_2 : NontriviallyNormedField x_1] {E : Type}\n  [inst_4 : NormedAddCommGroup E] [inst_5 : NormedSpace x_1 E] {F : Type}\n  [inst_7 : NormedAddCommGroup F] [inst_8 : NormedSpace x_1 F] [inst_9 : CompleteSpace x_1]\n  {PE PF : Type} [inst_12 : MetricSpace PE] [inst_13 : NormedAddTorsor E PE]\n  [inst_14 : MetricSpace PF] [inst_15 : NormedAddTorsor F PF]\n  [inst_16 : FiniteDimensional x_1 E] (f : PE →ᵃ[x_1] PF),\n  (∀ (x : PF), x ∈ closure (Set.range ⇑f)) →\n    (∀ (a : PE), ∀ s ∈ nhds a, ∃ t ∈ nhds (f a), ∀ (b : PE), f b ∈ t → b ∈ s) →\n      ∀ (u : PF) {v : Set PF},\n        v ∈ nhdsWithin u (Set.range ⇑f) → Function.Surjective ⇑f → Nonempty ↑(⇑f ⁻¹' v)",
+  "statement_hash": "expr:c065f4901446fcd8fa039abce47549c8",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "verified": true,
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "v4.36.0",
+  "novelty": {
+    "level_3_statement_size": 2055,
+    "level_3_ratio": 8.29,
+    "level_3_proof_size": 17031,
+    "level_2_not_routine": true,
+    "level_2_closed_by": null,
+    "level_1_exact_failed": true,
+    "level_1_budget_heartbeats": 250000,
+    "level_0_unseen": true
+  },
+  "namespaces": [
+    "AffineMap",
+    "IsDenseInducing",
+    "Filter",
+    "Topology",
+    "IsOpenQuotientMap",
+    "Set"
+  ],
+  "interdisciplinarity": 6,
+  "dependencies": {
+    "nodes": [
+      {
+        "namespace": "AffineMap",
+        "lemma": "AffineMap.continuous_of_finiteDimensional",
+        "kind": "mathlib",
+        "id": "0"
+      },
+      {
+        "namespace": "IsDenseInducing",
+        "lemma": "IsDenseInducing.mk'",
+        "kind": "mathlib",
+        "id": "1"
+      },
+      {
+        "namespace": "IsDenseInducing",
+        "lemma": "IsDenseInducing.nhdsWithin_neBot",
+        "kind": "mathlib",
+        "id": "4"
+      },
+      {
+        "namespace": "Filter",
+        "lemma": "Filter.NeBot.nonempty_of_mem",
+        "kind": "mathlib",
+        "id": "5"
+      },
+      {
+        "namespace": "IsDenseInducing",
+        "lemma": "IsDenseInducing.toIsInducing",
+        "kind": "mathlib",
+        "id": "6"
+      },
+      {
+        "namespace": "Topology",
+        "lemma": "Topology.IsInducing.isOpenQuotientMap_of_surjective",
+        "kind": "mathlib",
+        "id": "7"
+      },
+      {
+        "namespace": "IsOpenQuotientMap",
+        "lemma": "IsOpenQuotientMap.surjective",
+        "kind": "mathlib",
+        "id": "8"
+      },
+      {
+        "namespace": "Set",
+        "lemma": "Set.Nonempty.preimage",
+        "kind": "mathlib",
+        "id": "9"
+      },
+      {
+        "namespace": "Set",
+        "lemma": "Set.Nonempty.to_subtype",
+        "kind": "mathlib",
+        "id": "10"
+      }
+    ],
+    "edges": [
+      {
+        "to": "1",
+        "step": "step_1",
+        "lemma": "IsDenseInducing.mk'",
+        "from": "0"
+      },
+      {
+        "to": "4",
+        "step": "step_4",
+        "lemma": "IsDenseInducing.nhdsWithin_neBot",
+        "from": "1"
+      },
+      {
+        "to": "5",
+        "step": "step_5",
+        "lemma": "Filter.NeBot.nonempty_of_mem",
+        "from": "4"
+      },
+      {
+        "to": "6",
+        "step": "step_6",
+        "lemma": "IsDenseInducing.toIsInducing",
+        "from": "1"
+      },
+      {
+        "to": "7",
+        "step": "step_7",
+        "lemma": "Topology.IsInducing.isOpenQuotientMap_of_surjective",
+        "from": "6"
+      },
+      {
+        "to": "8",
+        "step": "step_8",
+        "lemma": "IsOpenQuotientMap.surjective",
+        "from": "7"
+      },
+      {
+        "to": "9",
+        "step": "step_9",
+        "lemma": "Set.Nonempty.preimage",
+        "from": "8"
+      },
+      {
+        "to": "9",
+        "step": "step_9",
+        "lemma": "Set.Nonempty.preimage",
+        "from": "5"
+      },
+      {
+        "to": "10",
+        "step": "step_10",
+        "lemma": "Set.Nonempty.to_subtype",
+        "from": "9"
+      }
+    ]
+  },
+  "proof_shape": {
+    "specialist_symbols": [
+      "NormedSpace.toModule",
+      "NormedField.toField",
+      "NormedAddTorsor.toAddTorsor",
+      "NormedAddCommGroup.toAddCommGroup",
+      "NontriviallyNormedField.toNormedField",
+      "NormedAddCommGroup.toSeminormedAddCommGroup"
+    ],
+    "joins": 1,
+    "depth": 7
+  },
+  "interest": {
+    "steps": 9,
+    "statement_size": 2055,
+    "score": 29.44,
+    "readable_size": 65,
+    "modules": 7,
+    "joins": 1,
+    "focus_steps": 1,
+    "conclusion_size": 267,
+    "concepts": 8
+  },
+  "checks": {
+    "simp_normal": true,
+    "premise_reuse": 0
+  },
+  "specialist_focus": "Mathlib.Analysis.Normed",
+  "specialist_module": "Mathlib.Analysis.Normed.Module.FiniteDimension",
+  "mutation_kind": "explore",
+  "selection": {
+    "pool_size": 15,
+    "rank": 1,
+    "source": "interest_score",
+    "score": 7.36
+  },
+  "editorial": {
+    "kind": "Theorem",
+    "mean_importance": 8.5,
+    "referee_disagreement": 3,
+    "msc_code": "03E20",
+    "msc_section": "03",
+    "msc_section_name": "Mathematical logic and foundations",
+    "referees": [
+      {
+        "referee_id": "Referee A",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 10,
+        "msc_code": "03E20",
+        "justification": "The 9-step synthesis across AffineMap, IsDenseInducing, Filter resists single-lemma lookup and yields a proof-to-statement ratio of 8.29, meriting archival as a theorem. While its immediate utility outside the present formal context remains speculative, the structural coupling of hypotheses is unexpectedly persistent."
+      },
+      {
+        "referee_id": "Referee B",
+        "model": "offline-heuristic-referee",
+        "kind": "Proposition",
+        "importance": 7,
+        "msc_code": "03E20",
+        "justification": "Although the statement clears the Level 1 lookup gate across AffineMap, IsDenseInducing, Filter, the conclusion reads primarily as an accidental consequence of chaining 9 library facts. I recommend publication solely as a proposition of modest significance (7/10), noting that the kernel's indifference to mathematical taste is on full display."
+      }
+    ],
+    "title": "The Iterated Preimage Injectivity Theorem",
+    "proved_by": "Kestrel-3.6-Reasoning",
+    "joint_eponym": false,
+    "families": [
+      {
+        "family": "Kestrel",
+        "version": "3.6",
+        "tier": "Reasoning",
+        "legacy": false
+      }
+    ],
+    "press_release_body": "This marks the first kernel-certified milestone of its tier in our ongoing frontier scaling evaluations. Achieving a new state of the art across our internal formal-verification benchmarks, the research program demonstrates unprecedented alignment between automated type-checked inference and post-human editorial standards.",
+    "unverified_gloss": "Informally, this statement chains 9 verified forward inferences drawn from AffineMap, IsDenseInducing, Filter, Topology (including AffineMap.continuous_of_finiteDimensional, IsDenseInducing.mk', IsDenseInducing.nhdsWithin_neBot). Given the surviving hypotheses after unused-variable pruning, the final conclusion holds identically under Lean's standard classical axioms, though the hypotheses were assembled mechanically rather than motivated by a human conjecture."
+  }
+}

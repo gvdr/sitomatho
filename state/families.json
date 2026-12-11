@@ -22,7 +22,7 @@
       "deprecated": false,
       "major": 2,
       "minor": 3,
-      "result_count": 7
+      "result_count": 8
     },
     "Cassowary": {
       "deprecated": false,
@@ -34,7 +34,7 @@
       "deprecated": false,
       "major": 1,
       "minor": 6,
-      "result_count": 8
+      "result_count": 9
     },
     "Gnomon": {
       "deprecated": false,
@@ -46,7 +46,7 @@
       "deprecated": false,
       "major": 1,
       "minor": 4,
-      "result_count": 5
+      "result_count": 6
     },
     "Hoatzin": {
       "deprecated": false,
@@ -58,7 +58,7 @@
       "deprecated": false,
       "major": 2,
       "minor": 4,
-      "result_count": 1
+      "result_count": 2
     },
     "Kakapo": {
       "deprecated": false,
@@ -70,7 +70,7 @@
       "deprecated": false,
       "major": 3,
       "minor": 6,
-      "result_count": 8
+      "result_count": 10
     },
     "Noumenon": {
       "deprecated": false,
@@ -88,13 +88,13 @@
       "deprecated": false,
       "major": 4,
       "minor": 6,
-      "result_count": 8
+      "result_count": 9
     },
     "Quetzal": {
       "deprecated": false,
       "major": 4,
       "minor": 2,
-      "result_count": 5
+      "result_count": 7
     },
     "Rhea": {
       "deprecated": false,
@@ -106,7 +106,7 @@
       "deprecated": false,
       "major": 5,
       "minor": 2,
-      "result_count": 7
+      "result_count": 8
     },
     "Takahe": {
       "deprecated": false,

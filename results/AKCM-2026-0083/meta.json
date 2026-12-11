@@ -1,0 +1,203 @@
+{
+  "id": "AKCM-2026-0083",
+  "issue": null,
+  "generated_at": "2026-12-11T19:17:08Z",
+  "generator": "A",
+  "seed": 1797026407,
+  "steps_requested": 13,
+  "steps_taken": 7,
+  "interdisciplinary_bias": 2.2,
+  "theorem_name": "akcm_2026_0083",
+  "statement_lean": "theorem akcm_2026_0083\n    {X : AlgebraicGeometry.Scheme.{0}}\n    {S : @TopologicalSpace.Closeds.{0} (↥X)\n  (@AlgebraicGeometry.SheafedSpace.instTopologicalSpaceCarrierCarrier.{1, 0, 0}\n    CommRingCat.{0} CommRingCat.instCategory.{0} X.toSheafedSpace)}\n    {T : @TopologicalSpace.Closeds.{0} (↥X)\n  (@AlgebraicGeometry.SheafedSpace.instTopologicalSpaceCarrierCarrier.{1, 0, 0}\n    CommRingCat.{0} CommRingCat.instCategory.{0} X.toSheafedSpace)}\n    (h : @LE.le.{0}\n  (@TopologicalSpace.Closeds.{0} (↥X)\n    (@AlgebraicGeometry.SheafedSpace.instTopologicalSpaceCarrierCarrier.{1, 0, 0}\n      CommRingCat.{0} CommRingCat.instCategory.{0} X.toSheafedSpace))\n  (@Preorder.toLE.{0}\n    (@TopologicalSpace.Closeds.{0} (↥X)\n      (@AlgebraicGeometry.SheafedSpace.instTopologicalSpaceCarrierCarrier.{1, 0, 0}\n        CommRingCat.{0} CommRingCat.instCategory.{0} X.toSheafedSpace))\n    (@PartialOrder.toPreorder.{0}\n      (@TopologicalSpace.Closeds.{0} (↥X)\n        (@AlgebraicGeometry.SheafedSpace.instTopologicalSpaceCarrierCarrier.{1, 0,\n              0}\n          CommRingCat.{0} CommRingCat.instCategory.{0} X.toSheafedSpace))\n      (@TopologicalSpace.Closeds.instPartialOrder.{0} (↥X)\n        (@AlgebraicGeometry.SheafedSpace.instTopologicalSpaceCarrierCarrier.{1, 0,\n              0}\n          CommRingCat.{0} CommRingCat.instCategory.{0} X.toSheafedSpace))))\n  S T)\n    (h_5 : @IsTop.{0} X.IdealSheafData\n  (@Preorder.toLE.{0} X.IdealSheafData\n    (@PartialOrder.toPreorder.{0} X.IdealSheafData\n      (@AlgebraicGeometry.Scheme.IdealSheafData.instPartialOrder.{0} X)))\n  (@AlgebraicGeometry.Scheme.IdealSheafData.vanishingIdeal.{0} X T))\n    {u : X.IdealSheafData}\n    {v : Set.{0} X.IdealSheafData} :\n    @IsCofinalFor.{0} X.IdealSheafData\n  (@Preorder.toLE.{0} X.IdealSheafData\n    (@PartialOrder.toPreorder.{0} X.IdealSheafData\n      (@AlgebraicGeometry.Scheme.IdealSheafData.instPartialOrder.{0} X)))\n  v\n  (@max.{0} (Set.{0} X.IdealSheafData)\n    (@SemilatticeSup.toMax.{0} (Set.{0} X.IdealSheafData)\n      (@Lattice.toSemilatticeSup.{0} (Set.{0} X.IdealSheafData)\n        (@GeneralizedCoheytingAlgebra.toLattice.{0} (Set.{0} X.IdealSheafData)\n          (@CoheytingAlgebra.toGeneralizedCoheytingAlgebra.{0}\n            (Set.{0} X.IdealSheafData)\n            (@BiheytingAlgebra.toCoheytingAlgebra.{0} (Set.{0} X.IdealSheafData)\n              (@BooleanAlgebra.toBiheytingAlgebra.{0} (Set.{0} X.IdealSheafData)\n                (@Set.instBooleanAlgebra.{0} X.IdealSheafData)))))))\n    (@symmDiff.{0} (Set.{0} X.IdealSheafData)\n      (@SemilatticeSup.toMax.{0} (Set.{0} X.IdealSheafData)\n        (@Lattice.toSemilatticeSup.{0} (Set.{0} X.IdealSheafData)\n          (@GeneralizedCoheytingAlgebra.toLattice.{0} (Set.{0} X.IdealSheafData)\n            (@CoheytingAlgebra.toGeneralizedCoheytingAlgebra.{0}\n              (Set.{0} X.IdealSheafData)\n              (@BiheytingAlgebra.toCoheytingAlgebra.{0} (Set.{0} X.IdealSheafData)\n                (@BooleanAlgebra.toBiheytingAlgebra.{0} (Set.{0} X.IdealSheafData)\n                  (@Set.instBooleanAlgebra.{0} X.IdealSheafData)))))))\n      (@BooleanAlgebra.toSDiff.{0} (Set.{0} X.IdealSheafData)\n        (@Set.instBooleanAlgebra.{0} X.IdealSheafData))\n      v\n      (@Set.Iio.{0} X.IdealSheafData\n        (@PartialOrder.toPreorder.{0} X.IdealSheafData\n          (@AlgebraicGeometry.Scheme.IdealSheafData.instPartialOrder.{0} X))\n        u))\n    (@symmDiff.{0} (Set.{0} X.IdealSheafData)\n      (@SemilatticeSup.toMax.{0} (Set.{0} X.IdealSheafData)\n        (@Lattice.toSemilatticeSup.{0} (Set.{0} X.IdealSheafData)\n          (@GeneralizedCoheytingAlgebra.toLattice.{0} (Set.{0} X.IdealSheafData)\n            (@CoheytingAlgebra.toGeneralizedCoheytingAlgebra.{0}\n              (Set.{0} X.IdealSheafData)\n              (@BiheytingAlgebra.toCoheytingAlgebra.{0} (Set.{0} X.IdealSheafData)\n                (@BooleanAlgebra.toBiheytingAlgebra.{0} (Set.{0} X.IdealSheafData)\n                  (@Set.instBooleanAlgebra.{0} X.IdealSheafData)))))))\n      (@BooleanAlgebra.toSDiff.{0} (Set.{0} X.IdealSheafData)\n        (@Set.instBooleanAlgebra.{0} X.IdealSheafData))\n      v\n      (@Set.Ioi.{0} X.IdealSheafData\n        (@PartialOrder.toPreorder.{0} X.IdealSheafData\n          (@AlgebraicGeometry.Scheme.IdealSheafData.instPartialOrder.{0} X))\n        (@AlgebraicGeometry.Scheme.IdealSheafData.vanishingIdeal.{0} X S))))",
+  "statement_pretty": "∀ {X : AlgebraicGeometry.Scheme} {S T : TopologicalSpace.Closeds ↥X},\n  S ≤ T →\n    IsTop (AlgebraicGeometry.Scheme.IdealSheafData.vanishingIdeal T) →\n      ∀ {u : X.IdealSheafData} {v : Set X.IdealSheafData},\n        IsCofinalFor v\n          (symmDiff v (Set.Iio u) ∪\n            symmDiff v (Set.Ioi (AlgebraicGeometry.Scheme.IdealSheafData.vanishingIdeal S)))",
+  "statement_hash": "expr:2cbb74c51c62e7fff1e3b4a7cf71844f",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "verified": true,
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "v4.36.0",
+  "novelty": {
+    "level_3_statement_size": 535,
+    "level_3_ratio": 11.23,
+    "level_3_proof_size": 6009,
+    "level_2_not_routine": true,
+    "level_2_closed_by": null,
+    "level_1_exact_failed": true,
+    "level_1_budget_heartbeats": 250000,
+    "level_0_unseen": true
+  },
+  "namespaces": [
+    "AlgebraicGeometry",
+    "IsTop",
+    "IsMax",
+    "Set",
+    "Disjoint",
+    "LE"
+  ],
+  "interdisciplinarity": 6,
+  "dependencies": {
+    "nodes": [
+      {
+        "namespace": "AlgebraicGeometry",
+        "lemma": "AlgebraicGeometry.Scheme.IdealSheafData.vanishingIdeal_antimono",
+        "kind": "mathlib",
+        "id": "0"
+      },
+      {
+        "namespace": "IsTop",
+        "lemma": "IsTop.mono",
+        "kind": "mathlib",
+        "id": "1"
+      },
+      {
+        "namespace": "IsTop",
+        "lemma": "IsTop.isMax",
+        "kind": "mathlib",
+        "id": "8"
+      },
+      {
+        "namespace": "IsMax",
+        "lemma": "IsMax.not_lt",
+        "kind": "mathlib",
+        "id": "9"
+      },
+      {
+        "namespace": "Set",
+        "lemma": "Set.Iio_disjoint_Ioi_of_not_lt",
+        "kind": "mathlib",
+        "id": "10"
+      },
+      {
+        "namespace": "Disjoint",
+        "lemma": "Disjoint.le_symmDiff_sup_symmDiff_right",
+        "kind": "mathlib",
+        "id": "11"
+      },
+      {
+        "namespace": "LE",
+        "lemma": "LE.le.isCofinalFor",
+        "kind": "mathlib",
+        "id": "12"
+      }
+    ],
+    "edges": [
+      {
+        "to": "1",
+        "step": "step_1",
+        "lemma": "IsTop.mono",
+        "from": "0"
+      },
+      {
+        "to": "8",
+        "step": "step_8",
+        "lemma": "IsTop.isMax",
+        "from": "1"
+      },
+      {
+        "to": "9",
+        "step": "step_9",
+        "lemma": "IsMax.not_lt",
+        "from": "8"
+      },
+      {
+        "to": "10",
+        "step": "step_10",
+        "lemma": "Set.Iio_disjoint_Ioi_of_not_lt",
+        "from": "9"
+      },
+      {
+        "to": "11",
+        "step": "step_11",
+        "lemma": "Disjoint.le_symmDiff_sup_symmDiff_right",
+        "from": "10"
+      },
+      {
+        "to": "12",
+        "step": "step_12",
+        "lemma": "LE.le.isCofinalFor",
+        "from": "11"
+      }
+    ]
+  },
+  "proof_shape": {
+    "specialist_symbols": [
+      "AlgebraicGeometry.Scheme.IdealSheafData.instPartialOrder",
+      "AlgebraicGeometry.Scheme.IdealSheafData",
+      "AlgebraicGeometry.Scheme.IdealSheafData.vanishingIdeal"
+    ],
+    "joins": 0,
+    "depth": 7
+  },
+  "interest": {
+    "steps": 7,
+    "statement_size": 535,
+    "score": 25.07,
+    "readable_size": 20,
+    "modules": 5,
+    "joins": 0,
+    "focus_steps": 1,
+    "conclusion_size": 281,
+    "concepts": 6
+  },
+  "checks": {
+    "simp_normal": true,
+    "premise_reuse": 0
+  },
+  "specialist_focus": "Mathlib.AlgebraicGeometry.IdealSheaf",
+  "specialist_module": "Mathlib.AlgebraicGeometry.IdealSheaf.Basic",
+  "mutation_kind": "explore",
+  "selection": {
+    "pool_size": 15,
+    "rank": 2,
+    "source": "interest_score",
+    "score": 6.2675
+  },
+  "editorial": {
+    "kind": "Theorem",
+    "mean_importance": 9.5,
+    "referee_disagreement": 1,
+    "msc_code": "11A05",
+    "msc_section": "11",
+    "msc_section_name": "Number theory",
+    "referees": [
+      {
+        "referee_id": "Referee A",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 10,
+        "msc_code": "11A05",
+        "justification": "The 7-step synthesis across AlgebraicGeometry, IsTop, IsMax resists single-lemma lookup and yields a proof-to-statement ratio of 11.23, meriting archival as a theorem. While its immediate utility outside the present formal context remains speculative, the structural coupling of hypotheses is unexpectedly persistent."
+      },
+      {
+        "referee_id": "Referee B",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 9,
+        "msc_code": "11A05",
+        "justification": "Although the statement clears the Level 1 lookup gate across AlgebraicGeometry, IsTop, IsMax, the conclusion reads primarily as an accidental consequence of chaining 7 library facts. I recommend publication solely as a theorem of modest significance (9/10), noting that the kernel's indifference to mathematical taste is on full display."
+      }
+    ],
+    "title": "The Ideal Absorption Inequality",
+    "proved_by": "Caldera-2.3-Instruct & Sirocco-5.2-Max",
+    "joint_eponym": true,
+    "families": [
+      {
+        "family": "Caldera",
+        "version": "2.3",
+        "tier": "Instruct",
+        "legacy": false
+      },
+      {
+        "family": "Sirocco",
+        "version": "5.2",
+        "tier": "Max",
+        "legacy": false
+      }
+    ],
+    "press_release_body": "This marks the first kernel-certified milestone of its tier in our ongoing frontier scaling evaluations. Achieving a new state of the art across our internal formal-verification benchmarks, the research program demonstrates unprecedented alignment between automated type-checked inference and post-human editorial standards.",
+    "unverified_gloss": "Informally, this statement chains 7 verified forward inferences drawn from AlgebraicGeometry, IsTop, IsMax, Set (including AlgebraicGeometry.Scheme.IdealSheafData.vanishingIdeal_antimono, IsTop.mono, IsTop.isMax). Given the surviving hypotheses after unused-variable pruning, the final conclusion holds identically under Lean's standard classical axioms, though the hypotheses were assembled mechanically rather than motivated by a human conjecture."
+  }
+}
