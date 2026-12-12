@@ -1,0 +1,196 @@
+{
+  "id": "AKCM-2026-0092",
+  "issue": null,
+  "generated_at": "2026-12-12T18:00:53Z",
+  "generator": "A",
+  "seed": 1797159705,
+  "steps_requested": 11,
+  "steps_taken": 7,
+  "interdisciplinary_bias": 2.3,
+  "theorem_name": "akcm_2026_0092",
+  "statement_lean": "theorem akcm_2026_0092\n    {R : Type}\n    {S : Type}\n    [inst_3 : CommSemiring.{0} R]\n    [inst_4 : Semiring.{0} S]\n    [inst_5 : @Algebra.{0, 0} R S inst_3 inst_4]\n    [inst_6 : @StrongRankCondition.{0} R (@CommSemiring.toSemiring.{0} R inst_3)]\n    (h : @Function.Bijective.{1, 1} R S\n  (@DFunLike.coe.{1, 1, 1}\n    (@RingHom.{0, 0} R S\n      (@Semiring.toNonAssocSemiring.{0} R (@CommSemiring.toSemiring.{0} R inst_3))\n      (@Semiring.toNonAssocSemiring.{0} S inst_4))\n    R (fun x ↦ S)\n    (@RingHom.instFunLike.{0, 0} R S\n      (@Semiring.toNonAssocSemiring.{0} R (@CommSemiring.toSemiring.{0} R inst_3))\n      (@Semiring.toNonAssocSemiring.{0} S inst_4))\n    (@algebraMap.{0, 0} R S inst_3 inst_4 inst_5)))\n    {u : Nat}\n    (h_9 : @Dvd.dvd.{0} Nat\n  (@semigroupDvd.{0} Nat\n    (@SemigroupWithZero.toSemigroup.{0} Nat\n      (@MonoidWithZero.toSemigroupWithZero.{0} Nat\n        (@CommMonoidWithZero.toMonoidWithZero.{0} Nat Nat.instCommMonoidWithZero))))\n  u (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1))))\n    {v : Set.{0} ENat}\n    {w : ENat}\n    (h_12 : @Set.Nonempty.{0} ENat\n  (@min.{0} (Set.{0} ENat) (@Set.instMin.{0} ENat) v\n    (@Set.Ioc.{0} ENat instPreorderENat\n      (@OfNat.ofNat.{0} ENat (nat_lit 0) (@Zero.toOfNat0.{0} ENat instZeroENat))\n      (@emultiplicity.{0} Nat Nat.instMonoid\n        (@lcm.{0} Nat Nat.instCommMonoidWithZero instGCDMonoidNat\n          (@Module.finrank.{0, 0} R S (@CommSemiring.toSemiring.{0} R inst_3)\n            (@Semiring.toAddCommMonoid.{0} S inst_4)\n            (@Algebra.toModule.{0, 0} R S inst_3 inst_4 inst_5))\n          u)\n        (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))))\n    (h_13 : @IsGLB.{0} ENat (@Preorder.toLE.{0} ENat instPreorderENat) v w) :\n    @IsGLB.{0} ENat (@Preorder.toLE.{0} ENat instPreorderENat)\n  (@Set.Icc.{0} ENat instPreorderENat w\n    (@emultiplicity.{0} Nat Nat.instMonoid\n      (@lcm.{0} Nat Nat.instCommMonoidWithZero instGCDMonoidNat\n        (@Module.finrank.{0, 0} R S (@CommSemiring.toSemiring.{0} R inst_3)\n          (@Semiring.toAddCommMonoid.{0} S inst_4)\n          (@Algebra.toModule.{0, 0} R S inst_3 inst_4 inst_5))\n        u)\n      (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))\n  w",
+  "statement_pretty": "∀ {R S : Type} [inst_3 : CommSemiring R] [inst_4 : Semiring S] [inst_5 : Algebra R S]\n  [inst_6 : StrongRankCondition R],\n  Function.Bijective ⇑(algebraMap R S) →\n    ∀ {u : ℕ},\n      u ∣ 1 →\n        ∀ {v : Set ℕ∞} {w : ℕ∞},\n          (v ∩ Set.Ioc 0 (emultiplicity (lcm (Module.finrank R S) u) 1)).Nonempty →\n            IsGLB v w → IsGLB (Set.Icc w (emultiplicity (lcm (Module.finrank R S) u) 1)) w",
+  "statement_hash": "expr:b026225fbca4a151ba8438181528b1e1",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "verified": true,
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "v4.36.0",
+  "novelty": {
+    "level_3_statement_size": 323,
+    "level_3_ratio": 2.16,
+    "level_3_proof_size": 699,
+    "level_2_not_routine": true,
+    "level_2_closed_by": null,
+    "level_1_exact_failed": true,
+    "level_1_budget_heartbeats": 250000,
+    "level_0_unseen": true
+  },
+  "namespaces": [
+    "Module",
+    "dvd_of_eq",
+    "lcm_dvd",
+    "emultiplicity_pos_of_dvd",
+    "isLUB_Ioc",
+    "isGLB_le_isLUB_of_nonempty_inter",
+    "isGLB_Icc"
+  ],
+  "interdisciplinarity": 7,
+  "dependencies": {
+    "nodes": [
+      {
+        "namespace": "Module",
+        "lemma": "Module.finrank_of_bijective_algebraMap",
+        "kind": "mathlib",
+        "id": "0"
+      },
+      {
+        "namespace": "dvd_of_eq",
+        "lemma": "dvd_of_eq",
+        "kind": "mathlib",
+        "id": "2"
+      },
+      {
+        "namespace": "lcm_dvd",
+        "lemma": "lcm_dvd",
+        "kind": "mathlib",
+        "id": "3"
+      },
+      {
+        "namespace": "emultiplicity_pos_of_dvd",
+        "lemma": "emultiplicity_pos_of_dvd",
+        "kind": "mathlib",
+        "id": "4"
+      },
+      {
+        "namespace": "isLUB_Ioc",
+        "lemma": "isLUB_Ioc",
+        "kind": "mathlib",
+        "id": "5"
+      },
+      {
+        "namespace": "isGLB_le_isLUB_of_nonempty_inter",
+        "lemma": "isGLB_le_isLUB_of_nonempty_inter",
+        "kind": "mathlib",
+        "id": "6"
+      },
+      {
+        "namespace": "isGLB_Icc",
+        "lemma": "isGLB_Icc",
+        "kind": "mathlib",
+        "id": "7"
+      }
+    ],
+    "edges": [
+      {
+        "to": "2",
+        "step": "step_2",
+        "lemma": "dvd_of_eq",
+        "from": "0"
+      },
+      {
+        "to": "3",
+        "step": "step_3",
+        "lemma": "lcm_dvd",
+        "from": "2"
+      },
+      {
+        "to": "4",
+        "step": "step_4",
+        "lemma": "emultiplicity_pos_of_dvd",
+        "from": "3"
+      },
+      {
+        "to": "5",
+        "step": "step_5",
+        "lemma": "isLUB_Ioc",
+        "from": "4"
+      },
+      {
+        "to": "6",
+        "step": "step_6",
+        "lemma": "isGLB_le_isLUB_of_nonempty_inter",
+        "from": "5"
+      },
+      {
+        "to": "7",
+        "step": "step_7",
+        "lemma": "isGLB_Icc",
+        "from": "6"
+      }
+    ]
+  },
+  "proof_shape": {
+    "specialist_symbols": [
+      "Module.finrank"
+    ],
+    "joins": 0,
+    "depth": 7
+  },
+  "interest": {
+    "steps": 7,
+    "statement_size": 323,
+    "score": 22.87,
+    "readable_size": 42,
+    "modules": 5,
+    "joins": 0,
+    "focus_steps": 1,
+    "conclusion_size": 75,
+    "concepts": 6
+  },
+  "checks": {
+    "simp_normal": true,
+    "premise_reuse": 0
+  },
+  "specialist_focus": "Mathlib.LinearAlgebra.Dimension",
+  "specialist_module": "Mathlib.LinearAlgebra.Dimension.Constructions",
+  "mutation_kind": "explore",
+  "selection": {
+    "pool_size": 23,
+    "rank": 6,
+    "source": "interest_score",
+    "score": 5.7175
+  },
+  "editorial": {
+    "kind": "Theorem",
+    "mean_importance": 8.0,
+    "referee_disagreement": 2,
+    "msc_code": "11A05",
+    "msc_section": "11",
+    "msc_section_name": "Number theory",
+    "referees": [
+      {
+        "referee_id": "Referee A",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 9,
+        "msc_code": "11A05",
+        "justification": "The 7-step synthesis across Module, dvd_of_eq, lcm_dvd resists single-lemma lookup and yields a proof-to-statement ratio of 2.16, meriting archival as a theorem. While its immediate utility outside the present formal context remains speculative, the structural coupling of hypotheses is unexpectedly persistent."
+      },
+      {
+        "referee_id": "Referee B",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 7,
+        "msc_code": "11A05",
+        "justification": "Although the statement clears the Level 1 lookup gate across Module, dvd_of_eq, lcm_dvd, the conclusion reads primarily as an accidental consequence of chaining 7 library facts. I recommend publication solely as a theorem of modest significance (7/10), noting that the kernel's indifference to mathematical taste is on full display."
+      }
+    ],
+    "title": "The Module Isglb Icc Theorem",
+    "proved_by": "Sirocco-5.2-405B-preview-1123",
+    "joint_eponym": false,
+    "families": [
+      {
+        "family": "Sirocco",
+        "version": "5.2",
+        "tier": "405B-preview-1123",
+        "legacy": false
+      }
+    ],
+    "press_release_body": "This marks the first kernel-certified milestone of its tier in our ongoing frontier scaling evaluations. Achieving a new state of the art across our internal formal-verification benchmarks, the research program demonstrates unprecedented alignment between automated type-checked inference and post-human editorial standards.",
+    "unverified_gloss": "Informally, this statement chains 7 verified forward inferences drawn from Module, dvd_of_eq, lcm_dvd, emultiplicity_pos_of_dvd (including Module.finrank_of_bijective_algebraMap, dvd_of_eq, lcm_dvd). Given the surviving hypotheses after unused-variable pruning, the final conclusion holds identically under Lean's standard classical axioms, though the hypotheses were assembled mechanically rather than motivated by a human conjecture."
+  }
+}

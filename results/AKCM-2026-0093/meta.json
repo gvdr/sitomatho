@@ -1,0 +1,201 @@
+{
+  "id": "AKCM-2026-0093",
+  "issue": null,
+  "generated_at": "2026-12-12T18:00:55Z",
+  "generator": "A",
+  "seed": 1797227439,
+  "steps_requested": 12,
+  "steps_taken": 7,
+  "interdisciplinary_bias": 3.8,
+  "theorem_name": "akcm_2026_0093",
+  "statement_lean": "theorem akcm_2026_0093\n    {L : FirstOrder.Language.{0, 0}}\n    {M : Type}\n    [inst_3 : L.Structure M]\n    {S : @FirstOrder.Language.Substructure.{0, 0, 0} L M inst_3}\n    {s : Set.{0} M}\n    (h_6 : @LE.le.{0} (Set.{0} M) (@Set.instLE.{0} M) s\n  (@SetLike.coe.{0, 0} (@FirstOrder.Language.Substructure.{0, 0, 0} L M inst_3) M\n    (@FirstOrder.Language.Substructure.instSetLike.{0, 0, 0} L M inst_3) S))\n    (h_7 : @LE.le.{0} (@FirstOrder.Language.Substructure.{0, 0, 0} L M inst_3)\n  (@Preorder.toLE.{0} (@FirstOrder.Language.Substructure.{0, 0, 0} L M inst_3)\n    (@PartialOrder.toPreorder.{0}\n      (@FirstOrder.Language.Substructure.{0, 0, 0} L M inst_3)\n      (@FirstOrder.Language.Substructure.instPartialOrder.{0, 0, 0} L M inst_3)))\n  S\n  (@LowerAdjoint.toFun.{0, 0} (Set.{0} M)\n    (@FirstOrder.Language.Substructure.{0, 0, 0} L M inst_3)\n    (@PartialOrder.toPreorder.{0} (Set.{0} M)\n      (@ChainCompletePartialOrder.toPartialOrder.{0} (Set.{0} M)\n        (@ChainCompletePartialOrder.instOfCompleteLattice.{0} (Set.{0} M)\n          (@CompleteBooleanAlgebra.toCompleteLattice.{0} (Set.{0} M)\n            (@CompleteAtomicBooleanAlgebra.toCompleteBooleanAlgebra.{0} (Set.{0} M)\n              (@Set.instCompleteAtomicBooleanAlgebra.{0} M))))))\n    (@PartialOrder.toPreorder.{0}\n      (@FirstOrder.Language.Substructure.{0, 0, 0} L M inst_3)\n      (@FirstOrder.Language.Substructure.instPartialOrder.{0, 0, 0} L M inst_3))\n    (@SetLike.coe.{0, 0} (@FirstOrder.Language.Substructure.{0, 0, 0} L M inst_3) M\n      (@FirstOrder.Language.Substructure.instSetLike.{0, 0, 0} L M inst_3))\n    (@FirstOrder.Language.Substructure.closure.{0, 0, 0} L M inst_3) s))\n    {u : Set.{0} M}\n    (h_9 : @LT.lt.{0} (Set.{0} M)\n  (@Preorder.toLT.{0} (Set.{0} M)\n    (@PartialOrder.toPreorder.{0} (Set.{0} M)\n      (@ChainCompletePartialOrder.toPartialOrder.{0} (Set.{0} M)\n        (@ChainCompletePartialOrder.instOfCompleteLattice.{0} (Set.{0} M)\n          (@CompleteBooleanAlgebra.toCompleteLattice.{0} (Set.{0} M)\n            (@CompleteAtomicBooleanAlgebra.toCompleteBooleanAlgebra.{0} (Set.{0} M)\n              (@Set.instCompleteAtomicBooleanAlgebra.{0} M)))))))\n  u\n  (@FirstOrder.Language.Substructure.carrier.{0, 0, 0} L M inst_3\n    ((@FirstOrder.Language.Substructure.closure.{0, 0, 0} L M inst_3).1 s)))\n    {v : Set.{0} (Set.{0} M)}\n    {w : Set.{0} M}\n    (h_12 : @IsGreatest.{0} (Set.{0} M)\n  (@Preorder.toLE.{0} (Set.{0} M)\n    (@PartialOrder.toPreorder.{0} (Set.{0} M)\n      (@ChainCompletePartialOrder.toPartialOrder.{0} (Set.{0} M)\n        (@ChainCompletePartialOrder.instOfCompleteLattice.{0} (Set.{0} M)\n          (@CompleteBooleanAlgebra.toCompleteLattice.{0} (Set.{0} M)\n            (@CompleteAtomicBooleanAlgebra.toCompleteBooleanAlgebra.{0} (Set.{0} M)\n              (@Set.instCompleteAtomicBooleanAlgebra.{0} M)))))))\n  v w)\n    (h_13 : @LE.le.{0} (Set.{0} (Set.{0} M)) (@Set.instLE.{0} (Set.{0} M))\n  (@Set.Ioc.{0} (Set.{0} M)\n    (@PartialOrder.toPreorder.{0} (Set.{0} M)\n      (@ChainCompletePartialOrder.toPartialOrder.{0} (Set.{0} M)\n        (@ChainCompletePartialOrder.instOfCompleteLattice.{0} (Set.{0} M)\n          (@CompleteBooleanAlgebra.toCompleteLattice.{0} (Set.{0} M)\n            (@CompleteAtomicBooleanAlgebra.toCompleteBooleanAlgebra.{0} (Set.{0} M)\n              (@Set.instCompleteAtomicBooleanAlgebra.{0} M))))))\n    u (@FirstOrder.Language.Substructure.carrier.{0, 0, 0} L M inst_3 S))\n  v) :\n    @LE.le.{1} Cardinal.{0} Cardinal.instLE.{0}\n  (Cardinal.mk.{0}\n    (@Set.Elem.{0} M\n      (@FirstOrder.Language.Substructure.carrier.{0, 0, 0} L M inst_3 S)))\n  (Cardinal.mk.{0} (@Set.Elem.{0} M w))",
+  "statement_pretty": "∀ {L : FirstOrder.Language} {M : Type} [inst_3 : L.Structure M] {S : L.Substructure M}\n  {s : Set M},\n  s ⊆ ↑S →\n    S ≤ (FirstOrder.Language.Substructure.closure L).toFun s →\n      ∀ {u : Set M},\n        u ⊂ ↑((FirstOrder.Language.Substructure.closure L).1 s) →\n          ∀ {v : Set (Set M)} {w : Set M},\n            IsGreatest v w → Set.Ioc u ↑S ⊆ v → Cardinal.mk ↑↑S ≤ Cardinal.mk ↑w",
+  "statement_hash": "expr:1597028ca5c71dde66340bc167ddca0e",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "verified": true,
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "v4.36.0",
+  "novelty": {
+    "level_3_statement_size": 420,
+    "level_3_ratio": 6.66,
+    "level_3_proof_size": 2796,
+    "level_2_not_routine": true,
+    "level_2_closed_by": null,
+    "level_1_exact_failed": true,
+    "level_1_budget_heartbeats": 250000,
+    "level_0_unseen": true
+  },
+  "namespaces": [
+    "FirstOrder",
+    "ssubset_of_ssubset_of_eq",
+    "isGreatest_Ioc",
+    "IsGreatest",
+    "Set",
+    "Cardinal"
+  ],
+  "interdisciplinarity": 6,
+  "dependencies": {
+    "nodes": [
+      {
+        "namespace": "FirstOrder",
+        "lemma": "FirstOrder.Language.Substructure.closure_eq_of_le",
+        "kind": "mathlib",
+        "id": "0"
+      },
+      {
+        "namespace": "FirstOrder",
+        "lemma": "FirstOrder.Language.Substructure.mk.inj",
+        "kind": "mathlib",
+        "id": "1"
+      },
+      {
+        "namespace": "ssubset_of_ssubset_of_eq",
+        "lemma": "ssubset_of_ssubset_of_eq",
+        "kind": "mathlib",
+        "id": "2"
+      },
+      {
+        "namespace": "isGreatest_Ioc",
+        "lemma": "isGreatest_Ioc",
+        "kind": "mathlib",
+        "id": "4"
+      },
+      {
+        "namespace": "IsGreatest",
+        "lemma": "IsGreatest.mono",
+        "kind": "mathlib",
+        "id": "5"
+      },
+      {
+        "namespace": "Set",
+        "lemma": "Set.inclusion_injective",
+        "kind": "mathlib",
+        "id": "6"
+      },
+      {
+        "namespace": "Cardinal",
+        "lemma": "Cardinal.mk_le_of_injective",
+        "kind": "mathlib",
+        "id": "7"
+      }
+    ],
+    "edges": [
+      {
+        "to": "1",
+        "step": "step_1",
+        "lemma": "FirstOrder.Language.Substructure.mk.inj",
+        "from": "0"
+      },
+      {
+        "to": "2",
+        "step": "step_2",
+        "lemma": "ssubset_of_ssubset_of_eq",
+        "from": "1"
+      },
+      {
+        "to": "4",
+        "step": "step_4",
+        "lemma": "isGreatest_Ioc",
+        "from": "2"
+      },
+      {
+        "to": "5",
+        "step": "step_5",
+        "lemma": "IsGreatest.mono",
+        "from": "4"
+      },
+      {
+        "to": "6",
+        "step": "step_6",
+        "lemma": "Set.inclusion_injective",
+        "from": "5"
+      },
+      {
+        "to": "7",
+        "step": "step_7",
+        "lemma": "Cardinal.mk_le_of_injective",
+        "from": "6"
+      }
+    ]
+  },
+  "proof_shape": {
+    "specialist_symbols": [
+      "FirstOrder.Language.Substructure.carrier"
+    ],
+    "joins": 0,
+    "depth": 7
+  },
+  "interest": {
+    "steps": 7,
+    "statement_size": 420,
+    "score": 20.74,
+    "readable_size": 39,
+    "modules": 5,
+    "joins": 0,
+    "focus_steps": 2,
+    "conclusion_size": 29,
+    "concepts": 5
+  },
+  "checks": {
+    "simp_normal": true,
+    "premise_reuse": 0
+  },
+  "specialist_focus": "Mathlib.ModelTheory",
+  "specialist_module": "Mathlib.ModelTheory.Satisfiability",
+  "mutation_kind": "explore",
+  "selection": {
+    "pool_size": 23,
+    "rank": 9,
+    "source": "interest_score",
+    "score": 5.185
+  },
+  "editorial": {
+    "kind": "Theorem",
+    "mean_importance": 8.5,
+    "referee_disagreement": 1,
+    "msc_code": "03E20",
+    "msc_section": "03",
+    "msc_section_name": "Mathematical logic and foundations",
+    "referees": [
+      {
+        "referee_id": "Referee A",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 9,
+        "msc_code": "03E20",
+        "justification": "The 7-step synthesis across FirstOrder, ssubset_of_ssubset_of_eq, isGreatest_Ioc resists single-lemma lookup and yields a proof-to-statement ratio of 6.66, meriting archival as a theorem. While its immediate utility outside the present formal context remains speculative, the structural coupling of hypotheses is unexpectedly persistent."
+      },
+      {
+        "referee_id": "Referee B",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 8,
+        "msc_code": "03E20",
+        "justification": "Although the statement clears the Level 1 lookup gate across FirstOrder, ssubset_of_ssubset_of_eq, isGreatest_Ioc, the conclusion reads primarily as an accidental consequence of chaining 7 library facts. I recommend publication solely as a theorem of modest significance (8/10), noting that the kernel's indifference to mathematical taste is on full display."
+      }
+    ],
+    "title": "The FirstOrder Mk Le Of Injective Inequality",
+    "proved_by": "Kestrel-3.6-Pro & Petrel-4.1-Ultra",
+    "joint_eponym": true,
+    "families": [
+      {
+        "family": "Kestrel",
+        "version": "3.6",
+        "tier": "Pro",
+        "legacy": false
+      },
+      {
+        "family": "Petrel",
+        "version": "4.1",
+        "tier": "Ultra",
+        "legacy": false
+      }
+    ],
+    "press_release_body": "This marks the first kernel-certified milestone of its tier in our ongoing frontier scaling evaluations. Achieving a new state of the art across our internal formal-verification benchmarks, the research program demonstrates unprecedented alignment between automated type-checked inference and post-human editorial standards.",
+    "unverified_gloss": "Informally, this statement chains 7 verified forward inferences drawn from FirstOrder, ssubset_of_ssubset_of_eq, isGreatest_Ioc, IsGreatest (including FirstOrder.Language.Substructure.closure_eq_of_le, FirstOrder.Language.Substructure.mk.inj, ssubset_of_ssubset_of_eq). Given the surviving hypotheses after unused-variable pruning, the final conclusion holds identically under Lean's standard classical axioms, though the hypotheses were assembled mechanically rather than motivated by a human conjecture."
+  }
+}

@@ -1,0 +1,227 @@
+{
+  "id": "AKCM-2026-0089",
+  "issue": null,
+  "generated_at": "2026-12-12T18:00:47Z",
+  "generator": "A",
+  "seed": 1797110133,
+  "steps_requested": 14,
+  "steps_taken": 9,
+  "interdisciplinary_bias": 3.9,
+  "theorem_name": "akcm_2026_0089",
+  "statement_lean": "theorem akcm_2026_0089\n    {V : Type}\n    {P : Type}\n    [inst_3 : NormedAddCommGroup.{0} V]\n    [inst_4 : @NormedSpace.{0, 0} Real V Real.normedField\n  (@NormedAddCommGroup.toSeminormedAddCommGroup.{0} V inst_3)]\n    [inst_5 : MetricSpace.{0} P]\n    [inst_6 : @NormedAddTorsor.{0, 0} V P\n  (@NormedAddCommGroup.toSeminormedAddCommGroup.{0} V inst_3)\n  (@MetricSpace.toPseudoMetricSpace.{0} P inst_5)]\n    {s : @EuclideanGeometry.Sphere.{0} P inst_5}\n    {x_8 : P}\n    {x_9 : P}\n    (self : @EuclideanGeometry.Sphere.IsDiameter.{0, 0} V P inst_3 inst_4 inst_5 inst_6 s x_8\n  x_9)\n    {u : P}\n    (h_12 : @Membership.mem.{0, 0} P (@EuclideanGeometry.Sphere.{0} P inst_5)\n  (@EuclideanGeometry.instMembershipSphere.{0} P inst_5) s u)\n    {v : Real}\n    {w : ENat}\n    (h_15 : @LE.le.{0} ENat\n  (@Preorder.toLE.{0} ENat\n    (@PartialOrder.toPreorder.{0} ENat\n      (@SemilatticeSup.toPartialOrder.{0} ENat\n        (@Lattice.toSemilatticeSup.{0} ENat\n          (@GeneralizedCoheytingAlgebra.toLattice.{0} ENat\n            (@CoheytingAlgebra.toGeneralizedCoheytingAlgebra.{0} ENat\n              (@Order.Coframe.toCoheytingAlgebra.{0} ENat\n                (@CompleteDistribLattice.toCoframe.{0} ENat\n                  (@CompletelyDistribLattice.toCompleteDistribLattice.{0} ENat\n                    (@CompleteLinearOrder.toCompletelyDistribLattice.{0} ENat\n                      instCompleteLinearOrderENat))))))))))\n  (@compl.{0} ENat\n    (@HeytingAlgebra.toCompl.{0} ENat\n      (@Order.Frame.toHeytingAlgebra.{0} ENat\n        (@CompleteDistribLattice.toFrame.{0} ENat\n          (@CompletelyDistribLattice.toCompleteDistribLattice.{0} ENat\n            (@CompleteLinearOrder.toCompletelyDistribLattice.{0} ENat\n              instCompleteLinearOrderENat)))))\n    (@emultiplicity.{0} Real (@CommMonoid.toMonoid.{0} Real Real.instCommMonoid)\n      (@dist.{0} P\n        (@PseudoMetricSpace.toDist.{0} P\n          (@MetricSpace.toPseudoMetricSpace.{0} P inst_5))\n        x_8 (@EuclideanGeometry.Sphere.center.{0} P inst_5 s))\n      v))\n  w)\n    (h_16 : @Ne.{1} ENat\n  (@sdiff.{0} ENat\n    (@GeneralizedCoheytingAlgebra.toSDiff.{0} ENat\n      (@CoheytingAlgebra.toGeneralizedCoheytingAlgebra.{0} ENat\n        (@Order.Coframe.toCoheytingAlgebra.{0} ENat\n          (@CompleteDistribLattice.toCoframe.{0} ENat\n            (@CompletelyDistribLattice.toCompleteDistribLattice.{0} ENat\n              (@CompleteLinearOrder.toCompletelyDistribLattice.{0} ENat\n                instCompleteLinearOrderENat))))))\n    w\n    (@emultiplicity.{0} Real (@CommMonoid.toMonoid.{0} Real Real.instCommMonoid)\n      (@dist.{0} P\n        (@PseudoMetricSpace.toDist.{0} P\n          (@MetricSpace.toPseudoMetricSpace.{0} P inst_5))\n        u (@EuclideanGeometry.Sphere.center.{0} P inst_5 s))\n      v))\n  (@Top.top.{0} ENat\n    (@OrderTop.toTop.{0} ENat\n      (@Preorder.toLE.{0} ENat\n        (@PartialOrder.toPreorder.{0} ENat\n          (@ChainCompletePartialOrder.toPartialOrder.{0} ENat\n            (@ChainCompletePartialOrder.instOfCompleteLattice.{0} ENat\n              (@CompletelyDistribLattice.toCompleteLattice.{0} ENat\n                (@CompleteLinearOrder.toCompletelyDistribLattice.{0} ENat\n                  instCompleteLinearOrderENat))))))\n      instOrderTopENat))) :\n    @IsVAddRegular.{0, 0} ENat ENat\n  (@instVAddOfAdd.{0} ENat\n    (@AddMonoid.toAdd.{0} ENat\n      (@AddCommMonoid.toAddMonoid.{0} ENat\n        (@LinearOrderedAddCommMonoidWithTop.toAddCommMonoid.{0} ENat\n          instLinearOrderedAddCommMonoidWithTopENat))))\n  (@compl.{0} ENat\n    (@HeytingAlgebra.toCompl.{0} ENat\n      (@Order.Frame.toHeytingAlgebra.{0} ENat\n        (@CompleteDistribLattice.toFrame.{0} ENat\n          (@CompletelyDistribLattice.toCompleteDistribLattice.{0} ENat\n            (@CompleteLinearOrder.toCompletelyDistribLattice.{0} ENat\n              instCompleteLinearOrderENat)))))\n    (@emultiplicity.{0} Real (@CommMonoid.toMonoid.{0} Real Real.instCommMonoid)\n      (@dist.{0} P\n        (@PseudoMetricSpace.toDist.{0} P\n          (@MetricSpace.toPseudoMetricSpace.{0} P inst_5))\n        x_8 (@EuclideanGeometry.Sphere.center.{0} P inst_5 s))\n      v))",
+  "statement_pretty": "∀ {V P : Type} [inst_3 : NormedAddCommGroup V] [inst_4 : NormedSpace ℝ V]\n  [inst_5 : MetricSpace P] [inst_6 : NormedAddTorsor V P] {s : EuclideanGeometry.Sphere P}\n  {x_8 x_9 : P},\n  s.IsDiameter x_8 x_9 →\n    ∀ {u : P},\n      u ∈ s →\n        ∀ {v : ℝ} {w : ℕ∞},\n          (emultiplicity (dist x_8 s.center) v)ᶜ ≤ w →\n            w \\ emultiplicity (dist u s.center) v ≠ ⊤ →\n              IsVAddRegular ℕ∞ (emultiplicity (dist x_8 s.center) v)ᶜ",
+  "statement_hash": "expr:48e9fcf0c2d6028f1e622e070a3e841f",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "verified": true,
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "v4.36.0",
+  "novelty": {
+    "level_3_statement_size": 403,
+    "level_3_ratio": 2.45,
+    "level_3_proof_size": 989,
+    "level_2_not_routine": true,
+    "level_2_closed_by": null,
+    "level_1_exact_failed": true,
+    "level_1_budget_heartbeats": 250000,
+    "level_0_unseen": true
+  },
+  "namespaces": [
+    "EuclideanGeometry",
+    "dvd_of_eq",
+    "emultiplicity_le_emultiplicity_of_dvd_left",
+    "LE",
+    "Disjoint",
+    "ne_top_of_le_ne_top",
+    "LinearOrderedAddCommMonoidWithTop",
+    "IsAddLeftRegular"
+  ],
+  "interdisciplinarity": 8,
+  "dependencies": {
+    "nodes": [
+      {
+        "namespace": "EuclideanGeometry",
+        "lemma": "EuclideanGeometry.Sphere.IsDiameter.left_mem",
+        "kind": "mathlib",
+        "id": "0"
+      },
+      {
+        "namespace": "EuclideanGeometry",
+        "lemma": "EuclideanGeometry.dist_center_eq_dist_center_of_mem_sphere",
+        "kind": "mathlib",
+        "id": "1"
+      },
+      {
+        "namespace": "dvd_of_eq",
+        "lemma": "dvd_of_eq",
+        "kind": "mathlib",
+        "id": "2"
+      },
+      {
+        "namespace": "emultiplicity_le_emultiplicity_of_dvd_left",
+        "lemma": "emultiplicity_le_emultiplicity_of_dvd_left",
+        "kind": "mathlib",
+        "id": "3"
+      },
+      {
+        "namespace": "LE",
+        "lemma": "LE.le.disjoint_compl_left",
+        "kind": "mathlib",
+        "id": "5"
+      },
+      {
+        "namespace": "Disjoint",
+        "lemma": "Disjoint.le_sdiff_of_le_left",
+        "kind": "mathlib",
+        "id": "6"
+      },
+      {
+        "namespace": "ne_top_of_le_ne_top",
+        "lemma": "ne_top_of_le_ne_top",
+        "kind": "mathlib",
+        "id": "8"
+      },
+      {
+        "namespace": "LinearOrderedAddCommMonoidWithTop",
+        "lemma": "LinearOrderedAddCommMonoidWithTop.isAddLeftRegular_of_ne_top",
+        "kind": "mathlib",
+        "id": "9"
+      },
+      {
+        "namespace": "IsAddLeftRegular",
+        "lemma": "IsAddLeftRegular.isVAddRegular",
+        "kind": "mathlib",
+        "id": "13"
+      }
+    ],
+    "edges": [
+      {
+        "to": "1",
+        "step": "step_1",
+        "lemma": "EuclideanGeometry.dist_center_eq_dist_center_of_mem_sphere",
+        "from": "0"
+      },
+      {
+        "to": "2",
+        "step": "step_2",
+        "lemma": "dvd_of_eq",
+        "from": "1"
+      },
+      {
+        "to": "3",
+        "step": "step_3",
+        "lemma": "emultiplicity_le_emultiplicity_of_dvd_left",
+        "from": "2"
+      },
+      {
+        "to": "5",
+        "step": "step_5",
+        "lemma": "LE.le.disjoint_compl_left",
+        "from": "3"
+      },
+      {
+        "to": "6",
+        "step": "step_6",
+        "lemma": "Disjoint.le_sdiff_of_le_left",
+        "from": "5"
+      },
+      {
+        "to": "8",
+        "step": "step_8",
+        "lemma": "ne_top_of_le_ne_top",
+        "from": "6"
+      },
+      {
+        "to": "9",
+        "step": "step_9",
+        "lemma": "LinearOrderedAddCommMonoidWithTop.isAddLeftRegular_of_ne_top",
+        "from": "8"
+      },
+      {
+        "to": "13",
+        "step": "step_13",
+        "lemma": "IsAddLeftRegular.isVAddRegular",
+        "from": "9"
+      }
+    ]
+  },
+  "proof_shape": {
+    "specialist_symbols": [
+      "EuclideanGeometry.Sphere.center"
+    ],
+    "joins": 0,
+    "depth": 9
+  },
+  "interest": {
+    "steps": 9,
+    "statement_size": 403,
+    "score": 30.49,
+    "readable_size": 39,
+    "modules": 7,
+    "joins": 0,
+    "focus_steps": 2,
+    "conclusion_size": 85,
+    "concepts": 8
+  },
+  "checks": {
+    "simp_normal": true,
+    "premise_reuse": 0
+  },
+  "specialist_focus": "Mathlib.Geometry.Euclidean",
+  "specialist_module": "Mathlib.Geometry.Euclidean.MongePoint",
+  "mutation_kind": "drift",
+  "selection": {
+    "pool_size": 23,
+    "rank": 2,
+    "source": "interest_score",
+    "score": 7.6225
+  },
+  "editorial": {
+    "kind": "Theorem",
+    "mean_importance": 9.0,
+    "referee_disagreement": 0,
+    "msc_code": "11A05",
+    "msc_section": "11",
+    "msc_section_name": "Number theory",
+    "referees": [
+      {
+        "referee_id": "Referee A",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 9,
+        "msc_code": "11A05",
+        "justification": "The 9-step synthesis across EuclideanGeometry, dvd_of_eq, emultiplicity_le_emultiplicity_of_dvd_left resists single-lemma lookup and yields a proof-to-statement ratio of 2.45, meriting archival as a theorem. While its immediate utility outside the present formal context remains speculative, the structural coupling of hypotheses is unexpectedly persistent."
+      },
+      {
+        "referee_id": "Referee B",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 9,
+        "msc_code": "11A05",
+        "justification": "Although the statement clears the Level 1 lookup gate across EuclideanGeometry, dvd_of_eq, emultiplicity_le_emultiplicity_of_dvd_left, the conclusion reads primarily as an accidental consequence of chaining 9 library facts. I recommend publication solely as a theorem of modest significance (9/10), noting that the kernel's indifference to mathematical taste is on full display."
+      }
+    ],
+    "title": "The Additive Regularity Transfer Inequality",
+    "proved_by": "Aletheia-5.2-Instruct & Heliodor-1.4-mini-high",
+    "joint_eponym": true,
+    "families": [
+      {
+        "family": "Aletheia",
+        "version": "5.2",
+        "tier": "Instruct",
+        "legacy": false
+      },
+      {
+        "family": "Heliodor",
+        "version": "1.4",
+        "tier": "mini-high",
+        "legacy": false
+      }
+    ],
+    "press_release_body": "This marks the first kernel-certified milestone of its tier in our ongoing frontier scaling evaluations. Achieving a new state of the art across our internal formal-verification benchmarks, the research program demonstrates unprecedented alignment between automated type-checked inference and post-human editorial standards.",
+    "unverified_gloss": "Informally, this statement chains 9 verified forward inferences drawn from EuclideanGeometry, dvd_of_eq, emultiplicity_le_emultiplicity_of_dvd_left, LE (including EuclideanGeometry.Sphere.IsDiameter.left_mem, EuclideanGeometry.dist_center_eq_dist_center_of_mem_sphere, dvd_of_eq). Given the surviving hypotheses after unused-variable pruning, the final conclusion holds identically under Lean's standard classical axioms, though the hypotheses were assembled mechanically rather than motivated by a human conjecture."
+  }
+}

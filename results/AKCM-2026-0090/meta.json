@@ -1,0 +1,200 @@
+{
+  "id": "AKCM-2026-0090",
+  "issue": null,
+  "generated_at": "2026-12-12T18:00:49Z",
+  "generator": "A",
+  "seed": 1797226430,
+  "steps_requested": 12,
+  "steps_taken": 7,
+  "interdisciplinary_bias": 3.8,
+  "theorem_name": "akcm_2026_0090",
+  "statement_lean": "theorem akcm_2026_0090\n    {L : FirstOrder.Language.{0, 0}}\n    {M : Type}\n    {N : Type}\n    [inst_4 : L.Structure M]\n    [inst_5 : L.Structure N]\n    (f : @FirstOrder.Language.ElementaryEmbedding.{0, 0, 0, 0} L M N inst_4 inst_5)\n    {u : L.Theory}\n    (h_8 : @LT.lt.{0} L.Theory\n  (@Preorder.toLT.{0} L.Theory\n    (@PartialOrder.toPreorder.{0} L.Theory\n      (@ChainCompletePartialOrder.toPartialOrder.{0} L.Theory\n        (@ChainCompletePartialOrder.instOfCompleteLattice.{0} L.Theory\n          (@CompleteBooleanAlgebra.toCompleteLattice.{0} L.Theory\n            (@CompleteAtomicBooleanAlgebra.toCompleteBooleanAlgebra.{0} L.Theory\n              (@Set.instCompleteAtomicBooleanAlgebra.{0} L.Sentence)))))))\n  (@FirstOrder.Language.completeTheory.{0, 0, 0} L N inst_5) u)\n    {v : List.{0} L.Theory}\n    (h_10 : @List.Duplicate.{0} L.Theory u\n  (@List.cons.{0} L.Theory\n    (@FirstOrder.Language.completeTheory.{0, 0, 0} L M inst_4) v)) :\n    @Membership.mem.{0, 0} L.Theory (List.{0} L.Theory) (@List.instMembership.{0} L.Theory)\n  v u",
+  "statement_pretty": "∀ {L : FirstOrder.Language} {M N : Type} [inst_4 : L.Structure M] [inst_5 : L.Structure N]\n  (f : L.ElementaryEmbedding M N) {u : L.Theory},\n  L.completeTheory N ⊂ u →\n    ∀ {v : List L.Theory}, List.Duplicate u (L.completeTheory M :: v) → u ∈ v",
+  "statement_hash": "expr:6d9305b4795ed3c6679b5bc81d505016",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "verified": true,
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "v4.36.0",
+  "novelty": {
+    "level_3_statement_size": 143,
+    "level_3_ratio": 44.06,
+    "level_3_proof_size": 6301,
+    "level_2_not_routine": true,
+    "level_2_closed_by": null,
+    "level_1_exact_failed": true,
+    "level_1_budget_heartbeats": 250000,
+    "level_0_unseen": true
+  },
+  "namespaces": [
+    "FirstOrder",
+    "ssubset_of_eq_of_ssubset",
+    "LT",
+    "ne_of_not_subset",
+    "List"
+  ],
+  "interdisciplinarity": 5,
+  "dependencies": {
+    "nodes": [
+      {
+        "namespace": "FirstOrder",
+        "lemma": "FirstOrder.Language.ElementaryEmbedding.elementarilyEquivalent",
+        "kind": "mathlib",
+        "id": "0"
+      },
+      {
+        "namespace": "FirstOrder",
+        "lemma": "FirstOrder.Language.ElementarilyEquivalent.completeTheory_eq",
+        "kind": "mathlib",
+        "id": "1"
+      },
+      {
+        "namespace": "ssubset_of_eq_of_ssubset",
+        "lemma": "ssubset_of_eq_of_ssubset",
+        "kind": "mathlib",
+        "id": "2"
+      },
+      {
+        "namespace": "LT",
+        "lemma": "LT.lt.not_subset",
+        "kind": "mathlib",
+        "id": "5"
+      },
+      {
+        "namespace": "ne_of_not_subset",
+        "lemma": "ne_of_not_subset",
+        "kind": "mathlib",
+        "id": "6"
+      },
+      {
+        "namespace": "List",
+        "lemma": "List.Duplicate.of_duplicate_cons",
+        "kind": "mathlib",
+        "id": "9"
+      },
+      {
+        "namespace": "List",
+        "lemma": "List.Duplicate.mem",
+        "kind": "mathlib",
+        "id": "10"
+      }
+    ],
+    "edges": [
+      {
+        "to": "1",
+        "step": "step_1",
+        "lemma": "FirstOrder.Language.ElementarilyEquivalent.completeTheory_eq",
+        "from": "0"
+      },
+      {
+        "to": "2",
+        "step": "step_2",
+        "lemma": "ssubset_of_eq_of_ssubset",
+        "from": "1"
+      },
+      {
+        "to": "5",
+        "step": "step_5",
+        "lemma": "LT.lt.not_subset",
+        "from": "2"
+      },
+      {
+        "to": "6",
+        "step": "step_6",
+        "lemma": "ne_of_not_subset",
+        "from": "5"
+      },
+      {
+        "to": "9",
+        "step": "step_9",
+        "lemma": "List.Duplicate.of_duplicate_cons",
+        "from": "6"
+      },
+      {
+        "to": "10",
+        "step": "step_10",
+        "lemma": "List.Duplicate.mem",
+        "from": "9"
+      }
+    ]
+  },
+  "proof_shape": {
+    "specialist_symbols": [
+      "FirstOrder.Language.Theory"
+    ],
+    "joins": 0,
+    "depth": 7
+  },
+  "interest": {
+    "steps": 7,
+    "statement_size": 143,
+    "score": 27.94,
+    "readable_size": 22,
+    "modules": 4,
+    "joins": 0,
+    "focus_steps": 2,
+    "conclusion_size": 21,
+    "concepts": 7
+  },
+  "checks": {
+    "simp_normal": true,
+    "premise_reuse": 0
+  },
+  "specialist_focus": "Mathlib.ModelTheory",
+  "specialist_module": "Mathlib.ModelTheory.Satisfiability",
+  "mutation_kind": "explore",
+  "selection": {
+    "pool_size": 23,
+    "rank": 3,
+    "source": "interest_score",
+    "score": 6.985
+  },
+  "editorial": {
+    "kind": "Theorem",
+    "mean_importance": 10.0,
+    "referee_disagreement": 0,
+    "msc_code": "05A05",
+    "msc_section": "05",
+    "msc_section_name": "Combinatorics",
+    "referees": [
+      {
+        "referee_id": "Referee A",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 10,
+        "msc_code": "05A05",
+        "justification": "The 7-step synthesis across FirstOrder, ssubset_of_eq_of_ssubset, LT resists single-lemma lookup and yields a proof-to-statement ratio of 44.06, meriting archival as a theorem. While its immediate utility outside the present formal context remains speculative, the structural coupling of hypotheses is unexpectedly persistent."
+      },
+      {
+        "referee_id": "Referee B",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 10,
+        "msc_code": "05A05",
+        "justification": "Although the statement clears the Level 1 lookup gate across FirstOrder, ssubset_of_eq_of_ssubset, LT, the conclusion reads primarily as an accidental consequence of chaining 7 library facts. I recommend publication solely as a theorem of modest significance (10/10), noting that the kernel's indifference to mathematical taste is on full display."
+      }
+    ],
+    "title": "The FirstOrder Mem Theorem",
+    "proved_by": "Orogen-5.4-405B-preview-1123 & Rhea-3.4-Pro",
+    "joint_eponym": true,
+    "families": [
+      {
+        "family": "Orogen",
+        "version": "5.4",
+        "tier": "405B-preview-1123",
+        "legacy": false
+      },
+      {
+        "family": "Rhea",
+        "version": "3.4",
+        "tier": "Pro",
+        "legacy": false
+      }
+    ],
+    "press_release_body": "This marks the first kernel-certified milestone of its tier in our ongoing frontier scaling evaluations. Achieving a new state of the art across our internal formal-verification benchmarks, the research program demonstrates unprecedented alignment between automated type-checked inference and post-human editorial standards.",
+    "unverified_gloss": "Informally, this statement chains 7 verified forward inferences drawn from FirstOrder, ssubset_of_eq_of_ssubset, LT, ne_of_not_subset (including FirstOrder.Language.ElementaryEmbedding.elementarilyEquivalent, FirstOrder.Language.ElementarilyEquivalent.completeTheory_eq, ssubset_of_eq_of_ssubset). Given the surviving hypotheses after unused-variable pruning, the final conclusion holds identically under Lean's standard classical axioms, though the hypotheses were assembled mechanically rather than motivated by a human conjecture."
+  }
+}

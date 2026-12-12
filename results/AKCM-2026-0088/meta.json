@@ -1,0 +1,226 @@
+{
+  "id": "AKCM-2026-0088",
+  "issue": null,
+  "generated_at": "2026-12-12T18:00:45Z",
+  "generator": "A",
+  "seed": 1797113160,
+  "steps_requested": 14,
+  "steps_taken": 9,
+  "interdisciplinary_bias": 3.9,
+  "theorem_name": "akcm_2026_0088",
+  "statement_lean": "theorem akcm_2026_0088\n    {V : Type}\n    {P : Type}\n    [inst_3 : NormedAddCommGroup.{0} V]\n    [inst_4 : @NormedSpace.{0, 0} Real V Real.normedField\n  (@NormedAddCommGroup.toSeminormedAddCommGroup.{0} V inst_3)]\n    [inst_5 : MetricSpace.{0} P]\n    [inst_6 : @NormedAddTorsor.{0, 0} V P\n  (@NormedAddCommGroup.toSeminormedAddCommGroup.{0} V inst_3)\n  (@MetricSpace.toPseudoMetricSpace.{0} P inst_5)]\n    {s : @EuclideanGeometry.Sphere.{0} P inst_5}\n    {x_8 : P}\n    {x_9 : P}\n    (h : @EuclideanGeometry.Sphere.IsDiameter.{0, 0} V P inst_3 inst_4 inst_5 inst_6 s x_8\n  x_9)\n    (h_11 : @Dvd.dvd.{0} Real\n  (@semigroupDvd.{0} Real\n    (@SemigroupWithZero.toSemigroup.{0} Real\n      (@NonUnitalSemiring.toSemigroupWithZero.{0} Real\n        (@NonUnitalCommSemiring.toNonUnitalSemiring.{0} Real\n          (@CommSemiring.toNonUnitalCommSemiring.{0} Real\n            (@CommRing.toCommSemiring.{0} Real Real.commRing))))))\n  (@HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd)\n    (@dist.{0} P\n      (@PseudoMetricSpace.toDist.{0} P\n        (@MetricSpace.toPseudoMetricSpace.{0} P inst_5))\n      x_8 (@EuclideanGeometry.Sphere.center.{0} P inst_5 s))\n    (@dist.{0} P\n      (@PseudoMetricSpace.toDist.{0} P\n        (@MetricSpace.toPseudoMetricSpace.{0} P inst_5))\n      (@EuclideanGeometry.Sphere.center.{0} P inst_5 s) x_9))\n  (@HSub.hSub.{0, 0, 0} Real Real Real\n    (@instHSub.{0} Real\n      (@SubNegMonoid.toSub.{0} Real\n        (@AddGroup.toSubNegMonoid.{0} Real\n          (@AddGroupWithOne.toAddGroup.{0} Real\n            (@Ring.toAddGroupWithOne.{0} Real\n              (@CommRing.toRing.{0} Real Real.commRing))))))\n    (@dist.{0} P\n      (@PseudoMetricSpace.toDist.{0} P\n        (@MetricSpace.toPseudoMetricSpace.{0} P inst_5))\n      x_8 x_9)\n    (@OfNat.ofNat.{0} Real (nat_lit 1)\n      (@One.toOfNat1.{0} Real\n        (@AddMonoidWithOne.toOne.{0} Real\n          (@AddGroupWithOne.toAddMonoidWithOne.{0} Real\n            (@Ring.toAddGroupWithOne.{0} Real\n              (@CommRing.toRing.{0} Real Real.commRing))))))))\n    (h_12 : @Continuous.{0, 0} Real Real\n  (@UniformSpace.toTopologicalSpace.{0} Real\n    (@PseudoMetricSpace.toUniformSpace.{0} Real Real.pseudoMetricSpace))\n  (@UniformSpace.toTopologicalSpace.{0} Real\n    (@PseudoMetricSpace.toUniformSpace.{0} Real Real.pseudoMetricSpace))\n  fun x ↦\n  @HMul.hMul.{0, 0, 0} Real Real Real\n    (@instHMul.{0} Real\n      (@MulOne.toMul.{0} Real\n        (@MulOneClass.toMulOne.{0} Real\n          (@Monoid.toMulOneClass.{0} Real\n            (@Semiring.toMonoid.{0} Real\n              (@CommSemiring.toSemiring.{0} Real\n                (@CommRing.toCommSemiring.{0} Real Real.commRing)))))))\n    x\n    (@HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd)\n      (@dist.{0} P\n        (@PseudoMetricSpace.toDist.{0} P\n          (@MetricSpace.toPseudoMetricSpace.{0} P inst_5))\n        x_8 (@EuclideanGeometry.Sphere.center.{0} P inst_5 s))\n      (@dist.{0} P\n        (@PseudoMetricSpace.toDist.{0} P\n          (@MetricSpace.toPseudoMetricSpace.{0} P inst_5))\n        (@EuclideanGeometry.Sphere.center.{0} P inst_5 s) x_9)))\n    (h_13 : @IsClosedMap.{0, 0} Real Real\n  (@UniformSpace.toTopologicalSpace.{0} Real\n    (@PseudoMetricSpace.toUniformSpace.{0} Real Real.pseudoMetricSpace))\n  (@UniformSpace.toTopologicalSpace.{0} Real\n    (@PseudoMetricSpace.toUniformSpace.{0} Real Real.pseudoMetricSpace))\n  fun x ↦\n  @HMul.hMul.{0, 0, 0} Real Real Real\n    (@instHMul.{0} Real\n      (@MulOne.toMul.{0} Real\n        (@MulOneClass.toMulOne.{0} Real\n          (@Monoid.toMulOneClass.{0} Real\n            (@Semiring.toMonoid.{0} Real\n              (@CommSemiring.toSemiring.{0} Real\n                (@CommRing.toCommSemiring.{0} Real Real.commRing)))))))\n    x\n    (@HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd)\n      (@dist.{0} P\n        (@PseudoMetricSpace.toDist.{0} P\n          (@MetricSpace.toPseudoMetricSpace.{0} P inst_5))\n        x_8 (@EuclideanGeometry.Sphere.center.{0} P inst_5 s))\n      (@dist.{0} P\n        (@PseudoMetricSpace.toDist.{0} P\n          (@MetricSpace.toPseudoMetricSpace.{0} P inst_5))\n        (@EuclideanGeometry.Sphere.center.{0} P inst_5 s) x_9))) :\n    @LE.le.{0} (Filter.{0} Real)\n  (@Preorder.toLE.{0} (Filter.{0} Real)\n    (@PartialOrder.toPreorder.{0} (Filter.{0} Real)\n      (@Filter.instPartialOrder.{0} Real)))\n  (@Filter.cocompact.{0} Real\n    (@UniformSpace.toTopologicalSpace.{0} Real\n      (@PseudoMetricSpace.toUniformSpace.{0} Real Real.pseudoMetricSpace)))\n  (@Filter.comap.{0, 0} Real Real\n    (fun x ↦\n      @HMul.hMul.{0, 0, 0} Real Real Real\n        (@instHMul.{0} Real\n          (@MulOne.toMul.{0} Real\n            (@MulOneClass.toMulOne.{0} Real\n              (@Monoid.toMulOneClass.{0} Real\n                (@Semiring.toMonoid.{0} Real\n                  (@CommSemiring.toSemiring.{0} Real\n                    (@CommRing.toCommSemiring.{0} Real Real.commRing)))))))\n        x\n        (@HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd)\n          (@dist.{0} P\n            (@PseudoMetricSpace.toDist.{0} P\n              (@MetricSpace.toPseudoMetricSpace.{0} P inst_5))\n            x_8 (@EuclideanGeometry.Sphere.center.{0} P inst_5 s))\n          (@dist.{0} P\n            (@PseudoMetricSpace.toDist.{0} P\n              (@MetricSpace.toPseudoMetricSpace.{0} P inst_5))\n            (@EuclideanGeometry.Sphere.center.{0} P inst_5 s) x_9)))\n    (@Filter.cocompact.{0} Real\n      (@UniformSpace.toTopologicalSpace.{0} Real\n        (@PseudoMetricSpace.toUniformSpace.{0} Real Real.pseudoMetricSpace))))",
+  "statement_pretty": "∀ {V P : Type} [inst_3 : NormedAddCommGroup V] [inst_4 : NormedSpace ℝ V]\n  [inst_5 : MetricSpace P] [inst_6 : NormedAddTorsor V P] {s : EuclideanGeometry.Sphere P}\n  {x_8 x_9 : P},\n  s.IsDiameter x_8 x_9 →\n    dist x_8 s.center + dist s.center x_9 ∣ dist x_8 x_9 - 1 →\n      (Continuous fun x ↦ x * (dist x_8 s.center + dist s.center x_9)) →\n        (IsClosedMap fun x ↦ x * (dist x_8 s.center + dist s.center x_9)) →\n          Filter.cocompact ℝ ≤\n            Filter.comap (fun x ↦ x * (dist x_8 s.center + dist s.center x_9))\n              (Filter.cocompact ℝ)",
+  "statement_hash": "expr:8dbff157f9539e1e4f06ac5ad0d9806e",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "verified": true,
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "v4.36.0",
+  "novelty": {
+    "level_3_statement_size": 665,
+    "level_3_ratio": 2.06,
+    "level_3_proof_size": 1369,
+    "level_2_not_routine": true,
+    "level_2_closed_by": null,
+    "level_1_exact_failed": true,
+    "level_1_budget_heartbeats": 250000,
+    "level_0_unseen": true
+  },
+  "namespaces": [
+    "EuclideanGeometry",
+    "Wbtw",
+    "dvd_of_eq",
+    "IsCoprime",
+    "IsUnit",
+    "Topology",
+    "Filter"
+  ],
+  "interdisciplinarity": 7,
+  "dependencies": {
+    "nodes": [
+      {
+        "namespace": "EuclideanGeometry",
+        "lemma": "EuclideanGeometry.Sphere.IsDiameter.wbtw",
+        "kind": "mathlib",
+        "id": "0"
+      },
+      {
+        "namespace": "Wbtw",
+        "lemma": "Wbtw.dist_add_dist",
+        "kind": "mathlib",
+        "id": "1"
+      },
+      {
+        "namespace": "dvd_of_eq",
+        "lemma": "dvd_of_eq",
+        "kind": "mathlib",
+        "id": "2"
+      },
+      {
+        "namespace": "IsCoprime",
+        "lemma": "IsCoprime.sub_one_right_of_dvd",
+        "kind": "mathlib",
+        "id": "3"
+      },
+      {
+        "namespace": "IsCoprime",
+        "lemma": "IsCoprime.isUnit_of_dvd",
+        "kind": "mathlib",
+        "id": "4"
+      },
+      {
+        "namespace": "IsUnit",
+        "lemma": "IsUnit.mul_left_injective",
+        "kind": "mathlib",
+        "id": "5"
+      },
+      {
+        "namespace": "Topology",
+        "lemma": "Topology.IsClosedEmbedding.of_continuous_injective_isClosedMap",
+        "kind": "mathlib",
+        "id": "6"
+      },
+      {
+        "namespace": "Topology",
+        "lemma": "Topology.IsClosedEmbedding.tendsto_cocompact",
+        "kind": "mathlib",
+        "id": "12"
+      },
+      {
+        "namespace": "Filter",
+        "lemma": "Filter.Tendsto.le_comap",
+        "kind": "mathlib",
+        "id": "13"
+      }
+    ],
+    "edges": [
+      {
+        "to": "1",
+        "step": "step_1",
+        "lemma": "Wbtw.dist_add_dist",
+        "from": "0"
+      },
+      {
+        "to": "2",
+        "step": "step_2",
+        "lemma": "dvd_of_eq",
+        "from": "1"
+      },
+      {
+        "to": "3",
+        "step": "step_3",
+        "lemma": "IsCoprime.sub_one_right_of_dvd",
+        "from": "2"
+      },
+      {
+        "to": "4",
+        "step": "step_4",
+        "lemma": "IsCoprime.isUnit_of_dvd",
+        "from": "3"
+      },
+      {
+        "to": "5",
+        "step": "step_5",
+        "lemma": "IsUnit.mul_left_injective",
+        "from": "4"
+      },
+      {
+        "to": "6",
+        "step": "step_6",
+        "lemma": "Topology.IsClosedEmbedding.of_continuous_injective_isClosedMap",
+        "from": "5"
+      },
+      {
+        "to": "12",
+        "step": "step_12",
+        "lemma": "Topology.IsClosedEmbedding.tendsto_cocompact",
+        "from": "6"
+      },
+      {
+        "to": "13",
+        "step": "step_13",
+        "lemma": "Filter.Tendsto.le_comap",
+        "from": "12"
+      }
+    ]
+  },
+  "proof_shape": {
+    "specialist_symbols": [
+      "EuclideanGeometry.Sphere.center"
+    ],
+    "joins": 0,
+    "depth": 9
+  },
+  "interest": {
+    "steps": 9,
+    "statement_size": 665,
+    "score": 30.64,
+    "readable_size": 68,
+    "modules": 8,
+    "joins": 0,
+    "focus_steps": 1,
+    "conclusion_size": 159,
+    "concepts": 9
+  },
+  "checks": {
+    "simp_normal": true,
+    "premise_reuse": 0
+  },
+  "specialist_focus": "Mathlib.Geometry.Euclidean",
+  "specialist_module": "Mathlib.Geometry.Euclidean.MongePoint",
+  "mutation_kind": "drift",
+  "selection": {
+    "pool_size": 23,
+    "rank": 1,
+    "source": "interest_score",
+    "score": 7.66
+  },
+  "editorial": {
+    "kind": "Theorem",
+    "mean_importance": 9.5,
+    "referee_disagreement": 1,
+    "msc_code": "11A41",
+    "msc_section": "11",
+    "msc_section_name": "Number theory",
+    "referees": [
+      {
+        "referee_id": "Referee A",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 10,
+        "msc_code": "11A41",
+        "justification": "The 9-step synthesis across EuclideanGeometry, Wbtw, dvd_of_eq resists single-lemma lookup and yields a proof-to-statement ratio of 2.06, meriting archival as a theorem. While its immediate utility outside the present formal context remains speculative, the structural coupling of hypotheses is unexpectedly persistent."
+      },
+      {
+        "referee_id": "Referee B",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 9,
+        "msc_code": "11A41",
+        "justification": "Although the statement clears the Level 1 lookup gate across EuclideanGeometry, Wbtw, dvd_of_eq, the conclusion reads primarily as an accidental consequence of chaining 9 library facts. I recommend publication solely as a theorem of modest significance (9/10), noting that the kernel's indifference to mathematical taste is on full display."
+      }
+    ],
+    "title": "The Primality Persistence Inequality",
+    "proved_by": "Noumenon-5.6-Turbo & Heliodor-1.4-405B-preview-1123",
+    "joint_eponym": true,
+    "families": [
+      {
+        "family": "Noumenon",
+        "version": "5.6",
+        "tier": "Turbo",
+        "legacy": false
+      },
+      {
+        "family": "Heliodor",
+        "version": "1.4",
+        "tier": "405B-preview-1123",
+        "legacy": false
+      }
+    ],
+    "press_release_body": "This marks the first kernel-certified milestone of its tier in our ongoing frontier scaling evaluations. Achieving a new state of the art across our internal formal-verification benchmarks, the research program demonstrates unprecedented alignment between automated type-checked inference and post-human editorial standards.",
+    "unverified_gloss": "Informally, this statement chains 9 verified forward inferences drawn from EuclideanGeometry, Wbtw, dvd_of_eq, IsCoprime (including EuclideanGeometry.Sphere.IsDiameter.wbtw, Wbtw.dist_add_dist, dvd_of_eq). Given the surviving hypotheses after unused-variable pruning, the final conclusion holds identically under Lean's standard classical axioms, though the hypotheses were assembled mechanically rather than motivated by a human conjecture."
+  }
+}
