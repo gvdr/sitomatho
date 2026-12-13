@@ -1,0 +1,181 @@
+{
+  "id": "AKCM-2026-0095",
+  "issue": null,
+  "generated_at": "2026-12-13T17:16:30Z",
+  "generator": "A",
+  "seed": 1797288971,
+  "steps_requested": 13,
+  "steps_taken": 6,
+  "interdisciplinary_bias": 3.5,
+  "theorem_name": "akcm_2026_0095",
+  "statement_lean": "theorem akcm_2026_0095\n    {G : Type}\n    {G' : Type}\n    [inst_3 : AddGroup.{0} G]\n    [inst_4 : AddGroup.{0} G']\n    (f : @AddMonoidHom.{0, 0} G G'\n  (@AddZeroClass.toAddZero.{0} G\n    (@AddMonoid.toAddZeroClass.{0} G\n      (@SubNegMonoid.toAddMonoid.{0} G (@AddGroup.toSubNegMonoid.{0} G inst_3))))\n  (@AddZeroClass.toAddZero.{0} G'\n    (@AddMonoid.toAddZeroClass.{0} G'\n      (@SubNegMonoid.toAddMonoid.{0} G' (@AddGroup.toSubNegMonoid.{0} G' inst_4)))))\n    {J : @AddSubgroup.{0} G' inst_4}\n    {K : @AddSubgroup.{0} G' inst_4}\n    (hJK : @Ne.{1} Nat (@AddSubgroup.relIndex.{0} G' inst_4 J K)\n  (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0))))\n    {u : @AddSubgroup.{0} G inst_3}\n    (h_10 : @LE.le.{0} (@AddSubgroup.{0} G inst_3)\n  (@Preorder.toLE.{0} (@AddSubgroup.{0} G inst_3)\n    (@PartialOrder.toPreorder.{0} (@AddSubgroup.{0} G inst_3)\n      (@AddSubgroup.instPartialOrder.{0} G inst_3)))\n  u (@AddSubgroup.comap.{0, 0} G inst_3 G' inst_4 f K))\n    (h_11 : @Even.{0} Nat\n  (@Distrib.toAdd.{0} Nat (@instDistribOfSemiring.{0} Nat Nat.instSemiring))\n  (@HMul.hMul.{0, 0, 0} Nat Nat Nat (@instHMul.{0} Nat instMulNat)\n    (@AddSubgroup.relIndex.{0} G inst_3\n        (@AddSubgroup.comap.{0, 0} G inst_3 G' inst_4 f J) u).factorial\n    (@HSub.hSub.{0, 0, 0} Nat Nat Nat (@instHSub.{0} Nat instSubNat)\n        (@AddSubgroup.relIndex.{0} G inst_3\n          (@AddSubgroup.comap.{0, 0} G inst_3 G' inst_4 f J)\n          (@AddSubgroup.comap.{0, 0} G inst_3 G' inst_4 f K))\n        (@AddSubgroup.relIndex.{0} G inst_3\n          (@AddSubgroup.comap.{0, 0} G inst_3 G' inst_4 f J) u)).factorial)) :\n    Not\n  (@Dvd.dvd.{0} Nat Nat.instDvd\n    (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))\n    (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat\n      (@instHAdd.{0} Nat\n        (@Distrib.toAdd.{0} Nat (@instDistribOfSemiring.{0} Nat Nat.instSemiring)))\n      (@AddSubgroup.relIndex.{0} G inst_3\n          (@AddSubgroup.comap.{0, 0} G inst_3 G' inst_4 f J)\n          (@AddSubgroup.comap.{0, 0} G inst_3 G' inst_4 f K)).factorial\n      (@OfNat.ofNat.{0} Nat (nat_lit 1)\n        (@One.toOfNat1.{0} Nat\n          (@AddMonoidWithOne.toOne.{0} Nat\n            (@AddCommMonoidWithOne.toAddMonoidWithOne.{0} Nat\n              (@NonAssocSemiring.toAddCommMonoidWithOne.{0} Nat\n                (@Semiring.toNonAssocSemiring.{0} Nat Nat.instSemiring))))))))",
+  "statement_pretty": "∀ {G G' : Type} [inst_3 : AddGroup G] [inst_4 : AddGroup G'] (f : G →+ G')\n  {J K : AddSubgroup G'},\n  J.relIndex K ≠ 0 →\n    ∀ {u : AddSubgroup G},\n      u ≤ AddSubgroup.comap f K →\n        Even\n            (((AddSubgroup.comap f J).relIndex u).factorial *\n              ((AddSubgroup.comap f J).relIndex (AddSubgroup.comap f K) -\n                  (AddSubgroup.comap f J).relIndex u).factorial) →\n          ¬2 ∣ ((AddSubgroup.comap f J).relIndex (AddSubgroup.comap f K)).factorial + 1",
+  "statement_hash": "expr:fd20825dcabd2f3aa50bc6c2090e264a",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "verified": true,
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "v4.36.0",
+  "novelty": {
+    "level_3_statement_size": 369,
+    "level_3_ratio": 1.8,
+    "level_3_proof_size": 663,
+    "level_2_not_routine": true,
+    "level_2_closed_by": null,
+    "level_1_exact_failed": true,
+    "level_1_budget_heartbeats": 250000,
+    "level_0_unseen": true
+  },
+  "namespaces": [
+    "AddSubgroup",
+    "Nat",
+    "Even",
+    "Odd"
+  ],
+  "interdisciplinarity": 4,
+  "dependencies": {
+    "nodes": [
+      {
+        "namespace": "AddSubgroup",
+        "lemma": "AddSubgroup.relIndex_comap_ne_zero",
+        "kind": "mathlib",
+        "id": "0"
+      },
+      {
+        "namespace": "AddSubgroup",
+        "lemma": "AddSubgroup.relIndex_le_of_le_right",
+        "kind": "mathlib",
+        "id": "1"
+      },
+      {
+        "namespace": "Nat",
+        "lemma": "Nat.factorial_mul_factorial_dvd_factorial",
+        "kind": "mathlib",
+        "id": "6"
+      },
+      {
+        "namespace": "Even",
+        "lemma": "Even.trans_dvd",
+        "kind": "mathlib",
+        "id": "7"
+      },
+      {
+        "namespace": "Even",
+        "lemma": "Even.add_one",
+        "kind": "mathlib",
+        "id": "8"
+      },
+      {
+        "namespace": "Odd",
+        "lemma": "Odd.not_two_dvd_nat",
+        "kind": "mathlib",
+        "id": "10"
+      }
+    ],
+    "edges": [
+      {
+        "to": "1",
+        "step": "step_1",
+        "lemma": "AddSubgroup.relIndex_le_of_le_right",
+        "from": "0"
+      },
+      {
+        "to": "6",
+        "step": "step_6",
+        "lemma": "Nat.factorial_mul_factorial_dvd_factorial",
+        "from": "1"
+      },
+      {
+        "to": "7",
+        "step": "step_7",
+        "lemma": "Even.trans_dvd",
+        "from": "6"
+      },
+      {
+        "to": "8",
+        "step": "step_8",
+        "lemma": "Even.add_one",
+        "from": "7"
+      },
+      {
+        "to": "10",
+        "step": "step_10",
+        "lemma": "Odd.not_two_dvd_nat",
+        "from": "8"
+      }
+    ]
+  },
+  "proof_shape": {
+    "specialist_symbols": [
+      "AddSubgroup.relIndex"
+    ],
+    "joins": 0,
+    "depth": 6
+  },
+  "interest": {
+    "steps": 6,
+    "statement_size": 369,
+    "score": 21.33,
+    "readable_size": 55,
+    "modules": 3,
+    "joins": 0,
+    "focus_steps": 2,
+    "conclusion_size": 103,
+    "concepts": 6
+  },
+  "checks": {
+    "simp_normal": true,
+    "premise_reuse": 0
+  },
+  "specialist_focus": "Mathlib.GroupTheory",
+  "specialist_module": "Mathlib.GroupTheory.HNNExtension",
+  "mutation_kind": "explore",
+  "selection": {
+    "pool_size": 13,
+    "rank": 2,
+    "source": "interest_score",
+    "score": 5.3325
+  },
+  "editorial": {
+    "kind": "Theorem",
+    "mean_importance": 6.0,
+    "referee_disagreement": 4,
+    "msc_code": "11A05",
+    "msc_section": "11",
+    "msc_section_name": "Number theory",
+    "referees": [
+      {
+        "referee_id": "Referee A",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 8,
+        "msc_code": "11A05",
+        "justification": "The 6-step synthesis across AddSubgroup, Nat, Even resists single-lemma lookup and yields a proof-to-statement ratio of 1.80, meriting archival as a theorem. While its immediate utility outside the present formal context remains speculative, the structural coupling of hypotheses is unexpectedly persistent."
+      },
+      {
+        "referee_id": "Referee B",
+        "model": "offline-heuristic-referee",
+        "kind": "Lemma",
+        "importance": 4,
+        "msc_code": "11A05",
+        "justification": "Although the statement clears the Level 1 lookup gate across AddSubgroup, Nat, Even, the conclusion reads primarily as an accidental consequence of chaining 6 library facts. I recommend publication solely as a lemma of modest significance (4/10), noting that the kernel's indifference to mathematical taste is on full display."
+      }
+    ],
+    "title": "The Subgroup Closure Theorem",
+    "proved_by": "Cassowary-2.1-Max",
+    "joint_eponym": false,
+    "families": [
+      {
+        "family": "Cassowary",
+        "version": "2.1",
+        "tier": "Max",
+        "legacy": false
+      }
+    ],
+    "press_release_body": "This marks the first kernel-certified milestone of its tier in our ongoing frontier scaling evaluations. Achieving a new state of the art across our internal formal-verification benchmarks, the research program demonstrates unprecedented alignment between automated type-checked inference and post-human editorial standards.",
+    "unverified_gloss": "Informally, this statement chains 6 verified forward inferences drawn from AddSubgroup, Nat, Even, Odd (including AddSubgroup.relIndex_comap_ne_zero, AddSubgroup.relIndex_le_of_le_right, Nat.factorial_mul_factorial_dvd_factorial). Given the surviving hypotheses after unused-variable pruning, the final conclusion holds identically under Lean's standard classical axioms, though the hypotheses were assembled mechanically rather than motivated by a human conjecture."
+  }
+}

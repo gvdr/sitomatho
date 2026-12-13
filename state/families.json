@@ -28,13 +28,13 @@
       "deprecated": false,
       "major": 2,
       "minor": 1,
-      "result_count": 3
+      "result_count": 6
     },
     "Chiaroscuro": {
       "deprecated": false,
       "major": 1,
       "minor": 6,
-      "result_count": 9
+      "result_count": 10
     },
     "Gnomon": {
       "deprecated": false,
@@ -70,7 +70,7 @@
       "deprecated": false,
       "major": 3,
       "minor": 6,
-      "result_count": 11
+      "result_count": 12
     },
     "Noumenon": {
       "deprecated": false,
@@ -118,7 +118,7 @@
       "deprecated": false,
       "major": 5,
       "minor": 2,
-      "result_count": 9
+      "result_count": 10
     },
     "Takahe": {
       "deprecated": false,

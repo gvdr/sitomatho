@@ -1,0 +1,194 @@
+{
+  "id": "AKCM-2026-0097",
+  "issue": null,
+  "generated_at": "2026-12-13T17:16:33Z",
+  "generator": "A",
+  "seed": 1797206495,
+  "steps_requested": 10,
+  "steps_taken": 6,
+  "interdisciplinary_bias": 2.4,
+  "theorem_name": "akcm_2026_0097",
+  "statement_lean": "theorem akcm_2026_0097\n    {α : Type}\n    {β : Type}\n    [inst_3 : Primcodable.{0} α]\n    [inst_4 : Primcodable.{0} β]\n    {R : α → β → Prop}\n    [inst_6 : @DecidableRel.{1, 1} α β R]\n    (hR : @PrimrecRel.{0, 0} α β inst_3 inst_4 R)\n    {u : α → β}\n    (h_9 : @Primrec.{0, 0} α β inst_3 inst_4 u) :\n    @Primrec.{0, 0} (Option.{0} α) (Option.{0} (Option.{0} Bool))\n  (@Primcodable.option.{0} α inst_3)\n  (@Primcodable.option.{0} (Option.{0} Bool)\n    (@Primcodable.option.{0} Bool Primcodable.bool))\n  (@Option.map.{0, 0} α (Option.{0} Bool) fun a ↦\n    @Option.map.{0, 0} β Bool (fun b ↦ @decide (R a b) (inst_6 a b))\n      (@Option.guard.{0} β\n        (fun b ↦ @decide (Not (R a b)) (@instDecidableNot (R a b) (inst_6 a b))) (u a)))",
+  "statement_pretty": "∀ {α β : Type} [inst_3 : Primcodable α] [inst_4 : Primcodable β] {R : α → β → Prop}\n  [inst_6 : DecidableRel R],\n  PrimrecRel R →\n    ∀ {u : α → β},\n      Primrec u →\n        Primrec\n          (Option.map fun a ↦\n            Option.map (fun b ↦ decide (R a b))\n              (Option.guard (fun b ↦ decide ¬R a b) (u a)))",
+  "statement_hash": "expr:3555598235f57c559ef9bbec6a9f5ca5",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "verified": true,
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "v4.36.0",
+  "novelty": {
+    "level_3_statement_size": 149,
+    "level_3_ratio": 11.12,
+    "level_3_proof_size": 1657,
+    "level_2_not_routine": true,
+    "level_2_closed_by": null,
+    "level_1_exact_failed": true,
+    "level_1_budget_heartbeats": 250000,
+    "level_0_unseen": true
+  },
+  "namespaces": [
+    "PrimrecRel",
+    "Primrec₂",
+    "Primrec"
+  ],
+  "interdisciplinarity": 3,
+  "dependencies": {
+    "nodes": [
+      {
+        "namespace": "PrimrecRel",
+        "lemma": "PrimrecRel.decide",
+        "kind": "mathlib",
+        "id": "0"
+      },
+      {
+        "namespace": "Primrec₂",
+        "lemma": "Primrec₂.primrecRel",
+        "kind": "mathlib",
+        "id": "1"
+      },
+      {
+        "namespace": "PrimrecRel",
+        "lemma": "PrimrecRel.not",
+        "kind": "mathlib",
+        "id": "6"
+      },
+      {
+        "namespace": "Primrec",
+        "lemma": "Primrec.option_guard",
+        "kind": "mathlib",
+        "id": "7"
+      },
+      {
+        "namespace": "Primrec",
+        "lemma": "Primrec.option_map",
+        "kind": "mathlib",
+        "id": "8"
+      },
+      {
+        "namespace": "Primrec",
+        "lemma": "Primrec.option_map₁",
+        "kind": "mathlib",
+        "id": "9"
+      }
+    ],
+    "edges": [
+      {
+        "to": "1",
+        "step": "step_1",
+        "lemma": "Primrec₂.primrecRel",
+        "from": "0"
+      },
+      {
+        "to": "6",
+        "step": "step_6",
+        "lemma": "PrimrecRel.not",
+        "from": "1"
+      },
+      {
+        "to": "7",
+        "step": "step_7",
+        "lemma": "Primrec.option_guard",
+        "from": "6"
+      },
+      {
+        "to": "8",
+        "step": "step_8",
+        "lemma": "Primrec.option_map",
+        "from": "7"
+      },
+      {
+        "to": "8",
+        "step": "step_8",
+        "lemma": "Primrec.option_map",
+        "from": "0"
+      },
+      {
+        "to": "9",
+        "step": "step_9",
+        "lemma": "Primrec.option_map₁",
+        "from": "8"
+      }
+    ]
+  },
+  "proof_shape": {
+    "specialist_symbols": [
+      "Primrec",
+      "Primcodable.bool",
+      "Primcodable.option"
+    ],
+    "joins": 0,
+    "depth": 6
+  },
+  "interest": {
+    "steps": 6,
+    "statement_size": 149,
+    "score": 17.1,
+    "readable_size": 24,
+    "modules": 1,
+    "joins": 0,
+    "focus_steps": 6,
+    "conclusion_size": 95,
+    "concepts": 3
+  },
+  "checks": {
+    "simp_normal": true,
+    "premise_reuse": 0
+  },
+  "specialist_focus": "Mathlib.Computability.Primrec",
+  "specialist_module": "Mathlib.Computability.Primrec.Basic",
+  "mutation_kind": "explore",
+  "selection": {
+    "pool_size": 13,
+    "rank": 6,
+    "source": "interest_score",
+    "score": 4.275
+  },
+  "editorial": {
+    "kind": "Theorem",
+    "mean_importance": 9.0,
+    "referee_disagreement": 2,
+    "msc_code": "03B05",
+    "msc_section": "03",
+    "msc_section_name": "Mathematical logic and foundations",
+    "referees": [
+      {
+        "referee_id": "Referee A",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 10,
+        "msc_code": "03B05",
+        "justification": "The 6-step synthesis across PrimrecRel, Primrec₂, Primrec resists single-lemma lookup and yields a proof-to-statement ratio of 11.12, meriting archival as a theorem. While its immediate utility outside the present formal context remains speculative, the structural coupling of hypotheses is unexpectedly persistent."
+      },
+      {
+        "referee_id": "Referee B",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 8,
+        "msc_code": "03B05",
+        "justification": "Although the statement clears the Level 1 lookup gate across PrimrecRel, Primrec₂, Primrec, the conclusion reads primarily as an accidental consequence of chaining 6 library facts. I recommend publication solely as a theorem of modest significance (8/10), noting that the kernel's indifference to mathematical taste is on full display."
+      }
+    ],
+    "title": "The PrimrecRel Option Map₁ Theorem",
+    "proved_by": "Kestrel-3.6-Max & Sirocco-5.2-Instruct",
+    "joint_eponym": true,
+    "families": [
+      {
+        "family": "Kestrel",
+        "version": "3.6",
+        "tier": "Max",
+        "legacy": false
+      },
+      {
+        "family": "Sirocco",
+        "version": "5.2",
+        "tier": "Instruct",
+        "legacy": false
+      }
+    ],
+    "press_release_body": "This marks the first kernel-certified milestone of its tier in our ongoing frontier scaling evaluations. Achieving a new state of the art across our internal formal-verification benchmarks, the research program demonstrates unprecedented alignment between automated type-checked inference and post-human editorial standards.",
+    "unverified_gloss": "Informally, this statement chains 6 verified forward inferences drawn from PrimrecRel, Primrec₂, Primrec (including PrimrecRel.decide, Primrec₂.primrecRel, PrimrecRel.not). Given the surviving hypotheses after unused-variable pruning, the final conclusion holds identically under Lean's standard classical axioms, though the hypotheses were assembled mechanically rather than motivated by a human conjecture."
+  }
+}

@@ -1,0 +1,202 @@
+{
+  "id": "AKCM-2026-0094",
+  "issue": null,
+  "generated_at": "2026-12-13T17:16:29Z",
+  "generator": "A",
+  "seed": 1797216454,
+  "steps_requested": 10,
+  "steps_taken": 7,
+  "interdisciplinary_bias": 2.9,
+  "theorem_name": "akcm_2026_0094",
+  "statement_lean": "theorem akcm_2026_0094\n    {C : Type}\n    [inst_2 : CategoryTheory.Category.{0, 0} C]\n    {B : C}\n    {x_4 : C}\n    {x_5 : C}\n    {f : @Quiver.Hom.{0, 0} C\n  (@CategoryTheory.CategoryStruct.toQuiver.{0, 0} C\n    (@CategoryTheory.Category.toCategoryStruct.{0, 0} C inst_2))\n  x_4 B}\n    {g : @Quiver.Hom.{0, 0} C\n  (@CategoryTheory.CategoryStruct.toQuiver.{0, 0} C\n    (@CategoryTheory.Category.toCategoryStruct.{0, 0} C inst_2))\n  x_5 B}\n    [inst_8 : @CategoryTheory.Mono.{0, 0} C inst_2 x_4 B f]\n    [inst_9 : @CategoryTheory.Mono.{0, 0} C inst_2 x_5 B g]\n    (h : @LE.le.{0} (@CategoryTheory.Subobject.{0, 0} C inst_2 B)\n  (@Preorder.toLE.{0} (@CategoryTheory.Subobject.{0, 0} C inst_2 B)\n    (@PartialOrder.toPreorder.{0} (@CategoryTheory.Subobject.{0, 0} C inst_2 B)\n      (@CategoryTheory.instPartialOrderSubobject.{0, 0} C inst_2 B)))\n  (@CategoryTheory.Subobject.mk.{0, 0} C inst_2 B x_4 f inst_8)\n  (@CategoryTheory.Subobject.mk.{0, 0} C inst_2 B x_5 g inst_9))\n    (h_11 : Not\n  (@CategoryTheory.IsIso.{0, 0} C inst_2 x_4 x_5\n    (@CategoryTheory.Subobject.ofMkLEMk.{0, 0} C inst_2 B x_4 x_5 f g inst_8 inst_9\n      h)))\n    (u : Multiset.{0} (Set.{0} (@CategoryTheory.Subobject.{0, 0} C inst_2 B))) :\n    @RightDvd.{0} Nat (@Monoid.toSemigroup.{0} Nat Nat.instMonoid)\n  (@Multiset.count.{0} (Set.{0} (@CategoryTheory.Subobject.{0, 0} C inst_2 B))\n    (@Set.decidableEq.{0} (@CategoryTheory.Subobject.{0, 0} C inst_2 B))\n    (@Set.Icc.{0} (@CategoryTheory.Subobject.{0, 0} C inst_2 B)\n      (@PartialOrder.toPreorder.{0} (@CategoryTheory.Subobject.{0, 0} C inst_2 B)\n        (@CategoryTheory.instPartialOrderSubobject.{0, 0} C inst_2 B))\n      (@CategoryTheory.Subobject.mk.{0, 0} C inst_2 B x_5 g inst_9)\n      (@CategoryTheory.Subobject.mk.{0, 0} C inst_2 B x_4 f inst_8))\n    (@Multiset.cons.{0} (Set.{0} (@CategoryTheory.Subobject.{0, 0} C inst_2 B))\n      (@Set.Icc.{0} (@CategoryTheory.Subobject.{0, 0} C inst_2 B)\n        (@PartialOrder.toPreorder.{0} (@CategoryTheory.Subobject.{0, 0} C inst_2 B)\n          (@CategoryTheory.instPartialOrderSubobject.{0, 0} C inst_2 B))\n        (@CategoryTheory.Subobject.mk.{0, 0} C inst_2 B x_4 f inst_8)\n        (@CategoryTheory.Subobject.mk.{0, 0} C inst_2 B x_5 g inst_9))\n      u))\n  (@Multiset.count.{0} (Set.{0} (@CategoryTheory.Subobject.{0, 0} C inst_2 B))\n    (@Set.decidableEq.{0} (@CategoryTheory.Subobject.{0, 0} C inst_2 B))\n    (@Set.Icc.{0} (@CategoryTheory.Subobject.{0, 0} C inst_2 B)\n      (@PartialOrder.toPreorder.{0} (@CategoryTheory.Subobject.{0, 0} C inst_2 B)\n        (@CategoryTheory.instPartialOrderSubobject.{0, 0} C inst_2 B))\n      (@CategoryTheory.Subobject.mk.{0, 0} C inst_2 B x_5 g inst_9)\n      (@CategoryTheory.Subobject.mk.{0, 0} C inst_2 B x_4 f inst_8))\n    u)",
+  "statement_pretty": "∀ {C : Type} [inst_2 : CategoryTheory.Category C] {B x_4 x_5 : C} {f : x_4 ⟶ B}\n  {g : x_5 ⟶ B} [inst_8 : CategoryTheory.Mono f] [inst_9 : CategoryTheory.Mono g]\n  (h : CategoryTheory.Subobject.mk f ≤ CategoryTheory.Subobject.mk g),\n  ¬CategoryTheory.IsIso (CategoryTheory.Subobject.ofMkLEMk f g h) →\n    ∀ (u : Multiset (Set (CategoryTheory.Subobject B))),\n      Multiset.count\n          (Set.Icc (CategoryTheory.Subobject.mk g) (CategoryTheory.Subobject.mk f))\n          (Set.Icc (CategoryTheory.Subobject.mk f) (CategoryTheory.Subobject.mk g) ::ₘ u) ∣ᵣ\n        Multiset.count\n          (Set.Icc (CategoryTheory.Subobject.mk g) (CategoryTheory.Subobject.mk f)) u",
+  "statement_hash": "expr:18a33b20473038e59649d0898537bad5",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "verified": true,
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "v4.36.0",
+  "novelty": {
+    "level_3_statement_size": 421,
+    "level_3_ratio": 2.37,
+    "level_3_proof_size": 997,
+    "level_2_not_routine": true,
+    "level_2_closed_by": null,
+    "level_1_exact_failed": true,
+    "level_1_budget_heartbeats": 250000,
+    "level_0_unseen": true
+  },
+  "namespaces": [
+    "CategoryTheory",
+    "Set",
+    "ne_of_ssubset",
+    "Multiset",
+    "RightDvd"
+  ],
+  "interdisciplinarity": 5,
+  "dependencies": {
+    "nodes": [
+      {
+        "namespace": "CategoryTheory",
+        "lemma": "CategoryTheory.Subobject.ofMkLEMk_comp",
+        "kind": "mathlib",
+        "id": "0"
+      },
+      {
+        "namespace": "CategoryTheory",
+        "lemma": "CategoryTheory.Subobject.mk_le_mk_of_comm",
+        "kind": "mathlib",
+        "id": "1"
+      },
+      {
+        "namespace": "CategoryTheory",
+        "lemma": "CategoryTheory.Subobject.mk_lt_mk_of_comm",
+        "kind": "mathlib",
+        "id": "4"
+      },
+      {
+        "namespace": "Set",
+        "lemma": "Set.Icc_ssubset_Icc_right",
+        "kind": "mathlib",
+        "id": "5"
+      },
+      {
+        "namespace": "ne_of_ssubset",
+        "lemma": "ne_of_ssubset",
+        "kind": "mathlib",
+        "id": "6"
+      },
+      {
+        "namespace": "Multiset",
+        "lemma": "Multiset.count_cons_of_ne",
+        "kind": "mathlib",
+        "id": "7"
+      },
+      {
+        "namespace": "RightDvd",
+        "lemma": "RightDvd.of_eq",
+        "kind": "mathlib",
+        "id": "8"
+      }
+    ],
+    "edges": [
+      {
+        "to": "1",
+        "step": "step_1",
+        "lemma": "CategoryTheory.Subobject.mk_le_mk_of_comm",
+        "from": "0"
+      },
+      {
+        "to": "4",
+        "step": "step_4",
+        "lemma": "CategoryTheory.Subobject.mk_lt_mk_of_comm",
+        "from": "0"
+      },
+      {
+        "to": "5",
+        "step": "step_5",
+        "lemma": "Set.Icc_ssubset_Icc_right",
+        "from": "4"
+      },
+      {
+        "to": "5",
+        "step": "step_5",
+        "lemma": "Set.Icc_ssubset_Icc_right",
+        "from": "1"
+      },
+      {
+        "to": "6",
+        "step": "step_6",
+        "lemma": "ne_of_ssubset",
+        "from": "5"
+      },
+      {
+        "to": "7",
+        "step": "step_7",
+        "lemma": "Multiset.count_cons_of_ne",
+        "from": "6"
+      },
+      {
+        "to": "8",
+        "step": "step_8",
+        "lemma": "RightDvd.of_eq",
+        "from": "7"
+      }
+    ]
+  },
+  "proof_shape": {
+    "specialist_symbols": [
+      "CategoryTheory.instPartialOrderSubobject",
+      "CategoryTheory.Subobject.mk",
+      "CategoryTheory.Subobject"
+    ],
+    "joins": 1,
+    "depth": 6
+  },
+  "interest": {
+    "steps": 7,
+    "statement_size": 421,
+    "score": 23.31,
+    "readable_size": 39,
+    "modules": 5,
+    "joins": 1,
+    "focus_steps": 3,
+    "conclusion_size": 237,
+    "concepts": 5
+  },
+  "checks": {
+    "simp_normal": true,
+    "premise_reuse": 0
+  },
+  "specialist_focus": "Mathlib.CategoryTheory.Subobject",
+  "specialist_module": "Mathlib.CategoryTheory.Subobject.FactorThru",
+  "mutation_kind": "explore",
+  "selection": {
+    "pool_size": 13,
+    "rank": 1,
+    "source": "interest_score",
+    "score": 5.8275
+  },
+  "editorial": {
+    "kind": "Theorem",
+    "mean_importance": 7.0,
+    "referee_disagreement": 4,
+    "msc_code": "05A10",
+    "msc_section": "05",
+    "msc_section_name": "Combinatorics",
+    "referees": [
+      {
+        "referee_id": "Referee A",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 9,
+        "msc_code": "05A10",
+        "justification": "The 7-step synthesis across CategoryTheory, Set, ne_of_ssubset resists single-lemma lookup and yields a proof-to-statement ratio of 2.37, meriting archival as a theorem. While its immediate utility outside the present formal context remains speculative, the structural coupling of hypotheses is unexpectedly persistent."
+      },
+      {
+        "referee_id": "Referee B",
+        "model": "offline-heuristic-referee",
+        "kind": "Lemma",
+        "importance": 5,
+        "msc_code": "05A10",
+        "justification": "Although the statement clears the Level 1 lookup gate across CategoryTheory, Set, ne_of_ssubset, the conclusion reads primarily as an accidental consequence of chaining 7 library facts. I recommend publication solely as a lemma of modest significance (5/10), noting that the kernel's indifference to mathematical taste is on full display."
+      }
+    ],
+    "title": "The CategoryTheory Of Eq Theorem",
+    "proved_by": "Chiaroscuro-1.6-70B-Base",
+    "joint_eponym": false,
+    "families": [
+      {
+        "family": "Chiaroscuro",
+        "version": "1.6",
+        "tier": "70B-Base",
+        "legacy": false
+      }
+    ],
+    "press_release_body": "This marks the first kernel-certified milestone of its tier in our ongoing frontier scaling evaluations. Achieving a new state of the art across our internal formal-verification benchmarks, the research program demonstrates unprecedented alignment between automated type-checked inference and post-human editorial standards.",
+    "unverified_gloss": "Informally, this statement chains 7 verified forward inferences drawn from CategoryTheory, Set, ne_of_ssubset, Multiset (including CategoryTheory.Subobject.ofMkLEMk_comp, CategoryTheory.Subobject.mk_le_mk_of_comm, CategoryTheory.Subobject.mk_lt_mk_of_comm). Given the surviving hypotheses after unused-variable pruning, the final conclusion holds identically under Lean's standard classical axioms, though the hypotheses were assembled mechanically rather than motivated by a human conjecture."
+  }
+}

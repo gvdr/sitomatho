@@ -1,0 +1,213 @@
+{
+  "id": "AKCM-2026-0096",
+  "issue": null,
+  "generated_at": "2026-12-13T17:16:32Z",
+  "generator": "A",
+  "seed": 1797232467,
+  "steps_requested": 13,
+  "steps_taken": 8,
+  "interdisciplinary_bias": 3.5,
+  "theorem_name": "akcm_2026_0096",
+  "statement_lean": "theorem akcm_2026_0096\n    {G : Type}\n    [inst_2 : Group.{0} G]\n    {H : @Subgroup.{0} G inst_2}\n    {x_4 : @Subgroup.{0} G inst_2}\n    {x_5 : @Subgroup.{0} G inst_2}\n    (h : @LE.le.{0} (@Subgroup.{0} G inst_2)\n  (@Preorder.toLE.{0} (@Subgroup.{0} G inst_2)\n    (@PartialOrder.toPreorder.{0} (@Subgroup.{0} G inst_2)\n      (@Subgroup.instPartialOrder.{0} G inst_2)))\n  x_4 x_5)\n    {u : Nat}\n    (h_8 : @Dvd.dvd.{0} Nat (@semigroupDvd.{0} Nat Nat.instSemigroup)\n  (@Subgroup.index.{0} G inst_2\n    (@Bracket.bracket.{0, 0} (@Subgroup.{0} G inst_2) (@Subgroup.{0} G inst_2)\n      (@Subgroup.commutator.{0} G inst_2) H x_4))\n  u)\n    (h_9 : @Ne.{1} Nat u\n  (@OfNat.ofNat.{0} Nat (nat_lit 0)\n    (@Zero.toOfNat0.{0} Nat\n      (@MulZeroClass.toZero.{0} Nat\n        (@MulZeroOneClass.toMulZeroClass.{0} Nat\n          (@MonoidWithZero.toMulZeroOneClass.{0} Nat Nat.instMonoidWithZero)))))) :\n    u.ModEq (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0)))\n  (@HPow.hPow.{0, 0, 0} Nat Nat Nat\n    (@instHPow.{0, 0} Nat Nat\n      (@NPow.toPow.{0} Nat (@Monoid.toNPow.{0} Nat Nat.instMonoid)))\n    (@HMul.hMul.{0, 0, 0} Nat Nat Nat\n      (@instHMul.{0} Nat (@Semigroup.toMul.{0} Nat Nat.instSemigroup)) u\n      (@Subgroup.index.{0} G inst_2\n        (@Bracket.bracket.{0, 0} (@Subgroup.{0} G inst_2) (@Subgroup.{0} G inst_2)\n          (@Subgroup.commutator.{0} G inst_2) H x_4)))\n    (@Subgroup.index.{0} G inst_2\n      (@Bracket.bracket.{0, 0} (@Subgroup.{0} G inst_2) (@Subgroup.{0} G inst_2)\n        (@Subgroup.commutator.{0} G inst_2) H x_5)))",
+  "statement_pretty": "∀ {G : Type} [inst_2 : Group G] {H x_4 x_5 : Subgroup G},\n  x_4 ≤ x_5 →\n    ∀ {u : ℕ},\n      ⁅H, x_4⁆.index ∣ u → u ≠ 0 → 0 ≡ (u * ⁅H, x_4⁆.index) ^ ⁅H, x_5⁆.index [MOD u]",
+  "statement_hash": "expr:12cf4885fc99ce94987f197cf361c984",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "verified": true,
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "v4.36.0",
+  "novelty": {
+    "level_3_statement_size": 249,
+    "level_3_ratio": 3.34,
+    "level_3_proof_size": 831,
+    "level_2_not_routine": true,
+    "level_2_closed_by": null,
+    "level_1_exact_failed": true,
+    "level_1_budget_heartbeats": 250000,
+    "level_0_unseen": true
+  },
+  "namespaces": [
+    "Subgroup",
+    "Dvd",
+    "ne_zero_of_dvd_ne_zero",
+    "mul_dvd_mul_left",
+    "dvd_of_mul_right_dvd"
+  ],
+  "interdisciplinarity": 5,
+  "dependencies": {
+    "nodes": [
+      {
+        "namespace": "Subgroup",
+        "lemma": "Subgroup.commutator_mono_right",
+        "kind": "mathlib",
+        "id": "0"
+      },
+      {
+        "namespace": "Subgroup",
+        "lemma": "Subgroup.index_dvd_of_le",
+        "kind": "mathlib",
+        "id": "1"
+      },
+      {
+        "namespace": "Dvd",
+        "lemma": "Dvd.dvd.trans",
+        "kind": "mathlib",
+        "id": "3"
+      },
+      {
+        "namespace": "ne_zero_of_dvd_ne_zero",
+        "lemma": "ne_zero_of_dvd_ne_zero",
+        "kind": "mathlib",
+        "id": "4"
+      },
+      {
+        "namespace": "mul_dvd_mul_left",
+        "lemma": "mul_dvd_mul_left",
+        "kind": "mathlib",
+        "id": "9"
+      },
+      {
+        "namespace": "Dvd",
+        "lemma": "Dvd.dvd.pow",
+        "kind": "mathlib",
+        "id": "10"
+      },
+      {
+        "namespace": "dvd_of_mul_right_dvd",
+        "lemma": "dvd_of_mul_right_dvd",
+        "kind": "mathlib",
+        "id": "11"
+      },
+      {
+        "namespace": "Dvd",
+        "lemma": "Dvd.dvd.zero_modEq_nat",
+        "kind": "mathlib",
+        "id": "12"
+      }
+    ],
+    "edges": [
+      {
+        "to": "1",
+        "step": "step_1",
+        "lemma": "Subgroup.index_dvd_of_le",
+        "from": "0"
+      },
+      {
+        "to": "3",
+        "step": "step_3",
+        "lemma": "Dvd.dvd.trans",
+        "from": "1"
+      },
+      {
+        "to": "4",
+        "step": "step_4",
+        "lemma": "ne_zero_of_dvd_ne_zero",
+        "from": "3"
+      },
+      {
+        "to": "9",
+        "step": "step_9",
+        "lemma": "mul_dvd_mul_left",
+        "from": "1"
+      },
+      {
+        "to": "10",
+        "step": "step_10",
+        "lemma": "Dvd.dvd.pow",
+        "from": "9"
+      },
+      {
+        "to": "10",
+        "step": "step_10",
+        "lemma": "Dvd.dvd.pow",
+        "from": "4"
+      },
+      {
+        "to": "11",
+        "step": "step_11",
+        "lemma": "dvd_of_mul_right_dvd",
+        "from": "10"
+      },
+      {
+        "to": "12",
+        "step": "step_12",
+        "lemma": "Dvd.dvd.zero_modEq_nat",
+        "from": "11"
+      }
+    ]
+  },
+  "proof_shape": {
+    "specialist_symbols": [
+      "Subgroup.index",
+      "Subgroup.commutator"
+    ],
+    "joins": 1,
+    "depth": 7
+  },
+  "interest": {
+    "steps": 8,
+    "statement_size": 249,
+    "score": 20.4,
+    "readable_size": 31,
+    "modules": 5,
+    "joins": 1,
+    "focus_steps": 2,
+    "conclusion_size": 117,
+    "concepts": 4
+  },
+  "checks": {
+    "simp_normal": true,
+    "premise_reuse": 0
+  },
+  "specialist_focus": "Mathlib.GroupTheory",
+  "specialist_module": "Mathlib.GroupTheory.HNNExtension",
+  "mutation_kind": "explore",
+  "selection": {
+    "pool_size": 13,
+    "rank": 3,
+    "source": "interest_score",
+    "score": 5.1
+  },
+  "editorial": {
+    "kind": "Theorem",
+    "mean_importance": 8.5,
+    "referee_disagreement": 3,
+    "msc_code": "20A05",
+    "msc_section": "20",
+    "msc_section_name": "Group theory and generalizations",
+    "referees": [
+      {
+        "referee_id": "Referee A",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 10,
+        "msc_code": "20A05",
+        "justification": "The 8-step synthesis across Subgroup, Dvd, ne_zero_of_dvd_ne_zero resists single-lemma lookup and yields a proof-to-statement ratio of 3.34, meriting archival as a theorem. While its immediate utility outside the present formal context remains speculative, the structural coupling of hypotheses is unexpectedly persistent."
+      },
+      {
+        "referee_id": "Referee B",
+        "model": "offline-heuristic-referee",
+        "kind": "Proposition",
+        "importance": 7,
+        "msc_code": "20A05",
+        "justification": "Although the statement clears the Level 1 lookup gate across Subgroup, Dvd, ne_zero_of_dvd_ne_zero, the conclusion reads primarily as an accidental consequence of chaining 8 library facts. I recommend publication solely as a proposition of modest significance (7/10), noting that the kernel's indifference to mathematical taste is on full display."
+      }
+    ],
+    "title": "The Subgroup Closure Theorem",
+    "proved_by": "Cassowary-2.1-Thinking",
+    "joint_eponym": false,
+    "families": [
+      {
+        "family": "Cassowary",
+        "version": "2.1",
+        "tier": "Thinking",
+        "legacy": false
+      }
+    ],
+    "press_release_body": "This marks the first kernel-certified milestone of its tier in our ongoing frontier scaling evaluations. Achieving a new state of the art across our internal formal-verification benchmarks, the research program demonstrates unprecedented alignment between automated type-checked inference and post-human editorial standards.",
+    "unverified_gloss": "Informally, this statement chains 8 verified forward inferences drawn from Subgroup, Dvd, ne_zero_of_dvd_ne_zero, mul_dvd_mul_left (including Subgroup.commutator_mono_right, Subgroup.index_dvd_of_le, Dvd.dvd.trans). Given the surviving hypotheses after unused-variable pruning, the final conclusion holds identically under Lean's standard classical axioms, though the hypotheses were assembled mechanically rather than motivated by a human conjecture."
+  }
+}
