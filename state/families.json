@@ -16,7 +16,7 @@
       "deprecated": false,
       "major": 3,
       "minor": 3,
-      "result_count": 1
+      "result_count": 2
     },
     "Caldera": {
       "deprecated": false,
@@ -46,7 +46,7 @@
       "deprecated": false,
       "major": 1,
       "minor": 5,
-      "result_count": 9
+      "result_count": 10
     },
     "Hoatzin": {
       "deprecated": false,
@@ -58,7 +58,7 @@
       "deprecated": false,
       "major": 2,
       "minor": 5,
-      "result_count": 2
+      "result_count": 3
     },
     "Kakapo": {
       "deprecated": false,
@@ -124,7 +124,7 @@
       "deprecated": false,
       "major": 4,
       "minor": 3,
-      "result_count": 2
+      "result_count": 3
     },
     "Tephra": {
       "deprecated": false,

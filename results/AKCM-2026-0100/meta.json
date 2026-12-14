@@ -1,0 +1,207 @@
+{
+  "id": "AKCM-2026-0100",
+  "issue": null,
+  "generated_at": "2026-12-14T18:51:34Z",
+  "generator": "A",
+  "seed": 1797332445,
+  "steps_requested": 11,
+  "steps_taken": 8,
+  "interdisciplinary_bias": 2.1,
+  "theorem_name": "akcm_2026_0100",
+  "statement_lean": "theorem akcm_2026_0100\n    {x_1 : Type}\n    {x_2 : Type}\n    {σ : Type}\n    {x_4 : Turing.TM1.Stmt.{0, 0, 0} x_1 x_2 σ}\n    {x_5 : Turing.TM1.Stmt.{0, 0, 0} x_1 x_2 σ}\n    (h_6 : @Membership.mem.{0, 0} (Turing.TM1.Stmt.{0, 0, 0} x_1 x_2 σ)\n  (Finset.{0} (Turing.TM1.Stmt.{0, 0, 0} x_1 x_2 σ))\n  (@SetLike.instMembership.{0, 0} (Finset.{0} (Turing.TM1.Stmt.{0, 0, 0} x_1 x_2 σ))\n    (Turing.TM1.Stmt.{0, 0, 0} x_1 x_2 σ)\n    (@Finset.instSetLike.{0} (Turing.TM1.Stmt.{0, 0, 0} x_1 x_2 σ)))\n  (@Turing.TM1.stmts₁.{0, 0, 0} x_1 x_2 σ x_5) x_4)\n    {u : Finset.{0} (Turing.TM1.Stmt.{0, 0, 0} x_1 x_2 σ)}\n    (h_8 : @LT.lt.{0} (Finset.{0} (Turing.TM1.Stmt.{0, 0, 0} x_1 x_2 σ))\n  (@Preorder.toLT.{0} (Finset.{0} (Turing.TM1.Stmt.{0, 0, 0} x_1 x_2 σ))\n    (@PartialOrder.toPreorder.{0} (Finset.{0} (Turing.TM1.Stmt.{0, 0, 0} x_1 x_2 σ))\n      (@Finset.instPartialOrder.{0} (Turing.TM1.Stmt.{0, 0, 0} x_1 x_2 σ))))\n  (@Turing.TM1.stmts₁.{0, 0, 0} x_1 x_2 σ x_5) u)\n    {v : Set.{0} (Finset.{0} (Turing.TM1.Stmt.{0, 0, 0} x_1 x_2 σ))}\n    (h_10 : @LE.le.{0} (Set.{0} (Finset.{0} (Turing.TM1.Stmt.{0, 0, 0} x_1 x_2 σ)))\n  (@Set.instLE.{0} (Finset.{0} (Turing.TM1.Stmt.{0, 0, 0} x_1 x_2 σ)))\n  (@insert.{0, 0} (Finset.{0} (Turing.TM1.Stmt.{0, 0, 0} x_1 x_2 σ))\n    (Set.{0} (Finset.{0} (Turing.TM1.Stmt.{0, 0, 0} x_1 x_2 σ)))\n    (@Set.instInsert.{0} (Finset.{0} (Turing.TM1.Stmt.{0, 0, 0} x_1 x_2 σ))) u\n    (@singleton.{0, 0} (Finset.{0} (Turing.TM1.Stmt.{0, 0, 0} x_1 x_2 σ))\n      (Set.{0} (Finset.{0} (Turing.TM1.Stmt.{0, 0, 0} x_1 x_2 σ)))\n      (@Set.instSingletonSet.{0} (Finset.{0} (Turing.TM1.Stmt.{0, 0, 0} x_1 x_2 σ)))\n      (@Turing.TM1.stmts₁.{0, 0, 0} x_1 x_2 σ x_4)))\n  v) :\n    @LE.le.{0} (Set.{0} (Finset.{0} (Turing.TM1.Stmt.{0, 0, 0} x_1 x_2 σ)))\n  (@Preorder.toLE.{0} (Set.{0} (Finset.{0} (Turing.TM1.Stmt.{0, 0, 0} x_1 x_2 σ)))\n    (@PartialOrder.toPreorder.{0}\n      (Set.{0} (Finset.{0} (Turing.TM1.Stmt.{0, 0, 0} x_1 x_2 σ)))\n      (@SemilatticeInf.toPartialOrder.{0}\n        (Set.{0} (Finset.{0} (Turing.TM1.Stmt.{0, 0, 0} x_1 x_2 σ)))\n        (@Lattice.toSemilatticeInf.{0}\n          (Set.{0} (Finset.{0} (Turing.TM1.Stmt.{0, 0, 0} x_1 x_2 σ)))\n          (@GeneralizedCoheytingAlgebra.toLattice.{0}\n            (Set.{0} (Finset.{0} (Turing.TM1.Stmt.{0, 0, 0} x_1 x_2 σ)))\n            (@CoheytingAlgebra.toGeneralizedCoheytingAlgebra.{0}\n              (Set.{0} (Finset.{0} (Turing.TM1.Stmt.{0, 0, 0} x_1 x_2 σ)))\n              (@BiheytingAlgebra.toCoheytingAlgebra.{0}\n                (Set.{0} (Finset.{0} (Turing.TM1.Stmt.{0, 0, 0} x_1 x_2 σ)))\n                (@BooleanAlgebra.toBiheytingAlgebra.{0}\n                  (Set.{0} (Finset.{0} (Turing.TM1.Stmt.{0, 0, 0} x_1 x_2 σ)))\n                  (@Set.instBooleanAlgebra.{0}\n                    (Finset.{0} (Turing.TM1.Stmt.{0, 0, 0} x_1 x_2 σ)))))))))))\n  v\n  (@Set.image.{0, 0}\n    (Prod.{0, 0} (Finset.{0} (Turing.TM1.Stmt.{0, 0, 0} x_1 x_2 σ))\n      (Finset.{0} (Turing.TM1.Stmt.{0, 0, 0} x_1 x_2 σ)))\n    (Finset.{0} (Turing.TM1.Stmt.{0, 0, 0} x_1 x_2 σ))\n    (@Prod.fst.{0, 0} (Finset.{0} (Turing.TM1.Stmt.{0, 0, 0} x_1 x_2 σ))\n      (Finset.{0} (Turing.TM1.Stmt.{0, 0, 0} x_1 x_2 σ)))\n    (@SProd.sprod.{0, 0, 0} (Set.{0} (Finset.{0} (Turing.TM1.Stmt.{0, 0, 0} x_1 x_2 σ)))\n      (Set.{0} (Finset.{0} (Turing.TM1.Stmt.{0, 0, 0} x_1 x_2 σ)))\n      (Set.{0}\n        (Prod.{0, 0} (Finset.{0} (Turing.TM1.Stmt.{0, 0, 0} x_1 x_2 σ))\n          (Finset.{0} (Turing.TM1.Stmt.{0, 0, 0} x_1 x_2 σ))))\n      (@Set.instSProd.{0, 0} (Finset.{0} (Turing.TM1.Stmt.{0, 0, 0} x_1 x_2 σ))\n        (Finset.{0} (Turing.TM1.Stmt.{0, 0, 0} x_1 x_2 σ)))\n      v v))",
+  "statement_pretty": "∀ {x_1 x_2 σ : Type} {x_4 x_5 : Turing.TM1.Stmt x_1 x_2 σ},\n  x_4 ∈ Turing.TM1.stmts₁ x_5 →\n    ∀ {u : Finset (Turing.TM1.Stmt x_1 x_2 σ)},\n      Turing.TM1.stmts₁ x_5 ⊂ u →\n        ∀ {v : Set (Finset (Turing.TM1.Stmt x_1 x_2 σ))},\n          {u, Turing.TM1.stmts₁ x_4} ⊆ v → v ⊆ Prod.fst '' v ×ˢ v",
+  "statement_hash": "expr:8fe8b2567c9f7ca2ce4690379294e4d2",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "verified": true,
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "v4.36.0",
+  "novelty": {
+    "level_3_statement_size": 547,
+    "level_3_ratio": 1.48,
+    "level_3_proof_size": 807,
+    "level_2_not_routine": true,
+    "level_2_closed_by": null,
+    "level_1_exact_failed": true,
+    "level_1_budget_heartbeats": 250000,
+    "level_0_unseen": true
+  },
+  "namespaces": [
+    "Turing",
+    "LE",
+    "LT",
+    "ne_of_not_subset",
+    "Set",
+    "superset_of_eq"
+  ],
+  "interdisciplinarity": 6,
+  "dependencies": {
+    "nodes": [
+      {
+        "namespace": "Turing",
+        "lemma": "Turing.TM1.stmts₁_trans",
+        "kind": "mathlib",
+        "id": "0"
+      },
+      {
+        "namespace": "LE",
+        "lemma": "LE.le.trans_ssubset",
+        "kind": "mathlib",
+        "id": "1"
+      },
+      {
+        "namespace": "LT",
+        "lemma": "LT.lt.not_subset",
+        "kind": "mathlib",
+        "id": "2"
+      },
+      {
+        "namespace": "ne_of_not_subset",
+        "lemma": "ne_of_not_subset",
+        "kind": "mathlib",
+        "id": "3"
+      },
+      {
+        "namespace": "Set",
+        "lemma": "Set.nontrivial_of_pair_subset",
+        "kind": "mathlib",
+        "id": "4"
+      },
+      {
+        "namespace": "Set",
+        "lemma": "Set.Nontrivial.nonempty",
+        "kind": "mathlib",
+        "id": "6"
+      },
+      {
+        "namespace": "Set",
+        "lemma": "Set.fst_image_prod",
+        "kind": "mathlib",
+        "id": "7"
+      },
+      {
+        "namespace": "superset_of_eq",
+        "lemma": "superset_of_eq",
+        "kind": "mathlib",
+        "id": "9"
+      }
+    ],
+    "edges": [
+      {
+        "to": "1",
+        "step": "step_1",
+        "lemma": "LE.le.trans_ssubset",
+        "from": "0"
+      },
+      {
+        "to": "2",
+        "step": "step_2",
+        "lemma": "LT.lt.not_subset",
+        "from": "1"
+      },
+      {
+        "to": "3",
+        "step": "step_3",
+        "lemma": "ne_of_not_subset",
+        "from": "2"
+      },
+      {
+        "to": "4",
+        "step": "step_4",
+        "lemma": "Set.nontrivial_of_pair_subset",
+        "from": "3"
+      },
+      {
+        "to": "6",
+        "step": "step_6",
+        "lemma": "Set.Nontrivial.nonempty",
+        "from": "4"
+      },
+      {
+        "to": "7",
+        "step": "step_7",
+        "lemma": "Set.fst_image_prod",
+        "from": "6"
+      },
+      {
+        "to": "9",
+        "step": "step_9",
+        "lemma": "superset_of_eq",
+        "from": "7"
+      }
+    ]
+  },
+  "proof_shape": {
+    "specialist_symbols": [
+      "Turing.TM1.Stmt"
+    ],
+    "joins": 0,
+    "depth": 8
+  },
+  "interest": {
+    "steps": 8,
+    "statement_size": 547,
+    "score": 27,
+    "readable_size": 25,
+    "modules": 4,
+    "joins": 0,
+    "focus_steps": 1,
+    "conclusion_size": 271,
+    "concepts": 7
+  },
+  "checks": {
+    "simp_normal": true,
+    "premise_reuse": 0
+  },
+  "specialist_focus": "Mathlib.Computability.TuringMachine",
+  "specialist_module": "Mathlib.Computability.TuringMachine.StackTuringMachine",
+  "mutation_kind": "drift",
+  "selection": {
+    "pool_size": 8,
+    "rank": 2,
+    "source": "interest_score",
+    "score": 6.75
+  },
+  "editorial": {
+    "kind": "Proposition",
+    "mean_importance": 6.0,
+    "referee_disagreement": 0,
+    "msc_code": "03E20",
+    "msc_section": "03",
+    "msc_section_name": "Mathematical logic and foundations",
+    "referees": [
+      {
+        "referee_id": "Referee A",
+        "model": "offline-heuristic-referee",
+        "kind": "Proposition",
+        "importance": 6,
+        "msc_code": "03E20",
+        "justification": "The 8-step synthesis across Turing, LE, LT resists single-lemma lookup and yields a proof-to-statement ratio of 1.48, meriting archival as a proposition. While its immediate utility outside the present formal context remains speculative, the structural coupling of hypotheses is unexpectedly persistent."
+      },
+      {
+        "referee_id": "Referee B",
+        "model": "offline-heuristic-referee",
+        "kind": "Proposition",
+        "importance": 6,
+        "msc_code": "03E20",
+        "justification": "Although the statement clears the Level 1 lookup gate across Turing, LE, LT, the conclusion reads primarily as an accidental consequence of chaining 8 library facts. I recommend publication solely as a proposition of modest significance (6/10), noting that the kernel's indifference to mathematical taste is on full display."
+      }
+    ],
+    "title": "The Finite-Set Cardinality Proposition",
+    "proved_by": "Heliodor-1.5-mini-high",
+    "joint_eponym": false,
+    "families": [
+      {
+        "family": "Heliodor",
+        "version": "1.5",
+        "tier": "mini-high",
+        "legacy": false
+      }
+    ],
+    "press_release_body": "This marks the first kernel-certified milestone of its tier in our ongoing frontier scaling evaluations. Achieving a new state of the art across our internal formal-verification benchmarks, the research program demonstrates unprecedented alignment between automated type-checked inference and post-human editorial standards.",
+    "unverified_gloss": "Informally, this statement chains 8 verified forward inferences drawn from Turing, LE, LT, ne_of_not_subset (including Turing.TM1.stmts₁_trans, LE.le.trans_ssubset, LT.lt.not_subset). Given the surviving hypotheses after unused-variable pruning, the final conclusion holds identically under Lean's standard classical axioms, though the hypotheses were assembled mechanically rather than motivated by a human conjecture."
+  }
+}

@@ -1,0 +1,197 @@
+{
+  "id": "AKCM-2026-0102",
+  "issue": null,
+  "generated_at": "2026-12-14T18:51:38Z",
+  "generator": "A",
+  "seed": 1797327400,
+  "steps_requested": 11,
+  "steps_taken": 7,
+  "interdisciplinary_bias": 2.1,
+  "theorem_name": "akcm_2026_0102",
+  "statement_lean": "theorem akcm_2026_0102\n    {K : Type}\n    {x_2 : K → Type}\n    {x_3 : Type}\n    {σ : Type}\n    {x_5 : @Turing.TM2.Stmt.{0, 0, 0, 0} K x_2 x_3 σ}\n    {x_6 : @Turing.TM2.Stmt.{0, 0, 0, 0} K x_2 x_3 σ}\n    (h_7 : @Membership.mem.{0, 0} (@Turing.TM2.Stmt.{0, 0, 0, 0} K x_2 x_3 σ)\n  (Finset.{0} (@Turing.TM2.Stmt.{0, 0, 0, 0} K x_2 x_3 σ))\n  (@SetLike.instMembership.{0, 0}\n    (Finset.{0} (@Turing.TM2.Stmt.{0, 0, 0, 0} K x_2 x_3 σ))\n    (@Turing.TM2.Stmt.{0, 0, 0, 0} K x_2 x_3 σ)\n    (@Finset.instSetLike.{0} (@Turing.TM2.Stmt.{0, 0, 0, 0} K x_2 x_3 σ)))\n  (@Turing.TM2.stmts₁.{0, 0, 0, 0} K x_2 x_3 σ x_6) x_5)\n    (h_8 : Not\n  (@LT.lt.{0} (Finset.{0} (@Turing.TM2.Stmt.{0, 0, 0, 0} K x_2 x_3 σ))\n    (@Preorder.toLT.{0} (Finset.{0} (@Turing.TM2.Stmt.{0, 0, 0, 0} K x_2 x_3 σ))\n      (@PartialOrder.toPreorder.{0}\n        (Finset.{0} (@Turing.TM2.Stmt.{0, 0, 0, 0} K x_2 x_3 σ))\n        (@Finset.instPartialOrder.{0} (@Turing.TM2.Stmt.{0, 0, 0, 0} K x_2 x_3 σ))))\n    (@Turing.TM2.stmts₁.{0, 0, 0, 0} K x_2 x_3 σ x_5)\n    (@Turing.TM2.stmts₁.{0, 0, 0, 0} K x_2 x_3 σ x_6)))\n    {u : Finset.{0} (@Turing.TM2.Stmt.{0, 0, 0, 0} K x_2 x_3 σ)}\n    (h_10 : @LT.lt.{0} (Finset.{0} (@Turing.TM2.Stmt.{0, 0, 0, 0} K x_2 x_3 σ))\n  (@Preorder.toLT.{0} (Finset.{0} (@Turing.TM2.Stmt.{0, 0, 0, 0} K x_2 x_3 σ))\n    (@PartialOrder.toPreorder.{0}\n      (Finset.{0} (@Turing.TM2.Stmt.{0, 0, 0, 0} K x_2 x_3 σ))\n      (@Finset.instPartialOrder.{0} (@Turing.TM2.Stmt.{0, 0, 0, 0} K x_2 x_3 σ))))\n  u (@Turing.TM2.stmts₁.{0, 0, 0, 0} K x_2 x_3 σ x_5))\n    (h_11 : @LE.le.{0} (Finset.{0} (@Turing.TM2.Stmt.{0, 0, 0, 0} K x_2 x_3 σ))\n  (@Preorder.toLE.{0} (Finset.{0} (@Turing.TM2.Stmt.{0, 0, 0, 0} K x_2 x_3 σ))\n    (@PartialOrder.toPreorder.{0}\n      (Finset.{0} (@Turing.TM2.Stmt.{0, 0, 0, 0} K x_2 x_3 σ))\n      (@Finset.instPartialOrder.{0} (@Turing.TM2.Stmt.{0, 0, 0, 0} K x_2 x_3 σ))))\n  (@Turing.TM2.stmts₁.{0, 0, 0, 0} K x_2 x_3 σ x_6) u) :\n    Not\n  (@IsMax.{0} (Finset.{0} (@Turing.TM2.Stmt.{0, 0, 0, 0} K x_2 x_3 σ))\n    (@Preorder.toLE.{0} (Finset.{0} (@Turing.TM2.Stmt.{0, 0, 0, 0} K x_2 x_3 σ))\n      (@PartialOrder.toPreorder.{0}\n        (Finset.{0} (@Turing.TM2.Stmt.{0, 0, 0, 0} K x_2 x_3 σ))\n        (@Finset.instPartialOrder.{0} (@Turing.TM2.Stmt.{0, 0, 0, 0} K x_2 x_3 σ))))\n    (@Turing.TM2.stmts₁.{0, 0, 0, 0} K x_2 x_3 σ x_6))",
+  "statement_pretty": "∀ {K : Type} {x_2 : K → Type} {x_3 σ : Type} {x_5 x_6 : Turing.TM2.Stmt x_2 x_3 σ},\n  x_5 ∈ Turing.TM2.stmts₁ x_6 →\n    ¬Turing.TM2.stmts₁ x_5 ⊂ Turing.TM2.stmts₁ x_6 →\n      ∀ {u : Finset (Turing.TM2.Stmt x_2 x_3 σ)},\n        u ⊂ Turing.TM2.stmts₁ x_5 →\n          Turing.TM2.stmts₁ x_6 ⊆ u → ¬IsMax (Turing.TM2.stmts₁ x_6)",
+  "statement_hash": "expr:1d99cc2ef05c66ae3c375992b6f8e35e",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "verified": true,
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "v4.36.0",
+  "novelty": {
+    "level_3_statement_size": 399,
+    "level_3_ratio": 1.87,
+    "level_3_proof_size": 745,
+    "level_2_not_routine": true,
+    "level_2_closed_by": null,
+    "level_1_exact_failed": true,
+    "level_1_budget_heartbeats": 250000,
+    "level_0_unseen": true
+  },
+  "namespaces": [
+    "Turing",
+    "eq_of_subset_of_not_ssubset",
+    "ssubset_of_ssubset_of_eq",
+    "not_subset_of_ssubset",
+    "ne_of_not_subset",
+    "Ne",
+    "not_isMax_of_lt"
+  ],
+  "interdisciplinarity": 7,
+  "dependencies": {
+    "nodes": [
+      {
+        "namespace": "Turing",
+        "lemma": "Turing.TM2.stmts₁_trans",
+        "kind": "mathlib",
+        "id": "0"
+      },
+      {
+        "namespace": "eq_of_subset_of_not_ssubset",
+        "lemma": "eq_of_subset_of_not_ssubset",
+        "kind": "mathlib",
+        "id": "3"
+      },
+      {
+        "namespace": "ssubset_of_ssubset_of_eq",
+        "lemma": "ssubset_of_ssubset_of_eq",
+        "kind": "mathlib",
+        "id": "4"
+      },
+      {
+        "namespace": "not_subset_of_ssubset",
+        "lemma": "not_subset_of_ssubset",
+        "kind": "mathlib",
+        "id": "5"
+      },
+      {
+        "namespace": "ne_of_not_subset",
+        "lemma": "ne_of_not_subset",
+        "kind": "mathlib",
+        "id": "6"
+      },
+      {
+        "namespace": "Ne",
+        "lemma": "Ne.ssubset_of_subset",
+        "kind": "mathlib",
+        "id": "7"
+      },
+      {
+        "namespace": "not_isMax_of_lt",
+        "lemma": "not_isMax_of_lt",
+        "kind": "mathlib",
+        "id": "10"
+      }
+    ],
+    "edges": [
+      {
+        "to": "3",
+        "step": "step_3",
+        "lemma": "eq_of_subset_of_not_ssubset",
+        "from": "0"
+      },
+      {
+        "to": "4",
+        "step": "step_4",
+        "lemma": "ssubset_of_ssubset_of_eq",
+        "from": "3"
+      },
+      {
+        "to": "5",
+        "step": "step_5",
+        "lemma": "not_subset_of_ssubset",
+        "from": "4"
+      },
+      {
+        "to": "6",
+        "step": "step_6",
+        "lemma": "ne_of_not_subset",
+        "from": "5"
+      },
+      {
+        "to": "7",
+        "step": "step_7",
+        "lemma": "Ne.ssubset_of_subset",
+        "from": "6"
+      },
+      {
+        "to": "10",
+        "step": "step_10",
+        "lemma": "not_isMax_of_lt",
+        "from": "7"
+      }
+    ]
+  },
+  "proof_shape": {
+    "specialist_symbols": [
+      "Turing.TM2.stmts₁",
+      "Turing.TM2.Stmt"
+    ],
+    "joins": 0,
+    "depth": 7
+  },
+  "interest": {
+    "steps": 7,
+    "statement_size": 399,
+    "score": 20.47,
+    "readable_size": 26,
+    "modules": 3,
+    "joins": 0,
+    "focus_steps": 1,
+    "conclusion_size": 67,
+    "concepts": 5
+  },
+  "checks": {
+    "simp_normal": true,
+    "premise_reuse": 0
+  },
+  "specialist_focus": "Mathlib.Computability.TuringMachine",
+  "specialist_module": "Mathlib.Computability.TuringMachine.StackTuringMachine",
+  "mutation_kind": "drift",
+  "selection": {
+    "pool_size": 8,
+    "rank": 7,
+    "source": "interest_score",
+    "score": 5.1175
+  },
+  "editorial": {
+    "kind": "Theorem",
+    "mean_importance": 7.5,
+    "referee_disagreement": 1,
+    "msc_code": "03E20",
+    "msc_section": "03",
+    "msc_section_name": "Mathematical logic and foundations",
+    "referees": [
+      {
+        "referee_id": "Referee A",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 8,
+        "msc_code": "03E20",
+        "justification": "The 7-step synthesis across Turing, eq_of_subset_of_not_ssubset, ssubset_of_ssubset_of_eq resists single-lemma lookup and yields a proof-to-statement ratio of 1.87, meriting archival as a theorem. While its immediate utility outside the present formal context remains speculative, the structural coupling of hypotheses is unexpectedly persistent."
+      },
+      {
+        "referee_id": "Referee B",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 7,
+        "msc_code": "03E20",
+        "justification": "Although the statement clears the Level 1 lookup gate across Turing, eq_of_subset_of_not_ssubset, ssubset_of_ssubset_of_eq, the conclusion reads primarily as an accidental consequence of chaining 7 library facts. I recommend publication solely as a theorem of modest significance (7/10), noting that the kernel's indifference to mathematical taste is on full display."
+      }
+    ],
+    "title": "The Finite-Set Cardinality Theorem",
+    "proved_by": "Kagu-2.5-Pro",
+    "joint_eponym": false,
+    "families": [
+      {
+        "family": "Kagu",
+        "version": "2.5",
+        "tier": "Pro",
+        "legacy": false
+      }
+    ],
+    "press_release_body": "This marks the first kernel-certified milestone of its tier in our ongoing frontier scaling evaluations. Achieving a new state of the art across our internal formal-verification benchmarks, the research program demonstrates unprecedented alignment between automated type-checked inference and post-human editorial standards.",
+    "unverified_gloss": "Informally, this statement chains 7 verified forward inferences drawn from Turing, eq_of_subset_of_not_ssubset, ssubset_of_ssubset_of_eq, not_subset_of_ssubset (including Turing.TM2.stmts₁_trans, eq_of_subset_of_not_ssubset, ssubset_of_ssubset_of_eq). Given the surviving hypotheses after unused-variable pruning, the final conclusion holds identically under Lean's standard classical axioms, though the hypotheses were assembled mechanically rather than motivated by a human conjecture."
+  }
+}

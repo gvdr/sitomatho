@@ -1,0 +1,195 @@
+{
+  "id": "AKCM-2026-0099",
+  "issue": null,
+  "generated_at": "2026-12-14T18:51:32Z",
+  "generator": "A",
+  "seed": 1797381008,
+  "steps_requested": 15,
+  "steps_taken": 7,
+  "interdisciplinary_bias": 3.8,
+  "theorem_name": "akcm_2026_0099",
+  "statement_lean": "theorem akcm_2026_0099\n    {M : Type}\n    [inst_2 : Monoid.{0} M]\n    (S : @Submonoid.{0} M (@Monoid.toMulOneClass.{0} M inst_2))\n    (h_4 : @IsBot.{0} (@Submonoid.{0} M (@Monoid.toMulOneClass.{0} M inst_2))\n  (@Preorder.toLE.{0} (@Submonoid.{0} M (@Monoid.toMulOneClass.{0} M inst_2))\n    (@PartialOrder.toPreorder.{0}\n      (@Submonoid.{0} M (@Monoid.toMulOneClass.{0} M inst_2))\n      (@Submonoid.instPartialOrder.{0} M (@Monoid.toMulOneClass.{0} M inst_2))))\n  S)\n    {u : Set.{0} (@Submonoid.{0} M (@Monoid.toMulOneClass.{0} M inst_2))}\n    (h_6 : @LT.lt.{0} (Set.{0} (@Submonoid.{0} M (@Monoid.toMulOneClass.{0} M inst_2)))\n  (@Preorder.toLT.{0}\n    (Set.{0} (@Submonoid.{0} M (@Monoid.toMulOneClass.{0} M inst_2)))\n    (@PartialOrder.toPreorder.{0}\n      (Set.{0} (@Submonoid.{0} M (@Monoid.toMulOneClass.{0} M inst_2)))\n      (@ConditionallyCompletePartialOrderSup.toPartialOrder.{0}\n        (Set.{0} (@Submonoid.{0} M (@Monoid.toMulOneClass.{0} M inst_2)))\n        (@ConditionallyCompletePartialOrder.toConditionallyCompletePartialOrderSup.{0}\n          (Set.{0} (@Submonoid.{0} M (@Monoid.toMulOneClass.{0} M inst_2)))\n          (@ConditionallyCompleteLattice.toConditionallyCompletePartialOrder.{0}\n            (Set.{0} (@Submonoid.{0} M (@Monoid.toMulOneClass.{0} M inst_2)))\n            (@CompleteLattice.toConditionallyCompleteLattice.{0}\n              (Set.{0} (@Submonoid.{0} M (@Monoid.toMulOneClass.{0} M inst_2)))\n              (@CompleteBooleanAlgebra.toCompleteLattice.{0}\n                (Set.{0} (@Submonoid.{0} M (@Monoid.toMulOneClass.{0} M inst_2)))\n                (@CompleteAtomicBooleanAlgebra.toCompleteBooleanAlgebra.{0}\n                  (Set.{0} (@Submonoid.{0} M (@Monoid.toMulOneClass.{0} M inst_2)))\n                  (@Set.instCompleteAtomicBooleanAlgebra.{0}\n                    (@Submonoid.{0} M (@Monoid.toMulOneClass.{0} M inst_2)))))))))))\n  (@singleton.{0, 0} (@Submonoid.{0} M (@Monoid.toMulOneClass.{0} M inst_2))\n    (Set.{0} (@Submonoid.{0} M (@Monoid.toMulOneClass.{0} M inst_2)))\n    (@Set.instSingletonSet.{0}\n      (@Submonoid.{0} M (@Monoid.toMulOneClass.{0} M inst_2)))\n    (@Submonoid.leftInv.{0} M inst_2 (@Submonoid.leftInv.{0} M inst_2 S)))\n  u) :\n    @Set.Nontrivial.{0} (Set.{0} (@Submonoid.{0} M (@Monoid.toMulOneClass.{0} M inst_2)))\n  (@insert.{0, 0} (Set.{0} (@Submonoid.{0} M (@Monoid.toMulOneClass.{0} M inst_2)))\n    (Set.{0} (Set.{0} (@Submonoid.{0} M (@Monoid.toMulOneClass.{0} M inst_2))))\n    (@Set.instInsert.{0}\n      (Set.{0} (@Submonoid.{0} M (@Monoid.toMulOneClass.{0} M inst_2))))\n    (@Set.Iic.{0} (@Submonoid.{0} M (@Monoid.toMulOneClass.{0} M inst_2))\n      (@PartialOrder.toPreorder.{0}\n        (@Submonoid.{0} M (@Monoid.toMulOneClass.{0} M inst_2))\n        (@Submonoid.instPartialOrder.{0} M (@Monoid.toMulOneClass.{0} M inst_2)))\n      (@Submonoid.leftInv.{0} M inst_2 (@Submonoid.leftInv.{0} M inst_2 S)))\n    (@singleton.{0, 0} (Set.{0} (@Submonoid.{0} M (@Monoid.toMulOneClass.{0} M inst_2)))\n      (Set.{0} (Set.{0} (@Submonoid.{0} M (@Monoid.toMulOneClass.{0} M inst_2))))\n      (@Set.instSingletonSet.{0}\n        (Set.{0} (@Submonoid.{0} M (@Monoid.toMulOneClass.{0} M inst_2))))\n      (@Top.top.{0} (Set.{0} (@Submonoid.{0} M (@Monoid.toMulOneClass.{0} M inst_2)))\n        (@OrderTop.toTop.{0}\n          (Set.{0} (@Submonoid.{0} M (@Monoid.toMulOneClass.{0} M inst_2)))\n          (@Preorder.toLE.{0}\n            (Set.{0} (@Submonoid.{0} M (@Monoid.toMulOneClass.{0} M inst_2)))\n            (@PartialOrder.toPreorder.{0}\n              (Set.{0} (@Submonoid.{0} M (@Monoid.toMulOneClass.{0} M inst_2)))\n              (@ConditionallyCompletePartialOrderSup.toPartialOrder.{0}\n                (Set.{0} (@Submonoid.{0} M (@Monoid.toMulOneClass.{0} M inst_2)))\n                (@ConditionallyCompletePartialOrder.toConditionallyCompletePartialOrderSup.{0}\n                  (Set.{0} (@Submonoid.{0} M (@Monoid.toMulOneClass.{0} M inst_2)))\n                  (@ConditionallyCompleteLattice.toConditionallyCompletePartialOrder.{0}\n                    (Set.{0} (@Submonoid.{0} M (@Monoid.toMulOneClass.{0} M inst_2)))\n                    (@CompleteLattice.toConditionallyCompleteLattice.{0}\n                      (Set.{0} (@Submonoid.{0} M (@Monoid.toMulOneClass.{0} M inst_2)))\n                      (@CompleteBooleanAlgebra.toCompleteLattice.{0}\n                        (Set.{0}\n                          (@Submonoid.{0} M (@Monoid.toMulOneClass.{0} M inst_2)))\n                        (@CompleteAtomicBooleanAlgebra.toCompleteBooleanAlgebra.{0}\n                          (Set.{0}\n                            (@Submonoid.{0} M (@Monoid.toMulOneClass.{0} M inst_2)))\n                          (@Set.instCompleteAtomicBooleanAlgebra.{0}\n                            (@Submonoid.{0} M\n                              (@Monoid.toMulOneClass.{0} M inst_2)))))))))))\n          (@Set.instOrderTop.{0}\n            (@Submonoid.{0} M (@Monoid.toMulOneClass.{0} M inst_2)))))))",
+  "statement_pretty": "∀ {M : Type} [inst_2 : Monoid M] (S : Submonoid M),\n  IsBot S →\n    ∀ {u : Set (Submonoid M)},\n      {S.leftInv.leftInv} ⊂ u → {Set.Iic S.leftInv.leftInv, ⊤}.Nontrivial",
+  "statement_hash": "expr:187b1a7e1e129a2d14bdb0ef820cd4fd",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "verified": true,
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "v4.36.0",
+  "novelty": {
+    "level_3_statement_size": 575,
+    "level_3_ratio": 1.89,
+    "level_3_proof_size": 1085,
+    "level_2_not_routine": true,
+    "level_2_closed_by": null,
+    "level_1_exact_failed": true,
+    "level_1_budget_heartbeats": 250000,
+    "level_0_unseen": true
+  },
+  "namespaces": [
+    "Submonoid",
+    "IsBot",
+    "IsMin",
+    "ssubset_of_eq_of_ssubset",
+    "ne_top_of_lt",
+    "Set"
+  ],
+  "interdisciplinarity": 6,
+  "dependencies": {
+    "nodes": [
+      {
+        "namespace": "Submonoid",
+        "lemma": "Submonoid.leftInv_leftInv_le",
+        "kind": "mathlib",
+        "id": "0"
+      },
+      {
+        "namespace": "IsBot",
+        "lemma": "IsBot.mono",
+        "kind": "mathlib",
+        "id": "1"
+      },
+      {
+        "namespace": "IsBot",
+        "lemma": "IsBot.isMin",
+        "kind": "mathlib",
+        "id": "7"
+      },
+      {
+        "namespace": "IsMin",
+        "lemma": "IsMin.Iic_eq",
+        "kind": "mathlib",
+        "id": "8"
+      },
+      {
+        "namespace": "ssubset_of_eq_of_ssubset",
+        "lemma": "ssubset_of_eq_of_ssubset",
+        "kind": "mathlib",
+        "id": "9"
+      },
+      {
+        "namespace": "ne_top_of_lt",
+        "lemma": "ne_top_of_lt",
+        "kind": "mathlib",
+        "id": "10"
+      },
+      {
+        "namespace": "Set",
+        "lemma": "Set.nontrivial_pair",
+        "kind": "mathlib",
+        "id": "11"
+      }
+    ],
+    "edges": [
+      {
+        "to": "1",
+        "step": "step_1",
+        "lemma": "IsBot.mono",
+        "from": "0"
+      },
+      {
+        "to": "7",
+        "step": "step_7",
+        "lemma": "IsBot.isMin",
+        "from": "1"
+      },
+      {
+        "to": "8",
+        "step": "step_8",
+        "lemma": "IsMin.Iic_eq",
+        "from": "7"
+      },
+      {
+        "to": "9",
+        "step": "step_9",
+        "lemma": "ssubset_of_eq_of_ssubset",
+        "from": "8"
+      },
+      {
+        "to": "10",
+        "step": "step_10",
+        "lemma": "ne_top_of_lt",
+        "from": "9"
+      },
+      {
+        "to": "11",
+        "step": "step_11",
+        "lemma": "Set.nontrivial_pair",
+        "from": "10"
+      }
+    ]
+  },
+  "proof_shape": {
+    "specialist_symbols": [
+      "Submonoid.leftInv"
+    ],
+    "joins": 0,
+    "depth": 7
+  },
+  "interest": {
+    "steps": 7,
+    "statement_size": 575,
+    "score": 28.47,
+    "readable_size": 21,
+    "modules": 6,
+    "joins": 0,
+    "focus_steps": 1,
+    "conclusion_size": 309,
+    "concepts": 7
+  },
+  "checks": {
+    "simp_normal": true,
+    "premise_reuse": 0
+  },
+  "specialist_focus": "Mathlib.GroupTheory.Submonoid",
+  "specialist_module": "Mathlib.GroupTheory.Submonoid.Inverses",
+  "mutation_kind": "explore",
+  "selection": {
+    "pool_size": 8,
+    "rank": 1,
+    "source": "interest_score",
+    "score": 7.1175
+  },
+  "editorial": {
+    "kind": "Proposition",
+    "mean_importance": 6.5,
+    "referee_disagreement": 1,
+    "msc_code": "03E20",
+    "msc_section": "03",
+    "msc_section_name": "Mathematical logic and foundations",
+    "referees": [
+      {
+        "referee_id": "Referee A",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 6,
+        "msc_code": "03E20",
+        "justification": "The 7-step synthesis across Submonoid, IsBot, IsMin resists single-lemma lookup and yields a proof-to-statement ratio of 1.89, meriting archival as a theorem. While its immediate utility outside the present formal context remains speculative, the structural coupling of hypotheses is unexpectedly persistent."
+      },
+      {
+        "referee_id": "Referee B",
+        "model": "offline-heuristic-referee",
+        "kind": "Proposition",
+        "importance": 7,
+        "msc_code": "03E20",
+        "justification": "Although the statement clears the Level 1 lookup gate across Submonoid, IsBot, IsMin, the conclusion reads primarily as an accidental consequence of chaining 7 library facts. I recommend publication solely as a proposition of modest significance (7/10), noting that the kernel's indifference to mathematical taste is on full display."
+      }
+    ],
+    "title": "The Submonoid Nontrivial Pair Proposition",
+    "proved_by": "Boreal-3.3-405B-preview-1123",
+    "joint_eponym": false,
+    "families": [
+      {
+        "family": "Boreal",
+        "version": "3.3",
+        "tier": "405B-preview-1123",
+        "legacy": false
+      }
+    ],
+    "press_release_body": "This marks the first kernel-certified milestone of its tier in our ongoing frontier scaling evaluations. Achieving a new state of the art across our internal formal-verification benchmarks, the research program demonstrates unprecedented alignment between automated type-checked inference and post-human editorial standards.",
+    "unverified_gloss": "Informally, this statement chains 7 verified forward inferences drawn from Submonoid, IsBot, IsMin, ssubset_of_eq_of_ssubset (including Submonoid.leftInv_leftInv_le, IsBot.mono, IsBot.isMin). Given the surviving hypotheses after unused-variable pruning, the final conclusion holds identically under Lean's standard classical axioms, though the hypotheses were assembled mechanically rather than motivated by a human conjecture."
+  }
+}
