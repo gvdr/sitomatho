@@ -1,0 +1,205 @@
+{
+  "id": "AKCM-2026-0106",
+  "issue": null,
+  "generated_at": "2026-12-15T22:50:00Z",
+  "generator": "A",
+  "seed": 1797396225,
+  "steps_requested": 15,
+  "steps_taken": 7,
+  "interdisciplinary_bias": 3.2,
+  "theorem_name": "akcm_2026_0106",
+  "statement_lean": "theorem akcm_2026_0106\n    (x_1 : @Subgroup.{0}\n  (@Matrix.GeneralLinearGroup.{0, 0}\n    (Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))) Real\n    (instDecidableEqFin\n      (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))\n    (Fin.fintype (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))\n    Real.semiring)\n  (@Units.instGroup.{0}\n    (Matrix.{0, 0, 0}\n      (Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))\n      (Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))) Real)\n    (@Semiring.toMonoid.{0}\n      (Matrix.{0, 0, 0}\n        (Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))\n        (Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))) Real)\n      (@Matrix.semiring.{0, 0}\n        (Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))) Real\n        Real.semiring\n        (Fin.fintype (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))\n        (instDecidableEqFin\n          (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))))))\n    (h_2 : Not (@Subgroup.IsRegularAtInfty.{0} Real Real.instRing x_1))\n    {u : Real}\n    {v : Real}\n    (h_5 : @Associated.{0} Real\n  (@MonoidWithZero.toMonoid.{0} Real\n    (@CommMonoidWithZero.toMonoidWithZero.{0} Real Real.instCommMonoidWithZero))\n  (@HMul.hMul.{0, 0, 0} Real Real Real\n    (@instHMul.{0} Real\n      (@MulZeroClass.toMul.{0} Real\n        (@MulZeroOneClass.toMulZeroClass.{0} Real\n          (@MonoidWithZero.toMulZeroOneClass.{0} Real\n            (@CommMonoidWithZero.toMonoidWithZero.{0} Real\n              Real.instCommMonoidWithZero)))))\n    u x_1.strictWidthInfty)\n  (@HMul.hMul.{0, 0, 0} Real Real Real\n    (@instHMul.{0} Real\n      (@MulZeroClass.toMul.{0} Real\n        (@MulZeroOneClass.toMulZeroClass.{0} Real\n          (@MonoidWithZero.toMulZeroOneClass.{0} Real\n            (@CommMonoidWithZero.toMonoidWithZero.{0} Real\n              Real.instCommMonoidWithZero)))))\n    v\n    (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul)\n      (@OfNat.ofNat.{0} Real (nat_lit 2)\n        (@instOfNatAtLeastTwo.{0} Real (nat_lit 2) Real.instNatCast\n          (@Nat.instAtLeastTwoHAddOfNat\n            (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))\n            (@Nat.instNeZeroSucc\n              (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0)))))))\n      x_1.widthInfty)))\n    (h_6 : @Ne.{1} Real x_1.strictWidthInfty\n  (@OfNat.ofNat.{0} Real (nat_lit 0)\n    (@Zero.toOfNat0.{0} Real\n      (@MulZeroClass.toZero.{0} Real\n        (@MulZeroOneClass.toMulZeroClass.{0} Real\n          (@MonoidWithZero.toMulZeroOneClass.{0} Real\n            (@CommMonoidWithZero.toMonoidWithZero.{0} Real\n              Real.instCommMonoidWithZero)))))))\n    (h_7 : @IsUnit.{0} Real\n  (@MonoidWithZero.toMonoid.{0} Real\n    (@CommMonoidWithZero.toMonoidWithZero.{0} Real Real.instCommMonoidWithZero))\n  (@lcm.{0} Real Real.instCommMonoidWithZero\n    (@StrongNormalizedGCDMonoid.toGCDMonoid.{0} Real Real.instCommMonoidWithZero\n      (@CommGroupWithZero.instStrongNormalizedGCDMonoid.{0} Real\n        (@Semifield.toCommGroupWithZero.{0} Real\n          (@Field.toSemifield.{0} Real Real.instField))\n        Real.decidableEq))\n    u x_1.strictWidthInfty)) :\n    @IsRadical.{0} Real\n  (@semigroupDvd.{0} Real\n    (@SemigroupWithZero.toSemigroup.{0} Real\n      (@MonoidWithZero.toSemigroupWithZero.{0} Real\n        (@CommMonoidWithZero.toMonoidWithZero.{0} Real Real.instCommMonoidWithZero))))\n  (@NPow.toPow.{0} Real\n    (@Monoid.toNPow.{0} Real\n      (@MonoidWithZero.toMonoid.{0} Real\n        (@CommMonoidWithZero.toMonoidWithZero.{0} Real Real.instCommMonoidWithZero))))\n  (@lcm.{0} Real Real.instCommMonoidWithZero\n    (@StrongNormalizedGCDMonoid.toGCDMonoid.{0} Real Real.instCommMonoidWithZero\n      (@CommGroupWithZero.instStrongNormalizedGCDMonoid.{0} Real\n        (@Semifield.toCommGroupWithZero.{0} Real\n          (@Field.toSemifield.{0} Real Real.instField))\n        Real.decidableEq))\n    v\n    (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul)\n      (@OfNat.ofNat.{0} Real (nat_lit 2)\n        (@instOfNatAtLeastTwo.{0} Real (nat_lit 2) Real.instNatCast\n          (@Nat.instAtLeastTwoHAddOfNat\n            (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))\n            (@Nat.instNeZeroSucc\n              (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0)))))))\n      x_1.widthInfty))",
+  "statement_pretty": "∀ (x_1 : Subgroup (GL (Fin 2) ℝ)),\n  ¬x_1.IsRegularAtInfty →\n    ∀ {u v : ℝ},\n      Associated (u * x_1.strictWidthInfty) (v * (2 * x_1.widthInfty)) →\n        x_1.strictWidthInfty ≠ 0 →\n          IsUnit (lcm u x_1.strictWidthInfty) → IsRadical (lcm v (2 * x_1.widthInfty))",
+  "statement_hash": "expr:b231e81fcf15e8ef3b564f8f3417de3f",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "verified": true,
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "v4.36.0",
+  "novelty": {
+    "level_3_statement_size": 507,
+    "level_3_ratio": 2.11,
+    "level_3_proof_size": 1069,
+    "level_2_not_routine": true,
+    "level_2_closed_by": null,
+    "level_1_exact_failed": true,
+    "level_1_budget_heartbeats": 250000,
+    "level_0_unseen": true
+  },
+  "namespaces": [
+    "Subgroup",
+    "Associated",
+    "IsUnit",
+    "Squarefree"
+  ],
+  "interdisciplinarity": 4,
+  "dependencies": {
+    "nodes": [
+      {
+        "namespace": "Subgroup",
+        "lemma": "Subgroup.strictWidthInfty_of_not_isRegularAtInfty",
+        "kind": "mathlib",
+        "id": "0"
+      },
+      {
+        "namespace": "Associated",
+        "lemma": "Associated.of_eq",
+        "kind": "mathlib",
+        "id": "2"
+      },
+      {
+        "namespace": "Associated",
+        "lemma": "Associated.of_mul_right",
+        "kind": "mathlib",
+        "id": "3"
+      },
+      {
+        "namespace": "Associated",
+        "lemma": "Associated.lcm",
+        "kind": "mathlib",
+        "id": "4"
+      },
+      {
+        "namespace": "Associated",
+        "lemma": "Associated.isUnit",
+        "kind": "mathlib",
+        "id": "12"
+      },
+      {
+        "namespace": "IsUnit",
+        "lemma": "IsUnit.squarefree",
+        "kind": "mathlib",
+        "id": "13"
+      },
+      {
+        "namespace": "Squarefree",
+        "lemma": "Squarefree.isRadical",
+        "kind": "mathlib",
+        "id": "14"
+      }
+    ],
+    "edges": [
+      {
+        "to": "2",
+        "step": "step_2",
+        "lemma": "Associated.of_eq",
+        "from": "0"
+      },
+      {
+        "to": "3",
+        "step": "step_3",
+        "lemma": "Associated.of_mul_right",
+        "from": "2"
+      },
+      {
+        "to": "4",
+        "step": "step_4",
+        "lemma": "Associated.lcm",
+        "from": "3"
+      },
+      {
+        "to": "4",
+        "step": "step_4",
+        "lemma": "Associated.lcm",
+        "from": "2"
+      },
+      {
+        "to": "12",
+        "step": "step_12",
+        "lemma": "Associated.isUnit",
+        "from": "4"
+      },
+      {
+        "to": "13",
+        "step": "step_13",
+        "lemma": "IsUnit.squarefree",
+        "from": "12"
+      },
+      {
+        "to": "14",
+        "step": "step_14",
+        "lemma": "Squarefree.isRadical",
+        "from": "13"
+      }
+    ]
+  },
+  "proof_shape": {
+    "specialist_symbols": [
+      "Subgroup.widthInfty"
+    ],
+    "joins": 0,
+    "depth": 7
+  },
+  "interest": {
+    "steps": 7,
+    "statement_size": 507,
+    "score": 19.17,
+    "readable_size": 44,
+    "modules": 4,
+    "joins": 0,
+    "focus_steps": 1,
+    "conclusion_size": 125,
+    "concepts": 5
+  },
+  "checks": {
+    "simp_normal": true,
+    "premise_reuse": 0
+  },
+  "specialist_focus": "Mathlib.NumberTheory.ModularForms",
+  "specialist_module": "Mathlib.NumberTheory.ModularForms.Cusps",
+  "mutation_kind": "explore",
+  "selection": {
+    "pool_size": 9,
+    "rank": 5,
+    "source": "interest_score",
+    "score": 4.7925
+  },
+  "editorial": {
+    "kind": "Theorem",
+    "mean_importance": 8.5,
+    "referee_disagreement": 1,
+    "msc_code": "20A05",
+    "msc_section": "20",
+    "msc_section_name": "Group theory and generalizations",
+    "referees": [
+      {
+        "referee_id": "Referee A",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 9,
+        "msc_code": "20A05",
+        "justification": "The 7-step synthesis across Subgroup, Associated, IsUnit resists single-lemma lookup and yields a proof-to-statement ratio of 2.11, meriting archival as a theorem. While its immediate utility outside the present formal context remains speculative, the structural coupling of hypotheses is unexpectedly persistent."
+      },
+      {
+        "referee_id": "Referee B",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 8,
+        "msc_code": "20A05",
+        "justification": "Although the statement clears the Level 1 lookup gate across Subgroup, Associated, IsUnit, the conclusion reads primarily as an accidental consequence of chaining 7 library facts. I recommend publication solely as a theorem of modest significance (8/10), noting that the kernel's indifference to mathematical taste is on full display."
+      }
+    ],
+    "title": "The Subgroup Closure Theorem",
+    "proved_by": "Tui-4.6-Pro & Albatross-3.4-mini-high",
+    "joint_eponym": true,
+    "families": [
+      {
+        "family": "Tui",
+        "version": "4.6",
+        "tier": "Pro",
+        "legacy": false
+      },
+      {
+        "family": "Albatross",
+        "version": "3.4",
+        "tier": "mini-high",
+        "legacy": false
+      }
+    ],
+    "press_release_body": "This marks the first kernel-certified milestone of its tier in our ongoing frontier scaling evaluations. Achieving a new state of the art across our internal formal-verification benchmarks, the research program demonstrates unprecedented alignment between automated type-checked inference and post-human editorial standards.",
+    "unverified_gloss": "Informally, this statement chains 7 verified forward inferences drawn from Subgroup, Associated, IsUnit, Squarefree (including Subgroup.strictWidthInfty_of_not_isRegularAtInfty, Associated.of_eq, Associated.of_mul_right). Given the surviving hypotheses after unused-variable pruning, the final conclusion holds identically under Lean's standard classical axioms, though the hypotheses were assembled mechanically rather than motivated by a human conjecture."
+  }
+}

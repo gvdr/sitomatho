@@ -1,0 +1,205 @@
+{
+  "id": "AKCM-2026-0105",
+  "issue": null,
+  "generated_at": "2026-12-15T22:49:58Z",
+  "generator": "A",
+  "seed": 1797383108,
+  "steps_requested": 15,
+  "steps_taken": 7,
+  "interdisciplinary_bias": 3.2,
+  "theorem_name": "akcm_2026_0105",
+  "statement_lean": "theorem akcm_2026_0105\n    {G : Type}\n    [inst_2 : Group.{0} G]\n    [inst_3 : @HasDistribNeg.{0} G\n  (@MulOne.toMul.{0} G\n    (@MulOneClass.toMulOne.{0} G\n      (@Monoid.toMulOneClass.{0} G\n        (@DivInvMonoid.toMonoid.{0} G (@Group.toDivInvMonoid.{0} G inst_2)))))]\n    (x_4 : @Subgroup.{0} G inst_2)\n    {u : G}\n    (h_6 : @Membership.mem.{0, 0} G (@Subgroup.{0} G inst_2)\n  (@SetLike.instMembership.{0, 0} (@Subgroup.{0} G inst_2) G\n    (@Subgroup.instSetLike.{0} G inst_2))\n  (@Subgroup.adjoinNegOne.{0} G inst_2 inst_3 x_4) u)\n    {v : Filter.{0} G} :\n    ∃ v_1,\n  And\n    (@Membership.mem.{0, 0} (Set.{0} G) (Filter.{0} G) (@Filter.instMembership.{0} G) v\n      v_1)\n    (∀ (y : G),\n      @Membership.mem.{0, 0} G (Set.{0} G) (@Set.instMembership.{0} G) v_1 y →\n        Iff\n          (@Membership.mem.{0, 0} G (Set.{0} G) (@Set.instMembership.{0} G)\n            (@HSMul.hSMul.{0, 0, 0} G (Set.{0} G) (Set.{0} G)\n              (@instHSMul.{0, 0} G (Set.{0} G)\n                (@Set.smulSet.{0, 0} G G\n                  (@instSMulOfMul.{0} G\n                    (@MulOne.toMul.{0} G\n                      (@MulOneClass.toMulOne.{0} G\n                        (@Monoid.toMulOneClass.{0} G\n                          (@DivInvMonoid.toMonoid.{0} G\n                            (@Group.toDivInvMonoid.{0} G inst_2))))))))\n              (@HDiv.hDiv.{0, 0, 0} G G G\n                (@instHDiv.{0} G\n                  (@DivInvMonoid.toDiv.{0} G (@Group.toDivInvMonoid.{0} G inst_2)))\n                (@HDiv.hDiv.{0, 0, 0} G G G\n                  (@instHDiv.{0} G\n                    (@DivInvMonoid.toDiv.{0} G (@Group.toDivInvMonoid.{0} G inst_2)))\n                  (@Neg.neg.{0} G\n                    (@InvolutiveNeg.toNeg.{0} G\n                      (@HasDistribNeg.toInvolutiveNeg.{0} G\n                        (@MulOne.toMul.{0} G\n                          (@MulOneClass.toMulOne.{0} G\n                            (@Monoid.toMulOneClass.{0} G\n                              (@DivInvMonoid.toMonoid.{0} G\n                                (@Group.toDivInvMonoid.{0} G inst_2)))))\n                        inst_3))\n                    (@OfNat.ofNat.{0} G (nat_lit 1)\n                      (@One.toOfNat1.{0} G\n                        (@InvOneClass.toOne.{0} G\n                          (@DivInvOneMonoid.toInvOneClass.{0} G\n                            (@DivisionMonoid.toDivInvOneMonoid.{0} G\n                              (@Group.toDivisionMonoid.{0} G inst_2)))))))\n                  u)\n                (@Neg.neg.{0} G\n                  (@InvolutiveNeg.toNeg.{0} G\n                    (@HasDistribNeg.toInvolutiveNeg.{0} G\n                      (@MulOne.toMul.{0} G\n                        (@MulOneClass.toMulOne.{0} G\n                          (@Monoid.toMulOneClass.{0} G\n                            (@DivInvMonoid.toMonoid.{0} G\n                              (@Group.toDivInvMonoid.{0} G inst_2)))))\n                      inst_3))\n                  (@OfNat.ofNat.{0} G (nat_lit 1)\n                    (@One.toOfNat1.{0} G\n                      (@InvOneClass.toOne.{0} G\n                        (@DivInvOneMonoid.toInvOneClass.{0} G\n                          (@DivisionMonoid.toDivInvOneMonoid.{0} G\n                            (@Group.toDivisionMonoid.{0} G inst_2))))))))\n              (@SetLike.coe.{0, 0} (@Subgroup.{0} G inst_2) G\n                (@Subgroup.instSetLike.{0} G inst_2)\n                (@Subgroup.adjoinNegOne.{0} G inst_2 inst_3 x_4)))\n            y)\n          (@Membership.mem.{0, 0} G (Set.{0} G) (@Set.instMembership.{0} G)\n            (@SetLike.coe.{0, 0} (@Subgroup.{0} G inst_2) G\n              (@Subgroup.instSetLike.{0} G inst_2)\n              (@Subgroup.adjoinNegOne.{0} G inst_2 inst_3 x_4))\n            y))",
+  "statement_pretty": "∀ {G : Type} [inst_2 : Group G] [inst_3 : HasDistribNeg G] (x_4 : Subgroup G) {u : G},\n  u ∈ x_4.adjoinNegOne →\n    ∀ {v : Filter G},\n      ∃ v_1 ∈ v, ∀ y ∈ v_1, y ∈ (-1 / u / -1) • ↑x_4.adjoinNegOne ↔ y ∈ ↑x_4.adjoinNegOne",
+  "statement_hash": "expr:ac7ce8b7dd8c3ab6411b1bba45ec8f66",
+  "axioms": [
+    "propext",
+    "Quot.sound"
+  ],
+  "verified": true,
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "v4.36.0",
+  "novelty": {
+    "level_3_statement_size": 437,
+    "level_3_ratio": 3.36,
+    "level_3_proof_size": 1467,
+    "level_2_not_routine": true,
+    "level_2_closed_by": null,
+    "level_1_exact_failed": true,
+    "level_1_budget_heartbeats": 250000,
+    "level_0_unseen": true
+  },
+  "namespaces": [
+    "Subgroup",
+    "div_mem",
+    "smul_coe_set",
+    "Eq",
+    "Filter"
+  ],
+  "interdisciplinarity": 5,
+  "dependencies": {
+    "nodes": [
+      {
+        "namespace": "Subgroup",
+        "lemma": "Subgroup.neg_one_mem_adjoinNegOne",
+        "kind": "mathlib",
+        "id": "0"
+      },
+      {
+        "namespace": "Subgroup",
+        "lemma": "Subgroup.div_mem",
+        "kind": "mathlib",
+        "id": "1"
+      },
+      {
+        "namespace": "div_mem",
+        "lemma": "div_mem",
+        "kind": "mathlib",
+        "id": "2"
+      },
+      {
+        "namespace": "smul_coe_set",
+        "lemma": "smul_coe_set",
+        "kind": "mathlib",
+        "id": "3"
+      },
+      {
+        "namespace": "Eq",
+        "lemma": "Eq.eventuallyEqSet",
+        "kind": "mathlib",
+        "id": "4"
+      },
+      {
+        "namespace": "Filter",
+        "lemma": "Filter.EventuallyEqSet.mem_iff",
+        "kind": "mathlib",
+        "id": "10"
+      },
+      {
+        "namespace": "Filter",
+        "lemma": "Filter.Eventually.exists_mem",
+        "kind": "mathlib",
+        "id": "12"
+      }
+    ],
+    "edges": [
+      {
+        "to": "1",
+        "step": "step_1",
+        "lemma": "Subgroup.div_mem",
+        "from": "0"
+      },
+      {
+        "to": "2",
+        "step": "step_2",
+        "lemma": "div_mem",
+        "from": "1"
+      },
+      {
+        "to": "2",
+        "step": "step_2",
+        "lemma": "div_mem",
+        "from": "0"
+      },
+      {
+        "to": "3",
+        "step": "step_3",
+        "lemma": "smul_coe_set",
+        "from": "2"
+      },
+      {
+        "to": "4",
+        "step": "step_4",
+        "lemma": "Eq.eventuallyEqSet",
+        "from": "3"
+      },
+      {
+        "to": "10",
+        "step": "step_10",
+        "lemma": "Filter.EventuallyEqSet.mem_iff",
+        "from": "4"
+      },
+      {
+        "to": "12",
+        "step": "step_12",
+        "lemma": "Filter.Eventually.exists_mem",
+        "from": "10"
+      }
+    ]
+  },
+  "proof_shape": {
+    "specialist_symbols": [
+      "Subgroup.adjoinNegOne"
+    ],
+    "joins": 0,
+    "depth": 7
+  },
+  "interest": {
+    "steps": 7,
+    "statement_size": 437,
+    "score": 19.47,
+    "readable_size": 41,
+    "modules": 4,
+    "joins": 0,
+    "focus_steps": 1,
+    "conclusion_size": 355,
+    "concepts": 5
+  },
+  "checks": {
+    "simp_normal": true,
+    "premise_reuse": 0
+  },
+  "specialist_focus": "Mathlib.NumberTheory.ModularForms",
+  "specialist_module": "Mathlib.NumberTheory.ModularForms.Cusps",
+  "mutation_kind": "explore",
+  "selection": {
+    "pool_size": 9,
+    "rank": 3,
+    "source": "interest_score",
+    "score": 4.8675
+  },
+  "editorial": {
+    "kind": "Theorem",
+    "mean_importance": 8.0,
+    "referee_disagreement": 0,
+    "msc_code": "03E20",
+    "msc_section": "03",
+    "msc_section_name": "Mathematical logic and foundations",
+    "referees": [
+      {
+        "referee_id": "Referee A",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 8,
+        "msc_code": "03E20",
+        "justification": "The 7-step synthesis across Subgroup, div_mem, smul_coe_set resists single-lemma lookup and yields a proof-to-statement ratio of 3.36, meriting archival as a theorem. While its immediate utility outside the present formal context remains speculative, the structural coupling of hypotheses is unexpectedly persistent."
+      },
+      {
+        "referee_id": "Referee B",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 8,
+        "msc_code": "03E20",
+        "justification": "Although the statement clears the Level 1 lookup gate across Subgroup, div_mem, smul_coe_set, the conclusion reads primarily as an accidental consequence of chaining 7 library facts. I recommend publication solely as a theorem of modest significance (8/10), noting that the kernel's indifference to mathematical taste is on full display."
+      }
+    ],
+    "title": "The Subgroup Closure Theorem",
+    "proved_by": "Pumice-4.7-405B-preview-1123 & Sirocco-5.3-Max",
+    "joint_eponym": true,
+    "families": [
+      {
+        "family": "Pumice",
+        "version": "4.7",
+        "tier": "405B-preview-1123",
+        "legacy": false
+      },
+      {
+        "family": "Sirocco",
+        "version": "5.3",
+        "tier": "Max",
+        "legacy": false
+      }
+    ],
+    "press_release_body": "This marks the first kernel-certified milestone of its tier in our ongoing frontier scaling evaluations. Achieving a new state of the art across our internal formal-verification benchmarks, the research program demonstrates unprecedented alignment between automated type-checked inference and post-human editorial standards.",
+    "unverified_gloss": "Informally, this statement chains 7 verified forward inferences drawn from Subgroup, div_mem, smul_coe_set, Eq (including Subgroup.neg_one_mem_adjoinNegOne, Subgroup.div_mem, div_mem). Given the surviving hypotheses after unused-variable pruning, the final conclusion holds identically under Lean's standard classical axioms, though the hypotheses were assembled mechanically rather than motivated by a human conjecture."
+  }
+}

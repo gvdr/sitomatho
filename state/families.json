@@ -4,7 +4,7 @@
       "deprecated": false,
       "major": 3,
       "minor": 4,
-      "result_count": 4
+      "result_count": 5
     },
     "Aletheia": {
       "deprecated": false,
@@ -40,7 +40,7 @@
       "deprecated": false,
       "major": 1,
       "minor": 6,
-      "result_count": 7
+      "result_count": 8
     },
     "Heliodor": {
       "deprecated": false,
@@ -100,13 +100,13 @@
       "deprecated": false,
       "major": 4,
       "minor": 7,
-      "result_count": 9
+      "result_count": 11
     },
     "Quetzal": {
       "deprecated": false,
       "major": 4,
       "minor": 3,
-      "result_count": 7
+      "result_count": 8
     },
     "Rhea": {
       "deprecated": false,
@@ -118,7 +118,7 @@
       "deprecated": false,
       "major": 5,
       "minor": 3,
-      "result_count": 10
+      "result_count": 12
     },
     "Takahe": {
       "deprecated": false,
@@ -136,7 +136,7 @@
       "deprecated": false,
       "major": 4,
       "minor": 6,
-      "result_count": 4
+      "result_count": 5
     }
   }
 }
