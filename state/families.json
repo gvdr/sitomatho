@@ -4,7 +4,7 @@
       "deprecated": false,
       "major": 3,
       "minor": 4,
-      "result_count": 5
+      "result_count": 6
     },
     "Aletheia": {
       "deprecated": false,
@@ -16,7 +16,7 @@
       "deprecated": false,
       "major": 3,
       "minor": 3,
-      "result_count": 2
+      "result_count": 3
     },
     "Caldera": {
       "deprecated": false,
@@ -70,7 +70,7 @@
       "deprecated": false,
       "major": 3,
       "minor": 7,
-      "result_count": 12
+      "result_count": 15
     },
     "Noumenon": {
       "deprecated": false,
@@ -106,7 +106,7 @@
       "deprecated": false,
       "major": 4,
       "minor": 3,
-      "result_count": 8
+      "result_count": 9
     },
     "Rhea": {
       "deprecated": false,
@@ -124,7 +124,7 @@
       "deprecated": false,
       "major": 4,
       "minor": 3,
-      "result_count": 3
+      "result_count": 4
     },
     "Tephra": {
       "deprecated": false,
@@ -136,7 +136,7 @@
       "deprecated": false,
       "major": 4,
       "minor": 6,
-      "result_count": 5
+      "result_count": 6
     }
   }
 }

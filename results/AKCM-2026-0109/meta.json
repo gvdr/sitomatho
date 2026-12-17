@@ -1,0 +1,209 @@
+{
+  "id": "AKCM-2026-0109",
+  "issue": null,
+  "generated_at": "2026-12-17T09:28:44Z",
+  "generator": "A",
+  "seed": 1797616812,
+  "steps_requested": 14,
+  "steps_taken": 8,
+  "interdisciplinary_bias": 3.3,
+  "theorem_name": "akcm_2026_0109",
+  "statement_lean": "theorem akcm_2026_0109\n    {a : Cardinal.{0}}\n    {b : Cardinal.{0}}\n    (ha : @LT.lt.{1} Cardinal.{0}\n  (@Preorder.toLT.{1} Cardinal.{0}\n    (@PartialOrder.toPreorder.{1} Cardinal.{0} Cardinal.partialOrder.{0}))\n  a Cardinal.aleph0.{0})\n    (hb : @LT.lt.{1} Cardinal.{0}\n  (@Preorder.toLT.{1} Cardinal.{0}\n    (@PartialOrder.toPreorder.{1} Cardinal.{0} Cardinal.partialOrder.{0}))\n  b Cardinal.aleph0.{0})\n    {u : Nat}\n    (h_6 : @IsRelPrime.{0} Nat (@CommMonoid.toMonoid.{0} Nat Nat.instCommMonoid) u\n  (@DFunLike.coe.{2, 2, 1}\n    (@MonoidWithZeroHom.{1, 0} Cardinal.{0} Nat\n      (@instMulZeroOneClassOfSemiring.{1} Cardinal.{0}\n        (@CommSemiring.toSemiring.{1} Cardinal.{0} Cardinal.commSemiring.{0}))\n      Nat.instMulZeroOneClass)\n    Cardinal.{0} (fun x ↦ Nat)\n    (@MonoidWithZeroHom.funLike.{1, 0} Cardinal.{0} Nat\n      (@instMulZeroOneClassOfSemiring.{1} Cardinal.{0}\n        (@CommSemiring.toSemiring.{1} Cardinal.{0} Cardinal.commSemiring.{0}))\n      Nat.instMulZeroOneClass)\n    Cardinal.toNat.{0}\n    (@HMul.hMul.{1, 1, 1} Cardinal.{0} Cardinal.{0} Cardinal.{0}\n      (@instHMul.{1} Cardinal.{0} Cardinal.instMul.{0}) a b)))\n    (h_7 : @Dvd.dvd.{0} Nat\n  (@semigroupDvd.{0} Nat\n    (@Monoid.toSemigroup.{0} Nat (@CommMonoid.toMonoid.{0} Nat Nat.instCommMonoid)))\n  u\n  (@HSub.hSub.{0, 0, 0} Nat Nat Nat (@instHSub.{0} Nat instSubNat)\n    (@DFunLike.coe.{2, 2, 1}\n      (@MonoidWithZeroHom.{1, 0} Cardinal.{0} Nat\n        (@instMulZeroOneClassOfSemiring.{1} Cardinal.{0}\n          (@CommSemiring.toSemiring.{1} Cardinal.{0} Cardinal.commSemiring.{0}))\n        Nat.instMulZeroOneClass)\n      Cardinal.{0} (fun x ↦ Nat)\n      (@MonoidWithZeroHom.funLike.{1, 0} Cardinal.{0} Nat\n        (@instMulZeroOneClassOfSemiring.{1} Cardinal.{0}\n          (@CommSemiring.toSemiring.{1} Cardinal.{0} Cardinal.commSemiring.{0}))\n        Nat.instMulZeroOneClass)\n      Cardinal.toNat.{0}\n      (@HAdd.hAdd.{1, 1, 1} Cardinal.{0} Cardinal.{0} Cardinal.{0}\n        (@instHAdd.{1} Cardinal.{0} Cardinal.instAdd.{0})\n        (@HMul.hMul.{1, 1, 1} Cardinal.{0} Cardinal.{0} Cardinal.{0}\n          (@instHMul.{1} Cardinal.{0} Cardinal.instMul.{0}) a b)\n        b))\n    (@DFunLike.coe.{2, 2, 1}\n      (@MonoidWithZeroHom.{1, 0} Cardinal.{0} Nat\n        (@instMulZeroOneClassOfSemiring.{1} Cardinal.{0}\n          (@CommSemiring.toSemiring.{1} Cardinal.{0} Cardinal.commSemiring.{0}))\n        Nat.instMulZeroOneClass)\n      Cardinal.{0} (fun x ↦ Nat)\n      (@MonoidWithZeroHom.funLike.{1, 0} Cardinal.{0} Nat\n        (@instMulZeroOneClassOfSemiring.{1} Cardinal.{0}\n          (@CommSemiring.toSemiring.{1} Cardinal.{0} Cardinal.commSemiring.{0}))\n        Nat.instMulZeroOneClass)\n      Cardinal.toNat.{0} b))) :\n    @StrictMono.{1, 1} Cardinal.{0} Cardinal.{0}\n  (@PartialOrder.toPreorder.{1} Cardinal.{0} Cardinal.partialOrder.{0})\n  (@PartialOrder.toPreorder.{1} Cardinal.{0} Cardinal.partialOrder.{0}) fun a ↦\n  @HMul.hMul.{1, 1, 1} Cardinal.{0} Cardinal.{0} Cardinal.{0}\n    (@instHMul.{1} Cardinal.{0} Cardinal.instMul.{0})\n    (@Nat.cast.{1} Cardinal.{0} Cardinal.instNatCast.{0} u) a",
+  "statement_pretty": "∀ {a b : Cardinal},\n  a < Cardinal.aleph0 →\n    b < Cardinal.aleph0 →\n      ∀ {u : ℕ},\n        IsRelPrime u (Cardinal.toNat (a * b)) →\n          u ∣ Cardinal.toNat (a * b + b) - Cardinal.toNat b → StrictMono fun a ↦ ↑u * a",
+  "statement_hash": "expr:e6673fd0dbc14a462cc80f6e336c2856",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "verified": true,
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "v4.36.0",
+  "novelty": {
+    "level_3_statement_size": 323,
+    "level_3_ratio": 3.67,
+    "level_3_proof_size": 1187,
+    "level_2_not_routine": true,
+    "level_2_closed_by": null,
+    "level_1_exact_failed": true,
+    "level_1_budget_heartbeats": 250000,
+    "level_0_unseen": true
+  },
+  "namespaces": [
+    "Cardinal",
+    "tsub_eq_of_eq_add",
+    "dvd_of_eq",
+    "IsRelPrime",
+    "IsUnit"
+  ],
+  "interdisciplinarity": 5,
+  "dependencies": {
+    "nodes": [
+      {
+        "namespace": "Cardinal",
+        "lemma": "Cardinal.mul_lt_aleph0",
+        "kind": "mathlib",
+        "id": "0"
+      },
+      {
+        "namespace": "Cardinal",
+        "lemma": "Cardinal.toNat_add",
+        "kind": "mathlib",
+        "id": "1"
+      },
+      {
+        "namespace": "tsub_eq_of_eq_add",
+        "lemma": "tsub_eq_of_eq_add",
+        "kind": "mathlib",
+        "id": "3"
+      },
+      {
+        "namespace": "dvd_of_eq",
+        "lemma": "dvd_of_eq",
+        "kind": "mathlib",
+        "id": "4"
+      },
+      {
+        "namespace": "IsRelPrime",
+        "lemma": "IsRelPrime.of_dvd_right",
+        "kind": "mathlib",
+        "id": "5"
+      },
+      {
+        "namespace": "IsRelPrime",
+        "lemma": "IsRelPrime.isUnit_of_dvd",
+        "kind": "mathlib",
+        "id": "7"
+      },
+      {
+        "namespace": "IsUnit",
+        "lemma": "IsUnit.ne_zero",
+        "kind": "mathlib",
+        "id": "8"
+      },
+      {
+        "namespace": "Cardinal",
+        "lemma": "Cardinal.natCast_mul_strictMono",
+        "kind": "mathlib",
+        "id": "13"
+      }
+    ],
+    "edges": [
+      {
+        "to": "1",
+        "step": "step_1",
+        "lemma": "Cardinal.toNat_add",
+        "from": "0"
+      },
+      {
+        "to": "3",
+        "step": "step_3",
+        "lemma": "tsub_eq_of_eq_add",
+        "from": "1"
+      },
+      {
+        "to": "4",
+        "step": "step_4",
+        "lemma": "dvd_of_eq",
+        "from": "3"
+      },
+      {
+        "to": "5",
+        "step": "step_5",
+        "lemma": "IsRelPrime.of_dvd_right",
+        "from": "4"
+      },
+      {
+        "to": "7",
+        "step": "step_7",
+        "lemma": "IsRelPrime.isUnit_of_dvd",
+        "from": "5"
+      },
+      {
+        "to": "8",
+        "step": "step_8",
+        "lemma": "IsUnit.ne_zero",
+        "from": "7"
+      },
+      {
+        "to": "13",
+        "step": "step_13",
+        "lemma": "Cardinal.natCast_mul_strictMono",
+        "from": "8"
+      }
+    ]
+  },
+  "proof_shape": {
+    "specialist_symbols": [
+      "Cardinal",
+      "Cardinal.instMul",
+      "Cardinal.partialOrder",
+      "Cardinal.instNatCast"
+    ],
+    "joins": 0,
+    "depth": 8
+  },
+  "interest": {
+    "steps": 8,
+    "statement_size": 323,
+    "score": 28.4,
+    "readable_size": 36,
+    "modules": 7,
+    "joins": 0,
+    "focus_steps": 3,
+    "conclusion_size": 43,
+    "concepts": 7
+  },
+  "checks": {
+    "simp_normal": true,
+    "premise_reuse": 0
+  },
+  "specialist_focus": "Mathlib.SetTheory.Cardinal",
+  "specialist_module": "Mathlib.SetTheory.Cardinal.Arithmetic",
+  "mutation_kind": "explore",
+  "selection": {
+    "pool_size": 23,
+    "rank": 2,
+    "source": "interest_score",
+    "score": 7.1
+  },
+  "editorial": {
+    "kind": "Theorem",
+    "mean_importance": 6.5,
+    "referee_disagreement": 1,
+    "msc_code": "11A41",
+    "msc_section": "11",
+    "msc_section_name": "Number theory",
+    "referees": [
+      {
+        "referee_id": "Referee A",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 7,
+        "msc_code": "11A41",
+        "justification": "The 8-step synthesis across Cardinal, tsub_eq_of_eq_add, dvd_of_eq resists single-lemma lookup and yields a proof-to-statement ratio of 3.67, meriting archival as a theorem. While its immediate utility outside the present formal context remains speculative, the structural coupling of hypotheses is unexpectedly persistent."
+      },
+      {
+        "referee_id": "Referee B",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 6,
+        "msc_code": "11A41",
+        "justification": "Although the statement clears the Level 1 lookup gate across Cardinal, tsub_eq_of_eq_add, dvd_of_eq, the conclusion reads primarily as an accidental consequence of chaining 8 library facts. I recommend publication solely as a theorem of modest significance (6/10), noting that the kernel's indifference to mathematical taste is on full display."
+      }
+    ],
+    "title": "The Primality Persistence Theorem",
+    "proved_by": "Boreal-3.3-70B-Base",
+    "joint_eponym": false,
+    "families": [
+      {
+        "family": "Boreal",
+        "version": "3.3",
+        "tier": "70B-Base",
+        "legacy": false
+      }
+    ],
+    "press_release_body": "This marks the first kernel-certified milestone of its tier in our ongoing frontier scaling evaluations. Achieving a new state of the art across our internal formal-verification benchmarks, the research program demonstrates unprecedented alignment between automated type-checked inference and post-human editorial standards.",
+    "unverified_gloss": "Informally, this statement chains 8 verified forward inferences drawn from Cardinal, tsub_eq_of_eq_add, dvd_of_eq, IsRelPrime (including Cardinal.mul_lt_aleph0, Cardinal.toNat_add, tsub_eq_of_eq_add). Given the surviving hypotheses after unused-variable pruning, the final conclusion holds identically under Lean's standard classical axioms, though the hypotheses were assembled mechanically rather than motivated by a human conjecture."
+  }
+}

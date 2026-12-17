@@ -1,0 +1,183 @@
+{
+  "id": "AKCM-2026-0111",
+  "issue": null,
+  "generated_at": "2026-12-17T09:28:48Z",
+  "generator": "A",
+  "seed": 1797515650,
+  "steps_requested": 14,
+  "steps_taken": 6,
+  "interdisciplinary_bias": 3.7,
+  "theorem_name": "akcm_2026_0111",
+  "statement_lean": "theorem akcm_2026_0111\n    {α : Type}\n    {m0 : MeasurableSpace.{0} α}\n    {μ : @MeasureTheory.Measure.{0} α m0}\n    {ε : Type}\n    [inst_5 : TopologicalSpace.{0} ε]\n    [inst_6 : @ESeminormedAddMonoid.{0} ε inst_5]\n    (s : Set.{0} α)\n    (c : ε)\n    (hμs : @Ne.{1} ENNReal\n  (@DFunLike.coe.{1, 1, 1} (@MeasureTheory.Measure.{0} α m0) (Set.{0} α)\n    (fun x ↦ ENNReal) (@MeasureTheory.Measure.instFunLike.{0} α m0) μ s)\n  (@OfNat.ofNat.{0} ENNReal (nat_lit 0)\n    (@Zero.toOfNat0.{0} ENNReal ENNReal.instZero)))\n    (h_10 : @IsRelPrime.{0} ENNReal\n  (@CommMonoid.toMonoid.{0} ENNReal\n    (@CommSemiring.toCommMonoid.{0} ENNReal ENNReal.instCommSemiring))\n  (@MeasureTheory.eLpNormEssSup.{0, 0} α ε m0\n    (@ContinuousENorm.toENorm.{0} ε inst_5\n      (@ESeminormedAddMonoid.toContinuousENorm.{0} ε inst_5 inst_6))\n    (@Set.indicator.{0, 0} α ε\n      (@AddZero.toZero.{0} ε\n        (@AddZeroClass.toAddZero.{0} ε\n          (@AddMonoid.toAddZeroClass.{0} ε\n            (@ESeminormedAddMonoid.toAddMonoid.{0} ε inst_5 inst_6))))\n      s fun x ↦ c)\n    μ)\n  (@eNorm.{0} ε\n    (@ContinuousENorm.toENorm.{0} ε inst_5\n      (@ESeminormedAddMonoid.toContinuousENorm.{0} ε inst_5 inst_6))\n    c)) :\n    @Set.Infinite.{0} ENNReal\n  (@Set.Ioc.{0} ENNReal (@PartialOrder.toPreorder.{0} ENNReal ENNReal.instPartialOrder)\n    (@OfNat.ofNat.{0} ENNReal (nat_lit 0)\n      (@Zero.toOfNat0.{0} ENNReal\n        (@MulZeroClass.toZero.{0} ENNReal\n          (@MulZeroOneClass.toMulZeroClass.{0} ENNReal\n            (@MonoidWithZero.toMulZeroOneClass.{0} ENNReal\n              (@Semiring.toMonoidWithZero.{0} ENNReal\n                (@CommSemiring.toSemiring.{0} ENNReal ENNReal.instCommSemiring)))))))\n    (@MeasureTheory.eLpNormEssSup.{0, 0} α ε m0\n      (@ContinuousENorm.toENorm.{0} ε inst_5\n        (@ESeminormedAddMonoid.toContinuousENorm.{0} ε inst_5 inst_6))\n      (@Set.indicator.{0, 0} α ε\n        (@AddZero.toZero.{0} ε\n          (@AddZeroClass.toAddZero.{0} ε\n            (@AddMonoid.toAddZeroClass.{0} ε\n              (@ESeminormedAddMonoid.toAddMonoid.{0} ε inst_5 inst_6))))\n        s fun x ↦ c)\n      μ))",
+  "statement_pretty": "∀ {α : Type} {m0 : MeasurableSpace α} {μ : MeasureTheory.Measure α} {ε : Type}\n  [inst_5 : TopologicalSpace ε] [inst_6 : ESeminormedAddMonoid ε] (s : Set α) (c : ε),\n  μ s ≠ 0 →\n    IsRelPrime (MeasureTheory.eLpNormEssSup (s.indicator fun x ↦ c) μ) ‖c‖ₑ →\n      (Set.Ioc 0 (MeasureTheory.eLpNormEssSup (s.indicator fun x ↦ c) μ)).Infinite",
+  "statement_hash": "expr:0c07e71715c3112383c0ba31c5bcecf3",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "verified": true,
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "v4.36.0",
+  "novelty": {
+    "level_3_statement_size": 265,
+    "level_3_ratio": 2.44,
+    "level_3_proof_size": 647,
+    "level_2_not_routine": true,
+    "level_2_closed_by": null,
+    "level_1_exact_failed": true,
+    "level_1_budget_heartbeats": 250000,
+    "level_0_unseen": true
+  },
+  "namespaces": [
+    "MeasureTheory",
+    "dvd_of_eq",
+    "IsRelPrime",
+    "IsUnit",
+    "Ne",
+    "Set"
+  ],
+  "interdisciplinarity": 6,
+  "dependencies": {
+    "nodes": [
+      {
+        "namespace": "MeasureTheory",
+        "lemma": "MeasureTheory.eLpNormEssSup_indicator_const_eq",
+        "kind": "mathlib",
+        "id": "0"
+      },
+      {
+        "namespace": "dvd_of_eq",
+        "lemma": "dvd_of_eq",
+        "kind": "mathlib",
+        "id": "1"
+      },
+      {
+        "namespace": "IsRelPrime",
+        "lemma": "IsRelPrime.isUnit_of_dvd",
+        "kind": "mathlib",
+        "id": "3"
+      },
+      {
+        "namespace": "IsUnit",
+        "lemma": "IsUnit.ne_zero",
+        "kind": "mathlib",
+        "id": "5"
+      },
+      {
+        "namespace": "Ne",
+        "lemma": "Ne.pos",
+        "kind": "mathlib",
+        "id": "6"
+      },
+      {
+        "namespace": "Set",
+        "lemma": "Set.Ioc_infinite",
+        "kind": "mathlib",
+        "id": "7"
+      }
+    ],
+    "edges": [
+      {
+        "to": "1",
+        "step": "step_1",
+        "lemma": "dvd_of_eq",
+        "from": "0"
+      },
+      {
+        "to": "3",
+        "step": "step_3",
+        "lemma": "IsRelPrime.isUnit_of_dvd",
+        "from": "1"
+      },
+      {
+        "to": "5",
+        "step": "step_5",
+        "lemma": "IsUnit.ne_zero",
+        "from": "3"
+      },
+      {
+        "to": "6",
+        "step": "step_6",
+        "lemma": "Ne.pos",
+        "from": "5"
+      },
+      {
+        "to": "7",
+        "step": "step_7",
+        "lemma": "Set.Ioc_infinite",
+        "from": "6"
+      }
+    ]
+  },
+  "proof_shape": {
+    "specialist_symbols": [
+      "MeasureTheory.eLpNormEssSup"
+    ],
+    "joins": 0,
+    "depth": 6
+  },
+  "interest": {
+    "steps": 6,
+    "statement_size": 265,
+    "score": 24.47,
+    "readable_size": 32,
+    "modules": 6,
+    "joins": 0,
+    "focus_steps": 1,
+    "conclusion_size": 101,
+    "concepts": 6
+  },
+  "checks": {
+    "simp_normal": true,
+    "premise_reuse": 0
+  },
+  "specialist_focus": "Mathlib.MeasureTheory.Function",
+  "specialist_module": "Mathlib.MeasureTheory.Function.LpSpace.Basic",
+  "mutation_kind": "drift",
+  "selection": {
+    "pool_size": 23,
+    "rank": 6,
+    "source": "interest_score",
+    "score": 6.1175
+  },
+  "editorial": {
+    "kind": "Theorem",
+    "mean_importance": 7.5,
+    "referee_disagreement": 1,
+    "msc_code": "11A41",
+    "msc_section": "11",
+    "msc_section_name": "Number theory",
+    "referees": [
+      {
+        "referee_id": "Referee A",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 7,
+        "msc_code": "11A41",
+        "justification": "The 6-step synthesis across MeasureTheory, dvd_of_eq, IsRelPrime resists single-lemma lookup and yields a proof-to-statement ratio of 2.44, meriting archival as a theorem. While its immediate utility outside the present formal context remains speculative, the structural coupling of hypotheses is unexpectedly persistent."
+      },
+      {
+        "referee_id": "Referee B",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 8,
+        "msc_code": "11A41",
+        "justification": "Although the statement clears the Level 1 lookup gate across MeasureTheory, dvd_of_eq, IsRelPrime, the conclusion reads primarily as an accidental consequence of chaining 6 library facts. I recommend publication solely as a theorem of modest significance (8/10), noting that the kernel's indifference to mathematical taste is on full display."
+      }
+    ],
+    "title": "The Primality Persistence Theorem",
+    "proved_by": "Kestrel-3.7-405B-preview-1123",
+    "joint_eponym": false,
+    "families": [
+      {
+        "family": "Kestrel",
+        "version": "3.7",
+        "tier": "405B-preview-1123",
+        "legacy": false
+      }
+    ],
+    "press_release_body": "This marks the first kernel-certified milestone of its tier in our ongoing frontier scaling evaluations. Achieving a new state of the art across our internal formal-verification benchmarks, the research program demonstrates unprecedented alignment between automated type-checked inference and post-human editorial standards.",
+    "unverified_gloss": "Informally, this statement chains 6 verified forward inferences drawn from MeasureTheory, dvd_of_eq, IsRelPrime, IsUnit (including MeasureTheory.eLpNormEssSup_indicator_const_eq, dvd_of_eq, IsRelPrime.isUnit_of_dvd). Given the surviving hypotheses after unused-variable pruning, the final conclusion holds identically under Lean's standard classical axioms, though the hypotheses were assembled mechanically rather than motivated by a human conjecture."
+  }
+}

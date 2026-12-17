@@ -1,0 +1,195 @@
+{
+  "id": "AKCM-2026-0113",
+  "issue": null,
+  "generated_at": "2026-12-17T09:28:52Z",
+  "generator": "A",
+  "seed": 1797520695,
+  "steps_requested": 14,
+  "steps_taken": 7,
+  "interdisciplinary_bias": 3.7,
+  "theorem_name": "akcm_2026_0113",
+  "statement_lean": "theorem akcm_2026_0113\n    {α : Type}\n    {m0 : MeasurableSpace.{0} α}\n    {ε : Type}\n    [inst_4 : TopologicalSpace.{0} ε]\n    [inst_5 : ENorm.{0} ε]\n    [inst_6 : @TopologicalSpace.PseudoMetrizableSpace.{0} ε inst_4]\n    (f : α → ε)\n    (μ : @MeasureTheory.Measure.{0} α m0)\n    (ν : @MeasureTheory.Measure.{0} α m0)\n    (h_10 : @IsCoprime.{0} ENNReal ENNReal.instCommSemiring\n  (@MeasureTheory.eLpNorm.{0, 0} α ε inst_5 inst_4 m0 f\n    (@OfNat.ofNat.{0} ENNReal (nat_lit 1)\n      (@One.toOfNat1.{0} ENNReal ENNReal.instOne))\n    (@HAdd.hAdd.{0, 0, 0} (@MeasureTheory.Measure.{0} α m0)\n      (@MeasureTheory.Measure.{0} α m0) (@MeasureTheory.Measure.{0} α m0)\n      (@instHAdd.{0} (@MeasureTheory.Measure.{0} α m0)\n        (@MeasureTheory.Measure.instAdd.{0} α m0))\n      μ ν))\n  (@HAdd.hAdd.{0, 0, 0} ENNReal ENNReal ENNReal\n    (@instHAdd.{0} ENNReal ENNReal.instAdd)\n    (@MeasureTheory.eLpNorm.{0, 0} α ε inst_5 inst_4 m0 f\n      (@OfNat.ofNat.{0} ENNReal (nat_lit 1)\n        (@One.toOfNat1.{0} ENNReal ENNReal.instOne))\n      μ)\n    (@MeasureTheory.eLpNorm.{0, 0} α ε inst_5 inst_4 m0 f\n      (@OfNat.ofNat.{0} ENNReal (nat_lit 1)\n        (@One.toOfNat1.{0} ENNReal ENNReal.instOne))\n      ν)))\n    {u : Set.{0} (Filter.{0} ENNReal)} :\n    @LE.le.{0} ENat instLEENat\n  (@Order.coheight.{0} (Set.{0} (Filter.{0} ENNReal))\n    (@PartialOrder.toPreorder.{0} (Set.{0} (Filter.{0} ENNReal))\n      (@SemilatticeInf.toPartialOrder.{0} (Set.{0} (Filter.{0} ENNReal))\n        (@Lattice.toSemilatticeInf.{0} (Set.{0} (Filter.{0} ENNReal))\n          (@GeneralizedCoheytingAlgebra.toLattice.{0} (Set.{0} (Filter.{0} ENNReal))\n            (@CoheytingAlgebra.toGeneralizedCoheytingAlgebra.{0}\n              (Set.{0} (Filter.{0} ENNReal))\n              (@BiheytingAlgebra.toCoheytingAlgebra.{0} (Set.{0} (Filter.{0} ENNReal))\n                (@BooleanAlgebra.toBiheytingAlgebra.{0} (Set.{0} (Filter.{0} ENNReal))\n                  (@Set.instBooleanAlgebra.{0} (Filter.{0} ENNReal)))))))))\n    u)\n  (@Order.coheight.{0} (Set.{0} (Filter.{0} ENNReal))\n    (@PartialOrder.toPreorder.{0} (Set.{0} (Filter.{0} ENNReal))\n      (@SemilatticeInf.toPartialOrder.{0} (Set.{0} (Filter.{0} ENNReal))\n        (@Lattice.toSemilatticeInf.{0} (Set.{0} (Filter.{0} ENNReal))\n          (@GeneralizedCoheytingAlgebra.toLattice.{0} (Set.{0} (Filter.{0} ENNReal))\n            (@CoheytingAlgebra.toGeneralizedCoheytingAlgebra.{0}\n              (Set.{0} (Filter.{0} ENNReal))\n              (@BiheytingAlgebra.toCoheytingAlgebra.{0} (Set.{0} (Filter.{0} ENNReal))\n                (@BooleanAlgebra.toBiheytingAlgebra.{0} (Set.{0} (Filter.{0} ENNReal))\n                  (@Set.instBooleanAlgebra.{0} (Filter.{0} ENNReal)))))))))\n    (@Set.image.{0, 0} (Filter.{0} ENNReal) (Filter.{0} ENNReal)\n      (fun x ↦\n        @HMul.hMul.{0, 0, 0} (Filter.{0} ENNReal) (Filter.{0} ENNReal)\n          (Filter.{0} ENNReal)\n          (@instHMul.{0} (Filter.{0} ENNReal)\n            (@MulOne.toMul.{0} (Filter.{0} ENNReal)\n              (@MulOneClass.toMulOne.{0} (Filter.{0} ENNReal)\n                (@Monoid.toMulOneClass.{0} (Filter.{0} ENNReal)\n                  (@Filter.monoid.{0} ENNReal\n                    (@Semiring.toMonoid.{0} ENNReal\n                      (@CommSemiring.toSemiring.{0} ENNReal\n                        ENNReal.instCommSemiring)))))))\n          x\n          (@pure.{0, 0} Filter.{0} Filter.instPure.{0} ENNReal\n            (@MeasureTheory.eLpNorm.{0, 0} α ε inst_5 inst_4 m0 f\n              (@OfNat.ofNat.{0} ENNReal (nat_lit 1)\n                (@One.toOfNat1.{0} ENNReal ENNReal.instOne))\n              (@HAdd.hAdd.{0, 0, 0} (@MeasureTheory.Measure.{0} α m0)\n                (@MeasureTheory.Measure.{0} α m0) (@MeasureTheory.Measure.{0} α m0)\n                (@instHAdd.{0} (@MeasureTheory.Measure.{0} α m0)\n                  (@MeasureTheory.Measure.instAdd.{0} α m0))\n                μ ν))))\n      u))",
+  "statement_pretty": "∀ {α : Type} {m0 : MeasurableSpace α} {ε : Type} [inst_4 : TopologicalSpace ε]\n  [inst_5 : ENorm ε] [inst_6 : TopologicalSpace.PseudoMetrizableSpace ε] (f : α → ε)\n  (μ ν : MeasureTheory.Measure α),\n  IsCoprime (MeasureTheory.eLpNorm f 1 (μ + ν))\n      (MeasureTheory.eLpNorm f 1 μ + MeasureTheory.eLpNorm f 1 ν) →\n    ∀ {u : Set (Filter ENNReal)},\n      Order.coheight u ≤\n        Order.coheight ((fun x ↦ x * pure (MeasureTheory.eLpNorm f 1 (μ + ν))) '' u)",
+  "statement_hash": "expr:f96984e322fa97d8038ca501be082168",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "verified": true,
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "v4.36.0",
+  "novelty": {
+    "level_3_statement_size": 473,
+    "level_3_ratio": 2.29,
+    "level_3_proof_size": 1083,
+    "level_2_not_routine": true,
+    "level_2_closed_by": null,
+    "level_1_exact_failed": true,
+    "level_1_budget_heartbeats": 250000,
+    "level_0_unseen": true
+  },
+  "namespaces": [
+    "MeasureTheory",
+    "Eq",
+    "IsCoprime",
+    "IsUnit",
+    "Function",
+    "Order"
+  ],
+  "interdisciplinarity": 6,
+  "dependencies": {
+    "nodes": [
+      {
+        "namespace": "MeasureTheory",
+        "lemma": "MeasureTheory.eLpNorm_one_add_measure",
+        "kind": "mathlib",
+        "id": "0"
+      },
+      {
+        "namespace": "Eq",
+        "lemma": "Eq.dvd",
+        "kind": "mathlib",
+        "id": "1"
+      },
+      {
+        "namespace": "IsCoprime",
+        "lemma": "IsCoprime.isUnit_of_dvd",
+        "kind": "mathlib",
+        "id": "7"
+      },
+      {
+        "namespace": "IsUnit",
+        "lemma": "IsUnit.filter",
+        "kind": "mathlib",
+        "id": "8"
+      },
+      {
+        "namespace": "IsUnit",
+        "lemma": "IsUnit.mul_left_injective",
+        "kind": "mathlib",
+        "id": "9"
+      },
+      {
+        "namespace": "Function",
+        "lemma": "Function.Injective.image_strictMono",
+        "kind": "mathlib",
+        "id": "10"
+      },
+      {
+        "namespace": "Order",
+        "lemma": "Order.coheight_le_coheight_apply_of_strictMono",
+        "kind": "mathlib",
+        "id": "13"
+      }
+    ],
+    "edges": [
+      {
+        "to": "1",
+        "step": "step_1",
+        "lemma": "Eq.dvd",
+        "from": "0"
+      },
+      {
+        "to": "7",
+        "step": "step_7",
+        "lemma": "IsCoprime.isUnit_of_dvd",
+        "from": "1"
+      },
+      {
+        "to": "8",
+        "step": "step_8",
+        "lemma": "IsUnit.filter",
+        "from": "7"
+      },
+      {
+        "to": "9",
+        "step": "step_9",
+        "lemma": "IsUnit.mul_left_injective",
+        "from": "8"
+      },
+      {
+        "to": "10",
+        "step": "step_10",
+        "lemma": "Function.Injective.image_strictMono",
+        "from": "9"
+      },
+      {
+        "to": "13",
+        "step": "step_13",
+        "lemma": "Order.coheight_le_coheight_apply_of_strictMono",
+        "from": "10"
+      }
+    ]
+  },
+  "proof_shape": {
+    "specialist_symbols": [
+      "MeasureTheory.eLpNorm"
+    ],
+    "joins": 0,
+    "depth": 7
+  },
+  "interest": {
+    "steps": 7,
+    "statement_size": 473,
+    "score": 23.37,
+    "readable_size": 47,
+    "modules": 7,
+    "joins": 0,
+    "focus_steps": 1,
+    "conclusion_size": 289,
+    "concepts": 6
+  },
+  "checks": {
+    "simp_normal": true,
+    "premise_reuse": 0
+  },
+  "specialist_focus": "Mathlib.MeasureTheory.Function",
+  "specialist_module": "Mathlib.MeasureTheory.Function.LpSpace.Basic",
+  "mutation_kind": "drift",
+  "selection": {
+    "pool_size": 23,
+    "rank": 8,
+    "source": "interest_score",
+    "score": 5.8425
+  },
+  "editorial": {
+    "kind": "Theorem",
+    "mean_importance": 8.0,
+    "referee_disagreement": 4,
+    "msc_code": "11A41",
+    "msc_section": "11",
+    "msc_section_name": "Number theory",
+    "referees": [
+      {
+        "referee_id": "Referee A",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 10,
+        "msc_code": "11A41",
+        "justification": "The 7-step synthesis across MeasureTheory, Eq, IsCoprime resists single-lemma lookup and yields a proof-to-statement ratio of 2.29, meriting archival as a theorem. While its immediate utility outside the present formal context remains speculative, the structural coupling of hypotheses is unexpectedly persistent."
+      },
+      {
+        "referee_id": "Referee B",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 6,
+        "msc_code": "11A41",
+        "justification": "Although the statement clears the Level 1 lookup gate across MeasureTheory, Eq, IsCoprime, the conclusion reads primarily as an accidental consequence of chaining 7 library facts. I recommend publication solely as a theorem of modest significance (6/10), noting that the kernel's indifference to mathematical taste is on full display."
+      }
+    ],
+    "title": "The Primality Persistence Theorem",
+    "proved_by": "Albatross-3.4-Max",
+    "joint_eponym": false,
+    "families": [
+      {
+        "family": "Albatross",
+        "version": "3.4",
+        "tier": "Max",
+        "legacy": false
+      }
+    ],
+    "press_release_body": "This marks the first kernel-certified milestone of its tier in our ongoing frontier scaling evaluations. Achieving a new state of the art across our internal formal-verification benchmarks, the research program demonstrates unprecedented alignment between automated type-checked inference and post-human editorial standards.",
+    "unverified_gloss": "Informally, this statement chains 7 verified forward inferences drawn from MeasureTheory, Eq, IsCoprime, IsUnit (including MeasureTheory.eLpNorm_one_add_measure, Eq.dvd, IsCoprime.isUnit_of_dvd). Given the surviving hypotheses after unused-variable pruning, the final conclusion holds identically under Lean's standard classical axioms, though the hypotheses were assembled mechanically rather than motivated by a human conjecture."
+  }
+}
