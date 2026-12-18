@@ -1,0 +1,207 @@
+{
+  "id": "AKCM-2026-0114",
+  "issue": null,
+  "generated_at": "2026-12-18T09:25:43Z",
+  "generator": "A",
+  "seed": 1797667190,
+  "steps_requested": 12,
+  "steps_taken": 7,
+  "interdisciplinary_bias": 2.8,
+  "theorem_name": "akcm_2026_0114",
+  "statement_lean": "theorem akcm_2026_0114\n    (μ : Real)\n    (v : NNReal)\n    (x : Real)\n    {u : Real}\n    (h_5 : @LT.lt.{0} Real (@Preorder.toLT.{0} Real Real.instPreorder)\n  (@OfNat.ofNat.{0} Real (nat_lit 0)\n    (@Zero.toOfNat0.{0} Real\n      (@AddZero.toZero.{0} Real\n        (@AddZeroClass.toAddZero.{0} Real\n          (@AddMonoid.toAddZeroClass.{0} Real Real.instAddMonoid)))))\n  u) :\n    @IsGLB.{0} Real\n  (@Preorder.toLE.{0} Real\n    (@PartialOrder.toPreorder.{0} Real\n      (@SemilatticeSup.toPartialOrder.{0} Real\n        (@Lattice.toSemilatticeSup.{0} Real\n          (@ConditionallyCompleteLattice.toLattice.{0} Real\n            (@ConditionallyCompleteLinearOrder.toConditionallyCompleteLattice.{0} Real\n              Real.instConditionallyCompleteLinearOrder))))))\n  (@Set.range.{0, 1} Real Nat\n    (ProbabilityTheory.Fernique.normThreshold\n      (@HAdd.hAdd.{0, 0, 0} Real Real Real\n        (@instHAdd.{0} Real\n          (@AddZero.toAdd.{0} Real\n            (@AddZeroClass.toAddZero.{0} Real\n              (@AddMonoid.toAddZeroClass.{0} Real Real.instAddMonoid))))\n        (ProbabilityTheory.gaussianPDFReal μ v x) u)))\n  (@sInf.{0} Real\n    (@ConditionallyCompleteLattice.toInfSet.{0} Real\n      (@ConditionallyCompleteLinearOrder.toConditionallyCompleteLattice.{0} Real\n        Real.instConditionallyCompleteLinearOrder))\n    (@Set.range.{0, 1} Real Nat\n      (ProbabilityTheory.Fernique.normThreshold\n        (@HAdd.hAdd.{0, 0, 0} Real Real Real\n          (@instHAdd.{0} Real\n            (@AddZero.toAdd.{0} Real\n              (@AddZeroClass.toAddZero.{0} Real\n                (@AddMonoid.toAddZeroClass.{0} Real Real.instAddMonoid))))\n          (ProbabilityTheory.gaussianPDFReal μ v x) u))))",
+  "statement_pretty": "∀ (μ : ℝ) (v : NNReal) (x : ℝ) {u : ℝ},\n  0 < u →\n    IsGLB\n      (Set.range\n        (ProbabilityTheory.Fernique.normThreshold\n          (ProbabilityTheory.gaussianPDFReal μ v x + u)))\n      (sInf\n        (Set.range\n          (ProbabilityTheory.Fernique.normThreshold\n            (ProbabilityTheory.gaussianPDFReal μ v x + u))))",
+  "statement_hash": "expr:84af6b9b5730e9b26a211b5fa10f5622",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "verified": true,
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "v4.36.0",
+  "novelty": {
+    "level_3_statement_size": 175,
+    "level_3_ratio": 27.51,
+    "level_3_proof_size": 4815,
+    "level_2_not_routine": true,
+    "level_2_closed_by": null,
+    "level_1_exact_failed": true,
+    "level_1_budget_heartbeats": 250000,
+    "level_0_unseen": true
+  },
+  "namespaces": [
+    "ProbabilityTheory",
+    "add_pos_of_nonneg_of_pos",
+    "Filter",
+    "nonempty_of_not_bddAbove",
+    "ConditionallyCompleteLattice"
+  ],
+  "interdisciplinarity": 5,
+  "dependencies": {
+    "nodes": [
+      {
+        "namespace": "ProbabilityTheory",
+        "lemma": "ProbabilityTheory.gaussianPDFReal_nonneg",
+        "kind": "mathlib",
+        "id": "0"
+      },
+      {
+        "namespace": "add_pos_of_nonneg_of_pos",
+        "lemma": "add_pos_of_nonneg_of_pos",
+        "kind": "mathlib",
+        "id": "2"
+      },
+      {
+        "namespace": "ProbabilityTheory",
+        "lemma": "ProbabilityTheory.Fernique.tendsto_normThreshold_atTop",
+        "kind": "mathlib",
+        "id": "3"
+      },
+      {
+        "namespace": "Filter",
+        "lemma": "Filter.not_bddAbove_of_tendsto_atTop",
+        "kind": "mathlib",
+        "id": "4"
+      },
+      {
+        "namespace": "Filter",
+        "lemma": "Filter.bddBelow_range_of_tendsto_atTop_atTop",
+        "kind": "mathlib",
+        "id": "7"
+      },
+      {
+        "namespace": "nonempty_of_not_bddAbove",
+        "lemma": "nonempty_of_not_bddAbove",
+        "kind": "mathlib",
+        "id": "8"
+      },
+      {
+        "namespace": "ConditionallyCompleteLattice",
+        "lemma": "ConditionallyCompleteLattice.isGLB_csInf",
+        "kind": "mathlib",
+        "id": "10"
+      }
+    ],
+    "edges": [
+      {
+        "to": "2",
+        "step": "step_2",
+        "lemma": "add_pos_of_nonneg_of_pos",
+        "from": "0"
+      },
+      {
+        "to": "3",
+        "step": "step_3",
+        "lemma": "ProbabilityTheory.Fernique.tendsto_normThreshold_atTop",
+        "from": "2"
+      },
+      {
+        "to": "4",
+        "step": "step_4",
+        "lemma": "Filter.not_bddAbove_of_tendsto_atTop",
+        "from": "3"
+      },
+      {
+        "to": "7",
+        "step": "step_7",
+        "lemma": "Filter.bddBelow_range_of_tendsto_atTop_atTop",
+        "from": "3"
+      },
+      {
+        "to": "8",
+        "step": "step_8",
+        "lemma": "nonempty_of_not_bddAbove",
+        "from": "4"
+      },
+      {
+        "to": "10",
+        "step": "step_10",
+        "lemma": "ConditionallyCompleteLattice.isGLB_csInf",
+        "from": "8"
+      },
+      {
+        "to": "10",
+        "step": "step_10",
+        "lemma": "ConditionallyCompleteLattice.isGLB_csInf",
+        "from": "7"
+      }
+    ]
+  },
+  "proof_shape": {
+    "specialist_symbols": [
+      "ProbabilityTheory.Fernique.normThreshold",
+      "ProbabilityTheory.gaussianPDFReal"
+    ],
+    "joins": 1,
+    "depth": 6
+  },
+  "interest": {
+    "steps": 7,
+    "statement_size": 175,
+    "score": 30.74,
+    "readable_size": 29,
+    "modules": 7,
+    "joins": 1,
+    "focus_steps": 2,
+    "conclusion_size": 131,
+    "concepts": 7
+  },
+  "checks": {
+    "simp_normal": true,
+    "premise_reuse": 0
+  },
+  "specialist_focus": "Mathlib.Probability.Distributions",
+  "specialist_module": "Mathlib.Probability.Distributions.Gaussian.HasGaussianLaw.Independence",
+  "mutation_kind": "drift",
+  "selection": {
+    "pool_size": 3,
+    "rank": 1,
+    "source": "interest_score",
+    "score": 7.685
+  },
+  "editorial": {
+    "kind": "Theorem",
+    "mean_importance": 8.5,
+    "referee_disagreement": 1,
+    "msc_code": "06B05",
+    "msc_section": "06",
+    "msc_section_name": "Order, lattices, ordered algebraic structures",
+    "referees": [
+      {
+        "referee_id": "Referee A",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 8,
+        "msc_code": "06B05",
+        "justification": "The 7-step synthesis across ProbabilityTheory, add_pos_of_nonneg_of_pos, Filter resists single-lemma lookup and yields a proof-to-statement ratio of 27.51, meriting archival as a theorem. While its immediate utility outside the present formal context remains speculative, the structural coupling of hypotheses is unexpectedly persistent."
+      },
+      {
+        "referee_id": "Referee B",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 9,
+        "msc_code": "06B05",
+        "justification": "Although the statement clears the Level 1 lookup gate across ProbabilityTheory, add_pos_of_nonneg_of_pos, Filter, the conclusion reads primarily as an accidental consequence of chaining 7 library facts. I recommend publication solely as a theorem of modest significance (9/10), noting that the kernel's indifference to mathematical taste is on full display."
+      }
+    ],
+    "title": "The Filter Convergence Inequality",
+    "proved_by": "Kestrel-3.7-Turbo & Noumenon-5.7-Max",
+    "joint_eponym": true,
+    "families": [
+      {
+        "family": "Kestrel",
+        "version": "3.7",
+        "tier": "Turbo",
+        "legacy": false
+      },
+      {
+        "family": "Noumenon",
+        "version": "5.7",
+        "tier": "Max",
+        "legacy": false
+      }
+    ],
+    "press_release_body": "This marks the first kernel-certified milestone of its tier in our ongoing frontier scaling evaluations. Achieving a new state of the art across our internal formal-verification benchmarks, the research program demonstrates unprecedented alignment between automated type-checked inference and post-human editorial standards.",
+    "unverified_gloss": "Informally, this statement chains 7 verified forward inferences drawn from ProbabilityTheory, add_pos_of_nonneg_of_pos, Filter, nonempty_of_not_bddAbove (including ProbabilityTheory.gaussianPDFReal_nonneg, add_pos_of_nonneg_of_pos, ProbabilityTheory.Fernique.tendsto_normThreshold_atTop). Given the surviving hypotheses after unused-variable pruning, the final conclusion holds identically under Lean's standard classical axioms, though the hypotheses were assembled mechanically rather than motivated by a human conjecture."
+  }
+}

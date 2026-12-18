@@ -34,7 +34,7 @@
       "deprecated": false,
       "major": 1,
       "minor": 7,
-      "result_count": 10
+      "result_count": 11
     },
     "Gnomon": {
       "deprecated": false,
@@ -70,13 +70,13 @@
       "deprecated": false,
       "major": 3,
       "minor": 7,
-      "result_count": 15
+      "result_count": 17
     },
     "Noumenon": {
       "deprecated": false,
       "major": 5,
       "minor": 7,
-      "result_count": 2
+      "result_count": 3
     },
     "Orogen": {
       "deprecated": false,
