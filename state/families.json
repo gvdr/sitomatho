@@ -10,13 +10,13 @@
       "deprecated": false,
       "major": 5,
       "minor": 3,
-      "result_count": 4
+      "result_count": 5
     },
     "Boreal": {
       "deprecated": false,
       "major": 3,
       "minor": 3,
-      "result_count": 3
+      "result_count": 4
     },
     "Caldera": {
       "deprecated": false,
@@ -58,19 +58,25 @@
       "deprecated": false,
       "major": 2,
       "minor": 5,
-      "result_count": 3
+      "result_count": 4
     },
     "Kakapo": {
       "deprecated": false,
       "major": 2,
       "minor": 3,
-      "result_count": 3
+      "result_count": 5
     },
     "Kestrel": {
       "deprecated": false,
       "major": 3,
       "minor": 7,
       "result_count": 17
+    },
+    "Lapita": {
+      "deprecated": false,
+      "major": 1,
+      "minor": 3,
+      "result_count": 1
     },
     "Noumenon": {
       "deprecated": false,
@@ -130,7 +136,7 @@
       "deprecated": false,
       "major": 1,
       "minor": 4,
-      "result_count": 9
+      "result_count": 10
     },
     "Tui": {
       "deprecated": false,

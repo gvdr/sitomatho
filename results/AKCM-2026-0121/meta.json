@@ -1,0 +1,169 @@
+{
+  "id": "AKCM-2026-0121",
+  "issue": null,
+  "generated_at": "2026-12-19T09:04:57Z",
+  "generator": "A",
+  "seed": 1797726535,
+  "steps_requested": 13,
+  "steps_taken": 5,
+  "interdisciplinary_bias": 2.6,
+  "theorem_name": "akcm_2026_0121",
+  "statement_lean": "theorem akcm_2026_0121\n    {α : Type}\n    {E : Type}\n    {mα : MeasurableSpace.{0} α}\n    [inst_4 : NormedAddCommGroup.{0} E]\n    {s : Set.{0} α}\n    {μ : @MeasureTheory.Measure.{0} α mα}\n    {f : α → E}\n    {g : α → E}\n    (hf : @MeasureTheory.IntegrableOn.{0, 0} α E mα\n  (@UniformSpace.toTopologicalSpace.{0} E\n    (@PseudoMetricSpace.toUniformSpace.{0} E\n      (@SeminormedAddCommGroup.toPseudoMetricSpace.{0} E\n        (@NormedAddCommGroup.toSeminormedAddCommGroup.{0} E inst_4))))\n  (@ESeminormedAddMonoid.toContinuousENorm.{0} E\n    (@UniformSpace.toTopologicalSpace.{0} E\n      (@PseudoMetricSpace.toUniformSpace.{0} E\n        (@SeminormedAddCommGroup.toPseudoMetricSpace.{0} E\n          (@NormedAddCommGroup.toSeminormedAddCommGroup.{0} E inst_4))))\n    (@SeminormedAddGroup.toESeminormedAddMonoid.{0} E\n      (@SeminormedAddCommGroup.toSeminormedAddGroup.{0} E\n        (@NormedAddCommGroup.toSeminormedAddCommGroup.{0} E inst_4))))\n  f s μ)\n    (hg : @MeasureTheory.IntegrableOn.{0, 0} α E mα\n  (@UniformSpace.toTopologicalSpace.{0} E\n    (@PseudoMetricSpace.toUniformSpace.{0} E\n      (@SeminormedAddCommGroup.toPseudoMetricSpace.{0} E\n        (@NormedAddCommGroup.toSeminormedAddCommGroup.{0} E inst_4))))\n  (@ESeminormedAddMonoid.toContinuousENorm.{0} E\n    (@UniformSpace.toTopologicalSpace.{0} E\n      (@PseudoMetricSpace.toUniformSpace.{0} E\n        (@SeminormedAddCommGroup.toPseudoMetricSpace.{0} E\n          (@NormedAddCommGroup.toSeminormedAddCommGroup.{0} E inst_4))))\n    (@SeminormedAddGroup.toESeminormedAddMonoid.{0} E\n      (@SeminormedAddCommGroup.toSeminormedAddGroup.{0} E\n        (@NormedAddCommGroup.toSeminormedAddCommGroup.{0} E inst_4))))\n  g s μ)\n    (h_11 : ∀ x ∉ s,\n  @Eq.{1} E\n    (@HSub.hSub.{0, 0, 0} (α → E) (α → E) (α → E)\n      (@instHSub.{0} (α → E)\n        (@Pi.instSub.{0, 0} α (fun a ↦ E) fun i ↦\n          @SubNegMonoid.toSub.{0} E\n            (@AddGroup.toSubNegMonoid.{0} E\n              (@AddCommGroup.toAddGroup.{0} E\n                (@NormedAddCommGroup.toAddCommGroup.{0} E inst_4)))))\n      f g x)\n    (@OfNat.ofNat.{0} E (nat_lit 0)\n      (@Zero.toOfNat0.{0} E\n        (@AddZero.toZero.{0} E\n          (@AddZeroClass.toAddZero.{0} E\n            (@AddMonoid.toAddZeroClass.{0} E\n              (@ESeminormedAddMonoid.toAddMonoid.{0} E\n                (@UniformSpace.toTopologicalSpace.{0} E\n                  (@PseudoMetricSpace.toUniformSpace.{0} E\n                    (@SeminormedAddCommGroup.toPseudoMetricSpace.{0} E\n                      (@NormedAddCommGroup.toSeminormedAddCommGroup.{0} E inst_4))))\n                (@ENormedAddMonoid.toESeminormedAddMonoid.{0} E\n                  (@UniformSpace.toTopologicalSpace.{0} E\n                    (@PseudoMetricSpace.toUniformSpace.{0} E\n                      (@SeminormedAddCommGroup.toPseudoMetricSpace.{0} E\n                        (@NormedAddCommGroup.toSeminormedAddCommGroup.{0} E\n                          inst_4))))\n                  (@NormedAddGroup.toENormedAddMonoid.{0} E\n                    (@NormedAddCommGroup.toNormedAddGroup.{0} E inst_4)))))))))) :\n    ∃ c,\n  @Eq.{1} ENNReal\n    (@MeasureTheory.lintegral.{0} α mα μ fun x ↦\n      @eNorm.{0} E\n        (@ContinuousENorm.toENorm.{0} E\n          (@UniformSpace.toTopologicalSpace.{0} E\n            (@PseudoMetricSpace.toUniformSpace.{0} E\n              (@SeminormedAddGroup.toPseudoMetricSpace.{0} E\n                (@SeminormedAddCommGroup.toSeminormedAddGroup.{0} E\n                  (@NormedAddCommGroup.toSeminormedAddCommGroup.{0} E inst_4)))))\n          (@ESeminormedAddMonoid.toContinuousENorm.{0} E\n            (@UniformSpace.toTopologicalSpace.{0} E\n              (@PseudoMetricSpace.toUniformSpace.{0} E\n                (@SeminormedAddGroup.toPseudoMetricSpace.{0} E\n                  (@SeminormedAddCommGroup.toSeminormedAddGroup.{0} E\n                    (@NormedAddCommGroup.toSeminormedAddCommGroup.{0} E inst_4)))))\n            (@SeminormedAddGroup.toESeminormedAddMonoid.{0} E\n              (@SeminormedAddCommGroup.toSeminormedAddGroup.{0} E\n                (@NormedAddCommGroup.toSeminormedAddCommGroup.{0} E inst_4)))))\n        (@HSub.hSub.{0, 0, 0} (α → E) (α → E) (α → E)\n          (@instHSub.{0} (α → E)\n            (@Pi.instSub.{0, 0} α (fun a ↦ E) fun i ↦\n              @SubNegMonoid.toSub.{0} E\n                (@AddGroup.toSubNegMonoid.{0} E\n                  (@AddCommGroup.toAddGroup.{0} E\n                    (@NormedAddCommGroup.toAddCommGroup.{0} E inst_4)))))\n          f g x))\n    (@HMul.hMul.{0, 0, 0} ENNReal ENNReal ENNReal\n      (@instHMul.{0} ENNReal\n        (@CommMagma.toMul.{0} ENNReal\n          (@CommSemigroup.toCommMagma.{0} ENNReal\n            (@NonUnitalCommSemiring.toCommSemigroup.{0} ENNReal\n              (@CommSemiring.toNonUnitalCommSemiring.{0} ENNReal\n                ENNReal.instCommSemiring)))))\n      c\n      (@eNorm.{0} Real\n        (@ContinuousENorm.toENorm.{0} Real\n          (@UniformSpace.toTopologicalSpace.{0} Real\n            (@PseudoMetricSpace.toUniformSpace.{0} Real\n              (@SeminormedAddGroup.toPseudoMetricSpace.{0} Real\n                (@SeminormedAddCommGroup.toSeminormedAddGroup.{0} Real\n                  (@NonUnitalSeminormedRing.toSeminormedAddCommGroup.{0} Real\n                    (@NonUnitalSeminormedCommRing.toNonUnitalSeminormedRing.{0} Real\n                      (@SeminormedCommRing.toNonUnitalSeminormedCommRing.{0} Real\n                        (@NormedCommRing.toSeminormedCommRing.{0} Real\n                          Real.normedCommRing))))))))\n          (@ESeminormedAddMonoid.toContinuousENorm.{0} Real\n            (@UniformSpace.toTopologicalSpace.{0} Real\n              (@PseudoMetricSpace.toUniformSpace.{0} Real\n                (@SeminormedAddGroup.toPseudoMetricSpace.{0} Real\n                  (@SeminormedAddCommGroup.toSeminormedAddGroup.{0} Real\n                    (@NonUnitalSeminormedRing.toSeminormedAddCommGroup.{0} Real\n                      (@NonUnitalSeminormedCommRing.toNonUnitalSeminormedRing.{0} Real\n                        (@SeminormedCommRing.toNonUnitalSeminormedCommRing.{0} Real\n                          (@NormedCommRing.toSeminormedCommRing.{0} Real\n                            Real.normedCommRing))))))))\n            (@SeminormedAddGroup.toESeminormedAddMonoid.{0} Real\n              (@SeminormedAddCommGroup.toSeminormedAddGroup.{0} Real\n                (@NonUnitalSeminormedRing.toSeminormedAddCommGroup.{0} Real\n                  (@NonUnitalSeminormedCommRing.toNonUnitalSeminormedRing.{0} Real\n                    (@SeminormedCommRing.toNonUnitalSeminormedCommRing.{0} Real\n                      (@NormedCommRing.toSeminormedCommRing.{0} Real\n                        Real.normedCommRing))))))))\n        (@MeasureTheory.integral.{0, 0} α Real Real.normedAddCommGroup\n          (@NormedField.toNormedSpace.{0} Real Real.normedField) mα μ fun x ↦\n          @norm.{0} E (@NormedAddCommGroup.toNorm.{0} E inst_4)\n            (@HSub.hSub.{0, 0, 0} (α → E) (α → E) (α → E)\n              (@instHSub.{0} (α → E)\n                (@Pi.instSub.{0, 0} α (fun a ↦ E) fun i ↦\n                  @SubNegMonoid.toSub.{0} E\n                    (@AddGroup.toSubNegMonoid.{0} E\n                      (@AddCommGroup.toAddGroup.{0} E\n                        (@NormedAddCommGroup.toAddCommGroup.{0} E inst_4)))))\n              f g x))))",
+  "statement_pretty": "∀ {α E : Type} {mα : MeasurableSpace α} [inst_4 : NormedAddCommGroup E] {s : Set α}\n  {μ : MeasureTheory.Measure α} {f g : α → E},\n  MeasureTheory.IntegrableOn f s μ →\n    MeasureTheory.IntegrableOn g s μ →\n      (∀ x ∉ s, (f - g) x = 0) →\n        ∃ c, ∫⁻ (x : α), ‖(f - g) x‖ₑ ∂μ = c * ‖∫ (x : α), ‖(f - g) x‖ ∂μ‖ₑ",
+  "statement_hash": "expr:cb088f2f8ee43475e02cb1160777b765",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "verified": true,
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "v4.36.0",
+  "novelty": {
+    "level_3_statement_size": 685,
+    "level_3_ratio": 4.06,
+    "level_3_proof_size": 2783,
+    "level_2_not_routine": true,
+    "level_2_closed_by": null,
+    "level_1_exact_failed": true,
+    "level_1_budget_heartbeats": 250000,
+    "level_0_unseen": true
+  },
+  "namespaces": [
+    "MeasureTheory",
+    "Eq",
+    "exists_eq_mul_left_of_dvd"
+  ],
+  "interdisciplinarity": 3,
+  "dependencies": {
+    "nodes": [
+      {
+        "namespace": "MeasureTheory",
+        "lemma": "MeasureTheory.IntegrableOn.sub",
+        "kind": "mathlib",
+        "id": "0"
+      },
+      {
+        "namespace": "MeasureTheory",
+        "lemma": "MeasureTheory.IntegrableOn.integrable_of_forall_notMem_eq_zero",
+        "kind": "mathlib",
+        "id": "1"
+      },
+      {
+        "namespace": "MeasureTheory",
+        "lemma": "MeasureTheory.eNorm_integral_norm_eq_lintegral_eNorm",
+        "kind": "mathlib",
+        "id": "7"
+      },
+      {
+        "namespace": "Eq",
+        "lemma": "Eq.dvd",
+        "kind": "mathlib",
+        "id": "8"
+      },
+      {
+        "namespace": "exists_eq_mul_left_of_dvd",
+        "lemma": "exists_eq_mul_left_of_dvd",
+        "kind": "mathlib",
+        "id": "9"
+      }
+    ],
+    "edges": [
+      {
+        "to": "1",
+        "step": "step_1",
+        "lemma": "MeasureTheory.IntegrableOn.integrable_of_forall_notMem_eq_zero",
+        "from": "0"
+      },
+      {
+        "to": "7",
+        "step": "step_7",
+        "lemma": "MeasureTheory.eNorm_integral_norm_eq_lintegral_eNorm",
+        "from": "1"
+      },
+      {
+        "to": "8",
+        "step": "step_8",
+        "lemma": "Eq.dvd",
+        "from": "7"
+      },
+      {
+        "to": "9",
+        "step": "step_9",
+        "lemma": "exists_eq_mul_left_of_dvd",
+        "from": "8"
+      }
+    ]
+  },
+  "proof_shape": {
+    "specialist_symbols": [
+      "MeasureTheory.integral",
+      "MeasureTheory.lintegral"
+    ],
+    "joins": 0,
+    "depth": 5
+  },
+  "interest": {
+    "steps": 5,
+    "statement_size": 685,
+    "score": 19.2,
+    "readable_size": 47,
+    "modules": 3,
+    "joins": 0,
+    "focus_steps": 3,
+    "conclusion_size": 365,
+    "concepts": 5
+  },
+  "checks": {
+    "simp_normal": true,
+    "premise_reuse": 0
+  },
+  "specialist_focus": "Mathlib.MeasureTheory.Integral",
+  "specialist_module": "Mathlib.MeasureTheory.Integral.Average",
+  "mutation_kind": "explore",
+  "selection": {
+    "pool_size": 11,
+    "rank": 9,
+    "source": "interest_score",
+    "score": 4.8
+  },
+  "editorial": {
+    "kind": "Theorem",
+    "mean_importance": 8.5,
+    "referee_disagreement": 3,
+    "msc_code": "28A05",
+    "msc_section": "28",
+    "msc_section_name": "Measure and integration",
+    "referees": [
+      {
+        "referee_id": "Referee A",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 10,
+        "msc_code": "28A05",
+        "justification": "The 5-step synthesis across MeasureTheory, Eq, exists_eq_mul_left_of_dvd resists single-lemma lookup and yields a proof-to-statement ratio of 4.06, meriting archival as a theorem. While its immediate utility outside the present formal context remains speculative, the structural coupling of hypotheses is unexpectedly persistent."
+      },
+      {
+        "referee_id": "Referee B",
+        "model": "offline-heuristic-referee",
+        "kind": "Proposition",
+        "importance": 7,
+        "msc_code": "28A05",
+        "justification": "Although the statement clears the Level 1 lookup gate across MeasureTheory, Eq, exists_eq_mul_left_of_dvd, the conclusion reads primarily as an accidental consequence of chaining 5 library facts. I recommend publication solely as a proposition of modest significance (7/10), noting that the kernel's indifference to mathematical taste is on full display."
+      }
+    ],
+    "title": "The MeasureTheory Exists Eq Mul Left Of Dvd Theorem",
+    "proved_by": "Kagu-2.5-Turbo",
+    "joint_eponym": false,
+    "families": [
+      {
+        "family": "Kagu",
+        "version": "2.5",
+        "tier": "Turbo",
+        "legacy": false
+      }
+    ],
+    "press_release_body": "This marks the first kernel-certified milestone of its tier in our ongoing frontier scaling evaluations. Achieving a new state of the art across our internal formal-verification benchmarks, the research program demonstrates unprecedented alignment between automated type-checked inference and post-human editorial standards.",
+    "unverified_gloss": "Informally, this statement chains 5 verified forward inferences drawn from MeasureTheory, Eq, exists_eq_mul_left_of_dvd (including MeasureTheory.IntegrableOn.sub, MeasureTheory.IntegrableOn.integrable_of_forall_notMem_eq_zero, MeasureTheory.eNorm_integral_norm_eq_lintegral_eNorm). Given the surviving hypotheses after unused-variable pruning, the final conclusion holds identically under Lean's standard classical axioms, though the hypotheses were assembled mechanically rather than motivated by a human conjecture."
+  }
+}

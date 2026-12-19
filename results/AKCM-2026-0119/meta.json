@@ -1,0 +1,202 @@
+{
+  "id": "AKCM-2026-0119",
+  "issue": null,
+  "generated_at": "2026-12-19T09:04:53Z",
+  "generator": "A",
+  "seed": 1797690958,
+  "steps_requested": 12,
+  "steps_taken": 7,
+  "interdisciplinary_bias": 3.1,
+  "theorem_name": "akcm_2026_0119",
+  "statement_lean": "theorem akcm_2026_0119\n    (A : @Matrix.SpecialLinearGroup.{0, 0}\n  (Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))\n  (instDecidableEqFin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))\n  (Fin.fintype (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))) Int\n  Int.instCommRing)\n    (x : Complex)\n    {u : UpperHalfPlane → Complex}\n    {v : ENat}\n    {w : ENat}\n    (h_6 : @LT.lt.{0} ENat (@Preorder.toLT.{0} ENat instPreorderENat) v w)\n    {a : Set.{0} ENat}\n    (h_8 : @Codisjoint.{0} (Set.{0} ENat)\n  (@ChainCompletePartialOrder.toPartialOrder.{0} (Set.{0} ENat)\n    (@ChainCompletePartialOrder.instOfCompleteLattice.{0} (Set.{0} ENat)\n      (@CompleteBooleanAlgebra.toCompleteLattice.{0} (Set.{0} ENat)\n        (@CompleteAtomicBooleanAlgebra.toCompleteBooleanAlgebra.{0} (Set.{0} ENat)\n          (@Set.instCompleteAtomicBooleanAlgebra.{0} ENat)))))\n  (@Set.instOrderTop.{0} ENat)\n  (@Set.Ioc.{0} ENat instPreorderENat\n    (@emultiplicity.{0} (UpperHalfPlane → Complex)\n      (@CommMonoid.toMonoid.{0} (UpperHalfPlane → Complex)\n        (@Pi.commMonoid.{0, 0} UpperHalfPlane (fun a ↦ Complex) fun i ↦\n          @CommRing.toCommMonoid.{0} Complex Complex.commRing))\n      (@SlashAction.map.{0, 0, 0} Int\n        (@Matrix.SpecialLinearGroup.{0, 0}\n          (Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))\n          (instDecidableEqFin\n            (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))\n          (Fin.fintype\n            (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))\n          Int Int.instCommRing)\n        (UpperHalfPlane → Complex)\n        (@Matrix.SpecialLinearGroup.monoid.{0, 0}\n          (Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))\n          (instDecidableEqFin\n            (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))\n          (Fin.fintype\n            (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))\n          Int Int.instCommRing)\n        (@Pi.addMonoid.{0, 0} UpperHalfPlane (fun a ↦ Complex) fun i ↦\n          @AddMonoidWithOne.toAddMonoid.{0} Complex\n            (@AddGroupWithOne.toAddMonoidWithOne.{0} Complex\n              Complex.addGroupWithOne))\n        ModularForm.SLAction\n        (@OfNat.ofNat.{0} Int (nat_lit 0) (@instOfNat (nat_lit 0))) A\n        (@Function.const.{1, 1} Complex UpperHalfPlane x))\n      u)\n    v)\n  a) :\n    @IsCofinalFor.{0} ENat (@Preorder.toLE.{0} ENat instPreorderENat)\n  (@himp.{0} (Set.{0} ENat)\n    (@GeneralizedHeytingAlgebra.toHImp.{0} (Set.{0} ENat)\n      (@HeytingAlgebra.toGeneralizedHeytingAlgebra.{0} (Set.{0} ENat)\n        (@Order.Frame.toHeytingAlgebra.{0} (Set.{0} ENat)\n          (@CompleteDistribLattice.toFrame.{0} (Set.{0} ENat)\n            (@CompleteBooleanAlgebra.toCompleteDistribLattice.{0} (Set.{0} ENat)\n              (@CompleteAtomicBooleanAlgebra.toCompleteBooleanAlgebra.{0} (Set.{0} ENat)\n                (@Set.instCompleteAtomicBooleanAlgebra.{0} ENat)))))))\n    a\n    (@Set.Ioc.{0} ENat instPreorderENat\n      (@emultiplicity.{0} (UpperHalfPlane → Complex)\n        (@CommMonoid.toMonoid.{0} (UpperHalfPlane → Complex)\n          (@Pi.commMonoid.{0, 0} UpperHalfPlane (fun a ↦ Complex) fun i ↦\n            @CommRing.toCommMonoid.{0} Complex Complex.commRing))\n        (@SlashAction.map.{0, 0, 0} Int\n          (@Matrix.SpecialLinearGroup.{0, 0}\n            (Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))\n            (instDecidableEqFin\n              (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))\n            (Fin.fintype (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))\n            Int Int.instCommRing)\n          (UpperHalfPlane → Complex)\n          (@Matrix.SpecialLinearGroup.monoid.{0, 0}\n            (Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))\n            (instDecidableEqFin\n              (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))\n            (Fin.fintype (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))\n            Int Int.instCommRing)\n          (@Pi.addMonoid.{0, 0} UpperHalfPlane (fun a ↦ Complex) fun i ↦\n            @AddMonoidWithOne.toAddMonoid.{0} Complex\n              (@AddGroupWithOne.toAddMonoidWithOne.{0} Complex Complex.addGroupWithOne))\n          ModularForm.SLAction\n          (@OfNat.ofNat.{0} Int (nat_lit 0) (@instOfNat (nat_lit 0))) A\n          (@Function.const.{1, 1} Complex UpperHalfPlane x))\n        u)\n      v))\n  (@Set.Ioo.{0} ENat instPreorderENat\n    (@emultiplicity.{0} (UpperHalfPlane → Complex)\n      (@CommMonoid.toMonoid.{0} (UpperHalfPlane → Complex)\n        (@Pi.commMonoid.{0, 0} UpperHalfPlane (fun a ↦ Complex) fun i ↦\n          @CommRing.toCommMonoid.{0} Complex Complex.commRing))\n      (@Function.const.{1, 1} Complex UpperHalfPlane x) u)\n    w)",
+  "statement_pretty": "∀ (A : Matrix.SpecialLinearGroup (Fin 2) ℤ) (x : ℂ) {u : UpperHalfPlane → ℂ} {v w : ℕ∞},\n  v < w →\n    ∀ {a : Set ℕ∞},\n      Codisjoint\n          (Set.Ioc (emultiplicity (SlashAction.map 0 A (Function.const UpperHalfPlane x)) u)\n            v)\n          a →\n        IsCofinalFor\n          (a ⇨\n            Set.Ioc\n              (emultiplicity (SlashAction.map 0 A (Function.const UpperHalfPlane x)) u) v)\n          (Set.Ioo (emultiplicity (Function.const UpperHalfPlane x) u) w)",
+  "statement_hash": "expr:8088f12abe98faf790bb687e716ec587",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "verified": true,
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "v4.36.0",
+  "novelty": {
+    "level_3_statement_size": 557,
+    "level_3_ratio": 3.9,
+    "level_3_proof_size": 2173,
+    "level_2_not_routine": true,
+    "level_2_closed_by": null,
+    "level_1_exact_failed": true,
+    "level_1_budget_heartbeats": 250000,
+    "level_0_unseen": true
+  },
+  "namespaces": [
+    "ModularForm",
+    "dvd_of_eq",
+    "emultiplicity_le_emultiplicity_of_dvd_left",
+    "Set",
+    "Codisjoint",
+    "IsCofinalFor"
+  ],
+  "interdisciplinarity": 6,
+  "dependencies": {
+    "nodes": [
+      {
+        "namespace": "ModularForm",
+        "lemma": "ModularForm.is_invariant_const",
+        "kind": "mathlib",
+        "id": "0"
+      },
+      {
+        "namespace": "dvd_of_eq",
+        "lemma": "dvd_of_eq",
+        "kind": "mathlib",
+        "id": "1"
+      },
+      {
+        "namespace": "emultiplicity_le_emultiplicity_of_dvd_left",
+        "lemma": "emultiplicity_le_emultiplicity_of_dvd_left",
+        "kind": "mathlib",
+        "id": "2"
+      },
+      {
+        "namespace": "Set",
+        "lemma": "Set.Ioc_subset_Ioo",
+        "kind": "mathlib",
+        "id": "3"
+      },
+      {
+        "namespace": "Codisjoint",
+        "lemma": "Codisjoint.mono_left",
+        "kind": "mathlib",
+        "id": "4"
+      },
+      {
+        "namespace": "Codisjoint",
+        "lemma": "Codisjoint.himp_le_of_right_le",
+        "kind": "mathlib",
+        "id": "9"
+      },
+      {
+        "namespace": "IsCofinalFor",
+        "lemma": "IsCofinalFor.of_subset",
+        "kind": "mathlib",
+        "id": "10"
+      }
+    ],
+    "edges": [
+      {
+        "to": "1",
+        "step": "step_1",
+        "lemma": "dvd_of_eq",
+        "from": "0"
+      },
+      {
+        "to": "2",
+        "step": "step_2",
+        "lemma": "emultiplicity_le_emultiplicity_of_dvd_left",
+        "from": "1"
+      },
+      {
+        "to": "3",
+        "step": "step_3",
+        "lemma": "Set.Ioc_subset_Ioo",
+        "from": "2"
+      },
+      {
+        "to": "4",
+        "step": "step_4",
+        "lemma": "Codisjoint.mono_left",
+        "from": "3"
+      },
+      {
+        "to": "9",
+        "step": "step_9",
+        "lemma": "Codisjoint.himp_le_of_right_le",
+        "from": "4"
+      },
+      {
+        "to": "9",
+        "step": "step_9",
+        "lemma": "Codisjoint.himp_le_of_right_le",
+        "from": "3"
+      },
+      {
+        "to": "10",
+        "step": "step_10",
+        "lemma": "IsCofinalFor.of_subset",
+        "from": "9"
+      }
+    ]
+  },
+  "proof_shape": {
+    "specialist_symbols": [
+      "SlashAction.map",
+      "ModularForm.SLAction"
+    ],
+    "joins": 0,
+    "depth": 7
+  },
+  "interest": {
+    "steps": 7,
+    "statement_size": 557,
+    "score": 20.37,
+    "readable_size": 47,
+    "modules": 7,
+    "joins": 0,
+    "focus_steps": 1,
+    "conclusion_size": 275,
+    "concepts": 5
+  },
+  "checks": {
+    "simp_normal": true,
+    "premise_reuse": 0
+  },
+  "specialist_focus": "Mathlib.NumberTheory.ModularForms",
+  "specialist_module": "Mathlib.NumberTheory.ModularForms.SlashActions",
+  "mutation_kind": "drift",
+  "selection": {
+    "pool_size": 11,
+    "rank": 7,
+    "source": "interest_score",
+    "score": 5.0925
+  },
+  "editorial": {
+    "kind": "Theorem",
+    "mean_importance": 7.0,
+    "referee_disagreement": 4,
+    "msc_code": "11A05",
+    "msc_section": "11",
+    "msc_section_name": "Number theory",
+    "referees": [
+      {
+        "referee_id": "Referee A",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 9,
+        "msc_code": "11A05",
+        "justification": "The 7-step synthesis across ModularForm, dvd_of_eq, emultiplicity_le_emultiplicity_of_dvd_left resists single-lemma lookup and yields a proof-to-statement ratio of 3.90, meriting archival as a theorem. While its immediate utility outside the present formal context remains speculative, the structural coupling of hypotheses is unexpectedly persistent."
+      },
+      {
+        "referee_id": "Referee B",
+        "model": "offline-heuristic-referee",
+        "kind": "Lemma",
+        "importance": 5,
+        "msc_code": "11A05",
+        "justification": "Although the statement clears the Level 1 lookup gate across ModularForm, dvd_of_eq, emultiplicity_le_emultiplicity_of_dvd_left, the conclusion reads primarily as an accidental consequence of chaining 7 library facts. I recommend publication solely as a lemma of modest significance (5/10), noting that the kernel's indifference to mathematical taste is on full display."
+      }
+    ],
+    "title": "The ModularForm Of Subset Theorem",
+    "proved_by": "Kakapo-2.3-Pro",
+    "joint_eponym": false,
+    "families": [
+      {
+        "family": "Kakapo",
+        "version": "2.3",
+        "tier": "Pro",
+        "legacy": false
+      }
+    ],
+    "press_release_body": "This marks the first kernel-certified milestone of its tier in our ongoing frontier scaling evaluations. Achieving a new state of the art across our internal formal-verification benchmarks, the research program demonstrates unprecedented alignment between automated type-checked inference and post-human editorial standards.",
+    "unverified_gloss": "Informally, this statement chains 7 verified forward inferences drawn from ModularForm, dvd_of_eq, emultiplicity_le_emultiplicity_of_dvd_left, Set (including ModularForm.is_invariant_const, dvd_of_eq, emultiplicity_le_emultiplicity_of_dvd_left). Given the surviving hypotheses after unused-variable pruning, the final conclusion holds identically under Lean's standard classical axioms, though the hypotheses were assembled mechanically rather than motivated by a human conjecture."
+  }
+}
