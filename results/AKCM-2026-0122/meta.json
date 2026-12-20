@@ -1,0 +1,239 @@
+{
+  "id": "AKCM-2026-0122",
+  "issue": null,
+  "generated_at": "2026-12-20T09:15:33Z",
+  "generator": "A",
+  "seed": 1797810415,
+  "steps_requested": 11,
+  "steps_taken": 10,
+  "interdisciplinary_bias": 3.6,
+  "theorem_name": "akcm_2026_0122",
+  "statement_lean": "theorem akcm_2026_0122\n    (x : Real)\n    (h_2 : @IsCoprime.{0} Real Real.instCommSemiring (InformationTheory.klFun x)\n  (@HSub.hSub.{0, 0, 0} Real Real Real (@instHSub.{0} Real Real.instSub)\n    (@HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd)\n      (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul) x\n        (Real.log x))\n      (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne)))\n    x))\n    {u : Real → Real}\n    (h_4 : @Filter.Tendsto.{0, 0} Real (Prod.{0, 0} Real Real)\n  (fun x_1 ↦\n    @Prod.mk.{0, 0} Real Real\n      (@slope.{0, 0, 0} Real Real Real\n        (@NormedField.toField.{0} Real\n          (@NontriviallyNormedField.toNormedField.{0} Real\n            (@DenselyNormedField.toNontriviallyNormedField.{0} Real\n              Real.denselyNormedField)))\n        (@NormedAddCommGroup.toAddCommGroup.{0} Real Real.normedAddCommGroup)\n        (@NormedSpace.toModule.{0, 0} Real Real\n          (@NontriviallyNormedField.toNormedField.{0} Real\n            (@DenselyNormedField.toNontriviallyNormedField.{0} Real\n              Real.denselyNormedField))\n          (@NormedAddCommGroup.toSeminormedAddCommGroup.{0} Real\n            Real.normedAddCommGroup)\n          (@InnerProductSpace.toNormedSpace.{0, 0} Real Real Real.instRCLike\n            (@NormedAddCommGroup.toSeminormedAddCommGroup.{0} Real\n              Real.normedAddCommGroup)\n            (@RCLike.toInnerProductSpaceReal.{0} Real Real.instRCLike)))\n        (@AddGroup.instAddTorsor.{0} Real\n          (@AddCommGroup.toAddGroup.{0} Real\n            (@NormedAddCommGroup.toAddCommGroup.{0} Real Real.normedAddCommGroup)))\n        InformationTheory.klFun (InformationTheory.klFun x) x_1)\n      (u x_1))\n  (@nhdsWithin.{0} Real\n    (@UniformSpace.toTopologicalSpace.{0} Real\n      (@PseudoMetricSpace.toUniformSpace.{0} Real\n        (@SeminormedRing.toPseudoMetricSpace.{0} Real\n          (@SeminormedCommRing.toSeminormedRing.{0} Real\n            (@NormedCommRing.toSeminormedCommRing.{0} Real\n              (@NormedField.toNormedCommRing.{0} Real\n                (@NontriviallyNormedField.toNormedField.{0} Real\n                  (@DenselyNormedField.toNontriviallyNormedField.{0} Real\n                    Real.denselyNormedField))))))))\n    (InformationTheory.klFun x)\n    (@compl.{0} (Set.{0} Real) (@Set.instCompl.{0} Real)\n      (@singleton.{0, 0} Real (Set.{0} Real) (@Set.instSingletonSet.{0} Real)\n        (InformationTheory.klFun x))))\n  (@uniformity.{0} Real\n    (@PseudoMetricSpace.toUniformSpace.{0} Real Real.pseudoMetricSpace))) :\n    @Filter.NeBot.{0} Real\n  (@min.{0} (Filter.{0} Real) (@Filter.instInf.{0} Real)\n    (@nhds.{0} Real\n      (@UniformSpace.toTopologicalSpace.{0} Real\n        (@PseudoMetricSpace.toUniformSpace.{0} Real Real.pseudoMetricSpace))\n      (Real.log (InformationTheory.klFun x)))\n    (@Filter.map.{0, 0} Real Real u\n      (@nhdsWithin.{0} Real\n        (@UniformSpace.toTopologicalSpace.{0} Real\n          (@PseudoMetricSpace.toUniformSpace.{0} Real\n            (@SeminormedRing.toPseudoMetricSpace.{0} Real\n              (@SeminormedCommRing.toSeminormedRing.{0} Real\n                (@NormedCommRing.toSeminormedCommRing.{0} Real\n                  (@NormedField.toNormedCommRing.{0} Real\n                    (@NontriviallyNormedField.toNormedField.{0} Real\n                      (@DenselyNormedField.toNontriviallyNormedField.{0} Real\n                        Real.denselyNormedField))))))))\n        (InformationTheory.klFun x)\n        (@compl.{0} (Set.{0} Real) (@Set.instCompl.{0} Real)\n          (@singleton.{0, 0} Real (Set.{0} Real) (@Set.instSingletonSet.{0} Real)\n            (InformationTheory.klFun x))))))",
+  "statement_pretty": "∀ (x : ℝ),\n  IsCoprime (InformationTheory.klFun x) (x * Real.log x + 1 - x) →\n    ∀ {u : ℝ → ℝ},\n      Filter.Tendsto\n          (fun x_1 ↦ (slope InformationTheory.klFun (InformationTheory.klFun x) x_1, u x_1))\n          (nhdsWithin (InformationTheory.klFun x) {InformationTheory.klFun x}ᶜ)\n          (uniformity ℝ) →\n        (nhds (Real.log (InformationTheory.klFun x)) ⊓\n            Filter.map u\n              (nhdsWithin (InformationTheory.klFun x) {InformationTheory.klFun x}ᶜ)).NeBot",
+  "statement_hash": "expr:0686441f1efc30211bc8e0f8dacd44d1",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "verified": true,
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "v4.36.0",
+  "novelty": {
+    "level_3_statement_size": 379,
+    "level_3_ratio": 8.41,
+    "level_3_proof_size": 3189,
+    "level_2_not_routine": true,
+    "level_2_closed_by": null,
+    "level_1_exact_failed": true,
+    "level_1_budget_heartbeats": 250000,
+    "level_0_unseen": true
+  },
+  "namespaces": [
+    "InformationTheory",
+    "dvd_of_eq",
+    "IsCoprime",
+    "IsUnit",
+    "HasDerivAt",
+    "Filter",
+    "MapClusterPt",
+    "ClusterPt"
+  ],
+  "interdisciplinarity": 8,
+  "dependencies": {
+    "nodes": [
+      {
+        "namespace": "InformationTheory",
+        "lemma": "InformationTheory.klFun_apply",
+        "kind": "mathlib",
+        "id": "0"
+      },
+      {
+        "namespace": "dvd_of_eq",
+        "lemma": "dvd_of_eq",
+        "kind": "mathlib",
+        "id": "1"
+      },
+      {
+        "namespace": "IsCoprime",
+        "lemma": "IsCoprime.isUnit_of_dvd",
+        "kind": "mathlib",
+        "id": "3"
+      },
+      {
+        "namespace": "IsUnit",
+        "lemma": "IsUnit.ne_zero",
+        "kind": "mathlib",
+        "id": "4"
+      },
+      {
+        "namespace": "InformationTheory",
+        "lemma": "InformationTheory.hasDerivAt_klFun",
+        "kind": "mathlib",
+        "id": "5"
+      },
+      {
+        "namespace": "HasDerivAt",
+        "lemma": "HasDerivAt.tendsto_slope",
+        "kind": "mathlib",
+        "id": "6"
+      },
+      {
+        "namespace": "Filter",
+        "lemma": "Filter.Tendsto.congr_uniformity",
+        "kind": "mathlib",
+        "id": "7"
+      },
+      {
+        "namespace": "Filter",
+        "lemma": "Filter.Tendsto.mapClusterPt",
+        "kind": "mathlib",
+        "id": "8"
+      },
+      {
+        "namespace": "MapClusterPt",
+        "lemma": "MapClusterPt.clusterPt",
+        "kind": "mathlib",
+        "id": "9"
+      },
+      {
+        "namespace": "ClusterPt",
+        "lemma": "ClusterPt.neBot",
+        "kind": "mathlib",
+        "id": "10"
+      }
+    ],
+    "edges": [
+      {
+        "to": "1",
+        "step": "step_1",
+        "lemma": "dvd_of_eq",
+        "from": "0"
+      },
+      {
+        "to": "3",
+        "step": "step_3",
+        "lemma": "IsCoprime.isUnit_of_dvd",
+        "from": "1"
+      },
+      {
+        "to": "4",
+        "step": "step_4",
+        "lemma": "IsUnit.ne_zero",
+        "from": "3"
+      },
+      {
+        "to": "5",
+        "step": "step_5",
+        "lemma": "InformationTheory.hasDerivAt_klFun",
+        "from": "4"
+      },
+      {
+        "to": "6",
+        "step": "step_6",
+        "lemma": "HasDerivAt.tendsto_slope",
+        "from": "5"
+      },
+      {
+        "to": "7",
+        "step": "step_7",
+        "lemma": "Filter.Tendsto.congr_uniformity",
+        "from": "6"
+      },
+      {
+        "to": "8",
+        "step": "step_8",
+        "lemma": "Filter.Tendsto.mapClusterPt",
+        "from": "7"
+      },
+      {
+        "to": "9",
+        "step": "step_9",
+        "lemma": "MapClusterPt.clusterPt",
+        "from": "8"
+      },
+      {
+        "to": "10",
+        "step": "step_10",
+        "lemma": "ClusterPt.neBot",
+        "from": "9"
+      }
+    ]
+  },
+  "proof_shape": {
+    "specialist_symbols": [
+      "InformationTheory.klFun"
+    ],
+    "joins": 0,
+    "depth": 10
+  },
+  "interest": {
+    "steps": 10,
+    "statement_size": 379,
+    "score": 32.3,
+    "readable_size": 50,
+    "modules": 7,
+    "joins": 0,
+    "focus_steps": 2,
+    "conclusion_size": 109,
+    "concepts": 9
+  },
+  "checks": {
+    "simp_normal": true,
+    "premise_reuse": 0
+  },
+  "specialist_focus": "Mathlib.InformationTheory.KullbackLeibler",
+  "specialist_module": "Mathlib.InformationTheory.KullbackLeibler.Basic",
+  "mutation_kind": "explore",
+  "selection": {
+    "pool_size": 15,
+    "rank": 1,
+    "source": "interest_score",
+    "score": 8.075
+  },
+  "editorial": {
+    "kind": "Theorem",
+    "mean_importance": 8.0,
+    "referee_disagreement": 0,
+    "msc_code": "11A41",
+    "msc_section": "11",
+    "msc_section_name": "Number theory",
+    "referees": [
+      {
+        "referee_id": "Referee A",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 8,
+        "msc_code": "11A41",
+        "justification": "The 10-step synthesis across InformationTheory, dvd_of_eq, IsCoprime resists single-lemma lookup and yields a proof-to-statement ratio of 8.41, meriting archival as a theorem. While its immediate utility outside the present formal context remains speculative, the structural coupling of hypotheses is unexpectedly persistent."
+      },
+      {
+        "referee_id": "Referee B",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 8,
+        "msc_code": "11A41",
+        "justification": "Although the statement clears the Level 1 lookup gate across InformationTheory, dvd_of_eq, IsCoprime, the conclusion reads primarily as an accidental consequence of chaining 10 library facts. I recommend publication solely as a theorem of modest significance (8/10), noting that the kernel's indifference to mathematical taste is on full display."
+      }
+    ],
+    "title": "The Primality Persistence Theorem",
+    "proved_by": "Tephra-1.4-Turbo & Hoatzin-2.7-Max",
+    "joint_eponym": true,
+    "families": [
+      {
+        "family": "Tephra",
+        "version": "1.4",
+        "tier": "Turbo",
+        "legacy": false
+      },
+      {
+        "family": "Hoatzin",
+        "version": "2.7",
+        "tier": "Max",
+        "legacy": false
+      }
+    ],
+    "press_release_body": "This marks the first kernel-certified milestone of its tier in our ongoing frontier scaling evaluations. Achieving a new state of the art across our internal formal-verification benchmarks, the research program demonstrates unprecedented alignment between automated type-checked inference and post-human editorial standards.",
+    "unverified_gloss": "Informally, this statement chains 10 verified forward inferences drawn from InformationTheory, dvd_of_eq, IsCoprime, IsUnit (including InformationTheory.klFun_apply, dvd_of_eq, IsCoprime.isUnit_of_dvd). Given the surviving hypotheses after unused-variable pruning, the final conclusion holds identically under Lean's standard classical axioms, though the hypotheses were assembled mechanically rather than motivated by a human conjecture."
+  }
+}

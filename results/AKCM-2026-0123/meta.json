@@ -1,0 +1,232 @@
+{
+  "id": "AKCM-2026-0123",
+  "issue": null,
+  "generated_at": "2026-12-20T09:15:35Z",
+  "generator": "A",
+  "seed": 1797831735,
+  "steps_requested": 12,
+  "steps_taken": 10,
+  "interdisciplinary_bias": 3.8,
+  "theorem_name": "akcm_2026_0123",
+  "statement_lean": "theorem akcm_2026_0123\n    {L : FirstOrder.Language.{0, 0}}\n    {M : Type}\n    {N : Type}\n    [inst_4 : L.Structure M]\n    [inst_5 : L.Structure N]\n    (h : @FirstOrder.Language.ElementarilyEquivalent.{0, 0, 0, 0} L M N inst_4 inst_5)\n    {u : FirstOrder.Language.{0, 0}}\n    (h_8 : @Set.Nontrivial.{0} (u.withConstants L.Sentence).Sentence\n  (@FirstOrder.Language.distinctConstantsTheory.{0, 0, 0} u L.Sentence\n    (@FirstOrder.Language.completeTheory.{0, 0, 0} L N inst_5)))\n    {v : (u.withConstants L.Sentence).Sentence}\n    {w : Finset.{0} (Set.{0} (u.withConstants L.Sentence).Sentence)}\n    (h_11 : @Membership.mem.{0, 0} (Set.{0} (u.withConstants L.Sentence).Sentence)\n  (Finset.{0} (Set.{0} (u.withConstants L.Sentence).Sentence))\n  (@SetLike.instMembership.{0, 0}\n    (Finset.{0} (Set.{0} (u.withConstants L.Sentence).Sentence))\n    (Set.{0} (u.withConstants L.Sentence).Sentence)\n    (@Finset.instSetLike.{0} (Set.{0} (u.withConstants L.Sentence).Sentence)))\n  (@insert.{0, 0} (Set.{0} (u.withConstants L.Sentence).Sentence)\n    (Finset.{0} (Set.{0} (u.withConstants L.Sentence).Sentence))\n    (@Finset.instInsert.{0} (Set.{0} (u.withConstants L.Sentence).Sentence)\n      (@Set.decidableEq.{0} (u.withConstants L.Sentence).Sentence))\n    (@FirstOrder.Language.distinctConstantsTheory.{0, 0, 0} u L.Sentence\n      (@FirstOrder.Language.completeTheory.{0, 0, 0} L M inst_4))\n    w)\n  (@singleton.{0, 0} (u.withConstants L.Sentence).Sentence\n    (Set.{0} (u.withConstants L.Sentence).Sentence)\n    (@Set.instSingletonSet.{0} (u.withConstants L.Sentence).Sentence) v))\n    {a : Finset.{0} (Set.{0} (u.withConstants L.Sentence).Sentence)} :\n    @List.Subperm.{0} (Set.{0} (u.withConstants L.Sentence).Sentence)\n  (@Finset.toList.{0} (Set.{0} (u.withConstants L.Sentence).Sentence)\n    (@insert.{0, 0} (Set.{0} (u.withConstants L.Sentence).Sentence)\n      (Finset.{0} (Set.{0} (u.withConstants L.Sentence).Sentence))\n      (@Finset.instInsert.{0} (Set.{0} (u.withConstants L.Sentence).Sentence)\n        (@Set.decidableEq.{0} (u.withConstants L.Sentence).Sentence))\n      (@singleton.{0, 0} (u.withConstants L.Sentence).Sentence\n        (Set.{0} (u.withConstants L.Sentence).Sentence)\n        (@Set.instSingletonSet.{0} (u.withConstants L.Sentence).Sentence) v)\n      (@sdiff.{0} (Finset.{0} (Set.{0} (u.withConstants L.Sentence).Sentence))\n        (@Finset.instSDiff.{0} (Set.{0} (u.withConstants L.Sentence).Sentence)\n          (@Set.decidableEq.{0} (u.withConstants L.Sentence).Sentence))\n        a w)))\n  (@List.cons.{0} (Set.{0} (u.withConstants L.Sentence).Sentence)\n    (@singleton.{0, 0} (u.withConstants L.Sentence).Sentence\n      (Set.{0} (u.withConstants L.Sentence).Sentence)\n      (@Set.instSingletonSet.{0} (u.withConstants L.Sentence).Sentence) v)\n    (@Finset.toList.{0} (Set.{0} (u.withConstants L.Sentence).Sentence)\n      (@sdiff.{0} (Finset.{0} (Set.{0} (u.withConstants L.Sentence).Sentence))\n        (@Finset.instSDiff.{0} (Set.{0} (u.withConstants L.Sentence).Sentence)\n          (@Set.decidableEq.{0} (u.withConstants L.Sentence).Sentence))\n        a w)))",
+  "statement_pretty": "∀ {L : FirstOrder.Language} {M N : Type} [inst_4 : L.Structure M] [inst_5 : L.Structure N],\n  L.ElementarilyEquivalent M N →\n    ∀ {u : FirstOrder.Language},\n      Set.Nontrivial (u.distinctConstantsTheory (L.completeTheory N)) →\n        ∀ {v : (u.withConstants L.Sentence).Sentence}\n          {w : Finset (Set (u.withConstants L.Sentence).Sentence)},\n          {v} ∈ insert (u.distinctConstantsTheory (L.completeTheory M)) w →\n            ∀ {a : Finset (Set (u.withConstants L.Sentence).Sentence)},\n              (insert {v} (a \\ w)).toList.Subperm ({v} :: (a \\ w).toList)",
+  "statement_hash": "expr:db088f34c7cb762fb2614fc943541b3f",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "verified": true,
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "v4.36.0",
+  "novelty": {
+    "level_3_statement_size": 555,
+    "level_3_ratio": 2.08,
+    "level_3_proof_size": 1157,
+    "level_2_not_routine": true,
+    "level_2_closed_by": null,
+    "level_1_exact_failed": true,
+    "level_1_budget_heartbeats": 250000,
+    "level_0_unseen": true
+  },
+  "namespaces": [
+    "FirstOrder",
+    "Eq",
+    "Set",
+    "ne_of_not_superset",
+    "Finset",
+    "List"
+  ],
+  "interdisciplinarity": 6,
+  "dependencies": {
+    "nodes": [
+      {
+        "namespace": "FirstOrder",
+        "lemma": "FirstOrder.Language.ElementarilyEquivalent.completeTheory_eq",
+        "kind": "mathlib",
+        "id": "0"
+      },
+      {
+        "namespace": "Eq",
+        "lemma": "Eq.superset",
+        "kind": "mathlib",
+        "id": "1"
+      },
+      {
+        "namespace": "FirstOrder",
+        "lemma": "FirstOrder.Language.distinctConstantsTheory_mono",
+        "kind": "mathlib",
+        "id": "3"
+      },
+      {
+        "namespace": "Set",
+        "lemma": "Set.Nontrivial.mono",
+        "kind": "mathlib",
+        "id": "4"
+      },
+      {
+        "namespace": "Set",
+        "lemma": "Set.Nontrivial.not_subset_singleton",
+        "kind": "mathlib",
+        "id": "5"
+      },
+      {
+        "namespace": "ne_of_not_superset",
+        "lemma": "ne_of_not_superset",
+        "kind": "mathlib",
+        "id": "6"
+      },
+      {
+        "namespace": "Finset",
+        "lemma": "Finset.mem_of_mem_insert_of_ne",
+        "kind": "mathlib",
+        "id": "7"
+      },
+      {
+        "namespace": "Finset",
+        "lemma": "Finset.notMem_sdiff_of_mem_right",
+        "kind": "mathlib",
+        "id": "8"
+      },
+      {
+        "namespace": "Finset",
+        "lemma": "Finset.toList_insert",
+        "kind": "mathlib",
+        "id": "9"
+      },
+      {
+        "namespace": "List",
+        "lemma": "List.Perm.subperm",
+        "kind": "mathlib",
+        "id": "10"
+      }
+    ],
+    "edges": [
+      {
+        "to": "1",
+        "step": "step_1",
+        "lemma": "Eq.superset",
+        "from": "0"
+      },
+      {
+        "to": "3",
+        "step": "step_3",
+        "lemma": "FirstOrder.Language.distinctConstantsTheory_mono",
+        "from": "1"
+      },
+      {
+        "to": "4",
+        "step": "step_4",
+        "lemma": "Set.Nontrivial.mono",
+        "from": "3"
+      },
+      {
+        "to": "5",
+        "step": "step_5",
+        "lemma": "Set.Nontrivial.not_subset_singleton",
+        "from": "4"
+      },
+      {
+        "to": "6",
+        "step": "step_6",
+        "lemma": "ne_of_not_superset",
+        "from": "5"
+      },
+      {
+        "to": "7",
+        "step": "step_7",
+        "lemma": "Finset.mem_of_mem_insert_of_ne",
+        "from": "6"
+      },
+      {
+        "to": "8",
+        "step": "step_8",
+        "lemma": "Finset.notMem_sdiff_of_mem_right",
+        "from": "7"
+      },
+      {
+        "to": "9",
+        "step": "step_9",
+        "lemma": "Finset.toList_insert",
+        "from": "8"
+      },
+      {
+        "to": "10",
+        "step": "step_10",
+        "lemma": "List.Perm.subperm",
+        "from": "9"
+      }
+    ]
+  },
+  "proof_shape": {
+    "specialist_symbols": [
+      "FirstOrder.Language.withConstants",
+      "FirstOrder.Language.Sentence"
+    ],
+    "joins": 0,
+    "depth": 10
+  },
+  "interest": {
+    "steps": 10,
+    "statement_size": 555,
+    "score": 30.5,
+    "readable_size": 38,
+    "modules": 7,
+    "joins": 0,
+    "focus_steps": 2,
+    "conclusion_size": 277,
+    "concepts": 8
+  },
+  "checks": {
+    "simp_normal": true,
+    "premise_reuse": 0
+  },
+  "specialist_focus": "Mathlib.ModelTheory",
+  "specialist_module": "Mathlib.ModelTheory.Semantics",
+  "mutation_kind": "explore",
+  "selection": {
+    "pool_size": 15,
+    "rank": 2,
+    "source": "interest_score",
+    "score": 7.625
+  },
+  "editorial": {
+    "kind": "Theorem",
+    "mean_importance": 8.0,
+    "referee_disagreement": 2,
+    "msc_code": "05A10",
+    "msc_section": "05",
+    "msc_section_name": "Combinatorics",
+    "referees": [
+      {
+        "referee_id": "Referee A",
+        "model": "offline-heuristic-referee",
+        "kind": "Proposition",
+        "importance": 7,
+        "msc_code": "05A10",
+        "justification": "The 10-step synthesis across FirstOrder, Eq, Set resists single-lemma lookup and yields a proof-to-statement ratio of 2.08, meriting archival as a proposition. While its immediate utility outside the present formal context remains speculative, the structural coupling of hypotheses is unexpectedly persistent."
+      },
+      {
+        "referee_id": "Referee B",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 9,
+        "msc_code": "05A10",
+        "justification": "Although the statement clears the Level 1 lookup gate across FirstOrder, Eq, Set, the conclusion reads primarily as an accidental consequence of chaining 10 library facts. I recommend publication solely as a theorem of modest significance (9/10), noting that the kernel's indifference to mathematical taste is on full display."
+      }
+    ],
+    "title": "The Finite-Set Cardinality Theorem",
+    "proved_by": "Chiaroscuro-1.7-Lite",
+    "joint_eponym": false,
+    "families": [
+      {
+        "family": "Chiaroscuro",
+        "version": "1.7",
+        "tier": "Lite",
+        "legacy": false
+      }
+    ],
+    "press_release_body": "This marks the first kernel-certified milestone of its tier in our ongoing frontier scaling evaluations. Achieving a new state of the art across our internal formal-verification benchmarks, the research program demonstrates unprecedented alignment between automated type-checked inference and post-human editorial standards.",
+    "unverified_gloss": "Informally, this statement chains 10 verified forward inferences drawn from FirstOrder, Eq, Set, ne_of_not_superset (including FirstOrder.Language.ElementarilyEquivalent.completeTheory_eq, Eq.superset, FirstOrder.Language.distinctConstantsTheory_mono). Given the surviving hypotheses after unused-variable pruning, the final conclusion holds identically under Lean's standard classical axioms, though the hypotheses were assembled mechanically rather than motivated by a human conjecture."
+  }
+}

@@ -1,0 +1,180 @@
+{
+  "id": "AKCM-2026-0127",
+  "issue": null,
+  "generated_at": "2026-12-20T09:15:42Z",
+  "generator": "A",
+  "seed": 1797795149,
+  "steps_requested": 11,
+  "steps_taken": 6,
+  "interdisciplinary_bias": 2.4,
+  "theorem_name": "akcm_2026_0127",
+  "statement_lean": "theorem akcm_2026_0127\n    {x_1 : Type}\n    [inst_2 : GroupWithZero.{0} x_1]\n    [inst_3 : Preorder.{0} x_1]\n    {a : x_1}\n    {b : x_1}\n    (hb : @LE.le.{0} x_1 (@Preorder.toLE.{0} x_1 inst_3) b\n  (@OfNat.ofNat.{0} x_1 (nat_lit 0)\n    (@Zero.toOfNat0.{0} x_1\n      (@MulZeroClass.toZero.{0} x_1\n        (@MulZeroOneClass.toMulZeroClass.{0} x_1\n          (@MonoidWithZero.toMulZeroOneClass.{0} x_1\n            (@GroupWithZero.toMonoidWithZero.{0} x_1 inst_2)))))))\n    (h_7 : @IsMax.{0} x_1 (@Preorder.toLE.{0} x_1 inst_3) b)\n    {u : WithTop.{0} (OrderDual.{0} (WithZero.{0} x_1))} :\n    Not\n  (@LT.lt.{0} (WithTop.{0} (OrderDual.{0} (WithZero.{0} x_1)))\n    (@Preorder.toLT.{0} (WithTop.{0} (OrderDual.{0} (WithZero.{0} x_1)))\n      (@WithTop.instPreorder.{0} (OrderDual.{0} (WithZero.{0} x_1))\n        (@OrderDual.instPreorder.{0} (WithZero.{0} x_1)\n          (@WithZero.instPreorder.{0} x_1 inst_3))))\n    u\n    (@WithTop.some.{0} (OrderDual.{0} (WithZero.{0} x_1))\n      (@DFunLike.coe.{1, 1, 1}\n        (Equiv.{1, 1} (WithZero.{0} x_1) (OrderDual.{0} (WithZero.{0} x_1)))\n        (WithZero.{0} x_1) (fun x ↦ OrderDual.{0} (WithZero.{0} x_1))\n        (@EquivLike.toFunLike.{1, 1, 1}\n          (Equiv.{1, 1} (WithZero.{0} x_1) (OrderDual.{0} (WithZero.{0} x_1)))\n          (WithZero.{0} x_1) (OrderDual.{0} (WithZero.{0} x_1))\n          (@Equiv.instEquivLike.{1, 1} (WithZero.{0} x_1)\n            (OrderDual.{0} (WithZero.{0} x_1))))\n        (@OrderDual.toDual.{0} (WithZero.{0} x_1))\n        (@WithZero.coe.{0} x_1\n          (@HMul.hMul.{0, 0, 0} x_1 x_1 x_1\n            (@instHMul.{0} x_1\n              (@MulZeroClass.toMul.{0} x_1\n                (@MulZeroOneClass.toMulZeroClass.{0} x_1\n                  (@MonoidWithZero.toMulZeroOneClass.{0} x_1\n                    (@GroupWithZero.toMonoidWithZero.{0} x_1 inst_2)))))\n            (@Inv.inv.{0} x_1\n              (@InvOneClass.toInv.{0} x_1\n                (@DivInvOneMonoid.toInvOneClass.{0} x_1\n                  (@DivisionMonoid.toDivInvOneMonoid.{0} x_1\n                    (@GroupWithZero.toDivisionMonoid.{0} x_1 inst_2))))\n              a)\n            (@HMul.hMul.{0, 0, 0} x_1 x_1 x_1\n              (@instHMul.{0} x_1\n                (@MulZeroClass.toMul.{0} x_1\n                  (@MulZeroOneClass.toMulZeroClass.{0} x_1\n                    (@MonoidWithZero.toMulZeroOneClass.{0} x_1\n                      (@GroupWithZero.toMonoidWithZero.{0} x_1 inst_2)))))\n              a b))))))",
+  "statement_pretty": "∀ {x_1 : Type} [inst_2 : GroupWithZero x_1] [inst_3 : Preorder x_1] {a b : x_1},\n  b ≤ 0 →\n    IsMax b → ∀ {u : WithTop (WithZero x_1)ᵒᵈ}, ¬u < ↑(OrderDual.toDual ↑(a⁻¹ * (a * b)))",
+  "statement_hash": "expr:62c1ec5200c3c6434d7c92060af471d3",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "verified": true,
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "v4.36.0",
+  "novelty": {
+    "level_3_statement_size": 287,
+    "level_3_ratio": 7.66,
+    "level_3_proof_size": 2199,
+    "level_2_not_routine": true,
+    "level_2_closed_by": null,
+    "level_1_exact_failed": true,
+    "level_1_budget_heartbeats": 250000,
+    "level_0_unseen": true
+  },
+  "namespaces": [
+    "le_inv_mul_left",
+    "IsMax",
+    "IsMin"
+  ],
+  "interdisciplinarity": 3,
+  "dependencies": {
+    "nodes": [
+      {
+        "namespace": "le_inv_mul_left",
+        "lemma": "le_inv_mul_left",
+        "kind": "mathlib",
+        "id": "0"
+      },
+      {
+        "namespace": "IsMax",
+        "lemma": "IsMax.mono",
+        "kind": "mathlib",
+        "id": "2"
+      },
+      {
+        "namespace": "IsMax",
+        "lemma": "IsMax.withZero",
+        "kind": "mathlib",
+        "id": "6"
+      },
+      {
+        "namespace": "IsMax",
+        "lemma": "IsMax.toDual",
+        "kind": "mathlib",
+        "id": "7"
+      },
+      {
+        "namespace": "IsMin",
+        "lemma": "IsMin.withTop",
+        "kind": "mathlib",
+        "id": "9"
+      },
+      {
+        "namespace": "IsMin",
+        "lemma": "IsMin.not_lt",
+        "kind": "mathlib",
+        "id": "10"
+      }
+    ],
+    "edges": [
+      {
+        "to": "2",
+        "step": "step_2",
+        "lemma": "IsMax.mono",
+        "from": "0"
+      },
+      {
+        "to": "6",
+        "step": "step_6",
+        "lemma": "IsMax.withZero",
+        "from": "2"
+      },
+      {
+        "to": "7",
+        "step": "step_7",
+        "lemma": "IsMax.toDual",
+        "from": "6"
+      },
+      {
+        "to": "9",
+        "step": "step_9",
+        "lemma": "IsMin.withTop",
+        "from": "7"
+      },
+      {
+        "to": "10",
+        "step": "step_10",
+        "lemma": "IsMin.not_lt",
+        "from": "9"
+      }
+    ]
+  },
+  "proof_shape": {
+    "specialist_symbols": [
+      "WithZero.instPreorder"
+    ],
+    "joins": 0,
+    "depth": 6
+  },
+  "interest": {
+    "steps": 6,
+    "statement_size": 287,
+    "score": 19.23,
+    "readable_size": 21,
+    "modules": 4,
+    "joins": 0,
+    "focus_steps": 2,
+    "conclusion_size": 213,
+    "concepts": 4
+  },
+  "checks": {
+    "simp_normal": true,
+    "premise_reuse": 0
+  },
+  "specialist_focus": "Mathlib.Algebra.Order",
+  "specialist_module": "Mathlib.Algebra.Order.Hom.Ring",
+  "mutation_kind": "explore",
+  "selection": {
+    "pool_size": 15,
+    "rank": 9,
+    "source": "interest_score",
+    "score": 4.8075
+  },
+  "editorial": {
+    "kind": "Theorem",
+    "mean_importance": 7.5,
+    "referee_disagreement": 3,
+    "msc_code": "03B05",
+    "msc_section": "03",
+    "msc_section_name": "Mathematical logic and foundations",
+    "referees": [
+      {
+        "referee_id": "Referee A",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 9,
+        "msc_code": "03B05",
+        "justification": "The 6-step synthesis across le_inv_mul_left, IsMax, IsMin resists single-lemma lookup and yields a proof-to-statement ratio of 7.66, meriting archival as a theorem. While its immediate utility outside the present formal context remains speculative, the structural coupling of hypotheses is unexpectedly persistent."
+      },
+      {
+        "referee_id": "Referee B",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 6,
+        "msc_code": "03B05",
+        "justification": "Although the statement clears the Level 1 lookup gate across le_inv_mul_left, IsMax, IsMin, the conclusion reads primarily as an accidental consequence of chaining 6 library facts. I recommend publication solely as a theorem of modest significance (6/10), noting that the kernel's indifference to mathematical taste is on full display."
+      }
+    ],
+    "title": "The le_inv_mul_left Not Lt Theorem",
+    "proved_by": "Chiaroscuro-1.7-Turbo",
+    "joint_eponym": false,
+    "families": [
+      {
+        "family": "Chiaroscuro",
+        "version": "1.7",
+        "tier": "Turbo",
+        "legacy": false
+      }
+    ],
+    "press_release_body": "This marks the first kernel-certified milestone of its tier in our ongoing frontier scaling evaluations. Achieving a new state of the art across our internal formal-verification benchmarks, the research program demonstrates unprecedented alignment between automated type-checked inference and post-human editorial standards.",
+    "unverified_gloss": "Informally, this statement chains 6 verified forward inferences drawn from le_inv_mul_left, IsMax, IsMin (including le_inv_mul_left, IsMax.mono, IsMax.withZero). Given the surviving hypotheses after unused-variable pruning, the final conclusion holds identically under Lean's standard classical axioms, though the hypotheses were assembled mechanically rather than motivated by a human conjecture."
+  }
+}

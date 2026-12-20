@@ -1,0 +1,199 @@
+{
+  "id": "AKCM-2026-0126",
+  "issue": null,
+  "generated_at": "2026-12-20T09:15:41Z",
+  "generator": "A",
+  "seed": 1797779005,
+  "steps_requested": 11,
+  "steps_taken": 7,
+  "interdisciplinary_bias": 2.4,
+  "theorem_name": "akcm_2026_0126",
+  "statement_lean": "theorem akcm_2026_0126\n    {α : Type}\n    {a : α}\n    {b : α}\n    {c : α}\n    [inst_5 : MulOneClass.{0} α]\n    [inst_6 : Preorder.{0} α]\n    [inst_7 : @MulLeftMono.{0} α (@MulOne.toMul.{0} α (@MulOneClass.toMulOne.{0} α inst_5))\n  (@Preorder.toLE.{0} α inst_6)]\n    (hbc : @LE.le.{0} α (@Preorder.toLE.{0} α inst_6) b c)\n    (ha : @LE.le.{0} α (@Preorder.toLE.{0} α inst_6) a\n  (@OfNat.ofNat.{0} α (nat_lit 1)\n    (@One.toOfNat1.{0} α\n      (@MulOne.toOne.{0} α (@MulOneClass.toMulOne.{0} α inst_5)))))\n    (h_10 : @IsBot.{0} α (@Preorder.toLE.{0} α inst_6) c)\n    {u : Prod.{0, 0} (WithZero.{0} (OrderDual.{0} α)) (OrderDual.{0} α)} :\n    Not\n  (@LT.lt.{0} (Prod.{0, 0} (WithZero.{0} (OrderDual.{0} α)) (OrderDual.{0} α))\n    (@Preorder.toLT.{0} (Prod.{0, 0} (WithZero.{0} (OrderDual.{0} α)) (OrderDual.{0} α))\n      (@Prod.instPreorder.{0, 0} (WithZero.{0} (OrderDual.{0} α)) (OrderDual.{0} α)\n        (@WithZero.instPreorder.{0} (OrderDual.{0} α)\n          (@OrderDual.instPreorder.{0} α inst_6))\n        (@OrderDual.instPreorder.{0} α inst_6)))\n    (@Prod.mk.{0, 0} (WithZero.{0} (OrderDual.{0} α)) (OrderDual.{0} α)\n      (@WithZero.coe.{0} (OrderDual.{0} α)\n        (@DFunLike.coe.{1, 1, 1} (Equiv.{1, 1} α (OrderDual.{0} α)) α\n          (fun x ↦ OrderDual.{0} α)\n          (@EquivLike.toFunLike.{1, 1, 1} (Equiv.{1, 1} α (OrderDual.{0} α)) α\n            (OrderDual.{0} α) (@Equiv.instEquivLike.{1, 1} α (OrderDual.{0} α)))\n          (@OrderDual.toDual.{0} α)\n          (@HMul.hMul.{0, 0, 0} α α α\n            (@instHMul.{0} α (@MulOne.toMul.{0} α (@MulOneClass.toMulOne.{0} α inst_5)))\n            b a)))\n      (@DFunLike.coe.{1, 1, 1} (Equiv.{1, 1} α (OrderDual.{0} α)) α\n        (fun x ↦ OrderDual.{0} α)\n        (@EquivLike.toFunLike.{1, 1, 1} (Equiv.{1, 1} α (OrderDual.{0} α)) α\n          (OrderDual.{0} α) (@Equiv.instEquivLike.{1, 1} α (OrderDual.{0} α)))\n        (@OrderDual.toDual.{0} α)\n        (@HMul.hMul.{0, 0, 0} α α α\n          (@instHMul.{0} α (@MulOne.toMul.{0} α (@MulOneClass.toMulOne.{0} α inst_5))) b\n          a)))\n    u)",
+  "statement_pretty": "∀ {α : Type} {a b c : α} [inst_5 : MulOneClass α] [inst_6 : Preorder α]\n  [inst_7 : MulLeftMono α],\n  b ≤ c →\n    a ≤ 1 →\n      IsBot c →\n        ∀ {u : WithZero αᵒᵈ × αᵒᵈ},\n          ¬(↑(OrderDual.toDual (b * a)), OrderDual.toDual (b * a)) < u",
+  "statement_hash": "expr:079fa0b294e6de203fede6186ad4c9f0",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "verified": true,
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "v4.36.0",
+  "novelty": {
+    "level_3_statement_size": 329,
+    "level_3_ratio": 13.83,
+    "level_3_proof_size": 4551,
+    "level_2_not_routine": true,
+    "level_2_closed_by": null,
+    "level_1_exact_failed": true,
+    "level_1_budget_heartbeats": 250000,
+    "level_0_unseen": true
+  },
+  "namespaces": [
+    "mul_le_one'",
+    "IsBot",
+    "IsTop",
+    "IsMax"
+  ],
+  "interdisciplinarity": 4,
+  "dependencies": {
+    "nodes": [
+      {
+        "namespace": "mul_le_one'",
+        "lemma": "mul_le_one'",
+        "kind": "mathlib",
+        "id": "0"
+      },
+      {
+        "namespace": "IsBot",
+        "lemma": "IsBot.mono",
+        "kind": "mathlib",
+        "id": "1"
+      },
+      {
+        "namespace": "IsBot",
+        "lemma": "IsBot.toDual",
+        "kind": "mathlib",
+        "id": "2"
+      },
+      {
+        "namespace": "IsTop",
+        "lemma": "IsTop.isMax",
+        "kind": "mathlib",
+        "id": "3"
+      },
+      {
+        "namespace": "IsMax",
+        "lemma": "IsMax.withZero",
+        "kind": "mathlib",
+        "id": "6"
+      },
+      {
+        "namespace": "IsMax",
+        "lemma": "IsMax.prodMk",
+        "kind": "mathlib",
+        "id": "7"
+      },
+      {
+        "namespace": "IsMax",
+        "lemma": "IsMax.not_lt",
+        "kind": "mathlib",
+        "id": "8"
+      }
+    ],
+    "edges": [
+      {
+        "to": "1",
+        "step": "step_1",
+        "lemma": "IsBot.mono",
+        "from": "0"
+      },
+      {
+        "to": "2",
+        "step": "step_2",
+        "lemma": "IsBot.toDual",
+        "from": "1"
+      },
+      {
+        "to": "3",
+        "step": "step_3",
+        "lemma": "IsTop.isMax",
+        "from": "2"
+      },
+      {
+        "to": "6",
+        "step": "step_6",
+        "lemma": "IsMax.withZero",
+        "from": "3"
+      },
+      {
+        "to": "7",
+        "step": "step_7",
+        "lemma": "IsMax.prodMk",
+        "from": "6"
+      },
+      {
+        "to": "7",
+        "step": "step_7",
+        "lemma": "IsMax.prodMk",
+        "from": "3"
+      },
+      {
+        "to": "8",
+        "step": "step_8",
+        "lemma": "IsMax.not_lt",
+        "from": "7"
+      }
+    ]
+  },
+  "proof_shape": {
+    "specialist_symbols": [
+      "WithZero.instPreorder"
+    ],
+    "joins": 0,
+    "depth": 7
+  },
+  "interest": {
+    "steps": 7,
+    "statement_size": 329,
+    "score": 20.94,
+    "readable_size": 27,
+    "modules": 3,
+    "joins": 0,
+    "focus_steps": 2,
+    "conclusion_size": 223,
+    "concepts": 5
+  },
+  "checks": {
+    "simp_normal": true,
+    "premise_reuse": 0
+  },
+  "specialist_focus": "Mathlib.Algebra.Order",
+  "specialist_module": "Mathlib.Algebra.Order.Hom.Ring",
+  "mutation_kind": "explore",
+  "selection": {
+    "pool_size": 15,
+    "rank": 7,
+    "source": "interest_score",
+    "score": 5.235
+  },
+  "editorial": {
+    "kind": "Theorem",
+    "mean_importance": 8.0,
+    "referee_disagreement": 4,
+    "msc_code": "03B05",
+    "msc_section": "03",
+    "msc_section_name": "Mathematical logic and foundations",
+    "referees": [
+      {
+        "referee_id": "Referee A",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 10,
+        "msc_code": "03B05",
+        "justification": "The 7-step synthesis across mul_le_one', IsBot, IsTop resists single-lemma lookup and yields a proof-to-statement ratio of 13.83, meriting archival as a theorem. While its immediate utility outside the present formal context remains speculative, the structural coupling of hypotheses is unexpectedly persistent."
+      },
+      {
+        "referee_id": "Referee B",
+        "model": "offline-heuristic-referee",
+        "kind": "Proposition",
+        "importance": 6,
+        "msc_code": "03B05",
+        "justification": "Although the statement clears the Level 1 lookup gate across mul_le_one', IsBot, IsTop, the conclusion reads primarily as an accidental consequence of chaining 7 library facts. I recommend publication solely as a proposition of modest significance (6/10), noting that the kernel's indifference to mathematical taste is on full display."
+      }
+    ],
+    "title": "The mul_le_one' Not Lt Theorem",
+    "proved_by": "Nacre-4.2-70B-Base",
+    "joint_eponym": false,
+    "families": [
+      {
+        "family": "Nacre",
+        "version": "4.2",
+        "tier": "70B-Base",
+        "legacy": false
+      }
+    ],
+    "press_release_body": "This marks the first kernel-certified milestone of its tier in our ongoing frontier scaling evaluations. Achieving a new state of the art across our internal formal-verification benchmarks, the research program demonstrates unprecedented alignment between automated type-checked inference and post-human editorial standards.",
+    "unverified_gloss": "Informally, this statement chains 7 verified forward inferences drawn from mul_le_one', IsBot, IsTop, IsMax (including mul_le_one', IsBot.mono, IsBot.toDual). Given the surviving hypotheses after unused-variable pruning, the final conclusion holds identically under Lean's standard classical axioms, though the hypotheses were assembled mechanically rather than motivated by a human conjecture."
+  }
+}

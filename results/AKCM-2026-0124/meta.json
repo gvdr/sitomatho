@@ -1,0 +1,206 @@
+{
+  "id": "AKCM-2026-0124",
+  "issue": null,
+  "generated_at": "2026-12-20T09:15:37Z",
+  "generator": "A",
+  "seed": 1797796289,
+  "steps_requested": 11,
+  "steps_taken": 8,
+  "interdisciplinary_bias": 3.6,
+  "theorem_name": "akcm_2026_0124",
+  "statement_lean": "theorem akcm_2026_0124\n    {α : Type}\n    {mα : MeasurableSpace.{0} α}\n    {μ : @MeasureTheory.Measure.{0} α mα}\n    {ν : @MeasureTheory.Measure.{0} α mα}\n    [inst_5 : @MeasureTheory.IsFiniteMeasure.{0} α mα μ]\n    [inst_6 : @MeasureTheory.IsFiniteMeasure.{0} α mα ν]\n    (h : @MeasureTheory.Measure.AbsolutelyContinuous.{0} α mα μ ν)\n    {u : Real}\n    (h_9 : @IsCoprime.{0} Real Real.instCommSemiring u\n  (@MeasureTheory.integral.{0, 0} α Real Real.normedAddCommGroup\n    (@InnerProductSpace.toNormedSpace.{0, 0} Real Real Real.instRCLike\n      (@NormedAddCommGroup.toSeminormedAddCommGroup.{0} Real\n        Real.normedAddCommGroup)\n      (@RCLike.toInnerProductSpaceReal.{0} Real Real.instRCLike))\n    mα ν fun x ↦\n    InformationTheory.klFun (@MeasureTheory.Measure.rnDeriv.{0} α mα μ ν x).toReal))\n    (h_10 : @Dvd.dvd.{0} Real\n  (@semigroupDvd.{0} Real\n    (@SemigroupWithZero.toSemigroup.{0} Real\n      (@NonUnitalSemiring.toSemigroupWithZero.{0} Real\n        (@NonUnitalCommSemiring.toNonUnitalSemiring.{0} Real\n          (@CommSemiring.toNonUnitalCommSemiring.{0} Real Real.instCommSemiring)))))\n  u (@InformationTheory.klDiv.{0} α mα μ ν).toReal)\n    (h_11 : @Monotone.{0, 0} Real Real\n  (@PartialOrder.toPreorder.{0} Real\n    (@SemilatticeInf.toPartialOrder.{0} Real\n      (@Lattice.toSemilatticeInf.{0} Real\n        (@DistribLattice.toLattice.{0} Real\n          (@instDistribLatticeOfLinearOrder.{0} Real Real.linearOrder)))))\n  (@PartialOrder.toPreorder.{0} Real\n    (@SemilatticeInf.toPartialOrder.{0} Real\n      (@Lattice.toSemilatticeInf.{0} Real\n        (@DistribLattice.toLattice.{0} Real\n          (@instDistribLatticeOfLinearOrder.{0} Real Real.linearOrder)))))\n  InformationTheory.klFun) :\n    @LE.le.{0} Real Real.instLE\n  (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))\n  (InformationTheory.klFun (Real.log u))",
+  "statement_pretty": "∀ {α : Type} {mα : MeasurableSpace α} {μ ν : MeasureTheory.Measure α}\n  [inst_5 : MeasureTheory.IsFiniteMeasure μ] [inst_6 : MeasureTheory.IsFiniteMeasure ν],\n  μ.AbsolutelyContinuous ν →\n    ∀ {u : ℝ},\n      IsCoprime u (∫ (x : α), InformationTheory.klFun (μ.rnDeriv ν x).toReal ∂ν) →\n        u ∣ (InformationTheory.klDiv μ ν).toReal →\n          Monotone InformationTheory.klFun → 0 ≤ InformationTheory.klFun (Real.log u)",
+  "statement_hash": "expr:1798a90409c7250f272eb05854944dbf",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "verified": true,
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "v4.36.0",
+  "novelty": {
+    "level_3_statement_size": 219,
+    "level_3_ratio": 5.99,
+    "level_3_proof_size": 1311,
+    "level_2_not_routine": true,
+    "level_2_closed_by": null,
+    "level_1_exact_failed": true,
+    "level_1_budget_heartbeats": 250000,
+    "level_0_unseen": true
+  },
+  "namespaces": [
+    "InformationTheory",
+    "dvd_of_eq",
+    "IsCoprime",
+    "IsUnit",
+    "HasDerivAt"
+  ],
+  "interdisciplinarity": 5,
+  "dependencies": {
+    "nodes": [
+      {
+        "namespace": "InformationTheory",
+        "lemma": "InformationTheory.toReal_klDiv_eq_integral_klFun",
+        "kind": "mathlib",
+        "id": "0"
+      },
+      {
+        "namespace": "dvd_of_eq",
+        "lemma": "dvd_of_eq",
+        "kind": "mathlib",
+        "id": "1"
+      },
+      {
+        "namespace": "IsCoprime",
+        "lemma": "IsCoprime.of_isCoprime_of_dvd_right",
+        "kind": "mathlib",
+        "id": "3"
+      },
+      {
+        "namespace": "IsCoprime",
+        "lemma": "IsCoprime.isUnit_of_dvd",
+        "kind": "mathlib",
+        "id": "4"
+      },
+      {
+        "namespace": "IsUnit",
+        "lemma": "IsUnit.ne_zero",
+        "kind": "mathlib",
+        "id": "5"
+      },
+      {
+        "namespace": "InformationTheory",
+        "lemma": "InformationTheory.hasDerivAt_klFun",
+        "kind": "mathlib",
+        "id": "6"
+      },
+      {
+        "namespace": "HasDerivAt",
+        "lemma": "HasDerivAt.nonneg_of_monotone",
+        "kind": "mathlib",
+        "id": "8"
+      },
+      {
+        "namespace": "InformationTheory",
+        "lemma": "InformationTheory.klFun_nonneg",
+        "kind": "mathlib",
+        "id": "10"
+      }
+    ],
+    "edges": [
+      {
+        "to": "1",
+        "step": "step_1",
+        "lemma": "dvd_of_eq",
+        "from": "0"
+      },
+      {
+        "to": "3",
+        "step": "step_3",
+        "lemma": "IsCoprime.of_isCoprime_of_dvd_right",
+        "from": "1"
+      },
+      {
+        "to": "4",
+        "step": "step_4",
+        "lemma": "IsCoprime.isUnit_of_dvd",
+        "from": "3"
+      },
+      {
+        "to": "5",
+        "step": "step_5",
+        "lemma": "IsUnit.ne_zero",
+        "from": "4"
+      },
+      {
+        "to": "6",
+        "step": "step_6",
+        "lemma": "InformationTheory.hasDerivAt_klFun",
+        "from": "5"
+      },
+      {
+        "to": "8",
+        "step": "step_8",
+        "lemma": "HasDerivAt.nonneg_of_monotone",
+        "from": "6"
+      },
+      {
+        "to": "10",
+        "step": "step_10",
+        "lemma": "InformationTheory.klFun_nonneg",
+        "from": "8"
+      }
+    ]
+  },
+  "proof_shape": {
+    "specialist_symbols": [
+      "InformationTheory.klFun"
+    ],
+    "joins": 0,
+    "depth": 8
+  },
+  "interest": {
+    "steps": 8,
+    "statement_size": 219,
+    "score": 28.3,
+    "readable_size": 32,
+    "modules": 6,
+    "joins": 0,
+    "focus_steps": 3,
+    "conclusion_size": 23,
+    "concepts": 7
+  },
+  "checks": {
+    "simp_normal": true,
+    "premise_reuse": 0
+  },
+  "specialist_focus": "Mathlib.InformationTheory.KullbackLeibler",
+  "specialist_module": "Mathlib.InformationTheory.KullbackLeibler.Basic",
+  "mutation_kind": "explore",
+  "selection": {
+    "pool_size": 15,
+    "rank": 3,
+    "source": "interest_score",
+    "score": 7.075
+  },
+  "editorial": {
+    "kind": "Theorem",
+    "mean_importance": 7.5,
+    "referee_disagreement": 1,
+    "msc_code": "11A41",
+    "msc_section": "11",
+    "msc_section_name": "Number theory",
+    "referees": [
+      {
+        "referee_id": "Referee A",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 8,
+        "msc_code": "11A41",
+        "justification": "The 8-step synthesis across InformationTheory, dvd_of_eq, IsCoprime resists single-lemma lookup and yields a proof-to-statement ratio of 5.99, meriting archival as a theorem. While its immediate utility outside the present formal context remains speculative, the structural coupling of hypotheses is unexpectedly persistent."
+      },
+      {
+        "referee_id": "Referee B",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 7,
+        "msc_code": "11A41",
+        "justification": "Although the statement clears the Level 1 lookup gate across InformationTheory, dvd_of_eq, IsCoprime, the conclusion reads primarily as an accidental consequence of chaining 8 library facts. I recommend publication solely as a theorem of modest significance (7/10), noting that the kernel's indifference to mathematical taste is on full display."
+      }
+    ],
+    "title": "The Composed Monotonicity Theorem",
+    "proved_by": "Albatross-3.4-Max",
+    "joint_eponym": false,
+    "families": [
+      {
+        "family": "Albatross",
+        "version": "3.4",
+        "tier": "Max",
+        "legacy": false
+      }
+    ],
+    "press_release_body": "This marks the first kernel-certified milestone of its tier in our ongoing frontier scaling evaluations. Achieving a new state of the art across our internal formal-verification benchmarks, the research program demonstrates unprecedented alignment between automated type-checked inference and post-human editorial standards.",
+    "unverified_gloss": "Informally, this statement chains 8 verified forward inferences drawn from InformationTheory, dvd_of_eq, IsCoprime, IsUnit (including InformationTheory.toReal_klDiv_eq_integral_klFun, dvd_of_eq, IsCoprime.of_isCoprime_of_dvd_right). Given the surviving hypotheses after unused-variable pruning, the final conclusion holds identically under Lean's standard classical axioms, though the hypotheses were assembled mechanically rather than motivated by a human conjecture."
+  }
+}
