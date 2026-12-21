@@ -1,0 +1,211 @@
+{
+  "id": "AKCM-2026-0129",
+  "issue": null,
+  "generated_at": "2026-12-21T10:21:39Z",
+  "generator": "A",
+  "seed": 1797849124,
+  "steps_requested": 14,
+  "steps_taken": 8,
+  "interdisciplinary_bias": 3.4,
+  "theorem_name": "akcm_2026_0129",
+  "statement_lean": "theorem akcm_2026_0129\n    {R : Type}\n    (A : Type)\n    [inst_3 : CommSemiring.{0} R]\n    [inst_4 : AddCommMonoid.{0} A]\n    [inst_5 : @Module.{0, 0} R A (@CommSemiring.toSemiring.{0} R inst_3) inst_4]\n    [inst_6 : @Coalgebra.{0, 0} R A inst_3 inst_4 inst_5]\n    (f : @CoalgHom.{0, 0, 0} R A R inst_3 inst_4 inst_5\n  (@Semiring.toAddCommMonoid.{0} R (@CommSemiring.toSemiring.{0} R inst_3))\n  (@Semiring.toModule.{0} R (@CommSemiring.toSemiring.{0} R inst_3))\n  (@Coalgebra.toCoalgebraStruct.{0, 0} R A inst_3 inst_4 inst_5 inst_6)\n  (@Coalgebra.toCoalgebraStruct.{0, 0} R R inst_3\n    (@Semiring.toAddCommMonoid.{0} R (@CommSemiring.toSemiring.{0} R inst_3))\n    (@Semiring.toModule.{0} R (@CommSemiring.toSemiring.{0} R inst_3))\n    (@CommSemiring.toCoalgebra.{0} R inst_3)))\n    (g : @CoalgHom.{0, 0, 0} R A R inst_3 inst_4 inst_5\n  (@Semiring.toAddCommMonoid.{0} R (@CommSemiring.toSemiring.{0} R inst_3))\n  (@Semiring.toModule.{0} R (@CommSemiring.toSemiring.{0} R inst_3))\n  (@Coalgebra.toCoalgebraStruct.{0, 0} R A inst_3 inst_4 inst_5 inst_6)\n  (@Coalgebra.toCoalgebraStruct.{0, 0} R R inst_3\n    (@Semiring.toAddCommMonoid.{0} R (@CommSemiring.toSemiring.{0} R inst_3))\n    (@Semiring.toModule.{0} R (@CommSemiring.toSemiring.{0} R inst_3))\n    (@CommSemiring.toCoalgebra.{0} R inst_3)))\n    (u : A)\n    (h_10 : @IsRelPrime.{0} R\n  (@CommMonoid.toMonoid.{0} R (@CommSemiring.toCommMonoid.{0} R inst_3))\n  (@DFunLike.coe.{1, 1, 1}\n    (@CoalgHom.{0, 0, 0} R A R inst_3 inst_4 inst_5\n      (@Semiring.toAddCommMonoid.{0} R (@CommSemiring.toSemiring.{0} R inst_3))\n      (@Semiring.toModule.{0} R (@CommSemiring.toSemiring.{0} R inst_3))\n      (@Coalgebra.toCoalgebraStruct.{0, 0} R A inst_3 inst_4 inst_5 inst_6)\n      (@Coalgebra.toCoalgebraStruct.{0, 0} R R inst_3\n        (@Semiring.toAddCommMonoid.{0} R (@CommSemiring.toSemiring.{0} R inst_3))\n        (@Semiring.toModule.{0} R (@CommSemiring.toSemiring.{0} R inst_3))\n        (@CommSemiring.toCoalgebra.{0} R inst_3)))\n    A (fun x ↦ R)\n    (@CoalgHom.funLike.{0, 0, 0} R A R inst_3 inst_4 inst_5\n      (@Semiring.toAddCommMonoid.{0} R (@CommSemiring.toSemiring.{0} R inst_3))\n      (@Semiring.toModule.{0} R (@CommSemiring.toSemiring.{0} R inst_3))\n      (@Coalgebra.toCoalgebraStruct.{0, 0} R A inst_3 inst_4 inst_5 inst_6)\n      (@Coalgebra.toCoalgebraStruct.{0, 0} R R inst_3\n        (@Semiring.toAddCommMonoid.{0} R (@CommSemiring.toSemiring.{0} R inst_3))\n        (@Semiring.toModule.{0} R (@CommSemiring.toSemiring.{0} R inst_3))\n        (@CommSemiring.toCoalgebra.{0} R inst_3)))\n    f u)\n  (@DFunLike.coe.{1, 1, 1}\n    (@CoalgHom.{0, 0, 0} R A R inst_3 inst_4 inst_5\n      (@Semiring.toAddCommMonoid.{0} R (@CommSemiring.toSemiring.{0} R inst_3))\n      (@Semiring.toModule.{0} R (@CommSemiring.toSemiring.{0} R inst_3))\n      (@Coalgebra.toCoalgebraStruct.{0, 0} R A inst_3 inst_4 inst_5 inst_6)\n      (@Coalgebra.toCoalgebraStruct.{0, 0} R R inst_3\n        (@Semiring.toAddCommMonoid.{0} R (@CommSemiring.toSemiring.{0} R inst_3))\n        (@Semiring.toModule.{0} R (@CommSemiring.toSemiring.{0} R inst_3))\n        (@CommSemiring.toCoalgebra.{0} R inst_3)))\n    A (fun x ↦ R)\n    (@CoalgHom.funLike.{0, 0, 0} R A R inst_3 inst_4 inst_5\n      (@Semiring.toAddCommMonoid.{0} R (@CommSemiring.toSemiring.{0} R inst_3))\n      (@Semiring.toModule.{0} R (@CommSemiring.toSemiring.{0} R inst_3))\n      (@Coalgebra.toCoalgebraStruct.{0, 0} R A inst_3 inst_4 inst_5 inst_6)\n      (@Coalgebra.toCoalgebraStruct.{0, 0} R R inst_3\n        (@Semiring.toAddCommMonoid.{0} R (@CommSemiring.toSemiring.{0} R inst_3))\n        (@Semiring.toModule.{0} R (@CommSemiring.toSemiring.{0} R inst_3))\n        (@CommSemiring.toCoalgebra.{0} R inst_3)))\n    g u))\n    (v : R)\n    (h_12 : @Irreducible.{0} R\n  (@CommMonoid.toMonoid.{0} R (@CommSemiring.toCommMonoid.{0} R inst_3)) v) :\n    And\n  (@Ne.{1} R\n    (@DFunLike.coe.{1, 1, 1}\n      (@CoalgHom.{0, 0, 0} R A R inst_3 inst_4 inst_5\n        (@Semiring.toAddCommMonoid.{0} R (@CommSemiring.toSemiring.{0} R inst_3))\n        (@Semiring.toModule.{0} R (@CommSemiring.toSemiring.{0} R inst_3))\n        (@Coalgebra.toCoalgebraStruct.{0, 0} R A inst_3 inst_4 inst_5 inst_6)\n        (@Coalgebra.toCoalgebraStruct.{0, 0} R R inst_3\n          (@Semiring.toAddCommMonoid.{0} R (@CommSemiring.toSemiring.{0} R inst_3))\n          (@Semiring.toModule.{0} R (@CommSemiring.toSemiring.{0} R inst_3))\n          (@CommSemiring.toCoalgebra.{0} R inst_3)))\n      A (fun x ↦ R)\n      (@CoalgHom.funLike.{0, 0, 0} R A R inst_3 inst_4 inst_5\n        (@Semiring.toAddCommMonoid.{0} R (@CommSemiring.toSemiring.{0} R inst_3))\n        (@Semiring.toModule.{0} R (@CommSemiring.toSemiring.{0} R inst_3))\n        (@Coalgebra.toCoalgebraStruct.{0, 0} R A inst_3 inst_4 inst_5 inst_6)\n        (@Coalgebra.toCoalgebraStruct.{0, 0} R R inst_3\n          (@Semiring.toAddCommMonoid.{0} R (@CommSemiring.toSemiring.{0} R inst_3))\n          (@Semiring.toModule.{0} R (@CommSemiring.toSemiring.{0} R inst_3))\n          (@CommSemiring.toCoalgebra.{0} R inst_3)))\n      f u)\n    (@OfNat.ofNat.{0} R (nat_lit 0)\n      (@Zero.toOfNat0.{0} R\n        (@MulZeroClass.toZero.{0} R\n          (@instMulZeroClassOfSemiring.{0} R\n            (@CommSemiring.toSemiring.{0} R inst_3))))))\n  (@Ne.{1} R v\n    (@OfNat.ofNat.{0} R (nat_lit 0)\n      (@Zero.toOfNat0.{0} R\n        (@MulZeroClass.toZero.{0} R\n          (@instMulZeroClassOfSemiring.{0} R\n            (@CommSemiring.toSemiring.{0} R inst_3))))))",
+  "statement_pretty": "∀ {R : Type} (A : Type) [inst_3 : CommSemiring R] [inst_4 : AddCommMonoid A]\n  [inst_5 : Module R A] [inst_6 : Coalgebra R A] (f g : A →ₗc[R] R) (u : A),\n  IsRelPrime (f u) (g u) → ∀ (v : R), Irreducible v → f u ≠ 0 ∧ v ≠ 0",
+  "statement_hash": "expr:57fa1084ad75c049b502e3c2e86c6899",
+  "axioms": [
+    "propext",
+    "Quot.sound"
+  ],
+  "verified": true,
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "v4.36.0",
+  "novelty": {
+    "level_3_statement_size": 823,
+    "level_3_ratio": 12.3,
+    "level_3_proof_size": 10119,
+    "level_2_not_routine": true,
+    "level_2_closed_by": null,
+    "level_1_exact_failed": true,
+    "level_1_budget_heartbeats": 250000,
+    "level_0_unseen": true
+  },
+  "namespaces": [
+    "Coalgebra",
+    "CoalgHom",
+    "Eq",
+    "IsRelPrime",
+    "associated_unit_mul_right",
+    "Associated",
+    "Irreducible",
+    "ne_zero_and_ne_zero_of_mul"
+  ],
+  "interdisciplinarity": 8,
+  "dependencies": {
+    "nodes": [
+      {
+        "namespace": "Coalgebra",
+        "lemma": "Coalgebra.ext_to_ring",
+        "kind": "mathlib",
+        "id": "0"
+      },
+      {
+        "namespace": "CoalgHom",
+        "lemma": "CoalgHom.congr_fun",
+        "kind": "mathlib",
+        "id": "1"
+      },
+      {
+        "namespace": "Eq",
+        "lemma": "Eq.dvd",
+        "kind": "mathlib",
+        "id": "3"
+      },
+      {
+        "namespace": "IsRelPrime",
+        "lemma": "IsRelPrime.isUnit_of_dvd",
+        "kind": "mathlib",
+        "id": "4"
+      },
+      {
+        "namespace": "associated_unit_mul_right",
+        "lemma": "associated_unit_mul_right",
+        "kind": "mathlib",
+        "id": "5"
+      },
+      {
+        "namespace": "Associated",
+        "lemma": "Associated.irreducible",
+        "kind": "mathlib",
+        "id": "6"
+      },
+      {
+        "namespace": "Irreducible",
+        "lemma": "Irreducible.ne_zero",
+        "kind": "mathlib",
+        "id": "9"
+      },
+      {
+        "namespace": "ne_zero_and_ne_zero_of_mul",
+        "lemma": "ne_zero_and_ne_zero_of_mul",
+        "kind": "mathlib",
+        "id": "10"
+      }
+    ],
+    "edges": [
+      {
+        "to": "1",
+        "step": "step_1",
+        "lemma": "CoalgHom.congr_fun",
+        "from": "0"
+      },
+      {
+        "to": "3",
+        "step": "step_3",
+        "lemma": "Eq.dvd",
+        "from": "1"
+      },
+      {
+        "to": "4",
+        "step": "step_4",
+        "lemma": "IsRelPrime.isUnit_of_dvd",
+        "from": "3"
+      },
+      {
+        "to": "5",
+        "step": "step_5",
+        "lemma": "associated_unit_mul_right",
+        "from": "4"
+      },
+      {
+        "to": "6",
+        "step": "step_6",
+        "lemma": "Associated.irreducible",
+        "from": "5"
+      },
+      {
+        "to": "9",
+        "step": "step_9",
+        "lemma": "Irreducible.ne_zero",
+        "from": "6"
+      },
+      {
+        "to": "10",
+        "step": "step_10",
+        "lemma": "ne_zero_and_ne_zero_of_mul",
+        "from": "9"
+      }
+    ]
+  },
+  "proof_shape": {
+    "specialist_symbols": [
+      "Coalgebra.toCoalgebraStruct",
+      "CoalgHom",
+      "CommSemiring.toCoalgebra",
+      "CoalgHom.funLike"
+    ],
+    "joins": 0,
+    "depth": 8
+  },
+  "interest": {
+    "steps": 8,
+    "statement_size": 823,
+    "score": 27.2,
+    "readable_size": 38,
+    "modules": 6,
+    "joins": 0,
+    "focus_steps": 2,
+    "conclusion_size": 235,
+    "concepts": 7
+  },
+  "checks": {
+    "simp_normal": true,
+    "premise_reuse": 0
+  },
+  "specialist_focus": "Mathlib.RingTheory.Coalgebra",
+  "specialist_module": "Mathlib.RingTheory.Coalgebra.Hom",
+  "mutation_kind": "drift",
+  "selection": {
+    "pool_size": 8,
+    "rank": 2,
+    "source": "interest_score",
+    "score": 6.8
+  },
+  "editorial": {
+    "kind": "Theorem",
+    "mean_importance": 7.5,
+    "referee_disagreement": 3,
+    "msc_code": "11A41",
+    "msc_section": "11",
+    "msc_section_name": "Number theory",
+    "referees": [
+      {
+        "referee_id": "Referee A",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 9,
+        "msc_code": "11A41",
+        "justification": "The 8-step synthesis across Coalgebra, CoalgHom, Eq resists single-lemma lookup and yields a proof-to-statement ratio of 12.30, meriting archival as a theorem. While its immediate utility outside the present formal context remains speculative, the structural coupling of hypotheses is unexpectedly persistent."
+      },
+      {
+        "referee_id": "Referee B",
+        "model": "offline-heuristic-referee",
+        "kind": "Proposition",
+        "importance": 6,
+        "msc_code": "11A41",
+        "justification": "Although the statement clears the Level 1 lookup gate across Coalgebra, CoalgHom, Eq, the conclusion reads primarily as an accidental consequence of chaining 8 library facts. I recommend publication solely as a proposition of modest significance (6/10), noting that the kernel's indifference to mathematical taste is on full display."
+      }
+    ],
+    "title": "The Primality Persistence Theorem",
+    "proved_by": "Tephra-1.5-405B-preview-1123",
+    "joint_eponym": false,
+    "families": [
+      {
+        "family": "Tephra",
+        "version": "1.5",
+        "tier": "405B-preview-1123",
+        "legacy": false
+      }
+    ],
+    "press_release_body": "This marks the first kernel-certified milestone of its tier in our ongoing frontier scaling evaluations. Achieving a new state of the art across our internal formal-verification benchmarks, the research program demonstrates unprecedented alignment between automated type-checked inference and post-human editorial standards.",
+    "unverified_gloss": "Informally, this statement chains 8 verified forward inferences drawn from Coalgebra, CoalgHom, Eq, IsRelPrime (including Coalgebra.ext_to_ring, CoalgHom.congr_fun, Eq.dvd). Given the surviving hypotheses after unused-variable pruning, the final conclusion holds identically under Lean's standard classical axioms, though the hypotheses were assembled mechanically rather than motivated by a human conjecture."
+  }
+}

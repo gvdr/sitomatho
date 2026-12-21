@@ -1,0 +1,219 @@
+{
+  "id": "AKCM-2026-0130",
+  "issue": null,
+  "generated_at": "2026-12-21T10:21:41Z",
+  "generator": "A",
+  "seed": 1797858598,
+  "steps_requested": 12,
+  "steps_taken": 8,
+  "interdisciplinary_bias": 2.5,
+  "theorem_name": "akcm_2026_0130",
+  "statement_lean": "theorem akcm_2026_0130\n    {R : Type}\n    {S : Type}\n    [inst_3 : CommRing.{0} R]\n    [inst_4 : CommRing.{0} S]\n    {W' : WeierstrassCurve.Affine.{0} R}\n    {f : @RingHom.{0, 0} R S\n  (@Semiring.toNonAssocSemiring.{0} R\n    (@CommSemiring.toSemiring.{0} R (@CommRing.toCommSemiring.{0} R inst_3)))\n  (@Semiring.toNonAssocSemiring.{0} S\n    (@CommSemiring.toSemiring.{0} S (@CommRing.toCommSemiring.{0} S inst_4)))}\n    (hf : @Function.Injective.{1, 1} R S\n  (@DFunLike.coe.{1, 1, 1}\n    (@RingHom.{0, 0} R S\n      (@Semiring.toNonAssocSemiring.{0} R\n        (@CommSemiring.toSemiring.{0} R (@CommRing.toCommSemiring.{0} R inst_3)))\n      (@Semiring.toNonAssocSemiring.{0} S\n        (@CommSemiring.toSemiring.{0} S (@CommRing.toCommSemiring.{0} S inst_4))))\n    R (fun x ↦ S)\n    (@RingHom.instFunLike.{0, 0} R S\n      (@Semiring.toNonAssocSemiring.{0} R\n        (@CommSemiring.toSemiring.{0} R (@CommRing.toCommSemiring.{0} R inst_3)))\n      (@Semiring.toNonAssocSemiring.{0} S\n        (@CommSemiring.toSemiring.{0} S (@CommRing.toCommSemiring.{0} S inst_4))))\n    f))\n    (h_8 : @Irreducible.{0} ENat\n  (@CommMonoid.toMonoid.{0} ENat\n    (@CommSemiring.toCommMonoid.{0} ENat instCommSemiringENat))\n  (@Set.encard.{0}\n    (WeierstrassCurve.{0}\n      (@WeierstrassCurve.Affine.CoordinateRing.{0} S inst_4\n        (@WeierstrassCurve.Affine.map.{0, 0} R inst_3 W' S inst_4 f)))\n    (@Set.range.{0, 1}\n      (WeierstrassCurve.{0}\n        (@WeierstrassCurve.Affine.CoordinateRing.{0} S inst_4\n          (@WeierstrassCurve.Affine.map.{0, 0} R inst_3 W' S inst_4 f)))\n      (WeierstrassCurve.{0}\n        (@WeierstrassCurve.Affine.CoordinateRing.{0} R inst_3 W'))\n      fun W ↦\n      @WeierstrassCurve.map.{0, 0}\n        (@WeierstrassCurve.Affine.CoordinateRing.{0} R inst_3 W')\n        (@AdjoinRoot.instCommRing.{0}\n          (@Polynomial.{0} R\n            (@CommSemiring.toSemiring.{0} R\n              (@CommRing.toCommSemiring.{0} R inst_3)))\n          (@AddMonoidAlgebra.commRing.{0, 0} R Nat inst_3 Nat.instAddCommMonoid)\n          (@WeierstrassCurve.Affine.polynomial.{0} R inst_3 W'))\n        W\n        (@WeierstrassCurve.Affine.CoordinateRing.{0} S inst_4\n          (@WeierstrassCurve.Affine.map.{0, 0} R inst_3 W' S inst_4 f))\n        (@AdjoinRoot.instCommRing.{0}\n          (@Polynomial.{0} S\n            (@CommSemiring.toSemiring.{0} S\n              (@CommRing.toCommSemiring.{0} S inst_4)))\n          (@AddMonoidAlgebra.commRing.{0, 0} S Nat inst_4 Nat.instAddCommMonoid)\n          (@WeierstrassCurve.Affine.polynomial.{0} S inst_4\n            (@WeierstrassCurve.Affine.map.{0, 0} R inst_3 W' S inst_4 f)))\n        (@WeierstrassCurve.Affine.CoordinateRing.map.{0, 0} R S inst_3 inst_4 W'\n          f)))) :\n    @LE.le.{0} ENat (@Preorder.toLE.{0} ENat instPreorderENat)\n  (@SuccOrder.succ.{0} ENat instPreorderENat instSuccOrderENat\n    (@OfNat.ofNat.{0} ENat (nat_lit 0) (@Zero.toOfNat0.{0} ENat instZeroENat)))\n  (@emultiplicity.{0} Nat Nat.instMonoid\n    (@multiplicity.{0} ENat\n      (@CommMonoid.toMonoid.{0} ENat\n        (@CommSemiring.toCommMonoid.{0} ENat instCommSemiringENat))\n      (@Set.encard.{0}\n        (WeierstrassCurve.{0}\n          (@WeierstrassCurve.Affine.CoordinateRing.{0} S inst_4\n            (@WeierstrassCurve.Affine.map.{0, 0} R inst_3 W' S inst_4 f)))\n        (@Set.range.{0, 1}\n          (WeierstrassCurve.{0}\n            (@WeierstrassCurve.Affine.CoordinateRing.{0} S inst_4\n              (@WeierstrassCurve.Affine.map.{0, 0} R inst_3 W' S inst_4 f)))\n          (WeierstrassCurve.{0}\n            (@WeierstrassCurve.Affine.CoordinateRing.{0} R inst_3 W'))\n          fun W ↦\n          @WeierstrassCurve.map.{0, 0}\n            (@WeierstrassCurve.Affine.CoordinateRing.{0} R inst_3 W')\n            (@AdjoinRoot.instCommRing.{0}\n              (@Polynomial.{0} R\n                (@CommSemiring.toSemiring.{0} R\n                  (@CommRing.toCommSemiring.{0} R inst_3)))\n              (@AddMonoidAlgebra.commRing.{0, 0} R Nat inst_3 Nat.instAddCommMonoid)\n              (@WeierstrassCurve.Affine.polynomial.{0} R inst_3 W'))\n            W\n            (@WeierstrassCurve.Affine.CoordinateRing.{0} S inst_4\n              (@WeierstrassCurve.Affine.map.{0, 0} R inst_3 W' S inst_4 f))\n            (@AdjoinRoot.instCommRing.{0}\n              (@Polynomial.{0} S\n                (@CommSemiring.toSemiring.{0} S\n                  (@CommRing.toCommSemiring.{0} S inst_4)))\n              (@AddMonoidAlgebra.commRing.{0, 0} S Nat inst_4 Nat.instAddCommMonoid)\n              (@WeierstrassCurve.Affine.polynomial.{0} S inst_4\n                (@WeierstrassCurve.Affine.map.{0, 0} R inst_3 W' S inst_4 f)))\n            (@WeierstrassCurve.Affine.CoordinateRing.map.{0, 0} R S inst_3 inst_4 W'\n              f)))\n      (ENat.card.{0}\n        (WeierstrassCurve.{0}\n          (@WeierstrassCurve.Affine.CoordinateRing.{0} R inst_3 W'))))\n    (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1))))",
+  "statement_pretty": "∀ {R S : Type} [inst_3 : CommRing R] [inst_4 : CommRing S] {W' : WeierstrassCurve.Affine R}\n  {f : R →+* S},\n  Function.Injective ⇑f →\n    Irreducible\n        (Set.range fun W ↦ W.map (WeierstrassCurve.Affine.CoordinateRing.map W' f)).encard →\n      SuccOrder.succ 0 ≤\n        emultiplicity\n          (multiplicity\n            (Set.range fun W ↦\n                W.map (WeierstrassCurve.Affine.CoordinateRing.map W' f)).encard\n            (ENat.card (WeierstrassCurve W'.CoordinateRing)))\n          1",
+  "statement_hash": "expr:1998b1a7e02abc2bbbb7ac5090661adb",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "verified": true,
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "v4.36.0",
+  "novelty": {
+    "level_3_statement_size": 607,
+    "level_3_ratio": 9.82,
+    "level_3_proof_size": 5961,
+    "level_2_not_routine": true,
+    "level_2_closed_by": null,
+    "level_1_exact_failed": true,
+    "level_1_budget_heartbeats": 250000,
+    "level_0_unseen": true
+  },
+  "namespaces": [
+    "WeierstrassCurve",
+    "Function",
+    "Associated",
+    "Irreducible",
+    "dvd_of_eq",
+    "emultiplicity_pos_of_dvd",
+    "SuccOrder"
+  ],
+  "interdisciplinarity": 7,
+  "dependencies": {
+    "nodes": [
+      {
+        "namespace": "WeierstrassCurve",
+        "lemma": "WeierstrassCurve.Affine.CoordinateRing.map_injective",
+        "kind": "mathlib",
+        "id": "0"
+      },
+      {
+        "namespace": "WeierstrassCurve",
+        "lemma": "WeierstrassCurve.map_injective",
+        "kind": "mathlib",
+        "id": "1"
+      },
+      {
+        "namespace": "Function",
+        "lemma": "Function.Injective.encard_range",
+        "kind": "mathlib",
+        "id": "2"
+      },
+      {
+        "namespace": "Associated",
+        "lemma": "Associated.of_eq",
+        "kind": "mathlib",
+        "id": "7"
+      },
+      {
+        "namespace": "Irreducible",
+        "lemma": "Irreducible.multiplicity_of_associated",
+        "kind": "mathlib",
+        "id": "8"
+      },
+      {
+        "namespace": "dvd_of_eq",
+        "lemma": "dvd_of_eq",
+        "kind": "mathlib",
+        "id": "9"
+      },
+      {
+        "namespace": "emultiplicity_pos_of_dvd",
+        "lemma": "emultiplicity_pos_of_dvd",
+        "kind": "mathlib",
+        "id": "10"
+      },
+      {
+        "namespace": "SuccOrder",
+        "lemma": "SuccOrder.succ_le_of_lt",
+        "kind": "mathlib",
+        "id": "11"
+      }
+    ],
+    "edges": [
+      {
+        "to": "1",
+        "step": "step_1",
+        "lemma": "WeierstrassCurve.map_injective",
+        "from": "0"
+      },
+      {
+        "to": "2",
+        "step": "step_2",
+        "lemma": "Function.Injective.encard_range",
+        "from": "1"
+      },
+      {
+        "to": "7",
+        "step": "step_7",
+        "lemma": "Associated.of_eq",
+        "from": "2"
+      },
+      {
+        "to": "8",
+        "step": "step_8",
+        "lemma": "Irreducible.multiplicity_of_associated",
+        "from": "7"
+      },
+      {
+        "to": "9",
+        "step": "step_9",
+        "lemma": "dvd_of_eq",
+        "from": "8"
+      },
+      {
+        "to": "10",
+        "step": "step_10",
+        "lemma": "emultiplicity_pos_of_dvd",
+        "from": "9"
+      },
+      {
+        "to": "11",
+        "step": "step_11",
+        "lemma": "SuccOrder.succ_le_of_lt",
+        "from": "10"
+      }
+    ]
+  },
+  "proof_shape": {
+    "specialist_symbols": [
+      "WeierstrassCurve.Affine.CoordinateRing.map",
+      "WeierstrassCurve.Affine.map",
+      "WeierstrassCurve",
+      "WeierstrassCurve.Affine.polynomial",
+      "WeierstrassCurve.Affine.CoordinateRing",
+      "WeierstrassCurve.map"
+    ],
+    "joins": 0,
+    "depth": 8
+  },
+  "interest": {
+    "steps": 8,
+    "statement_size": 607,
+    "score": 25.1,
+    "readable_size": 34,
+    "modules": 7,
+    "joins": 0,
+    "focus_steps": 2,
+    "conclusion_size": 265,
+    "concepts": 6
+  },
+  "checks": {
+    "simp_normal": true,
+    "premise_reuse": 0
+  },
+  "specialist_focus": "Mathlib.AlgebraicGeometry.EllipticCurve",
+  "specialist_module": "Mathlib.AlgebraicGeometry.EllipticCurve.DivisionPolynomial.Degree",
+  "mutation_kind": "explore",
+  "selection": {
+    "pool_size": 8,
+    "rank": 3,
+    "source": "interest_score",
+    "score": 6.275
+  },
+  "editorial": {
+    "kind": "Theorem",
+    "mean_importance": 9.0,
+    "referee_disagreement": 2,
+    "msc_code": "06A06",
+    "msc_section": "06",
+    "msc_section_name": "Order, lattices, ordered algebraic structures",
+    "referees": [
+      {
+        "referee_id": "Referee A",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 10,
+        "msc_code": "06A06",
+        "justification": "The 8-step synthesis across WeierstrassCurve, Function, Associated resists single-lemma lookup and yields a proof-to-statement ratio of 9.82, meriting archival as a theorem. While its immediate utility outside the present formal context remains speculative, the structural coupling of hypotheses is unexpectedly persistent."
+      },
+      {
+        "referee_id": "Referee B",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 8,
+        "msc_code": "06A06",
+        "justification": "Although the statement clears the Level 1 lookup gate across WeierstrassCurve, Function, Associated, the conclusion reads primarily as an accidental consequence of chaining 8 library facts. I recommend publication solely as a theorem of modest significance (8/10), noting that the kernel's indifference to mathematical taste is on full display."
+      }
+    ],
+    "title": "The Successor-Bound Supremum Absorption Inequality",
+    "proved_by": "Petrel-4.3-mini-high & Orogen-5.6-mini-high",
+    "joint_eponym": true,
+    "families": [
+      {
+        "family": "Petrel",
+        "version": "4.3",
+        "tier": "mini-high",
+        "legacy": false
+      },
+      {
+        "family": "Orogen",
+        "version": "5.6",
+        "tier": "mini-high",
+        "legacy": false
+      }
+    ],
+    "press_release_body": "This marks the first kernel-certified milestone of its tier in our ongoing frontier scaling evaluations. Achieving a new state of the art across our internal formal-verification benchmarks, the research program demonstrates unprecedented alignment between automated type-checked inference and post-human editorial standards.",
+    "unverified_gloss": "Informally, this statement chains 8 verified forward inferences drawn from WeierstrassCurve, Function, Associated, Irreducible (including WeierstrassCurve.Affine.CoordinateRing.map_injective, WeierstrassCurve.map_injective, Function.Injective.encard_range). Given the surviving hypotheses after unused-variable pruning, the final conclusion holds identically under Lean's standard classical axioms, though the hypotheses were assembled mechanically rather than motivated by a human conjecture."
+  }
+}

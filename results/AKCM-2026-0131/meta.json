@@ -1,0 +1,180 @@
+{
+  "id": "AKCM-2026-0131",
+  "issue": null,
+  "generated_at": "2026-12-21T10:21:43Z",
+  "generator": "A",
+  "seed": 1797941336,
+  "steps_requested": 12,
+  "steps_taken": 6,
+  "interdisciplinary_bias": 2.5,
+  "theorem_name": "akcm_2026_0131",
+  "statement_lean": "theorem akcm_2026_0131\n    {F : Type}\n    [inst_2 : Field.{0} F]\n    {W : WeierstrassCurve.Affine.{0} F}\n    [inst_4 : DecidableEq.{1} F]\n    {x_5 : F}\n    {x_6 : F}\n    {x_7 : F}\n    {x_8 : F}\n    (hx : @Eq.{1} F x_5 x_6)\n    (hy : @Eq.{1} F x_7\n  (@WeierstrassCurve.Affine.negY.{0} F (@Field.toCommRing.{0} F inst_2) W x_6 x_8))\n    {u : WeierstrassCurve.Affine.{0} F}\n    {v : F}\n    {w : F}\n    (h_14 : @Ne.{1} F v\n  (@WeierstrassCurve.Affine.negY.{0} F (@Field.toCommRing.{0} F inst_2) u\n    (@OfNat.ofNat.{0} F (nat_lit 0)\n      (@Zero.toOfNat0.{0} F\n        (@MulZeroClass.toZero.{0} F\n          (@instMulZeroClassOfSemiring.{0} F\n            (@CommSemiring.toSemiring.{0} F\n              (@Semifield.toCommSemiring.{0} F\n                (@Field.toSemifield.{0} F inst_2)))))))\n    w))\n    {a : F}\n    (h_16 : @IsRelPrime.{0} F\n  (@Semiring.toMonoid.{0} F\n    (@CommSemiring.toSemiring.{0} F\n      (@Semifield.toCommSemiring.{0} F (@Field.toSemifield.{0} F inst_2))))\n  a\n  (@HDiv.hDiv.{0, 0, 0} F F F\n    (@instHDiv.{0} F\n      (@DivInvMonoid.toDiv.{0} F\n        (@DivisionRing.toDivInvMonoid.{0} F (@Field.toDivisionRing.{0} F inst_2))))\n    (@Neg.neg.{0} F\n      (@NegZeroClass.toNeg.{0} F\n        (@SubNegZeroMonoid.toNegZeroClass.{0} F\n          (@SubtractionMonoid.toSubNegZeroMonoid.{0} F\n            (@SubtractionCommMonoid.toSubtractionMonoid.{0} F\n              (@AddCommGroup.toDivisionAddCommMonoid.{0} F\n                (@Ring.toAddCommGroup.{0} F\n                  (@DivisionRing.toRing.{0} F\n                    (@Field.toDivisionRing.{0} F inst_2))))))))\n      (@Polynomial.evalEval.{0} F\n        (@CommSemiring.toSemiring.{0} F\n          (@CommRing.toCommSemiring.{0} F (@Field.toCommRing.{0} F inst_2)))\n        (@WeierstrassCurve.Affine.slope.{0} F inst_2 W inst_4 x_5 x_6 x_7 x_8) v\n        (@WeierstrassCurve.Affine.polynomialX.{0} F (@Field.toCommRing.{0} F inst_2)\n          u)))\n    (@Polynomial.evalEval.{0} F\n      (@CommSemiring.toSemiring.{0} F\n        (@CommRing.toCommSemiring.{0} F (@Field.toCommRing.{0} F inst_2)))\n      (@WeierstrassCurve.Affine.slope.{0} F inst_2 W inst_4 x_5 x_6 x_7 x_8) v\n      (@WeierstrassCurve.Affine.polynomialY.{0} F (@Field.toCommRing.{0} F inst_2)\n        u)))) :\n    @IsCoprime.{0} F (@CommRing.toCommSemiring.{0} F (@Field.toCommRing.{0} F inst_2)) a\n  (@WeierstrassCurve.Affine.slope.{0} F inst_2 u inst_4\n    (@WeierstrassCurve.Affine.slope.{0} F inst_2 W inst_4 x_5 x_6 x_7 x_8)\n    (@OfNat.ofNat.{0} F (nat_lit 0)\n      (@Zero.toOfNat0.{0} F\n        (@MulZeroClass.toZero.{0} F\n          (@instMulZeroClassOfSemiring.{0} F\n            (@CommSemiring.toSemiring.{0} F\n              (@Semifield.toCommSemiring.{0} F (@Field.toSemifield.{0} F inst_2)))))))\n    v w)",
+  "statement_pretty": "∀ {F : Type} [inst_2 : Field F] {W : WeierstrassCurve.Affine F} [inst_4 : DecidableEq F]\n  {x_5 x_6 x_7 x_8 : F},\n  x_5 = x_6 →\n    x_7 = W.negY x_6 x_8 →\n      ∀ {u : WeierstrassCurve.Affine F} {v w : F},\n        v ≠ u.negY 0 w →\n          ∀ {a : F},\n            IsRelPrime a\n                (-Polynomial.evalEval (W.slope x_5 x_6 x_7 x_8) v u.polynomialX /\n                  Polynomial.evalEval (W.slope x_5 x_6 x_7 x_8) v u.polynomialY) →\n              IsCoprime a (u.slope (W.slope x_5 x_6 x_7 x_8) 0 v w)",
+  "statement_hash": "expr:a07f762b16b1d90229cd20a64dead3d2",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "verified": true,
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "v4.36.0",
+  "novelty": {
+    "level_3_statement_size": 381,
+    "level_3_ratio": 25.07,
+    "level_3_proof_size": 9553,
+    "level_2_not_routine": true,
+    "level_2_closed_by": null,
+    "level_1_exact_failed": true,
+    "level_1_budget_heartbeats": 250000,
+    "level_0_unseen": true
+  },
+  "namespaces": [
+    "WeierstrassCurve",
+    "Associated",
+    "IsRelPrime"
+  ],
+  "interdisciplinarity": 3,
+  "dependencies": {
+    "nodes": [
+      {
+        "namespace": "WeierstrassCurve",
+        "lemma": "WeierstrassCurve.Affine.slope_of_Y_eq",
+        "kind": "mathlib",
+        "id": "0"
+      },
+      {
+        "namespace": "WeierstrassCurve",
+        "lemma": "WeierstrassCurve.Affine.slope_of_Y_ne_eq_evalEval",
+        "kind": "mathlib",
+        "id": "1"
+      },
+      {
+        "namespace": "Associated",
+        "lemma": "Associated.of_eq",
+        "kind": "mathlib",
+        "id": "2"
+      },
+      {
+        "namespace": "Associated",
+        "lemma": "Associated.symm",
+        "kind": "mathlib",
+        "id": "3"
+      },
+      {
+        "namespace": "Associated",
+        "lemma": "Associated.isRelPrime_right",
+        "kind": "mathlib",
+        "id": "4"
+      },
+      {
+        "namespace": "IsRelPrime",
+        "lemma": "IsRelPrime.isCoprime",
+        "kind": "mathlib",
+        "id": "11"
+      }
+    ],
+    "edges": [
+      {
+        "to": "1",
+        "step": "step_1",
+        "lemma": "WeierstrassCurve.Affine.slope_of_Y_ne_eq_evalEval",
+        "from": "0"
+      },
+      {
+        "to": "2",
+        "step": "step_2",
+        "lemma": "Associated.of_eq",
+        "from": "1"
+      },
+      {
+        "to": "3",
+        "step": "step_3",
+        "lemma": "Associated.symm",
+        "from": "2"
+      },
+      {
+        "to": "4",
+        "step": "step_4",
+        "lemma": "Associated.isRelPrime_right",
+        "from": "3"
+      },
+      {
+        "to": "11",
+        "step": "step_11",
+        "lemma": "IsRelPrime.isCoprime",
+        "from": "4"
+      }
+    ]
+  },
+  "proof_shape": {
+    "specialist_symbols": [
+      "WeierstrassCurve.Affine.slope"
+    ],
+    "joins": 0,
+    "depth": 6
+  },
+  "interest": {
+    "steps": 6,
+    "statement_size": 381,
+    "score": 15.03,
+    "readable_size": 58,
+    "modules": 3,
+    "joins": 0,
+    "focus_steps": 2,
+    "conclusion_size": 79,
+    "concepts": 4
+  },
+  "checks": {
+    "simp_normal": true,
+    "premise_reuse": 0
+  },
+  "specialist_focus": "Mathlib.AlgebraicGeometry.EllipticCurve",
+  "specialist_module": "Mathlib.AlgebraicGeometry.EllipticCurve.DivisionPolynomial.Degree",
+  "mutation_kind": "explore",
+  "selection": {
+    "pool_size": 8,
+    "rank": 8,
+    "source": "interest_score",
+    "score": 3.7575
+  },
+  "editorial": {
+    "kind": "Theorem",
+    "mean_importance": 8.0,
+    "referee_disagreement": 4,
+    "msc_code": "11A41",
+    "msc_section": "11",
+    "msc_section_name": "Number theory",
+    "referees": [
+      {
+        "referee_id": "Referee A",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 10,
+        "msc_code": "11A41",
+        "justification": "The 6-step synthesis across WeierstrassCurve, Associated, IsRelPrime resists single-lemma lookup and yields a proof-to-statement ratio of 25.07, meriting archival as a theorem. While its immediate utility outside the present formal context remains speculative, the structural coupling of hypotheses is unexpectedly persistent."
+      },
+      {
+        "referee_id": "Referee B",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 6,
+        "msc_code": "11A41",
+        "justification": "Although the statement clears the Level 1 lookup gate across WeierstrassCurve, Associated, IsRelPrime, the conclusion reads primarily as an accidental consequence of chaining 6 library facts. I recommend publication solely as a theorem of modest significance (6/10), noting that the kernel's indifference to mathematical taste is on full display."
+      }
+    ],
+    "title": "The Primality Persistence Theorem",
+    "proved_by": "Aletheia-5.4-Instruct",
+    "joint_eponym": false,
+    "families": [
+      {
+        "family": "Aletheia",
+        "version": "5.4",
+        "tier": "Instruct",
+        "legacy": false
+      }
+    ],
+    "press_release_body": "This marks the first kernel-certified milestone of its tier in our ongoing frontier scaling evaluations. Achieving a new state of the art across our internal formal-verification benchmarks, the research program demonstrates unprecedented alignment between automated type-checked inference and post-human editorial standards.",
+    "unverified_gloss": "Informally, this statement chains 6 verified forward inferences drawn from WeierstrassCurve, Associated, IsRelPrime (including WeierstrassCurve.Affine.slope_of_Y_eq, WeierstrassCurve.Affine.slope_of_Y_ne_eq_evalEval, Associated.of_eq). Given the surviving hypotheses after unused-variable pruning, the final conclusion holds identically under Lean's standard classical axioms, though the hypotheses were assembled mechanically rather than motivated by a human conjecture."
+  }
+}
