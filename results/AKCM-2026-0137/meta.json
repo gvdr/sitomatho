@@ -1,0 +1,194 @@
+{
+  "id": "AKCM-2026-0137",
+  "issue": null,
+  "generated_at": "2026-12-22T10:00:41Z",
+  "generator": "A",
+  "seed": 1797947577,
+  "steps_requested": 11,
+  "steps_taken": 7,
+  "interdisciplinary_bias": 2.2,
+  "theorem_name": "akcm_2026_0137",
+  "statement_lean": "theorem akcm_2026_0137\n    {α : Type}\n    {x_2 : Type}\n    {ι : Type}\n    {u : MeasurableSpace.{0} α}\n    {m : ι → MeasurableSpace.{0} x_2}\n    {v : MeasurableSpace.{0} x_2}\n    {κ : @ProbabilityTheory.Kernel.{0, 0} α x_2 u v}\n    {μ : @MeasureTheory.Measure.{0} α u}\n    {ι' : Type}\n    {g : ι' → ι}\n    (hg : @Function.Surjective.{1, 1} ι' ι g)\n    (h : @ProbabilityTheory.Kernel.iIndep.{0, 0, 0} α x_2 ι' u\n  (@Function.comp.{1, 1, 1} ι' ι (MeasurableSpace.{0} x_2) m g) v κ μ)\n    {w : ι → Set.{0} (Set.{0} x_2)}\n    (h_14 : ∀ (n : ι),\n  @Eq.{1} (MeasurableSpace.{0} x_2) (m n)\n    (@MeasurableSpace.generateFrom.{0} x_2 (w n)))\n    {a : ι → Set.{0} x_2}\n    (h_16 : ∀ (i : ι),\n  @Membership.mem.{0, 0} (Set.{0} x_2) (Set.{0} (Set.{0} x_2))\n    (@Set.instMembership.{0} (Set.{0} x_2)) (w i) (a i))\n    (h_17 : ∀ (i : ι), @MeasurableSet.{0} x_2 v (a i))\n    (b : Finset.{0} ι) :\n    @LT.lt.{0} ENat instLTENat\n  (@OfNat.ofNat.{0} ENat (nat_lit 0) (@Zero.toOfNat0.{0} ENat instZeroENat))\n  (@emultiplicity.{0} ENNReal\n    (@Semiring.toMonoid.{0} ENNReal\n      (@CommSemiring.toSemiring.{0} ENNReal ENNReal.instCommSemiring))\n    (@Filter.limsup.{0, 0} ENNReal α\n      (@ConditionallyCompleteLinearOrder.toConditionallyCompleteLattice.{0} ENNReal\n        (@ConditionallyCompleteLinearOrderBot.toConditionallyCompleteLinearOrder.{0}\n          ENNReal\n          (@CompleteLinearOrder.toConditionallyCompleteLinearOrderBot.{0} ENNReal\n            ENNReal.instCompleteLinearOrder)))\n      (fun a_1 ↦\n        @DFunLike.coe.{1, 1, 1} (@MeasureTheory.Measure.{0} x_2 v) (Set.{0} x_2)\n          (fun x ↦ ENNReal) (@MeasureTheory.Measure.instFunLike.{0} x_2 v)\n          (@DFunLike.coe.{1, 1, 1} (@ProbabilityTheory.Kernel.{0, 0} α x_2 u v) α\n            (fun x ↦ @MeasureTheory.Measure.{0} x_2 v)\n            (@ProbabilityTheory.Kernel.instFunLike.{0, 0} α x_2 u v) κ a_1)\n          (⋂ i,\n            ⋂ (_ :\n              @Membership.mem.{0, 0} ι (Finset.{0} ι)\n                (@SetLike.instMembership.{0, 0} (Finset.{0} ι) ι\n                  (@Finset.instSetLike.{0} ι))\n                b i),\n              a i))\n      (@MeasureTheory.ae.{0, 0} α (@MeasureTheory.Measure.{0} α u)\n        (@MeasureTheory.Measure.instFunLike.{0} α u)\n        (@MeasureTheory.Measure.instOuterMeasureClass.{0} α u) μ))\n    (@Filter.limsup.{0, 0} ENNReal α\n      (@ConditionallyCompleteLinearOrder.toConditionallyCompleteLattice.{0} ENNReal\n        (@ConditionallyCompleteLinearOrderBot.toConditionallyCompleteLinearOrder.{0}\n          ENNReal\n          (@CompleteLinearOrder.toConditionallyCompleteLinearOrderBot.{0} ENNReal\n            ENNReal.instCompleteLinearOrder)))\n      (fun a_1 ↦\n        ∏ i ∈ b,\n          @DFunLike.coe.{1, 1, 1} (@MeasureTheory.Measure.{0} x_2 v) (Set.{0} x_2)\n            (fun x ↦ ENNReal) (@MeasureTheory.Measure.instFunLike.{0} x_2 v)\n            (@DFunLike.coe.{1, 1, 1} (@ProbabilityTheory.Kernel.{0, 0} α x_2 u v) α\n              (fun x ↦ @MeasureTheory.Measure.{0} x_2 v)\n              (@ProbabilityTheory.Kernel.instFunLike.{0, 0} α x_2 u v) κ a_1)\n            (a i))\n      (@MeasureTheory.ae.{0, 0} α (@MeasureTheory.Measure.{0} α u)\n        (@MeasureTheory.Measure.instFunLike.{0} α u)\n        (@MeasureTheory.Measure.instOuterMeasureClass.{0} α u) μ)))",
+  "statement_pretty": "∀ {α x_2 ι : Type} {u : MeasurableSpace α} {m : ι → MeasurableSpace x_2}\n  {v : MeasurableSpace x_2} {κ : ProbabilityTheory.Kernel α x_2}\n  {μ : MeasureTheory.Measure α} {ι' : Type} {g : ι' → ι},\n  Function.Surjective g →\n    ProbabilityTheory.Kernel.iIndep (m ∘ g) κ μ →\n      ∀ {w : ι → Set (Set x_2)},\n        (∀ (n : ι), m n = MeasurableSpace.generateFrom (w n)) →\n          ∀ {a : ι → Set x_2},\n            (∀ (i : ι), a i ∈ w i) →\n              (∀ (i : ι), MeasurableSet (a i)) →\n                ∀ (b : Finset ι),\n                  0 <\n                    emultiplicity\n                      (Filter.limsup (fun a_1 ↦ (κ a_1) (⋂ i ∈ b, a i))\n                        (MeasureTheory.ae μ))\n                      (Filter.limsup (fun a_1 ↦ ∏ i ∈ b, (κ a_1) (a i))\n                        (MeasureTheory.ae μ))",
+  "statement_hash": "expr:59bc219b00911de8e6da3fa4cadd2058",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "verified": true,
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "v4.36.0",
+  "novelty": {
+    "level_3_statement_size": 485,
+    "level_3_ratio": 14.73,
+    "level_3_proof_size": 7143,
+    "level_2_not_routine": true,
+    "level_2_closed_by": null,
+    "level_1_exact_failed": true,
+    "level_1_budget_heartbeats": 250000,
+    "level_0_unseen": true
+  },
+  "namespaces": [
+    "ProbabilityTheory",
+    "Filter",
+    "dvd_of_eq",
+    "emultiplicity_pos_of_dvd"
+  ],
+  "interdisciplinarity": 4,
+  "dependencies": {
+    "nodes": [
+      {
+        "namespace": "ProbabilityTheory",
+        "lemma": "ProbabilityTheory.Kernel.iIndep.of_precomp",
+        "kind": "mathlib",
+        "id": "0"
+      },
+      {
+        "namespace": "ProbabilityTheory",
+        "lemma": "ProbabilityTheory.Kernel.iIndep.iIndepSets",
+        "kind": "mathlib",
+        "id": "1"
+      },
+      {
+        "namespace": "ProbabilityTheory",
+        "lemma": "ProbabilityTheory.Kernel.iIndepSets.iIndepSet_of_mem",
+        "kind": "mathlib",
+        "id": "2"
+      },
+      {
+        "namespace": "ProbabilityTheory",
+        "lemma": "ProbabilityTheory.Kernel.iIndepSet.meas_biInter",
+        "kind": "mathlib",
+        "id": "3"
+      },
+      {
+        "namespace": "Filter",
+        "lemma": "Filter.limsup_congr",
+        "kind": "mathlib",
+        "id": "4"
+      },
+      {
+        "namespace": "dvd_of_eq",
+        "lemma": "dvd_of_eq",
+        "kind": "mathlib",
+        "id": "5"
+      },
+      {
+        "namespace": "emultiplicity_pos_of_dvd",
+        "lemma": "emultiplicity_pos_of_dvd",
+        "kind": "mathlib",
+        "id": "6"
+      }
+    ],
+    "edges": [
+      {
+        "to": "1",
+        "step": "step_1",
+        "lemma": "ProbabilityTheory.Kernel.iIndep.iIndepSets",
+        "from": "0"
+      },
+      {
+        "to": "2",
+        "step": "step_2",
+        "lemma": "ProbabilityTheory.Kernel.iIndepSets.iIndepSet_of_mem",
+        "from": "1"
+      },
+      {
+        "to": "3",
+        "step": "step_3",
+        "lemma": "ProbabilityTheory.Kernel.iIndepSet.meas_biInter",
+        "from": "2"
+      },
+      {
+        "to": "4",
+        "step": "step_4",
+        "lemma": "Filter.limsup_congr",
+        "from": "3"
+      },
+      {
+        "to": "5",
+        "step": "step_5",
+        "lemma": "dvd_of_eq",
+        "from": "4"
+      },
+      {
+        "to": "6",
+        "step": "step_6",
+        "lemma": "emultiplicity_pos_of_dvd",
+        "from": "5"
+      }
+    ]
+  },
+  "proof_shape": {
+    "specialist_symbols": [
+      "ProbabilityTheory.Kernel.instFunLike",
+      "ProbabilityTheory.Kernel"
+    ],
+    "joins": 0,
+    "depth": 7
+  },
+  "interest": {
+    "steps": 7,
+    "statement_size": 485,
+    "score": 24.59,
+    "readable_size": 67,
+    "modules": 4,
+    "joins": 0,
+    "focus_steps": 4,
+    "conclusion_size": 327,
+    "concepts": 7
+  },
+  "checks": {
+    "simp_normal": true,
+    "premise_reuse": 0
+  },
+  "specialist_focus": "Mathlib.Probability",
+  "specialist_module": "Mathlib.Probability.HasLaw",
+  "mutation_kind": "drift",
+  "selection": {
+    "pool_size": 15,
+    "rank": 8,
+    "source": "interest_score",
+    "score": 6.1475
+  },
+  "editorial": {
+    "kind": "Theorem",
+    "mean_importance": 8.5,
+    "referee_disagreement": 3,
+    "msc_code": "54A20",
+    "msc_section": "54",
+    "msc_section_name": "General topology",
+    "referees": [
+      {
+        "referee_id": "Referee A",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 10,
+        "msc_code": "54A20",
+        "justification": "The 7-step synthesis across ProbabilityTheory, Filter, dvd_of_eq resists single-lemma lookup and yields a proof-to-statement ratio of 14.73, meriting archival as a theorem. While its immediate utility outside the present formal context remains speculative, the structural coupling of hypotheses is unexpectedly persistent."
+      },
+      {
+        "referee_id": "Referee B",
+        "model": "offline-heuristic-referee",
+        "kind": "Proposition",
+        "importance": 7,
+        "msc_code": "54A20",
+        "justification": "Although the statement clears the Level 1 lookup gate across ProbabilityTheory, Filter, dvd_of_eq, the conclusion reads primarily as an accidental consequence of chaining 7 library facts. I recommend publication solely as a proposition of modest significance (7/10), noting that the kernel's indifference to mathematical taste is on full display."
+      }
+    ],
+    "title": "The Filter Convergence Theorem",
+    "proved_by": "Takahe-4.4-Max",
+    "joint_eponym": false,
+    "families": [
+      {
+        "family": "Takahe",
+        "version": "4.4",
+        "tier": "Max",
+        "legacy": false
+      }
+    ],
+    "press_release_body": "This marks the first kernel-certified milestone of its tier in our ongoing frontier scaling evaluations. Achieving a new state of the art across our internal formal-verification benchmarks, the research program demonstrates unprecedented alignment between automated type-checked inference and post-human editorial standards.",
+    "unverified_gloss": "Informally, this statement chains 7 verified forward inferences drawn from ProbabilityTheory, Filter, dvd_of_eq, emultiplicity_pos_of_dvd (including ProbabilityTheory.Kernel.iIndep.of_precomp, ProbabilityTheory.Kernel.iIndep.iIndepSets, ProbabilityTheory.Kernel.iIndepSets.iIndepSet_of_mem). Given the surviving hypotheses after unused-variable pruning, the final conclusion holds identically under Lean's standard classical axioms, though the hypotheses were assembled mechanically rather than motivated by a human conjecture."
+  }
+}

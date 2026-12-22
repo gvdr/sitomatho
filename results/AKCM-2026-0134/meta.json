@@ -1,0 +1,220 @@
+{
+  "id": "AKCM-2026-0134",
+  "issue": null,
+  "generated_at": "2026-12-22T10:00:36Z",
+  "generator": "A",
+  "seed": 1798144725,
+  "steps_requested": 15,
+  "steps_taken": 9,
+  "interdisciplinary_bias": 2.5,
+  "theorem_name": "akcm_2026_0134",
+  "statement_lean": "theorem akcm_2026_0134\n    {x : SimplexCategory}\n    {y : SimplexCategory}\n    (f : @Quiver.Hom.{0, 0} SimplexCategory\n  (@CategoryTheory.CategoryStruct.toQuiver.{0, 0} SimplexCategory\n    (@CategoryTheory.Category.toCategoryStruct.{0, 0} SimplexCategory\n      SimplexCategory.smallCategory))\n  x y)\n    [inst_4 : @CategoryTheory.Mono.{0, 0} SimplexCategory SimplexCategory.smallCategory x y f]\n    {u : Nat}\n    (h_6 : @LE.le.{0} Nat\n  (@Preorder.toLE.{0} Nat\n    (@PartialOrder.toPreorder.{0} Nat\n      (@SemilatticeInf.toPartialOrder.{0} Nat\n        (@Lattice.toSemilatticeInf.{0} Nat\n          (@DistribLattice.toLattice.{0} Nat\n            (@instDistribLatticeOfLinearOrder.{0} Nat Nat.instLinearOrder))))))\n  y.len u)\n    (h_7 : @IsGLB.{0} Nat (@Preorder.toLE.{0} Nat Nat.instPreorder)\n  (@Set.uIcc.{0} Nat (@DistribLattice.toLattice.{0} Nat instDistribLatticeNat) x.len\n    u)\n  y.len)\n    {v : Nat}\n    {w : Set.{0} Nat}\n    (h_10 : @IsLeast.{0} Nat\n  (@Preorder.toLE.{0} Nat\n    (@PartialOrder.toPreorder.{0} Nat\n      (@SemilatticeInf.toPartialOrder.{0} Nat\n        (@Lattice.toSemilatticeInf.{0} Nat\n          (@DistribLattice.toLattice.{0} Nat\n            (@instDistribLatticeOfLinearOrder.{0} Nat Nat.instLinearOrder))))))\n  w v) :\n    ∃ a',\n  And\n    (@LE.le.{0} (Set.{0} Nat)\n      (@Preorder.toLE.{0} (Set.{0} Nat)\n        (@PartialOrder.toPreorder.{0} (Set.{0} Nat)\n          (@SemilatticeSup.toPartialOrder.{0} (Set.{0} Nat)\n            (@Lattice.toSemilatticeSup.{0} (Set.{0} Nat)\n              (@ConditionallyCompleteLattice.toLattice.{0} (Set.{0} Nat)\n                (@CompleteLattice.toConditionallyCompleteLattice.{0} (Set.{0} Nat)\n                  (@CompleteBooleanAlgebra.toCompleteLattice.{0} (Set.{0} Nat)\n                    (@CompleteAtomicBooleanAlgebra.toCompleteBooleanAlgebra.{0}\n                      (Set.{0} Nat)\n                      (@Set.instCompleteAtomicBooleanAlgebra.{0} Nat)))))))))\n      a'\n      (@hnot.{0} (Set.{0} Nat)\n        (@CoheytingAlgebra.toHNot.{0} (Set.{0} Nat)\n          (@Order.Coframe.toCoheytingAlgebra.{0} (Set.{0} Nat)\n            (@CompleteDistribLattice.toCoframe.{0} (Set.{0} Nat)\n              (@CompleteBooleanAlgebra.toCompleteDistribLattice.{0} (Set.{0} Nat)\n                (@CompleteAtomicBooleanAlgebra.toCompleteBooleanAlgebra.{0}\n                  (Set.{0} Nat) (@Set.instCompleteAtomicBooleanAlgebra.{0} Nat))))))\n        (@lowerBounds.{0} Nat (@Preorder.toLE.{0} Nat Nat.instPreorder)\n          (@max.{0} (Set.{0} Nat) (@Set.instMax.{0} Nat)\n            (@Set.uIcc.{0} Nat (@DistribLattice.toLattice.{0} Nat instDistribLatticeNat)\n              x.len u)\n            w))))\n    (@IsCompl.{0} (Set.{0} Nat)\n      (@SemilatticeSup.toPartialOrder.{0} (Set.{0} Nat)\n        (@Lattice.toSemilatticeSup.{0} (Set.{0} Nat)\n          (@ConditionallyCompleteLattice.toLattice.{0} (Set.{0} Nat)\n            (@CompleteLattice.toConditionallyCompleteLattice.{0} (Set.{0} Nat)\n              (@CompleteBooleanAlgebra.toCompleteLattice.{0} (Set.{0} Nat)\n                (@CompleteAtomicBooleanAlgebra.toCompleteBooleanAlgebra.{0}\n                  (Set.{0} Nat) (@Set.instCompleteAtomicBooleanAlgebra.{0} Nat)))))))\n      (@Set.instBoundedOrder.{0} Nat) a'\n      (@Set.Iic.{0} Nat Nat.instPreorder\n        (@min.{0} Nat\n          (@SemilatticeInf.toMin.{0} Nat\n            (@Lattice.toSemilatticeInf.{0} Nat\n              (@DistribLattice.toLattice.{0} Nat\n                (@instDistribLatticeOfLinearOrder.{0} Nat Nat.instLinearOrder))))\n          y.len v)))",
+  "statement_pretty": "∀ {x y : SimplexCategory} (f : x ⟶ y) [inst_4 : CategoryTheory.Mono f] {u : ℕ},\n  y.len ≤ u →\n    IsGLB (Set.uIcc x.len u) y.len →\n      ∀ {v : ℕ} {w : Set ℕ},\n        IsLeast w v →\n          ∃ a' ⊆ ￢lowerBounds (Set.uIcc x.len u ∪ w), IsCompl a' (Set.Iic (min y.len v))",
+  "statement_hash": "expr:5fb492a80b6e445627b10f109387dca6",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "verified": true,
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "v4.36.0",
+  "novelty": {
+    "level_3_statement_size": 377,
+    "level_3_ratio": 2.02,
+    "level_3_proof_size": 761,
+    "level_2_not_routine": true,
+    "level_2_closed_by": null,
+    "level_1_exact_failed": true,
+    "level_1_budget_heartbeats": 250000,
+    "level_0_unseen": true
+  },
+  "namespaces": [
+    "SimplexCategory",
+    "Set",
+    "IsGLB",
+    "IsLeast",
+    "subset_of_eq",
+    "LE",
+    "Codisjoint"
+  ],
+  "interdisciplinarity": 7,
+  "dependencies": {
+    "nodes": [
+      {
+        "namespace": "SimplexCategory",
+        "lemma": "SimplexCategory.len_le_of_mono",
+        "kind": "mathlib",
+        "id": "0"
+      },
+      {
+        "namespace": "Set",
+        "lemma": "Set.mem_uIcc_of_le",
+        "kind": "mathlib",
+        "id": "2"
+      },
+      {
+        "namespace": "IsGLB",
+        "lemma": "IsGLB.isLeast",
+        "kind": "mathlib",
+        "id": "3"
+      },
+      {
+        "namespace": "IsLeast",
+        "lemma": "IsLeast.union",
+        "kind": "mathlib",
+        "id": "4"
+      },
+      {
+        "namespace": "IsLeast",
+        "lemma": "IsLeast.isGLB",
+        "kind": "mathlib",
+        "id": "6"
+      },
+      {
+        "namespace": "IsGLB",
+        "lemma": "IsGLB.lowerBounds_eq",
+        "kind": "mathlib",
+        "id": "7"
+      },
+      {
+        "namespace": "subset_of_eq",
+        "lemma": "subset_of_eq",
+        "kind": "mathlib",
+        "id": "8"
+      },
+      {
+        "namespace": "LE",
+        "lemma": "LE.le.codisjoint_hnot_left",
+        "kind": "mathlib",
+        "id": "9"
+      },
+      {
+        "namespace": "Codisjoint",
+        "lemma": "Codisjoint.exists_isCompl",
+        "kind": "mathlib",
+        "id": "13"
+      }
+    ],
+    "edges": [
+      {
+        "to": "2",
+        "step": "step_2",
+        "lemma": "Set.mem_uIcc_of_le",
+        "from": "0"
+      },
+      {
+        "to": "3",
+        "step": "step_3",
+        "lemma": "IsGLB.isLeast",
+        "from": "2"
+      },
+      {
+        "to": "4",
+        "step": "step_4",
+        "lemma": "IsLeast.union",
+        "from": "3"
+      },
+      {
+        "to": "6",
+        "step": "step_6",
+        "lemma": "IsLeast.isGLB",
+        "from": "4"
+      },
+      {
+        "to": "7",
+        "step": "step_7",
+        "lemma": "IsGLB.lowerBounds_eq",
+        "from": "6"
+      },
+      {
+        "to": "8",
+        "step": "step_8",
+        "lemma": "subset_of_eq",
+        "from": "7"
+      },
+      {
+        "to": "9",
+        "step": "step_9",
+        "lemma": "LE.le.codisjoint_hnot_left",
+        "from": "8"
+      },
+      {
+        "to": "13",
+        "step": "step_13",
+        "lemma": "Codisjoint.exists_isCompl",
+        "from": "9"
+      }
+    ]
+  },
+  "proof_shape": {
+    "specialist_symbols": [
+      "SimplexCategory.len"
+    ],
+    "joins": 0,
+    "depth": 9
+  },
+  "interest": {
+    "steps": 9,
+    "statement_size": 377,
+    "score": 26.34,
+    "readable_size": 41,
+    "modules": 6,
+    "joins": 0,
+    "focus_steps": 1,
+    "conclusion_size": 235,
+    "concepts": 7
+  },
+  "checks": {
+    "simp_normal": true,
+    "premise_reuse": 0
+  },
+  "specialist_focus": "Mathlib.AlgebraicTopology.SimplexCategory",
+  "specialist_module": "Mathlib.AlgebraicTopology.SimplexCategory.Basic",
+  "mutation_kind": "explore",
+  "selection": {
+    "pool_size": 15,
+    "rank": 4,
+    "source": "interest_score",
+    "score": 6.585
+  },
+  "editorial": {
+    "kind": "Theorem",
+    "mean_importance": 7.5,
+    "referee_disagreement": 1,
+    "msc_code": "11A05",
+    "msc_section": "11",
+    "msc_section_name": "Number theory",
+    "referees": [
+      {
+        "referee_id": "Referee A",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 8,
+        "msc_code": "11A05",
+        "justification": "The 9-step synthesis across SimplexCategory, Set, IsGLB resists single-lemma lookup and yields a proof-to-statement ratio of 2.02, meriting archival as a theorem. While its immediate utility outside the present formal context remains speculative, the structural coupling of hypotheses is unexpectedly persistent."
+      },
+      {
+        "referee_id": "Referee B",
+        "model": "offline-heuristic-referee",
+        "kind": "Proposition",
+        "importance": 7,
+        "msc_code": "11A05",
+        "justification": "Although the statement clears the Level 1 lookup gate across SimplexCategory, Set, IsGLB, the conclusion reads primarily as an accidental consequence of chaining 9 library facts. I recommend publication solely as a proposition of modest significance (7/10), noting that the kernel's indifference to mathematical taste is on full display."
+      }
+    ],
+    "title": "The SimplexCategory Exists Iscompl Theorem",
+    "proved_by": "Kakapo-2.4-Lite",
+    "joint_eponym": false,
+    "families": [
+      {
+        "family": "Kakapo",
+        "version": "2.4",
+        "tier": "Lite",
+        "legacy": false
+      }
+    ],
+    "press_release_body": "This marks the first kernel-certified milestone of its tier in our ongoing frontier scaling evaluations. Achieving a new state of the art across our internal formal-verification benchmarks, the research program demonstrates unprecedented alignment between automated type-checked inference and post-human editorial standards.",
+    "unverified_gloss": "Informally, this statement chains 9 verified forward inferences drawn from SimplexCategory, Set, IsGLB, IsLeast (including SimplexCategory.len_le_of_mono, Set.mem_uIcc_of_le, IsGLB.isLeast). Given the surviving hypotheses after unused-variable pruning, the final conclusion holds identically under Lean's standard classical axioms, though the hypotheses were assembled mechanically rather than motivated by a human conjecture."
+  }
+}

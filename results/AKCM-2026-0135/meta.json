@@ -1,0 +1,213 @@
+{
+  "id": "AKCM-2026-0135",
+  "issue": null,
+  "generated_at": "2026-12-22T10:00:37Z",
+  "generator": "A",
+  "seed": 1797964730,
+  "steps_requested": 11,
+  "steps_taken": 8,
+  "interdisciplinary_bias": 2.2,
+  "theorem_name": "akcm_2026_0135",
+  "statement_lean": "theorem akcm_2026_0135\n    {α : Type}\n    {x_2 : Type}\n    {u : MeasurableSpace.{0} α}\n    {x_4 : MeasurableSpace.{0} x_2}\n    {x_5 : MeasurableSpace.{0} x_2}\n    {x_6 : MeasurableSpace.{0} x_2}\n    {v : MeasurableSpace.{0} x_2}\n    {κ : @ProbabilityTheory.Kernel.{0, 0} α x_2 u v}\n    {μ : @MeasureTheory.Measure.{0} α u}\n    (h_indep : @ProbabilityTheory.Kernel.Indep.{0, 0} α x_2 u x_4 x_5 v κ μ)\n    (h32 : @LE.le.{0} (MeasurableSpace.{0} x_2) (@MeasurableSpace.instLE.{0} x_2) x_6 x_5)\n    {w : Set.{0} x_2}\n    {a : Set.{0} x_2}\n    (h_14 : @MeasurableSet.{0} x_2 x_4 w)\n    (h_15 : @MeasurableSet.{0} x_2 x_6 a)\n    {b : @ProbabilityTheory.Kernel.{0, 0} α x_2 u v}\n    (h_17 : @Filter.EventuallyEq.{0, 0} α (@MeasureTheory.Measure.{0} x_2 v)\n  (@MeasureTheory.ae.{0, 0} α (@MeasureTheory.Measure.{0} α u)\n    (@MeasureTheory.Measure.instFunLike.{0} α u)\n    (@MeasureTheory.Measure.instOuterMeasureClass.{0} α u) μ)\n  (@DFunLike.coe.{1, 1, 1} (@ProbabilityTheory.Kernel.{0, 0} α x_2 u v) α\n    (fun x ↦ @MeasureTheory.Measure.{0} x_2 v)\n    (@ProbabilityTheory.Kernel.instFunLike.{0, 0} α x_2 u v) κ)\n  (@DFunLike.coe.{1, 1, 1} (@ProbabilityTheory.Kernel.{0, 0} α x_2 u v) α\n    (fun x ↦ @MeasureTheory.Measure.{0} x_2 v)\n    (@ProbabilityTheory.Kernel.instFunLike.{0, 0} α x_2 u v) b)) :\n    @IsGLB.{0} ENat (@Preorder.toLE.{0} ENat instPreorderENat)\n  (@Set.Ico.{0} ENat instPreorderENat\n    (@OfNat.ofNat.{0} ENat (nat_lit 0) (@Zero.toOfNat0.{0} ENat instZeroENat))\n    (@emultiplicity.{0} ENNReal\n      (@Semiring.toMonoid.{0} ENNReal\n        (@CommSemiring.toSemiring.{0} ENNReal ENNReal.instCommSemiring))\n      (@Filter.limsup.{0, 0} ENNReal α\n        (@ConditionallyCompleteLinearOrder.toConditionallyCompleteLattice.{0} ENNReal\n          (@ConditionallyCompleteLinearOrderBot.toConditionallyCompleteLinearOrder.{0}\n            ENNReal\n            (@CompleteLinearOrder.toConditionallyCompleteLinearOrderBot.{0} ENNReal\n              ENNReal.instCompleteLinearOrder)))\n        (fun a_1 ↦\n          @DFunLike.coe.{1, 1, 1} (@MeasureTheory.Measure.{0} x_2 v) (Set.{0} x_2)\n            (fun x ↦ ENNReal) (@MeasureTheory.Measure.instFunLike.{0} x_2 v)\n            (@DFunLike.coe.{1, 1, 1} (@ProbabilityTheory.Kernel.{0, 0} α x_2 u v) α\n              (fun x ↦ @MeasureTheory.Measure.{0} x_2 v)\n              (@ProbabilityTheory.Kernel.instFunLike.{0, 0} α x_2 u v) b a_1)\n            (@min.{0} (Set.{0} x_2) (@Set.instMin.{0} x_2) w a))\n        (@MeasureTheory.ae.{0, 0} α (@MeasureTheory.Measure.{0} α u)\n          (@MeasureTheory.Measure.instFunLike.{0} α u)\n          (@MeasureTheory.Measure.instOuterMeasureClass.{0} α u) μ))\n      (@Filter.limsup.{0, 0} ENNReal α\n        (@ConditionallyCompleteLinearOrder.toConditionallyCompleteLattice.{0} ENNReal\n          (@ConditionallyCompleteLinearOrderBot.toConditionallyCompleteLinearOrder.{0}\n            ENNReal\n            (@CompleteLinearOrder.toConditionallyCompleteLinearOrderBot.{0} ENNReal\n              ENNReal.instCompleteLinearOrder)))\n        (fun a_1 ↦\n          @HMul.hMul.{0, 0, 0} ENNReal ENNReal ENNReal\n            (@instHMul.{0} ENNReal\n              (@Distrib.toMul.{0} ENNReal\n                (@instDistribOfSemiring.{0} ENNReal\n                  (@CommSemiring.toSemiring.{0} ENNReal ENNReal.instCommSemiring))))\n            (@DFunLike.coe.{1, 1, 1} (@MeasureTheory.Measure.{0} x_2 v) (Set.{0} x_2)\n              (fun x ↦ ENNReal) (@MeasureTheory.Measure.instFunLike.{0} x_2 v)\n              (@DFunLike.coe.{1, 1, 1} (@ProbabilityTheory.Kernel.{0, 0} α x_2 u v) α\n                (fun x ↦ @MeasureTheory.Measure.{0} x_2 v)\n                (@ProbabilityTheory.Kernel.instFunLike.{0, 0} α x_2 u v) b a_1)\n              w)\n            (@DFunLike.coe.{1, 1, 1} (@MeasureTheory.Measure.{0} x_2 v) (Set.{0} x_2)\n              (fun x ↦ ENNReal) (@MeasureTheory.Measure.instFunLike.{0} x_2 v)\n              (@DFunLike.coe.{1, 1, 1} (@ProbabilityTheory.Kernel.{0, 0} α x_2 u v) α\n                (fun x ↦ @MeasureTheory.Measure.{0} x_2 v)\n                (@ProbabilityTheory.Kernel.instFunLike.{0, 0} α x_2 u v) b a_1)\n              a))\n        (@MeasureTheory.ae.{0, 0} α (@MeasureTheory.Measure.{0} α u)\n          (@MeasureTheory.Measure.instFunLike.{0} α u)\n          (@MeasureTheory.Measure.instOuterMeasureClass.{0} α u) μ))))\n  (@OfNat.ofNat.{0} ENat (nat_lit 0) (@Zero.toOfNat0.{0} ENat instZeroENat))",
+  "statement_pretty": "∀ {α x_2 : Type} {u : MeasurableSpace α} {x_4 x_5 x_6 v : MeasurableSpace x_2}\n  {κ : ProbabilityTheory.Kernel α x_2} {μ : MeasureTheory.Measure α},\n  ProbabilityTheory.Kernel.Indep x_4 x_5 κ μ →\n    x_6 ≤ x_5 →\n      ∀ {w a : Set x_2},\n        MeasurableSet w →\n          MeasurableSet a →\n            ∀ {b : ProbabilityTheory.Kernel α x_2},\n              ⇑κ =ᵐ[μ] ⇑b →\n                IsGLB\n                  (Set.Ico 0\n                    (emultiplicity\n                      (Filter.limsup (fun a_1 ↦ (b a_1) (w ∩ a)) (MeasureTheory.ae μ))\n                      (Filter.limsup (fun a_1 ↦ (b a_1) w * (b a_1) a)\n                        (MeasureTheory.ae μ))))\n                  0",
+  "statement_hash": "expr:ba545e34e7ea204f96f45649abe7483f",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "verified": true,
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "v4.36.0",
+  "novelty": {
+    "level_3_statement_size": 577,
+    "level_3_ratio": 13.43,
+    "level_3_proof_size": 7749,
+    "level_2_not_routine": true,
+    "level_2_closed_by": null,
+    "level_1_exact_failed": true,
+    "level_1_budget_heartbeats": 250000,
+    "level_0_unseen": true
+  },
+  "namespaces": [
+    "ProbabilityTheory",
+    "Filter",
+    "dvd_of_eq",
+    "emultiplicity_pos_of_dvd",
+    "isGLB_Ico"
+  ],
+  "interdisciplinarity": 5,
+  "dependencies": {
+    "nodes": [
+      {
+        "namespace": "ProbabilityTheory",
+        "lemma": "ProbabilityTheory.Kernel.indep_of_indep_of_le_right",
+        "kind": "mathlib",
+        "id": "0"
+      },
+      {
+        "namespace": "ProbabilityTheory",
+        "lemma": "ProbabilityTheory.Kernel.Indep.indepSet_of_measurableSet",
+        "kind": "mathlib",
+        "id": "1"
+      },
+      {
+        "namespace": "ProbabilityTheory",
+        "lemma": "ProbabilityTheory.Kernel.indepSet.congr",
+        "kind": "mathlib",
+        "id": "3"
+      },
+      {
+        "namespace": "ProbabilityTheory",
+        "lemma": "ProbabilityTheory.Kernel.IndepSet.measure_inter_eq_mul",
+        "kind": "mathlib",
+        "id": "4"
+      },
+      {
+        "namespace": "Filter",
+        "lemma": "Filter.limsup_congr",
+        "kind": "mathlib",
+        "id": "5"
+      },
+      {
+        "namespace": "dvd_of_eq",
+        "lemma": "dvd_of_eq",
+        "kind": "mathlib",
+        "id": "6"
+      },
+      {
+        "namespace": "emultiplicity_pos_of_dvd",
+        "lemma": "emultiplicity_pos_of_dvd",
+        "kind": "mathlib",
+        "id": "7"
+      },
+      {
+        "namespace": "isGLB_Ico",
+        "lemma": "isGLB_Ico",
+        "kind": "mathlib",
+        "id": "8"
+      }
+    ],
+    "edges": [
+      {
+        "to": "1",
+        "step": "step_1",
+        "lemma": "ProbabilityTheory.Kernel.Indep.indepSet_of_measurableSet",
+        "from": "0"
+      },
+      {
+        "to": "3",
+        "step": "step_3",
+        "lemma": "ProbabilityTheory.Kernel.indepSet.congr",
+        "from": "1"
+      },
+      {
+        "to": "4",
+        "step": "step_4",
+        "lemma": "ProbabilityTheory.Kernel.IndepSet.measure_inter_eq_mul",
+        "from": "3"
+      },
+      {
+        "to": "5",
+        "step": "step_5",
+        "lemma": "Filter.limsup_congr",
+        "from": "4"
+      },
+      {
+        "to": "6",
+        "step": "step_6",
+        "lemma": "dvd_of_eq",
+        "from": "5"
+      },
+      {
+        "to": "7",
+        "step": "step_7",
+        "lemma": "emultiplicity_pos_of_dvd",
+        "from": "6"
+      },
+      {
+        "to": "8",
+        "step": "step_8",
+        "lemma": "isGLB_Ico",
+        "from": "7"
+      }
+    ]
+  },
+  "proof_shape": {
+    "specialist_symbols": [
+      "ProbabilityTheory.Kernel.instFunLike",
+      "ProbabilityTheory.Kernel"
+    ],
+    "joins": 0,
+    "depth": 8
+  },
+  "interest": {
+    "steps": 8,
+    "statement_size": 577,
+    "score": 25.8,
+    "readable_size": 57,
+    "modules": 5,
+    "joins": 0,
+    "focus_steps": 4,
+    "conclusion_size": 369,
+    "concepts": 7
+  },
+  "checks": {
+    "simp_normal": true,
+    "premise_reuse": 0
+  },
+  "specialist_focus": "Mathlib.Probability",
+  "specialist_module": "Mathlib.Probability.HasLaw",
+  "mutation_kind": "drift",
+  "selection": {
+    "pool_size": 15,
+    "rank": 5,
+    "source": "interest_score",
+    "score": 6.45
+  },
+  "editorial": {
+    "kind": "Theorem",
+    "mean_importance": 9.5,
+    "referee_disagreement": 1,
+    "msc_code": "54A20",
+    "msc_section": "54",
+    "msc_section_name": "General topology",
+    "referees": [
+      {
+        "referee_id": "Referee A",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 10,
+        "msc_code": "54A20",
+        "justification": "The 8-step synthesis across ProbabilityTheory, Filter, dvd_of_eq resists single-lemma lookup and yields a proof-to-statement ratio of 13.43, meriting archival as a theorem. While its immediate utility outside the present formal context remains speculative, the structural coupling of hypotheses is unexpectedly persistent."
+      },
+      {
+        "referee_id": "Referee B",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 9,
+        "msc_code": "54A20",
+        "justification": "Although the statement clears the Level 1 lookup gate across ProbabilityTheory, Filter, dvd_of_eq, the conclusion reads primarily as an accidental consequence of chaining 8 library facts. I recommend publication solely as a theorem of modest significance (9/10), noting that the kernel's indifference to mathematical taste is on full display."
+      }
+    ],
+    "title": "The Filter Convergence Inequality",
+    "proved_by": "Orogen-5.6-Ultra & Cassowary-2.3-Lite",
+    "joint_eponym": true,
+    "families": [
+      {
+        "family": "Orogen",
+        "version": "5.6",
+        "tier": "Ultra",
+        "legacy": false
+      },
+      {
+        "family": "Cassowary",
+        "version": "2.3",
+        "tier": "Lite",
+        "legacy": false
+      }
+    ],
+    "press_release_body": "This marks the first kernel-certified milestone of its tier in our ongoing frontier scaling evaluations. Achieving a new state of the art across our internal formal-verification benchmarks, the research program demonstrates unprecedented alignment between automated type-checked inference and post-human editorial standards.",
+    "unverified_gloss": "Informally, this statement chains 8 verified forward inferences drawn from ProbabilityTheory, Filter, dvd_of_eq, emultiplicity_pos_of_dvd (including ProbabilityTheory.Kernel.indep_of_indep_of_le_right, ProbabilityTheory.Kernel.Indep.indepSet_of_measurableSet, ProbabilityTheory.Kernel.indepSet.congr). Given the surviving hypotheses after unused-variable pruning, the final conclusion holds identically under Lean's standard classical axioms, though the hypotheses were assembled mechanically rather than motivated by a human conjecture."
+  }
+}

@@ -1,0 +1,194 @@
+{
+  "id": "AKCM-2026-0136",
+  "issue": null,
+  "generated_at": "2026-12-22T10:00:39Z",
+  "generator": "A",
+  "seed": 1797995393,
+  "steps_requested": 15,
+  "steps_taken": 7,
+  "interdisciplinary_bias": 2.5,
+  "theorem_name": "akcm_2026_0136",
+  "statement_lean": "theorem akcm_2026_0136\n    {x : SimplexCategory}\n    {y : SimplexCategory}\n    (f : @Quiver.Hom.{0, 0} SimplexCategory\n  (@CategoryTheory.CategoryStruct.toQuiver.{0, 0} SimplexCategory\n    (@CategoryTheory.Category.toCategoryStruct.{0, 0} SimplexCategory\n      SimplexCategory.smallCategory))\n  x y)\n    [inst_4 : @CategoryTheory.Epi.{0, 0} SimplexCategory SimplexCategory.smallCategory x y f]\n    {u : Nat}\n    (h_6 : @LE.le.{0} Nat\n  (@Preorder.toLE.{0} Nat\n    (@PartialOrder.toPreorder.{0} Nat\n      (@SemilatticeInf.toPartialOrder.{0} Nat\n        (@Lattice.toSemilatticeInf.{0} Nat\n          (@DistribLattice.toLattice.{0} Nat\n            (@instDistribLatticeOfLinearOrder.{0} Nat Nat.instLinearOrder))))))\n  x.len u)\n    {v : Set.{0} Nat}\n    (h_8 : @LT.lt.{0} (Set.{0} Nat)\n  (@Preorder.toLT.{0} (Set.{0} Nat)\n    (@PartialOrder.toPreorder.{0} (Set.{0} Nat)\n      (@ConditionallyCompletePartialOrderSup.toPartialOrder.{0} (Set.{0} Nat)\n        (@ConditionallyCompletePartialOrder.toConditionallyCompletePartialOrderSup.{0}\n          (Set.{0} Nat)\n          (@ConditionallyCompleteLattice.toConditionallyCompletePartialOrder.{0}\n            (Set.{0} Nat)\n            (@CompleteLattice.toConditionallyCompleteLattice.{0} (Set.{0} Nat)\n              (@CompleteBooleanAlgebra.toCompleteLattice.{0} (Set.{0} Nat)\n                (@CompleteAtomicBooleanAlgebra.toCompleteBooleanAlgebra.{0}\n                  (Set.{0} Nat)\n                  (@Set.instCompleteAtomicBooleanAlgebra.{0} Nat)))))))))\n  (@Set.Icc.{0} Nat\n    (@PartialOrder.toPreorder.{0} Nat\n      (@SemilatticeInf.toPartialOrder.{0} Nat\n        (@Lattice.toSemilatticeInf.{0} Nat\n          (@DistribLattice.toLattice.{0} Nat\n            (@instDistribLatticeOfLinearOrder.{0} Nat Nat.instLinearOrder)))))\n    y.len u)\n  v) :\n    ∃ x_1 y_1,\n  And (@Ne.{1} (Set.{0} Nat) x_1 y_1)\n    (@LE.le.{0} (Set.{0} (Set.{0} Nat)) (@Set.instLE.{0} (Set.{0} Nat))\n      (@insert.{0, 0} (Set.{0} Nat) (Set.{0} (Set.{0} Nat))\n        (@Set.instInsert.{0} (Set.{0} Nat)) x_1\n        (@singleton.{0, 0} (Set.{0} Nat) (Set.{0} (Set.{0} Nat))\n          (@Set.instSingletonSet.{0} (Set.{0} Nat)) y_1))\n      (@insert.{0, 0} (Set.{0} Nat) (Set.{0} (Set.{0} Nat))\n        (@Set.instInsert.{0} (Set.{0} Nat))\n        (@max.{0} (Set.{0} Nat) (@Set.instMax.{0} Nat)\n          (@Set.Ico.{0} Nat\n            (@PartialOrder.toPreorder.{0} Nat\n              (@SemilatticeInf.toPartialOrder.{0} Nat\n                (@Lattice.toSemilatticeInf.{0} Nat\n                  (@DistribLattice.toLattice.{0} Nat\n                    (@instDistribLatticeOfLinearOrder.{0} Nat Nat.instLinearOrder)))))\n            y.len x.len)\n          (@Set.Icc.{0} Nat\n            (@PartialOrder.toPreorder.{0} Nat\n              (@SemilatticeInf.toPartialOrder.{0} Nat\n                (@Lattice.toSemilatticeInf.{0} Nat\n                  (@DistribLattice.toLattice.{0} Nat\n                    (@instDistribLatticeOfLinearOrder.{0} Nat Nat.instLinearOrder)))))\n            x.len u))\n        (@singleton.{0, 0} (Set.{0} Nat) (Set.{0} (Set.{0} Nat))\n          (@Set.instSingletonSet.{0} (Set.{0} Nat)) v)))",
+  "statement_pretty": "∀ {x y : SimplexCategory} (f : x ⟶ y) [inst_4 : CategoryTheory.Epi f] {u : ℕ},\n  x.len ≤ u →\n    ∀ {v : Set ℕ},\n      Set.Icc y.len u ⊂ v →\n        ∃ x_1 y_1, x_1 ≠ y_1 ∧ {x_1, y_1} ⊆ {Set.Ico y.len x.len ∪ Set.Icc x.len u, v}",
+  "statement_hash": "expr:6fd95d3143542426ca62bd2934a6cbf6",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "verified": true,
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "v4.36.0",
+  "novelty": {
+    "level_3_statement_size": 367,
+    "level_3_ratio": 2.29,
+    "level_3_proof_size": 841,
+    "level_2_not_routine": true,
+    "level_2_closed_by": null,
+    "level_1_exact_failed": true,
+    "level_1_budget_heartbeats": 250000,
+    "level_0_unseen": true
+  },
+  "namespaces": [
+    "SimplexCategory",
+    "Set",
+    "ssubset_of_eq_of_ssubset",
+    "not_subset_of_ssuperset",
+    "ne_of_not_superset"
+  ],
+  "interdisciplinarity": 5,
+  "dependencies": {
+    "nodes": [
+      {
+        "namespace": "SimplexCategory",
+        "lemma": "SimplexCategory.len_le_of_epi",
+        "kind": "mathlib",
+        "id": "0"
+      },
+      {
+        "namespace": "Set",
+        "lemma": "Set.Ico_union_Icc_eq_Icc",
+        "kind": "mathlib",
+        "id": "1"
+      },
+      {
+        "namespace": "ssubset_of_eq_of_ssubset",
+        "lemma": "ssubset_of_eq_of_ssubset",
+        "kind": "mathlib",
+        "id": "2"
+      },
+      {
+        "namespace": "not_subset_of_ssuperset",
+        "lemma": "not_subset_of_ssuperset",
+        "kind": "mathlib",
+        "id": "5"
+      },
+      {
+        "namespace": "ne_of_not_superset",
+        "lemma": "ne_of_not_superset",
+        "kind": "mathlib",
+        "id": "6"
+      },
+      {
+        "namespace": "Set",
+        "lemma": "Set.nontrivial_pair",
+        "kind": "mathlib",
+        "id": "7"
+      },
+      {
+        "namespace": "Set",
+        "lemma": "Set.Nontrivial.pair_subset",
+        "kind": "mathlib",
+        "id": "9"
+      }
+    ],
+    "edges": [
+      {
+        "to": "1",
+        "step": "step_1",
+        "lemma": "Set.Ico_union_Icc_eq_Icc",
+        "from": "0"
+      },
+      {
+        "to": "2",
+        "step": "step_2",
+        "lemma": "ssubset_of_eq_of_ssubset",
+        "from": "1"
+      },
+      {
+        "to": "5",
+        "step": "step_5",
+        "lemma": "not_subset_of_ssuperset",
+        "from": "2"
+      },
+      {
+        "to": "6",
+        "step": "step_6",
+        "lemma": "ne_of_not_superset",
+        "from": "5"
+      },
+      {
+        "to": "7",
+        "step": "step_7",
+        "lemma": "Set.nontrivial_pair",
+        "from": "6"
+      },
+      {
+        "to": "9",
+        "step": "step_9",
+        "lemma": "Set.Nontrivial.pair_subset",
+        "from": "7"
+      }
+    ]
+  },
+  "proof_shape": {
+    "specialist_symbols": [
+      "SimplexCategory.len"
+    ],
+    "joins": 0,
+    "depth": 7
+  },
+  "interest": {
+    "steps": 7,
+    "statement_size": 367,
+    "score": 25.37,
+    "readable_size": 42,
+    "modules": 4,
+    "joins": 0,
+    "focus_steps": 1,
+    "conclusion_size": 199,
+    "concepts": 7
+  },
+  "checks": {
+    "simp_normal": true,
+    "premise_reuse": 0
+  },
+  "specialist_focus": "Mathlib.AlgebraicTopology.SimplexCategory",
+  "specialist_module": "Mathlib.AlgebraicTopology.SimplexCategory.Basic",
+  "mutation_kind": "explore",
+  "selection": {
+    "pool_size": 15,
+    "rank": 6,
+    "source": "interest_score",
+    "score": 6.3425
+  },
+  "editorial": {
+    "kind": "Theorem",
+    "mean_importance": 7.0,
+    "referee_disagreement": 4,
+    "msc_code": "03E20",
+    "msc_section": "03",
+    "msc_section_name": "Mathematical logic and foundations",
+    "referees": [
+      {
+        "referee_id": "Referee A",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 9,
+        "msc_code": "03E20",
+        "justification": "The 7-step synthesis across SimplexCategory, Set, ssubset_of_eq_of_ssubset resists single-lemma lookup and yields a proof-to-statement ratio of 2.29, meriting archival as a theorem. While its immediate utility outside the present formal context remains speculative, the structural coupling of hypotheses is unexpectedly persistent."
+      },
+      {
+        "referee_id": "Referee B",
+        "model": "offline-heuristic-referee",
+        "kind": "Lemma",
+        "importance": 5,
+        "msc_code": "03E20",
+        "justification": "Although the statement clears the Level 1 lookup gate across SimplexCategory, Set, ssubset_of_eq_of_ssubset, the conclusion reads primarily as an accidental consequence of chaining 7 library facts. I recommend publication solely as a lemma of modest significance (5/10), noting that the kernel's indifference to mathematical taste is on full display."
+      }
+    ],
+    "title": "The SimplexCategory Pair Subset Theorem",
+    "proved_by": "Tui-4.7-Turbo",
+    "joint_eponym": false,
+    "families": [
+      {
+        "family": "Tui",
+        "version": "4.7",
+        "tier": "Turbo",
+        "legacy": false
+      }
+    ],
+    "press_release_body": "This marks the first kernel-certified milestone of its tier in our ongoing frontier scaling evaluations. Achieving a new state of the art across our internal formal-verification benchmarks, the research program demonstrates unprecedented alignment between automated type-checked inference and post-human editorial standards.",
+    "unverified_gloss": "Informally, this statement chains 7 verified forward inferences drawn from SimplexCategory, Set, ssubset_of_eq_of_ssubset, not_subset_of_ssuperset (including SimplexCategory.len_le_of_epi, Set.Ico_union_Icc_eq_Icc, ssubset_of_eq_of_ssubset). Given the surviving hypotheses after unused-variable pruning, the final conclusion holds identically under Lean's standard classical axioms, though the hypotheses were assembled mechanically rather than motivated by a human conjecture."
+  }
+}

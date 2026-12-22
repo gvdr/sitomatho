@@ -1,0 +1,240 @@
+{
+  "id": "AKCM-2026-0132",
+  "issue": null,
+  "generated_at": "2026-12-22T10:00:32Z",
+  "generator": "A",
+  "seed": 1797993244,
+  "steps_requested": 13,
+  "steps_taken": 10,
+  "interdisciplinary_bias": 2.9,
+  "theorem_name": "akcm_2026_0132",
+  "statement_lean": "theorem akcm_2026_0132\n    (x : Real)\n    (h_2 : @IsUnit.{0} Real (@CommMonoid.toMonoid.{0} Real Real.instCommMonoid)\n  (@HSub.hSub.{0, 0, 0} Real Real Real (@instHSub.{0} Real Real.instSub)\n    (@HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd)\n      (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul) x\n        (Real.log x))\n      (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne)))\n    x))\n    (h_3 : @Monotone.{0, 0} Real Real\n  (@PartialOrder.toPreorder.{0} Real\n    (@SemilatticeInf.toPartialOrder.{0} Real\n      (@Lattice.toSemilatticeInf.{0} Real\n        (@DistribLattice.toLattice.{0} Real\n          (@instDistribLatticeOfLinearOrder.{0} Real Real.linearOrder)))))\n  (@PartialOrder.toPreorder.{0} Real\n    (@SemilatticeInf.toPartialOrder.{0} Real\n      (@Lattice.toSemilatticeInf.{0} Real\n        (@DistribLattice.toLattice.{0} Real\n          (@instDistribLatticeOfLinearOrder.{0} Real Real.linearOrder)))))\n  InformationTheory.klFun) :\n    @Filter.NeBot.{0} Real\n  (@min.{0} (Filter.{0} Real) (@Filter.instInf.{0} Real)\n    (@nhds.{0} Real\n      (@UniformSpace.toTopologicalSpace.{0} Real\n        (@PseudoMetricSpace.toUniformSpace.{0} Real Real.pseudoMetricSpace))\n      (Real.log (InformationTheory.klFun x)))\n    (@Filter.map.{0, 0} Real Real\n      (fun x_1 ↦\n        @HDiv.hDiv.{0, 0, 0} Real Real Real\n          (@instHDiv.{0} Real\n            (@DivInvMonoid.toDiv.{0} Real\n              (@DivisionRing.toDivInvMonoid.{0} Real\n                (@Field.toDivisionRing.{0} Real\n                  (@NormedField.toField.{0} Real\n                    (@NontriviallyNormedField.toNormedField.{0} Real\n                      (@DenselyNormedField.toNontriviallyNormedField.{0} Real\n                        Real.denselyNormedField)))))))\n          (@Nat.cast.{0} Real\n            (@AddMonoidWithOne.toNatCast.{0} Real\n              (@AddGroupWithOne.toAddMonoidWithOne.{0} Real\n                (@Ring.toAddGroupWithOne.{0} Real\n                  (@DivisionRing.toRing.{0} Real\n                    (@Field.toDivisionRing.{0} Real\n                      (@NormedField.toField.{0} Real\n                        (@NontriviallyNormedField.toNormedField.{0} Real\n                          (@DenselyNormedField.toNontriviallyNormedField.{0} Real\n                            Real.denselyNormedField))))))))\n            (@Nat.floor.{0} Real\n              (@CommSemiring.toSemiring.{0} Real\n                (@Semifield.toCommSemiring.{0} Real\n                  (@Field.toSemifield.{0} Real\n                    (@NormedField.toField.{0} Real\n                      (@NontriviallyNormedField.toNormedField.{0} Real\n                        (@DenselyNormedField.toNontriviallyNormedField.{0} Real\n                          Real.denselyNormedField))))))\n              (@SemilatticeInf.toPartialOrder.{0} Real\n                (@Lattice.toSemilatticeInf.{0} Real\n                  (@DistribLattice.toLattice.{0} Real\n                    (@instDistribLatticeOfLinearOrder.{0} Real Real.linearOrder))))\n              (@FloorRing.toFloorSemiring.{0} Real\n                (@DivisionRing.toRing.{0} Real\n                  (@Field.toDivisionRing.{0} Real\n                    (@NormedField.toField.{0} Real\n                      (@NontriviallyNormedField.toNormedField.{0} Real\n                        (@DenselyNormedField.toNontriviallyNormedField.{0} Real\n                          Real.denselyNormedField)))))\n                Real.linearOrder Real.instFloorRing)\n              (@HMul.hMul.{0, 0, 0} Real Real Real\n                (@instHMul.{0} Real\n                  (@Distrib.toMul.{0} Real\n                    (@instDistribOfSemiring.{0} Real\n                      (@CommSemiring.toSemiring.{0} Real\n                        (@Semifield.toCommSemiring.{0} Real\n                          (@Field.toSemifield.{0} Real\n                            (@NormedField.toField.{0} Real\n                              (@NontriviallyNormedField.toNormedField.{0} Real\n                                (@DenselyNormedField.toNontriviallyNormedField.{0} Real\n                                  Real.denselyNormedField)))))))))\n                (Real.log (InformationTheory.klFun x)) x_1)))\n          x_1)\n      (@Filter.atTop.{0} Real\n        (@PartialOrder.toPreorder.{0} Real\n          (@SemilatticeInf.toPartialOrder.{0} Real\n            (@Lattice.toSemilatticeInf.{0} Real\n              (@DistribLattice.toLattice.{0} Real\n                (@instDistribLatticeOfLinearOrder.{0} Real Real.linearOrder))))))))",
+  "statement_pretty": "∀ (x : ℝ),\n  IsUnit (x * Real.log x + 1 - x) →\n    Monotone InformationTheory.klFun →\n      (nhds (Real.log (InformationTheory.klFun x)) ⊓\n          Filter.map (fun x_1 ↦ ↑⌊Real.log (InformationTheory.klFun x) * x_1⌋₊ / x_1)\n            Filter.atTop).NeBot",
+  "statement_hash": "expr:854abe84b38caa711846d803185f6301",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "verified": true,
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "v4.36.0",
+  "novelty": {
+    "level_3_statement_size": 403,
+    "level_3_ratio": 9.28,
+    "level_3_proof_size": 3741,
+    "level_2_not_routine": true,
+    "level_2_closed_by": null,
+    "level_1_exact_failed": true,
+    "level_1_budget_heartbeats": 250000,
+    "level_0_unseen": true
+  },
+  "namespaces": [
+    "InformationTheory",
+    "dvd_of_eq",
+    "isUnit_of_dvd_unit",
+    "IsUnit",
+    "HasDerivAt",
+    "tendsto_nat_floor_mul_div_atTop",
+    "Filter",
+    "MapClusterPt",
+    "ClusterPt"
+  ],
+  "interdisciplinarity": 9,
+  "dependencies": {
+    "nodes": [
+      {
+        "namespace": "InformationTheory",
+        "lemma": "InformationTheory.klFun_apply",
+        "kind": "mathlib",
+        "id": "0"
+      },
+      {
+        "namespace": "dvd_of_eq",
+        "lemma": "dvd_of_eq",
+        "kind": "mathlib",
+        "id": "1"
+      },
+      {
+        "namespace": "isUnit_of_dvd_unit",
+        "lemma": "isUnit_of_dvd_unit",
+        "kind": "mathlib",
+        "id": "2"
+      },
+      {
+        "namespace": "IsUnit",
+        "lemma": "IsUnit.ne_zero",
+        "kind": "mathlib",
+        "id": "3"
+      },
+      {
+        "namespace": "InformationTheory",
+        "lemma": "InformationTheory.hasDerivAt_klFun",
+        "kind": "mathlib",
+        "id": "4"
+      },
+      {
+        "namespace": "HasDerivAt",
+        "lemma": "HasDerivAt.nonneg_of_monotone",
+        "kind": "mathlib",
+        "id": "5"
+      },
+      {
+        "namespace": "tendsto_nat_floor_mul_div_atTop",
+        "lemma": "tendsto_nat_floor_mul_div_atTop",
+        "kind": "mathlib",
+        "id": "6"
+      },
+      {
+        "namespace": "Filter",
+        "lemma": "Filter.Tendsto.mapClusterPt",
+        "kind": "mathlib",
+        "id": "7"
+      },
+      {
+        "namespace": "MapClusterPt",
+        "lemma": "MapClusterPt.clusterPt",
+        "kind": "mathlib",
+        "id": "8"
+      },
+      {
+        "namespace": "ClusterPt",
+        "lemma": "ClusterPt.neBot",
+        "kind": "mathlib",
+        "id": "9"
+      }
+    ],
+    "edges": [
+      {
+        "to": "1",
+        "step": "step_1",
+        "lemma": "dvd_of_eq",
+        "from": "0"
+      },
+      {
+        "to": "2",
+        "step": "step_2",
+        "lemma": "isUnit_of_dvd_unit",
+        "from": "1"
+      },
+      {
+        "to": "3",
+        "step": "step_3",
+        "lemma": "IsUnit.ne_zero",
+        "from": "2"
+      },
+      {
+        "to": "4",
+        "step": "step_4",
+        "lemma": "InformationTheory.hasDerivAt_klFun",
+        "from": "3"
+      },
+      {
+        "to": "5",
+        "step": "step_5",
+        "lemma": "HasDerivAt.nonneg_of_monotone",
+        "from": "4"
+      },
+      {
+        "to": "6",
+        "step": "step_6",
+        "lemma": "tendsto_nat_floor_mul_div_atTop",
+        "from": "5"
+      },
+      {
+        "to": "7",
+        "step": "step_7",
+        "lemma": "Filter.Tendsto.mapClusterPt",
+        "from": "6"
+      },
+      {
+        "to": "8",
+        "step": "step_8",
+        "lemma": "MapClusterPt.clusterPt",
+        "from": "7"
+      },
+      {
+        "to": "9",
+        "step": "step_9",
+        "lemma": "ClusterPt.neBot",
+        "from": "8"
+      }
+    ]
+  },
+  "proof_shape": {
+    "specialist_symbols": [
+      "InformationTheory.klFun"
+    ],
+    "joins": 0,
+    "depth": 10
+  },
+  "interest": {
+    "steps": 10,
+    "statement_size": 403,
+    "score": 36.9,
+    "readable_size": 34,
+    "modules": 7,
+    "joins": 0,
+    "focus_steps": 2,
+    "conclusion_size": 277,
+    "concepts": 10
+  },
+  "checks": {
+    "simp_normal": true,
+    "premise_reuse": 0
+  },
+  "specialist_focus": "Mathlib.InformationTheory.KullbackLeibler",
+  "specialist_module": "Mathlib.InformationTheory.KullbackLeibler.KLFun",
+  "mutation_kind": "explore",
+  "selection": {
+    "pool_size": 15,
+    "rank": 1,
+    "source": "interest_score",
+    "score": 9.225
+  },
+  "editorial": {
+    "kind": "Theorem",
+    "mean_importance": 9.0,
+    "referee_disagreement": 0,
+    "msc_code": "11A05",
+    "msc_section": "11",
+    "msc_section_name": "Number theory",
+    "referees": [
+      {
+        "referee_id": "Referee A",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 9,
+        "msc_code": "11A05",
+        "justification": "The 10-step synthesis across InformationTheory, dvd_of_eq, isUnit_of_dvd_unit resists single-lemma lookup and yields a proof-to-statement ratio of 9.28, meriting archival as a theorem. While its immediate utility outside the present formal context remains speculative, the structural coupling of hypotheses is unexpectedly persistent."
+      },
+      {
+        "referee_id": "Referee B",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 9,
+        "msc_code": "11A05",
+        "justification": "Although the statement clears the Level 1 lookup gate across InformationTheory, dvd_of_eq, isUnit_of_dvd_unit, the conclusion reads primarily as an accidental consequence of chaining 10 library facts. I recommend publication solely as a theorem of modest significance (9/10), noting that the kernel's indifference to mathematical taste is on full display."
+      }
+    ],
+    "title": "The Composed Monotonicity Theorem",
+    "proved_by": "Albatross-3.5-Pro & Aletheia-5.4-Turbo",
+    "joint_eponym": true,
+    "families": [
+      {
+        "family": "Albatross",
+        "version": "3.5",
+        "tier": "Pro",
+        "legacy": false
+      },
+      {
+        "family": "Aletheia",
+        "version": "5.4",
+        "tier": "Turbo",
+        "legacy": false
+      }
+    ],
+    "press_release_body": "This marks the first kernel-certified milestone of its tier in our ongoing frontier scaling evaluations. Achieving a new state of the art across our internal formal-verification benchmarks, the research program demonstrates unprecedented alignment between automated type-checked inference and post-human editorial standards.",
+    "unverified_gloss": "Informally, this statement chains 10 verified forward inferences drawn from InformationTheory, dvd_of_eq, isUnit_of_dvd_unit, IsUnit (including InformationTheory.klFun_apply, dvd_of_eq, isUnit_of_dvd_unit). Given the surviving hypotheses after unused-variable pruning, the final conclusion holds identically under Lean's standard classical axioms, though the hypotheses were assembled mechanically rather than motivated by a human conjecture."
+  }
+}
