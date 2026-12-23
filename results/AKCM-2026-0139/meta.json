@@ -1,0 +1,189 @@
+{
+  "id": "AKCM-2026-0139",
+  "issue": null,
+  "generated_at": "2026-12-23T09:52:36Z",
+  "generator": "A",
+  "seed": 1798030064,
+  "steps_requested": 12,
+  "steps_taken": 6,
+  "interdisciplinary_bias": 2.5,
+  "theorem_name": "akcm_2026_0139",
+  "statement_lean": "theorem akcm_2026_0139\n    {x_1 : Type}\n    {x_2 : Type}\n    {x_3 : MeasurableSpace.{0} x_1}\n    {x_4 : MeasurableSpace.{0} x_2}\n    {X : x_1 → x_2}\n    {μ : @MeasureTheory.Measure.{0} x_2 x_4}\n    {P : @MeasureTheory.Measure.{0} x_1 x_3}\n    {x_8 : Type}\n    {x_9 : MeasurableSpace.{0} x_8}\n    {ν : @MeasureTheory.Measure.{0} x_8 x_9}\n    {Y : x_2 → x_8}\n    (hY : @MeasureTheory.MeasurePreserving.{0, 0} x_2 x_8 x_4 x_9 Y μ ν)\n    (hX : @ProbabilityTheory.HasLaw.{0, 0} x_1 x_2 x_3 x_4 X μ P)\n    {u : x_8 → Real}\n    {v : x_8 → Real}\n    (h_16 : @AEMeasurable.{0, 0} x_8 Real Real.measurableSpace x_9 u ν)\n    (h_17 : @AEMeasurable.{0, 0} x_8 Real Real.measurableSpace x_9 v ν)\n    (h_18 : @IsRelPrime.{0} Real (@CommMonoid.toMonoid.{0} Real Real.instCommMonoid)\n  (@ProbabilityTheory.covariance.{0} x_1 x_3\n    (@Function.comp.{1, 1, 1} x_1 x_8 Real u fun ω ↦ Y (X ω))\n    (@Function.comp.{1, 1, 1} x_1 x_8 Real v fun ω ↦ Y (X ω)) P)\n  (@ProbabilityTheory.covariance.{0} x_8 x_9 u v ν))\n    {w : Set.{0} Real} :\n    @Set.InjOn.{0, 0} Real Real\n  (fun x ↦\n    @HMul.hMul.{0, 0, 0} Real Real Real\n      (@instHMul.{0} Real\n        (@MulOne.toMul.{0} Real\n          (@MulOneClass.toMulOne.{0} Real\n            (@Monoid.toMulOneClass.{0} Real\n              (@CommMonoid.toMonoid.{0} Real Real.instCommMonoid)))))\n      x\n      (@ProbabilityTheory.covariance.{0} x_1 x_3\n        (@Function.comp.{1, 1, 1} x_1 x_8 Real u fun ω ↦ Y (X ω))\n        (@Function.comp.{1, 1, 1} x_1 x_8 Real v fun ω ↦ Y (X ω)) P))\n  w",
+  "statement_pretty": "∀ {x_1 x_2 : Type} {x_3 : MeasurableSpace x_1} {x_4 : MeasurableSpace x_2} {X : x_1 → x_2}\n  {μ : MeasureTheory.Measure x_2} {P : MeasureTheory.Measure x_1} {x_8 : Type}\n  {x_9 : MeasurableSpace x_8} {ν : MeasureTheory.Measure x_8} {Y : x_2 → x_8},\n  MeasureTheory.MeasurePreserving Y μ ν →\n    ProbabilityTheory.HasLaw X μ P →\n      ∀ {u v : x_8 → ℝ},\n        AEMeasurable u ν →\n          AEMeasurable v ν →\n            IsRelPrime\n                (ProbabilityTheory.covariance (u ∘ fun ω ↦ Y (X ω)) (v ∘ fun ω ↦ Y (X ω)) P)\n                (ProbabilityTheory.covariance u v ν) →\n              ∀ {w : Set ℝ},\n                Set.InjOn\n                  (fun x ↦\n                    x *\n                      ProbabilityTheory.covariance (u ∘ fun ω ↦ Y (X ω))\n                        (v ∘ fun ω ↦ Y (X ω)) P)\n                  w",
+  "statement_hash": "expr:d818ce26fbc4cd33aa4e28939e8365e3",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "verified": true,
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "v4.36.0",
+  "novelty": {
+    "level_3_statement_size": 267,
+    "level_3_ratio": 11.6,
+    "level_3_proof_size": 3097,
+    "level_2_not_routine": true,
+    "level_2_closed_by": null,
+    "level_1_exact_failed": true,
+    "level_1_budget_heartbeats": 250000,
+    "level_0_unseen": true
+  },
+  "namespaces": [
+    "MeasureTheory",
+    "ProbabilityTheory",
+    "dvd_of_eq",
+    "IsRelPrime",
+    "IsUnit",
+    "Function"
+  ],
+  "interdisciplinarity": 6,
+  "dependencies": {
+    "nodes": [
+      {
+        "namespace": "MeasureTheory",
+        "lemma": "MeasureTheory.MeasurePreserving.fun_comp_hasLaw",
+        "kind": "mathlib",
+        "id": "0"
+      },
+      {
+        "namespace": "ProbabilityTheory",
+        "lemma": "ProbabilityTheory.HasLaw.covariance_comp",
+        "kind": "mathlib",
+        "id": "1"
+      },
+      {
+        "namespace": "dvd_of_eq",
+        "lemma": "dvd_of_eq",
+        "kind": "mathlib",
+        "id": "2"
+      },
+      {
+        "namespace": "IsRelPrime",
+        "lemma": "IsRelPrime.isUnit_of_dvd",
+        "kind": "mathlib",
+        "id": "3"
+      },
+      {
+        "namespace": "IsUnit",
+        "lemma": "IsUnit.mul_left_injective",
+        "kind": "mathlib",
+        "id": "4"
+      },
+      {
+        "namespace": "Function",
+        "lemma": "Function.Injective.injOn",
+        "kind": "mathlib",
+        "id": "5"
+      }
+    ],
+    "edges": [
+      {
+        "to": "1",
+        "step": "step_1",
+        "lemma": "ProbabilityTheory.HasLaw.covariance_comp",
+        "from": "0"
+      },
+      {
+        "to": "2",
+        "step": "step_2",
+        "lemma": "dvd_of_eq",
+        "from": "1"
+      },
+      {
+        "to": "3",
+        "step": "step_3",
+        "lemma": "IsRelPrime.isUnit_of_dvd",
+        "from": "2"
+      },
+      {
+        "to": "4",
+        "step": "step_4",
+        "lemma": "IsUnit.mul_left_injective",
+        "from": "3"
+      },
+      {
+        "to": "5",
+        "step": "step_5",
+        "lemma": "Function.Injective.injOn",
+        "from": "4"
+      }
+    ]
+  },
+  "proof_shape": {
+    "specialist_symbols": [
+      "ProbabilityTheory.covariance"
+    ],
+    "joins": 0,
+    "depth": 6
+  },
+  "interest": {
+    "steps": 6,
+    "statement_size": 267,
+    "score": 22.13,
+    "readable_size": 57,
+    "modules": 5,
+    "joins": 0,
+    "focus_steps": 2,
+    "conclusion_size": 85,
+    "concepts": 6
+  },
+  "checks": {
+    "simp_normal": true,
+    "premise_reuse": 0
+  },
+  "specialist_focus": "Mathlib.Probability",
+  "specialist_module": "Mathlib.Probability.StrongLaw",
+  "mutation_kind": "drift",
+  "selection": {
+    "pool_size": 6,
+    "rank": 2,
+    "source": "interest_score",
+    "score": 5.5325
+  },
+  "editorial": {
+    "kind": "Theorem",
+    "mean_importance": 9.5,
+    "referee_disagreement": 1,
+    "msc_code": "11A41",
+    "msc_section": "11",
+    "msc_section_name": "Number theory",
+    "referees": [
+      {
+        "referee_id": "Referee A",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 10,
+        "msc_code": "11A41",
+        "justification": "The 6-step synthesis across MeasureTheory, ProbabilityTheory, dvd_of_eq resists single-lemma lookup and yields a proof-to-statement ratio of 11.60, meriting archival as a theorem. While its immediate utility outside the present formal context remains speculative, the structural coupling of hypotheses is unexpectedly persistent."
+      },
+      {
+        "referee_id": "Referee B",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 9,
+        "msc_code": "11A41",
+        "justification": "Although the statement clears the Level 1 lookup gate across MeasureTheory, ProbabilityTheory, dvd_of_eq, the conclusion reads primarily as an accidental consequence of chaining 6 library facts. I recommend publication solely as a theorem of modest significance (9/10), noting that the kernel's indifference to mathematical taste is on full display."
+      }
+    ],
+    "title": "The Restricted-Map Injectivity Theorem",
+    "proved_by": "Nacre-4.3-Turbo & Noumenon-5.8-Reasoning",
+    "joint_eponym": true,
+    "families": [
+      {
+        "family": "Nacre",
+        "version": "4.3",
+        "tier": "Turbo",
+        "legacy": false
+      },
+      {
+        "family": "Noumenon",
+        "version": "5.8",
+        "tier": "Reasoning",
+        "legacy": false
+      }
+    ],
+    "press_release_body": "This marks the first kernel-certified milestone of its tier in our ongoing frontier scaling evaluations. Achieving a new state of the art across our internal formal-verification benchmarks, the research program demonstrates unprecedented alignment between automated type-checked inference and post-human editorial standards.",
+    "unverified_gloss": "Informally, this statement chains 6 verified forward inferences drawn from MeasureTheory, ProbabilityTheory, dvd_of_eq, IsRelPrime (including MeasureTheory.MeasurePreserving.fun_comp_hasLaw, ProbabilityTheory.HasLaw.covariance_comp, dvd_of_eq). Given the surviving hypotheses after unused-variable pruning, the final conclusion holds identically under Lean's standard classical axioms, though the hypotheses were assembled mechanically rather than motivated by a human conjecture."
+  }
+}
