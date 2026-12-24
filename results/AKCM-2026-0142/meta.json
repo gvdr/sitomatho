@@ -1,0 +1,226 @@
+{
+  "id": "AKCM-2026-0142",
+  "issue": null,
+  "generated_at": "2026-12-24T10:01:27Z",
+  "generator": "A",
+  "seed": 1798232588,
+  "steps_requested": 12,
+  "steps_taken": 8,
+  "interdisciplinary_bias": 3.6,
+  "theorem_name": "akcm_2026_0142",
+  "statement_lean": "theorem akcm_2026_0142\n    {L : FirstOrder.Language.{0, 0}}\n    {M : Type}\n    [inst_3 : L.Structure M]\n    (S : @FirstOrder.Language.Substructure.{0, 0, 0} L M inst_3)\n    {u : Set.{0} M}\n    (h_6 : @Codisjoint.{0} (Set.{0} M)\n  (@CompleteSemilatticeSup.toPartialOrder.{0} (Set.{0} M)\n    (@CompleteLattice.toCompleteSemilatticeSup.{0} (Set.{0} M)\n      (@CompleteBooleanAlgebra.toCompleteLattice.{0} (Set.{0} M)\n        (@CompleteAtomicBooleanAlgebra.toCompleteBooleanAlgebra.{0} (Set.{0} M)\n          (@Set.instCompleteAtomicBooleanAlgebra.{0} M)))))\n  (@BoundedOrder.toOrderTop.{0} (Set.{0} M)\n    (@Preorder.toLE.{0} (Set.{0} M)\n      (@PartialOrder.toPreorder.{0} (Set.{0} M)\n        (@CompleteSemilatticeSup.toPartialOrder.{0} (Set.{0} M)\n          (@CompleteLattice.toCompleteSemilatticeSup.{0} (Set.{0} M)\n            (@CompleteBooleanAlgebra.toCompleteLattice.{0} (Set.{0} M)\n              (@CompleteAtomicBooleanAlgebra.toCompleteBooleanAlgebra.{0}\n                (Set.{0} M) (@Set.instCompleteAtomicBooleanAlgebra.{0} M)))))))\n    (@CompleteLattice.toBoundedOrder.{0} (Set.{0} M)\n      (@CompleteBooleanAlgebra.toCompleteLattice.{0} (Set.{0} M)\n        (@CompleteAtomicBooleanAlgebra.toCompleteBooleanAlgebra.{0} (Set.{0} M)\n          (@Set.instCompleteAtomicBooleanAlgebra.{0} M)))))\n  (@sInf.{0} (Set.{0} M)\n    (@CompleteSemilatticeInf.toInfSet.{0} (Set.{0} M)\n      (@CompleteLattice.toCompleteSemilatticeInf.{0} (Set.{0} M)\n        (@CompleteBooleanAlgebra.toCompleteLattice.{0} (Set.{0} M)\n          (@CompleteAtomicBooleanAlgebra.toCompleteBooleanAlgebra.{0} (Set.{0} M)\n            (@Set.instCompleteAtomicBooleanAlgebra.{0} M)))))\n    (@LowerAdjoint.closed.{0, 0} (Set.{0} M)\n      (@FirstOrder.Language.Substructure.{0, 0, 0} L M inst_3)\n      (@PartialOrder.toPreorder.{0} (Set.{0} M)\n        (@ChainCompletePartialOrder.toPartialOrder.{0} (Set.{0} M)\n          (@ChainCompletePartialOrder.instOfCompleteLattice.{0} (Set.{0} M)\n            (@CompleteBooleanAlgebra.toCompleteLattice.{0} (Set.{0} M)\n              (@CompleteAtomicBooleanAlgebra.toCompleteBooleanAlgebra.{0}\n                (Set.{0} M) (@Set.instCompleteAtomicBooleanAlgebra.{0} M))))))\n      (@PartialOrder.toPreorder.{0}\n        (@FirstOrder.Language.Substructure.{0, 0, 0} L M inst_3)\n        (@FirstOrder.Language.Substructure.instPartialOrder.{0, 0, 0} L M inst_3))\n      (@SetLike.coe.{0, 0} (@FirstOrder.Language.Substructure.{0, 0, 0} L M inst_3)\n        M (@FirstOrder.Language.Substructure.instSetLike.{0, 0, 0} L M inst_3))\n      (@FirstOrder.Language.Substructure.closure.{0, 0, 0} L M inst_3)))\n  u)\n    {v : Set.{0} M}\n    (h_8 : @LE.le.{0} (Set.{0} M)\n  (@Preorder.toLE.{0} (Set.{0} M)\n    (@PartialOrder.toPreorder.{0} (Set.{0} M)\n      (@SemilatticeInf.toPartialOrder.{0} (Set.{0} M)\n        (@Lattice.toSemilatticeInf.{0} (Set.{0} M)\n          (@GeneralizedHeytingAlgebra.toLattice.{0} (Set.{0} M)\n            (@HeytingAlgebra.toGeneralizedHeytingAlgebra.{0} (Set.{0} M)\n              (@Order.Frame.toHeytingAlgebra.{0} (Set.{0} M)\n                (@CompleteDistribLattice.toFrame.{0} (Set.{0} M)\n                  (@CompleteBooleanAlgebra.toCompleteDistribLattice.{0} (Set.{0} M)\n                    (@CompleteAtomicBooleanAlgebra.toCompleteBooleanAlgebra.{0}\n                      (Set.{0} M)\n                      (@Set.instCompleteAtomicBooleanAlgebra.{0} M)))))))))))\n  v\n  (@SetLike.coe.{0, 0} (@FirstOrder.Language.Substructure.{0, 0, 0} L M inst_3) M\n    (@FirstOrder.Language.Substructure.instSetLike.{0, 0, 0} L M inst_3) S))\n    (h_9 : @Disjoint.{0} (Set.{0} M)\n  (@ChainCompletePartialOrder.toPartialOrder.{0} (Set.{0} M)\n    (@ChainCompletePartialOrder.instOfCompleteLattice.{0} (Set.{0} M)\n      (@CompleteBooleanAlgebra.toCompleteLattice.{0} (Set.{0} M)\n        (@CompleteAtomicBooleanAlgebra.toCompleteBooleanAlgebra.{0} (Set.{0} M)\n          (@Set.instCompleteAtomicBooleanAlgebra.{0} M)))))\n  (@HeytingAlgebra.toOrderBot.{0} (Set.{0} M)\n    (@Order.Frame.toHeytingAlgebra.{0} (Set.{0} M)\n      (@CompleteDistribLattice.toFrame.{0} (Set.{0} M)\n        (@CompleteBooleanAlgebra.toCompleteDistribLattice.{0} (Set.{0} M)\n          (@CompleteAtomicBooleanAlgebra.toCompleteBooleanAlgebra.{0} (Set.{0} M)\n            (@Set.instCompleteAtomicBooleanAlgebra.{0} M))))))\n  (@max.{0} (Set.{0} M)\n    (@SemilatticeSup.toMax.{0} (Set.{0} M)\n      (@Lattice.toSemilatticeSup.{0} (Set.{0} M)\n        (@ConditionallyCompleteLattice.toLattice.{0} (Set.{0} M)\n          (@CompleteLattice.toConditionallyCompleteLattice.{0} (Set.{0} M)\n            (@CompleteBooleanAlgebra.toCompleteLattice.{0} (Set.{0} M)\n              (@CompleteAtomicBooleanAlgebra.toCompleteBooleanAlgebra.{0}\n                (Set.{0} M) (@Set.instCompleteAtomicBooleanAlgebra.{0} M)))))))\n    (@SetLike.coe.{0, 0} (@FirstOrder.Language.Substructure.{0, 0, 0} L M inst_3) M\n      (@FirstOrder.Language.Substructure.instSetLike.{0, 0, 0} L M inst_3) S)\n    u)\n  (@SetLike.coe.{0, 0} (@FirstOrder.Language.Substructure.{0, 0, 0} L M inst_3) M\n    (@FirstOrder.Language.Substructure.instSetLike.{0, 0, 0} L M inst_3) S)) :\n    @Eq.{1} (Set.{0} (Set.{0} M))\n  (@Set.Ioo.{0} (Set.{0} M)\n    (@PartialOrder.toPreorder.{0} (Set.{0} M)\n      (@ChainCompletePartialOrder.toPartialOrder.{0} (Set.{0} M)\n        (@ChainCompletePartialOrder.instOfCompleteLattice.{0} (Set.{0} M)\n          (@CompleteBooleanAlgebra.toCompleteLattice.{0} (Set.{0} M)\n            (@CompleteAtomicBooleanAlgebra.toCompleteBooleanAlgebra.{0} (Set.{0} M)\n              (@Set.instCompleteAtomicBooleanAlgebra.{0} M))))))\n    (@sdiff.{0} (Set.{0} M)\n      (@GeneralizedCoheytingAlgebra.toSDiff.{0} (Set.{0} M)\n        (@CoheytingAlgebra.toGeneralizedCoheytingAlgebra.{0} (Set.{0} M)\n          (@Order.Coframe.toCoheytingAlgebra.{0} (Set.{0} M)\n            (@CompleteDistribLattice.toCoframe.{0} (Set.{0} M)\n              (@CompleteBooleanAlgebra.toCompleteDistribLattice.{0} (Set.{0} M)\n                (@CompleteAtomicBooleanAlgebra.toCompleteBooleanAlgebra.{0} (Set.{0} M)\n                  (@Set.instCompleteAtomicBooleanAlgebra.{0} M)))))))\n      (@max.{0} (Set.{0} M)\n        (@SemilatticeSup.toMax.{0} (Set.{0} M)\n          (@Lattice.toSemilatticeSup.{0} (Set.{0} M)\n            (@ConditionallyCompleteLattice.toLattice.{0} (Set.{0} M)\n              (@CompleteLattice.toConditionallyCompleteLattice.{0} (Set.{0} M)\n                (@CompleteBooleanAlgebra.toCompleteLattice.{0} (Set.{0} M)\n                  (@CompleteAtomicBooleanAlgebra.toCompleteBooleanAlgebra.{0}\n                    (Set.{0} M) (@Set.instCompleteAtomicBooleanAlgebra.{0} M)))))))\n        (@SetLike.coe.{0, 0} (@FirstOrder.Language.Substructure.{0, 0, 0} L M inst_3) M\n          (@FirstOrder.Language.Substructure.instSetLike.{0, 0, 0} L M inst_3) S)\n        u)\n      (@himp.{0} (Set.{0} M)\n        (@GeneralizedHeytingAlgebra.toHImp.{0} (Set.{0} M)\n          (@HeytingAlgebra.toGeneralizedHeytingAlgebra.{0} (Set.{0} M)\n            (@Order.Frame.toHeytingAlgebra.{0} (Set.{0} M)\n              (@CompleteDistribLattice.toFrame.{0} (Set.{0} M)\n                (@CompleteBooleanAlgebra.toCompleteDistribLattice.{0} (Set.{0} M)\n                  (@CompleteAtomicBooleanAlgebra.toCompleteBooleanAlgebra.{0}\n                    (Set.{0} M) (@Set.instCompleteAtomicBooleanAlgebra.{0} M)))))))\n        u v))\n    (@Top.top.{0} (Set.{0} M)\n      (@OrderTop.toTop.{0} (Set.{0} M)\n        (@Preorder.toLE.{0} (Set.{0} M)\n          (@PartialOrder.toPreorder.{0} (Set.{0} M)\n            (@SemilatticeSup.toPartialOrder.{0} (Set.{0} M)\n              (@Lattice.toSemilatticeSup.{0} (Set.{0} M)\n                (@ConditionallyCompleteLattice.toLattice.{0} (Set.{0} M)\n                  (@CompleteLattice.toConditionallyCompleteLattice.{0} (Set.{0} M)\n                    (@CompleteBooleanAlgebra.toCompleteLattice.{0} (Set.{0} M)\n                      (@CompleteAtomicBooleanAlgebra.toCompleteBooleanAlgebra.{0}\n                        (Set.{0} M)\n                        (@Set.instCompleteAtomicBooleanAlgebra.{0} M)))))))))\n        (@BoundedOrder.toOrderTop.{0} (Set.{0} M)\n          (@Preorder.toLE.{0} (Set.{0} M)\n            (@PartialOrder.toPreorder.{0} (Set.{0} M)\n              (@CompleteSemilatticeSup.toPartialOrder.{0} (Set.{0} M)\n                (@CompleteLattice.toCompleteSemilatticeSup.{0} (Set.{0} M)\n                  (@CompleteBooleanAlgebra.toCompleteLattice.{0} (Set.{0} M)\n                    (@CompleteAtomicBooleanAlgebra.toCompleteBooleanAlgebra.{0}\n                      (Set.{0} M) (@Set.instCompleteAtomicBooleanAlgebra.{0} M)))))))\n          (@CompleteLattice.toBoundedOrder.{0} (Set.{0} M)\n            (@CompleteBooleanAlgebra.toCompleteLattice.{0} (Set.{0} M)\n              (@CompleteAtomicBooleanAlgebra.toCompleteBooleanAlgebra.{0} (Set.{0} M)\n                (@Set.instCompleteAtomicBooleanAlgebra.{0} M))))))))\n  (@EmptyCollection.emptyCollection.{0} (Set.{0} (Set.{0} M))\n    (@Set.instEmptyCollection.{0} (Set.{0} M)))",
+  "statement_pretty": "∀ {L : FirstOrder.Language} {M : Type} [inst_3 : L.Structure M] (S : L.Substructure M)\n  {u : Set M},\n  Codisjoint (sInf (FirstOrder.Language.Substructure.closure L).closed) u →\n    ∀ {v : Set M}, v ⊆ ↑S → Disjoint (↑S ∪ u) ↑S → Set.Ioo ((↑S ∪ u) \\ (u ⇨ v)) ⊤ = ∅",
+  "statement_hash": "expr:ad8692d8ff6445aa5c470b75c94fad9a",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "verified": true,
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "v4.36.0",
+  "novelty": {
+    "level_3_statement_size": 871,
+    "level_3_ratio": 6.92,
+    "level_3_proof_size": 6031,
+    "level_2_not_routine": true,
+    "level_2_closed_by": null,
+    "level_1_exact_failed": true,
+    "level_1_budget_heartbeats": 250000,
+    "level_0_unseen": true
+  },
+  "namespaces": [
+    "FirstOrder",
+    "codisjoint_sInf_left",
+    "Codisjoint",
+    "Disjoint",
+    "not_ssubset_of_subset",
+    "Set"
+  ],
+  "interdisciplinarity": 6,
+  "dependencies": {
+    "nodes": [
+      {
+        "namespace": "FirstOrder",
+        "lemma": "FirstOrder.Language.Substructure.closed",
+        "kind": "mathlib",
+        "id": "0"
+      },
+      {
+        "namespace": "codisjoint_sInf_left",
+        "lemma": "codisjoint_sInf_left",
+        "kind": "mathlib",
+        "id": "1"
+      },
+      {
+        "namespace": "Codisjoint",
+        "lemma": "Codisjoint.himp_le_of_right_le",
+        "kind": "mathlib",
+        "id": "2"
+      },
+      {
+        "namespace": "Codisjoint",
+        "lemma": "Codisjoint.top_le",
+        "kind": "mathlib",
+        "id": "6"
+      },
+      {
+        "namespace": "Disjoint",
+        "lemma": "Disjoint.mono",
+        "kind": "mathlib",
+        "id": "7"
+      },
+      {
+        "namespace": "Disjoint",
+        "lemma": "Disjoint.le_sdiff_of_le_left",
+        "kind": "mathlib",
+        "id": "8"
+      },
+      {
+        "namespace": "not_ssubset_of_subset",
+        "lemma": "not_ssubset_of_subset",
+        "kind": "mathlib",
+        "id": "9"
+      },
+      {
+        "namespace": "Set",
+        "lemma": "Set.Ioo_eq_empty",
+        "kind": "mathlib",
+        "id": "10"
+      }
+    ],
+    "edges": [
+      {
+        "to": "1",
+        "step": "step_1",
+        "lemma": "codisjoint_sInf_left",
+        "from": "0"
+      },
+      {
+        "to": "2",
+        "step": "step_2",
+        "lemma": "Codisjoint.himp_le_of_right_le",
+        "from": "1"
+      },
+      {
+        "to": "6",
+        "step": "step_6",
+        "lemma": "Codisjoint.top_le",
+        "from": "1"
+      },
+      {
+        "to": "7",
+        "step": "step_7",
+        "lemma": "Disjoint.mono",
+        "from": "6"
+      },
+      {
+        "to": "7",
+        "step": "step_7",
+        "lemma": "Disjoint.mono",
+        "from": "2"
+      },
+      {
+        "to": "8",
+        "step": "step_8",
+        "lemma": "Disjoint.le_sdiff_of_le_left",
+        "from": "7"
+      },
+      {
+        "to": "8",
+        "step": "step_8",
+        "lemma": "Disjoint.le_sdiff_of_le_left",
+        "from": "6"
+      },
+      {
+        "to": "9",
+        "step": "step_9",
+        "lemma": "not_ssubset_of_subset",
+        "from": "8"
+      },
+      {
+        "to": "10",
+        "step": "step_10",
+        "lemma": "Set.Ioo_eq_empty",
+        "from": "9"
+      }
+    ]
+  },
+  "proof_shape": {
+    "specialist_symbols": [
+      "FirstOrder.Language.Substructure.instSetLike",
+      "FirstOrder.Language.Substructure"
+    ],
+    "joins": 1,
+    "depth": 7
+  },
+  "interest": {
+    "steps": 8,
+    "statement_size": 871,
+    "score": 25.9,
+    "readable_size": 36,
+    "modules": 6,
+    "joins": 1,
+    "focus_steps": 1,
+    "conclusion_size": 359,
+    "concepts": 6
+  },
+  "checks": {
+    "simp_normal": true,
+    "premise_reuse": 0
+  },
+  "specialist_focus": "Mathlib.ModelTheory",
+  "specialist_module": "Mathlib.ModelTheory.Equivalence",
+  "mutation_kind": "explore",
+  "selection": {
+    "pool_size": 14,
+    "rank": 3,
+    "source": "interest_score",
+    "score": 6.475
+  },
+  "editorial": {
+    "kind": "Theorem",
+    "mean_importance": 8.5,
+    "referee_disagreement": 1,
+    "msc_code": "11A05",
+    "msc_section": "11",
+    "msc_section_name": "Number theory",
+    "referees": [
+      {
+        "referee_id": "Referee A",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 8,
+        "msc_code": "11A05",
+        "justification": "The 8-step synthesis across FirstOrder, codisjoint_sInf_left, Codisjoint resists single-lemma lookup and yields a proof-to-statement ratio of 6.92, meriting archival as a theorem. While its immediate utility outside the present formal context remains speculative, the structural coupling of hypotheses is unexpectedly persistent."
+      },
+      {
+        "referee_id": "Referee B",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 9,
+        "msc_code": "11A05",
+        "justification": "Although the statement clears the Level 1 lookup gate across FirstOrder, codisjoint_sInf_left, Codisjoint, the conclusion reads primarily as an accidental consequence of chaining 8 library facts. I recommend publication solely as a theorem of modest significance (9/10), noting that the kernel's indifference to mathematical taste is on full display."
+      }
+    ],
+    "title": "The FirstOrder Ioo Eq Empty Theorem",
+    "proved_by": "Heliodor-1.6-Thinking & Quetzal-4.4-405B-preview-1123",
+    "joint_eponym": true,
+    "families": [
+      {
+        "family": "Heliodor",
+        "version": "1.6",
+        "tier": "Thinking",
+        "legacy": false
+      },
+      {
+        "family": "Quetzal",
+        "version": "4.4",
+        "tier": "405B-preview-1123",
+        "legacy": false
+      }
+    ],
+    "press_release_body": "This marks the first kernel-certified milestone of its tier in our ongoing frontier scaling evaluations. Achieving a new state of the art across our internal formal-verification benchmarks, the research program demonstrates unprecedented alignment between automated type-checked inference and post-human editorial standards.",
+    "unverified_gloss": "Informally, this statement chains 8 verified forward inferences drawn from FirstOrder, codisjoint_sInf_left, Codisjoint, Disjoint (including FirstOrder.Language.Substructure.closed, codisjoint_sInf_left, Codisjoint.himp_le_of_right_le). Given the surviving hypotheses after unused-variable pruning, the final conclusion holds identically under Lean's standard classical axioms, though the hypotheses were assembled mechanically rather than motivated by a human conjecture."
+  }
+}

@@ -1,0 +1,167 @@
+{
+  "id": "AKCM-2026-0144",
+  "issue": null,
+  "generated_at": "2026-12-24T10:01:33Z",
+  "generator": "A",
+  "seed": 1798238773,
+  "steps_requested": 15,
+  "steps_taken": 5,
+  "interdisciplinary_bias": 3.2,
+  "theorem_name": "akcm_2026_0144",
+  "statement_lean": "theorem akcm_2026_0144\n    (P : @CategoryTheory.MorphismProperty.{0, 1} AlgebraicGeometry.Scheme.{0}\n  (@CategoryTheory.Category.toCategoryStruct.{0, 1} AlgebraicGeometry.Scheme.{0}\n    AlgebraicGeometry.Scheme.instCategory.{0}))\n    {Q : outParam.{2}\n  ({R S : Type} →\n    [inst : CommRing.{0} R] →\n      [inst_1 : CommRing.{0} S] →\n        @RingHom.{0, 0} R S\n            (@Semiring.toNonAssocSemiring.{0} R\n              (@CommSemiring.toSemiring.{0} R\n                (@CommRing.toCommSemiring.{0} R inst)))\n            (@Semiring.toNonAssocSemiring.{0} S\n              (@CommSemiring.toSemiring.{0} S\n                (@CommRing.toCommSemiring.{0} S inst_1))) →\n          Prop)}\n    [inst_3 : AlgebraicGeometry.HasRingHomProperty.{0} P Q]\n    (h_4 : RingHom.ContainsIdentities.{0}\n  fun {R S} [inst : CommRing.{0} R] [inst_1 : CommRing.{0} S] ↦ @Q R S inst inst_1)\n    (h_5 : RingHom.StableUnderComposition.{0}\n  fun {R S} [inst : CommRing.{0} R] [inst_1 : CommRing.{0} S] ↦ @Q R S inst inst_1) :\n    @CategoryTheory.MorphismProperty.RespectsIso.{0, 1} AlgebraicGeometry.Scheme.{0}\n  AlgebraicGeometry.Scheme.instCategory.{0}\n  (AlgebraicGeometry.stalkwise.{0}\n    fun {R S} [inst : CommRing.{0} R] [inst_1 : CommRing.{0} S] ↦ @Q R S inst inst_1)",
+  "statement_pretty": "∀ (P : CategoryTheory.MorphismProperty AlgebraicGeometry.Scheme)\n  {Q :\n    outParam\n      ({R S : Type} → [inst : CommRing R] → [inst_1 : CommRing S] → (R →+* S) → Prop)}\n  [inst_3 : AlgebraicGeometry.HasRingHomProperty P Q],\n  (RingHom.ContainsIdentities fun {R S} [CommRing R] [CommRing S] ↦ Q) →\n    (RingHom.StableUnderComposition fun {R S} [CommRing R] [CommRing S] ↦ Q) →\n      (AlgebraicGeometry.stalkwise fun {R S} [CommRing R] [CommRing S] ↦ Q).RespectsIso",
+  "statement_hash": "expr:a475e6515ffb6a3d911aeda5734a0c8d",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "verified": true,
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "v4.36.0",
+  "novelty": {
+    "level_3_statement_size": 143,
+    "level_3_ratio": 1.13,
+    "level_3_proof_size": 161,
+    "level_2_not_routine": true,
+    "level_2_closed_by": null,
+    "level_1_exact_failed": true,
+    "level_1_budget_heartbeats": 250000,
+    "level_0_unseen": true
+  },
+  "namespaces": [
+    "AlgebraicGeometry",
+    "RingHom"
+  ],
+  "interdisciplinarity": 2,
+  "dependencies": {
+    "nodes": [
+      {
+        "namespace": "AlgebraicGeometry",
+        "lemma": "AlgebraicGeometry.HasRingHomProperty.isLocal_ringHomProperty",
+        "kind": "mathlib",
+        "id": "0"
+      },
+      {
+        "namespace": "RingHom",
+        "lemma": "RingHom.PropertyIsLocal.HoldsForLocalizationAway",
+        "kind": "mathlib",
+        "id": "6"
+      },
+      {
+        "namespace": "RingHom",
+        "lemma": "RingHom.StableUnderComposition.stableUnderCompositionWithLocalizationAway",
+        "kind": "mathlib",
+        "id": "9"
+      },
+      {
+        "namespace": "RingHom",
+        "lemma": "RingHom.StableUnderCompositionWithLocalizationAway.respectsIso",
+        "kind": "mathlib",
+        "id": "11"
+      },
+      {
+        "namespace": "AlgebraicGeometry",
+        "lemma": "AlgebraicGeometry.stalkwise_respectsIso",
+        "kind": "mathlib",
+        "id": "12"
+      }
+    ],
+    "edges": [
+      {
+        "to": "6",
+        "step": "step_6",
+        "lemma": "RingHom.PropertyIsLocal.HoldsForLocalizationAway",
+        "from": "0"
+      },
+      {
+        "to": "9",
+        "step": "step_9",
+        "lemma": "RingHom.StableUnderComposition.stableUnderCompositionWithLocalizationAway",
+        "from": "6"
+      },
+      {
+        "to": "11",
+        "step": "step_11",
+        "lemma": "RingHom.StableUnderCompositionWithLocalizationAway.respectsIso",
+        "from": "9"
+      },
+      {
+        "to": "12",
+        "step": "step_12",
+        "lemma": "AlgebraicGeometry.stalkwise_respectsIso",
+        "from": "11"
+      }
+    ]
+  },
+  "proof_shape": {
+    "specialist_symbols": [
+      "AlgebraicGeometry.stalkwise"
+    ],
+    "joins": 0,
+    "depth": 5
+  },
+  "interest": {
+    "steps": 5,
+    "statement_size": 143,
+    "score": 20.7,
+    "readable_size": 24,
+    "modules": 3,
+    "joins": 0,
+    "focus_steps": 2,
+    "conclusion_size": 29,
+    "concepts": 5
+  },
+  "checks": {
+    "simp_normal": true,
+    "premise_reuse": 0
+  },
+  "specialist_focus": "Mathlib.AlgebraicGeometry.Morphisms",
+  "specialist_module": "Mathlib.AlgebraicGeometry.Morphisms.RingHomProperties",
+  "mutation_kind": "explore",
+  "selection": {
+    "pool_size": 14,
+    "rank": 11,
+    "source": "interest_score",
+    "score": 5.175
+  },
+  "editorial": {
+    "kind": "Proposition",
+    "mean_importance": 5.0,
+    "referee_disagreement": 4,
+    "msc_code": "13A02",
+    "msc_section": "13",
+    "msc_section_name": "Commutative algebra",
+    "referees": [
+      {
+        "referee_id": "Referee A",
+        "model": "offline-heuristic-referee",
+        "kind": "Proposition",
+        "importance": 7,
+        "msc_code": "13A02",
+        "justification": "The 5-step synthesis across AlgebraicGeometry, RingHom resists single-lemma lookup and yields a proof-to-statement ratio of 1.13, meriting archival as a proposition. While its immediate utility outside the present formal context remains speculative, the structural coupling of hypotheses is unexpectedly persistent."
+      },
+      {
+        "referee_id": "Referee B",
+        "model": "offline-heuristic-referee",
+        "kind": "Corollary",
+        "importance": 3,
+        "msc_code": "13A02",
+        "justification": "Although the statement clears the Level 1 lookup gate across AlgebraicGeometry, RingHom, the conclusion reads primarily as an accidental consequence of chaining 5 library facts. I recommend publication solely as a corollary of modest significance (3/10), noting that the kernel's indifference to mathematical taste is on full display."
+      }
+    ],
+    "title": "The AlgebraicGeometry Stalkwise Respectsiso Proposition",
+    "proved_by": "Cassowary-2.3-Max",
+    "joint_eponym": false,
+    "families": [
+      {
+        "family": "Cassowary",
+        "version": "2.3",
+        "tier": "Max",
+        "legacy": false
+      }
+    ],
+    "press_release_body": "This marks the first kernel-certified milestone of its tier in our ongoing frontier scaling evaluations. Achieving a new state of the art across our internal formal-verification benchmarks, the research program demonstrates unprecedented alignment between automated type-checked inference and post-human editorial standards.",
+    "unverified_gloss": "Informally, this statement chains 5 verified forward inferences drawn from AlgebraicGeometry, RingHom (including AlgebraicGeometry.HasRingHomProperty.isLocal_ringHomProperty, RingHom.PropertyIsLocal.HoldsForLocalizationAway, RingHom.StableUnderComposition.stableUnderCompositionWithLocalizationAway). Given the surviving hypotheses after unused-variable pruning, the final conclusion holds identically under Lean's standard classical axioms, though the hypotheses were assembled mechanically rather than motivated by a human conjecture."
+  }
+}

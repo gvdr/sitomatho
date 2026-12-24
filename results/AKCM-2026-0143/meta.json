@@ -1,0 +1,182 @@
+{
+  "id": "AKCM-2026-0143",
+  "issue": null,
+  "generated_at": "2026-12-24T10:01:29Z",
+  "generator": "A",
+  "seed": 1798109752,
+  "steps_requested": 14,
+  "steps_taken": 6,
+  "interdisciplinary_bias": 2.6,
+  "theorem_name": "akcm_2026_0143",
+  "statement_lean": "theorem akcm_2026_0143\n    {X : Type}\n    [inst_2 : DiffeologicalSpace.{0} X]\n    {n : Nat}\n    [inst_4 : NormedAddCommGroup.{0} X]\n    [inst_5 : @NormedSpace.{0, 0} Real X Real.normedField\n  (@NormedAddCommGroup.toSeminormedAddCommGroup.{0} X inst_4)]\n    [inst_6 : @Diffeology.IsContDiffCompatible.{0} X inst_4 inst_5 inst_2]\n    {p : EuclideanSpace.{0, 0} Real (Fin n) → X}\n    (hp : @Diffeology.IsPlot.{0} X inst_2 n p)\n    (u : X)\n    (h_10 : @Membership.mem.{0, 0} X (Set.{0} X) (@Set.instMembership.{0} X)\n  (@Set.range.{0, 1} X (EuclideanSpace.{0, 0} Real (Fin n)) p) u) :\n    @Disjoint.{0} (Set.{0} (Set.{0} X))\n  (@CompleteSemilatticeInf.toPartialOrder.{0} (Set.{0} (Set.{0} X))\n    (@CompleteLattice.toCompleteSemilatticeInf.{0} (Set.{0} (Set.{0} X))\n      (@CompleteBooleanAlgebra.toCompleteLattice.{0} (Set.{0} (Set.{0} X))\n        (@CompleteAtomicBooleanAlgebra.toCompleteBooleanAlgebra.{0}\n          (Set.{0} (Set.{0} X))\n          (@Set.instCompleteAtomicBooleanAlgebra.{0} (Set.{0} X))))))\n  (@HeytingAlgebra.toOrderBot.{0} (Set.{0} (Set.{0} X))\n    (@Order.Frame.toHeytingAlgebra.{0} (Set.{0} (Set.{0} X))\n      (@CompleteDistribLattice.toFrame.{0} (Set.{0} (Set.{0} X))\n        (@CompleteBooleanAlgebra.toCompleteDistribLattice.{0} (Set.{0} (Set.{0} X))\n          (@CompleteAtomicBooleanAlgebra.toCompleteBooleanAlgebra.{0}\n            (Set.{0} (Set.{0} X))\n            (@Set.instCompleteAtomicBooleanAlgebra.{0} (Set.{0} X)))))))\n  (@Set.Iic.{0} (Set.{0} X)\n    (@PartialOrder.toPreorder.{0} (Set.{0} X)\n      (@ChainCompletePartialOrder.toPartialOrder.{0} (Set.{0} X)\n        (@ChainCompletePartialOrder.instOfCompleteLattice.{0} (Set.{0} X)\n          (@CompleteBooleanAlgebra.toCompleteLattice.{0} (Set.{0} X)\n            (@CompleteAtomicBooleanAlgebra.toCompleteBooleanAlgebra.{0} (Set.{0} X)\n              (@Set.instCompleteAtomicBooleanAlgebra.{0} X))))))\n    (@Set.range.{0, 1} X (EuclideanSpace.{0, 0} Real (Fin n)) p))\n  (@Set.Ioi.{0} (Set.{0} X)\n    (@PartialOrder.toPreorder.{0} (Set.{0} X)\n      (@ChainCompletePartialOrder.toPartialOrder.{0} (Set.{0} X)\n        (@ChainCompletePartialOrder.instOfCompleteLattice.{0} (Set.{0} X)\n          (@CompleteBooleanAlgebra.toCompleteLattice.{0} (Set.{0} X)\n            (@CompleteAtomicBooleanAlgebra.toCompleteBooleanAlgebra.{0} (Set.{0} X)\n              (@Set.instCompleteAtomicBooleanAlgebra.{0} X))))))\n    (@pathComponent.{0} X (@Diffeology.dTopology.{0} X inst_2) u))",
+  "statement_pretty": "∀ {X : Type} [inst_2 : DiffeologicalSpace X] {n : ℕ} [inst_4 : NormedAddCommGroup X]\n  [inst_5 : NormedSpace ℝ X] [inst_6 : Diffeology.IsContDiffCompatible X]\n  {p : EuclideanSpace ℝ (Fin n) → X},\n  Diffeology.IsPlot p →\n    ∀ u ∈ Set.range p, Disjoint (Set.Iic (Set.range p)) (Set.Ioi (pathComponent u))",
+  "statement_hash": "expr:7848060784315ef3bb7921ea4deab903",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "verified": true,
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "v4.36.0",
+  "novelty": {
+    "level_3_statement_size": 283,
+    "level_3_ratio": 19.31,
+    "level_3_proof_size": 5465,
+    "level_2_not_routine": true,
+    "level_2_closed_by": null,
+    "level_1_exact_failed": true,
+    "level_1_budget_heartbeats": 250000,
+    "level_0_unseen": true
+  },
+  "namespaces": [
+    "Diffeology",
+    "ContDiff",
+    "isPathConnected_range",
+    "IsPathConnected",
+    "Set"
+  ],
+  "interdisciplinarity": 5,
+  "dependencies": {
+    "nodes": [
+      {
+        "namespace": "Diffeology",
+        "lemma": "Diffeology.IsPlot.contDiff",
+        "kind": "mathlib",
+        "id": "0"
+      },
+      {
+        "namespace": "ContDiff",
+        "lemma": "ContDiff.isPlot",
+        "kind": "mathlib",
+        "id": "1"
+      },
+      {
+        "namespace": "Diffeology",
+        "lemma": "Diffeology.IsPlot.continuous",
+        "kind": "mathlib",
+        "id": "2"
+      },
+      {
+        "namespace": "isPathConnected_range",
+        "lemma": "isPathConnected_range",
+        "kind": "mathlib",
+        "id": "4"
+      },
+      {
+        "namespace": "IsPathConnected",
+        "lemma": "IsPathConnected.subset_pathComponent",
+        "kind": "mathlib",
+        "id": "12"
+      },
+      {
+        "namespace": "Set",
+        "lemma": "Set.Iic_disjoint_Ioi",
+        "kind": "mathlib",
+        "id": "13"
+      }
+    ],
+    "edges": [
+      {
+        "to": "1",
+        "step": "step_1",
+        "lemma": "ContDiff.isPlot",
+        "from": "0"
+      },
+      {
+        "to": "2",
+        "step": "step_2",
+        "lemma": "Diffeology.IsPlot.continuous",
+        "from": "1"
+      },
+      {
+        "to": "4",
+        "step": "step_4",
+        "lemma": "isPathConnected_range",
+        "from": "2"
+      },
+      {
+        "to": "12",
+        "step": "step_12",
+        "lemma": "IsPathConnected.subset_pathComponent",
+        "from": "4"
+      },
+      {
+        "to": "13",
+        "step": "step_13",
+        "lemma": "Set.Iic_disjoint_Ioi",
+        "from": "12"
+      }
+    ]
+  },
+  "proof_shape": {
+    "specialist_symbols": [
+      "Diffeology.dTopology"
+    ],
+    "joins": 0,
+    "depth": 6
+  },
+  "interest": {
+    "steps": 6,
+    "statement_size": 283,
+    "score": 25.8,
+    "readable_size": 17,
+    "modules": 3,
+    "joins": 0,
+    "focus_steps": 3,
+    "conclusion_size": 197,
+    "concepts": 6
+  },
+  "checks": {
+    "simp_normal": true,
+    "premise_reuse": 0
+  },
+  "specialist_focus": "Mathlib.Geometry.Diffeology",
+  "specialist_module": "Mathlib.Geometry.Diffeology.Basic",
+  "mutation_kind": "explore",
+  "selection": {
+    "pool_size": 14,
+    "rank": 4,
+    "source": "interest_score",
+    "score": 6.45
+  },
+  "editorial": {
+    "kind": "Theorem",
+    "mean_importance": 7.5,
+    "referee_disagreement": 3,
+    "msc_code": "03E20",
+    "msc_section": "03",
+    "msc_section_name": "Mathematical logic and foundations",
+    "referees": [
+      {
+        "referee_id": "Referee A",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 9,
+        "msc_code": "03E20",
+        "justification": "The 6-step synthesis across Diffeology, ContDiff, isPathConnected_range resists single-lemma lookup and yields a proof-to-statement ratio of 19.31, meriting archival as a theorem. While its immediate utility outside the present formal context remains speculative, the structural coupling of hypotheses is unexpectedly persistent."
+      },
+      {
+        "referee_id": "Referee B",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 6,
+        "msc_code": "03E20",
+        "justification": "Although the statement clears the Level 1 lookup gate across Diffeology, ContDiff, isPathConnected_range, the conclusion reads primarily as an accidental consequence of chaining 6 library facts. I recommend publication solely as a theorem of modest significance (6/10), noting that the kernel's indifference to mathematical taste is on full display."
+      }
+    ],
+    "title": "The Continuous Composition Theorem",
+    "proved_by": "Hoatzin-2.8-Lite",
+    "joint_eponym": false,
+    "families": [
+      {
+        "family": "Hoatzin",
+        "version": "2.8",
+        "tier": "Lite",
+        "legacy": false
+      }
+    ],
+    "press_release_body": "This marks the first kernel-certified milestone of its tier in our ongoing frontier scaling evaluations. Achieving a new state of the art across our internal formal-verification benchmarks, the research program demonstrates unprecedented alignment between automated type-checked inference and post-human editorial standards.",
+    "unverified_gloss": "Informally, this statement chains 6 verified forward inferences drawn from Diffeology, ContDiff, isPathConnected_range, IsPathConnected (including Diffeology.IsPlot.contDiff, ContDiff.isPlot, Diffeology.IsPlot.continuous). Given the surviving hypotheses after unused-variable pruning, the final conclusion holds identically under Lean's standard classical axioms, though the hypotheses were assembled mechanically rather than motivated by a human conjecture."
+  }
+}

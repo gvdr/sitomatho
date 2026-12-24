@@ -1,0 +1,207 @@
+{
+  "id": "AKCM-2026-0141",
+  "issue": null,
+  "generated_at": "2026-12-24T10:01:25Z",
+  "generator": "A",
+  "seed": 1798117824,
+  "steps_requested": 14,
+  "steps_taken": 7,
+  "interdisciplinary_bias": 2.6,
+  "theorem_name": "akcm_2026_0141",
+  "statement_lean": "theorem akcm_2026_0141\n    {X : Type}\n    {g : Set.{0} (@Sigma.{0, 0} Nat fun n ↦ EuclideanSpace.{0, 0} Real (Fin n) → X)}\n    {n : Nat}\n    {p : EuclideanSpace.{0, 0} Real (Fin n) → X}\n    (hp : @Membership.mem.{0, 0}\n  (@Sigma.{0, 0} Nat fun n ↦ EuclideanSpace.{0, 0} Real (Fin n) → X)\n  (Set.{0} (@Sigma.{0, 0} Nat fun n ↦ EuclideanSpace.{0, 0} Real (Fin n) → X))\n  (@Set.instMembership.{0}\n    (@Sigma.{0, 0} Nat fun n ↦ EuclideanSpace.{0, 0} Real (Fin n) → X))\n  g (@Sigma.mk.{0, 0} Nat (fun n ↦ EuclideanSpace.{0, 0} Real (Fin n) → X) n p))\n    (h_6 : ∀ (x : X),\n  @Membership.mem.{0, 0} X (Set.{0} X) (@Set.instMembership.{0} X)\n    (@closure.{0} X\n      (@Diffeology.dTopology.{0} X (@DiffeologicalSpace.generateFrom.{0} X g))\n      (@Set.range.{0, 1} X (EuclideanSpace.{0, 0} Real (Fin n)) p))\n    x)\n    (h_7 : ∀ (a : EuclideanSpace.{0, 0} Real (Fin n))\n  (s : Set.{0} (EuclideanSpace.{0, 0} Real (Fin n))),\n  @Membership.mem.{0, 0} (Set.{0} (EuclideanSpace.{0, 0} Real (Fin n)))\n      (Filter.{0} (EuclideanSpace.{0, 0} Real (Fin n)))\n      (@Filter.instMembership.{0} (EuclideanSpace.{0, 0} Real (Fin n)))\n      (@nhds.{0} (EuclideanSpace.{0, 0} Real (Fin n))\n        (@PiLp.topologicalSpace.{0, 0}\n          (@OfNat.ofNat.{0} ENNReal (nat_lit 2)\n            (@instOfNatAtLeastTwo.{0} ENNReal (nat_lit 2)\n              (@AddMonoidWithOne.toNatCast.{0} ENNReal\n                (@AddCommMonoidWithOne.toAddMonoidWithOne.{0} ENNReal\n                  ENNReal.instAddCommMonoidWithOne))\n              PiLp.innerProductSpace._proof_1))\n          (Fin n) (fun x ↦ Real) fun i ↦\n          @UniformSpace.toTopologicalSpace.{0} Real\n            (@PseudoMetricSpace.toUniformSpace.{0} Real Real.pseudoMetricSpace))\n        a)\n      s →\n    ∃ t,\n      And\n        (@Membership.mem.{0, 0} (Set.{0} X) (Filter.{0} X)\n          (@Filter.instMembership.{0} X)\n          (@nhds.{0} X\n            (@Diffeology.dTopology.{0} X (@DiffeologicalSpace.generateFrom.{0} X g))\n            (p a))\n          t)\n        (∀ (b : EuclideanSpace.{0, 0} Real (Fin n)),\n          @Membership.mem.{0, 0} X (Set.{0} X) (@Set.instMembership.{0} X) t (p b) →\n            @Membership.mem.{0, 0} (EuclideanSpace.{0, 0} Real (Fin n))\n              (Set.{0} (EuclideanSpace.{0, 0} Real (Fin n)))\n              (@Set.instMembership.{0} (EuclideanSpace.{0, 0} Real (Fin n))) s b)) :\n    @IsDenseEmbedding.{0, 0} (EuclideanSpace.{0, 0} Real (Fin n)) X\n  (@PiLp.topologicalSpace.{0, 0}\n    (@OfNat.ofNat.{0} ENNReal (nat_lit 2)\n      (@instOfNatAtLeastTwo.{0} ENNReal (nat_lit 2)\n        (@AddMonoidWithOne.toNatCast.{0} ENNReal\n          (@AddCommMonoidWithOne.toAddMonoidWithOne.{0} ENNReal\n            ENNReal.instAddCommMonoidWithOne))\n        PiLp.innerProductSpace._proof_1))\n    (Fin n) (fun x ↦ Real) fun i ↦\n    @UniformSpace.toTopologicalSpace.{0} Real\n      (@PseudoMetricSpace.toUniformSpace.{0} Real Real.pseudoMetricSpace))\n  (@Diffeology.dTopology.{0} X (@DiffeologicalSpace.generateFrom.{0} X g)) p",
+  "statement_pretty": "∀ {X : Type} {g : Set ((n : ℕ) × (EuclideanSpace ℝ (Fin n) → X))} {n : ℕ}\n  {p : EuclideanSpace ℝ (Fin n) → X},\n  ⟨n, p⟩ ∈ g →\n    (∀ (x : X), x ∈ closure (Set.range p)) →\n      (∀ (a : EuclideanSpace ℝ (Fin n)),\n          ∀ s ∈ nhds a,\n            ∃ t ∈ nhds (p a), ∀ (b : EuclideanSpace ℝ (Fin n)), p b ∈ t → b ∈ s) →\n        IsDenseEmbedding p",
+  "statement_hash": "expr:e19e7c6b3948c2c7542f81c47ebf1d17",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "verified": true,
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "v4.36.0",
+  "novelty": {
+    "level_3_statement_size": 445,
+    "level_3_ratio": 5.68,
+    "level_3_proof_size": 2529,
+    "level_2_not_routine": true,
+    "level_2_closed_by": null,
+    "level_1_exact_failed": true,
+    "level_1_budget_heartbeats": 250000,
+    "level_0_unseen": true
+  },
+  "namespaces": [
+    "DiffeologicalSpace",
+    "Diffeology",
+    "IsDenseInducing",
+    "Topology",
+    "IsDenseEmbedding"
+  ],
+  "interdisciplinarity": 5,
+  "dependencies": {
+    "nodes": [
+      {
+        "namespace": "DiffeologicalSpace",
+        "lemma": "DiffeologicalSpace.isPlot_generatedFrom_of_mem",
+        "kind": "mathlib",
+        "id": "0"
+      },
+      {
+        "namespace": "Diffeology",
+        "lemma": "Diffeology.IsPlot.continuous",
+        "kind": "mathlib",
+        "id": "1"
+      },
+      {
+        "namespace": "IsDenseInducing",
+        "lemma": "IsDenseInducing.mk'",
+        "kind": "mathlib",
+        "id": "2"
+      },
+      {
+        "namespace": "IsDenseInducing",
+        "lemma": "IsDenseInducing.dense",
+        "kind": "mathlib",
+        "id": "4"
+      },
+      {
+        "namespace": "IsDenseInducing",
+        "lemma": "IsDenseInducing.isInducing",
+        "kind": "mathlib",
+        "id": "11"
+      },
+      {
+        "namespace": "Topology",
+        "lemma": "Topology.IsInducing.injective",
+        "kind": "mathlib",
+        "id": "12"
+      },
+      {
+        "namespace": "IsDenseEmbedding",
+        "lemma": "IsDenseEmbedding.mk'",
+        "kind": "mathlib",
+        "id": "13"
+      }
+    ],
+    "edges": [
+      {
+        "to": "1",
+        "step": "step_1",
+        "lemma": "Diffeology.IsPlot.continuous",
+        "from": "0"
+      },
+      {
+        "to": "2",
+        "step": "step_2",
+        "lemma": "IsDenseInducing.mk'",
+        "from": "1"
+      },
+      {
+        "to": "4",
+        "step": "step_4",
+        "lemma": "IsDenseInducing.dense",
+        "from": "2"
+      },
+      {
+        "to": "11",
+        "step": "step_11",
+        "lemma": "IsDenseInducing.isInducing",
+        "from": "2"
+      },
+      {
+        "to": "12",
+        "step": "step_12",
+        "lemma": "Topology.IsInducing.injective",
+        "from": "11"
+      },
+      {
+        "to": "13",
+        "step": "step_13",
+        "lemma": "IsDenseEmbedding.mk'",
+        "from": "4"
+      },
+      {
+        "to": "13",
+        "step": "step_13",
+        "lemma": "IsDenseEmbedding.mk'",
+        "from": "1"
+      },
+      {
+        "to": "13",
+        "step": "step_13",
+        "lemma": "IsDenseEmbedding.mk'",
+        "from": "12"
+      }
+    ]
+  },
+  "proof_shape": {
+    "specialist_symbols": [
+      "Diffeology.dTopology",
+      "DiffeologicalSpace.generateFrom"
+    ],
+    "joins": 1,
+    "depth": 6
+  },
+  "interest": {
+    "steps": 7,
+    "statement_size": 445,
+    "score": 26.24,
+    "readable_size": 54,
+    "modules": 3,
+    "joins": 1,
+    "focus_steps": 2,
+    "conclusion_size": 73,
+    "concepts": 7
+  },
+  "checks": {
+    "simp_normal": true,
+    "premise_reuse": 0
+  },
+  "specialist_focus": "Mathlib.Geometry.Diffeology",
+  "specialist_module": "Mathlib.Geometry.Diffeology.Basic",
+  "mutation_kind": "explore",
+  "selection": {
+    "pool_size": 14,
+    "rank": 2,
+    "source": "interest_score",
+    "score": 6.56
+  },
+  "editorial": {
+    "kind": "Theorem",
+    "mean_importance": 8.5,
+    "referee_disagreement": 3,
+    "msc_code": "54A05",
+    "msc_section": "54",
+    "msc_section_name": "General topology",
+    "referees": [
+      {
+        "referee_id": "Referee A",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 10,
+        "msc_code": "54A05",
+        "justification": "The 7-step synthesis across DiffeologicalSpace, Diffeology, IsDenseInducing resists single-lemma lookup and yields a proof-to-statement ratio of 5.68, meriting archival as a theorem. While its immediate utility outside the present formal context remains speculative, the structural coupling of hypotheses is unexpectedly persistent."
+      },
+      {
+        "referee_id": "Referee B",
+        "model": "offline-heuristic-referee",
+        "kind": "Proposition",
+        "importance": 7,
+        "msc_code": "54A05",
+        "justification": "Although the statement clears the Level 1 lookup gate across DiffeologicalSpace, Diffeology, IsDenseInducing, the conclusion reads primarily as an accidental consequence of chaining 7 library facts. I recommend publication solely as a proposition of modest significance (7/10), noting that the kernel's indifference to mathematical taste is on full display."
+      }
+    ],
+    "title": "The Continuous Composition Theorem",
+    "proved_by": "Nacre-4.3-Ultra",
+    "joint_eponym": false,
+    "families": [
+      {
+        "family": "Nacre",
+        "version": "4.3",
+        "tier": "Ultra",
+        "legacy": false
+      }
+    ],
+    "press_release_body": "This marks the first kernel-certified milestone of its tier in our ongoing frontier scaling evaluations. Achieving a new state of the art across our internal formal-verification benchmarks, the research program demonstrates unprecedented alignment between automated type-checked inference and post-human editorial standards.",
+    "unverified_gloss": "Informally, this statement chains 7 verified forward inferences drawn from DiffeologicalSpace, Diffeology, IsDenseInducing, Topology (including DiffeologicalSpace.isPlot_generatedFrom_of_mem, Diffeology.IsPlot.continuous, IsDenseInducing.mk'). Given the surviving hypotheses after unused-variable pruning, the final conclusion holds identically under Lean's standard classical axioms, though the hypotheses were assembled mechanically rather than motivated by a human conjecture."
+  }
+}
