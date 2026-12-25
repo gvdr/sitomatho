@@ -1,0 +1,163 @@
+{
+  "id": "AKCM-2026-0147",
+  "issue": null,
+  "generated_at": "2026-12-25T10:05:16Z",
+  "generator": "A",
+  "seed": 1798214197,
+  "steps_requested": 12,
+  "steps_taken": 4,
+  "interdisciplinary_bias": 2.2,
+  "theorem_name": "akcm_2026_0147",
+  "statement_lean": "theorem akcm_2026_0147\n    {U : Type}\n    [inst_2 : Quiver.{0, 0} U]\n    {V : Type}\n    [inst_4 : Quiver.{0, 0} V]\n    (φ : @Prefunctor.{0, 0, 0, 0} U inst_2 V inst_4)\n    [inst_6 : @Quiver.HasInvolutiveReverse.{0, 0} U inst_2]\n    [inst_7 : @Quiver.HasInvolutiveReverse.{0, 0} V inst_4]\n    [inst_8 : @Prefunctor.MapReverse.{0, 0, 0, 0} U V inst_2 inst_4\n  (@Quiver.HasInvolutiveReverse.toHasReverse.{0, 0} U inst_2 inst_6)\n  (@Quiver.HasInvolutiveReverse.toHasReverse.{0, 0} V inst_4 inst_7) φ]\n    (h : ∀ (u : U),\n  @Function.Bijective.{1, 1} (@Quiver.Star.{0, 0} U inst_2 u)\n    (@Quiver.Star.{0, 0} V inst_4\n      (@Prefunctor.obj.{0, 0, 0, 0} U inst_2 V inst_4 φ u))\n    (@Prefunctor.star.{0, 0, 0, 0} U inst_2 V inst_4 φ u))\n    {u : U}\n    (v : @Quiver.Costar.{0, 0} V inst_4 (@Prefunctor.obj.{0, 0, 0, 0} U inst_2 V inst_4 φ u)) :\n    @Exists.{1} (@Quiver.Costar.{0, 0} U inst_2 u) fun x ↦\n  @Eq.{1}\n    (@Quiver.Costar.{0, 0} V inst_4\n      (@Prefunctor.obj.{0, 0, 0, 0} U inst_2 V inst_4 φ u))\n    (@Prefunctor.costar.{0, 0, 0, 0} U inst_2 V inst_4 φ u x) v",
+  "statement_pretty": "∀ {U : Type} [inst_2 : Quiver U] {V : Type} [inst_4 : Quiver V] (φ : U ⥤q V)\n  [inst_6 : Quiver.HasInvolutiveReverse U] [inst_7 : Quiver.HasInvolutiveReverse V]\n  [inst_8 : φ.MapReverse],\n  (∀ (u : U), Function.Bijective (φ.star u)) →\n    ∀ {u : U} (v : Quiver.Costar (φ.obj u)), ∃ x, φ.costar u x = v",
+  "statement_hash": "expr:52c5e2ad4131ee0f114b0ac71f8629df",
+  "axioms": [
+    "propext",
+    "Quot.sound"
+  ],
+  "verified": true,
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "v4.36.0",
+  "novelty": {
+    "level_3_statement_size": 187,
+    "level_3_ratio": 10.12,
+    "level_3_proof_size": 1893,
+    "level_2_not_routine": true,
+    "level_2_closed_by": null,
+    "level_1_exact_failed": true,
+    "level_1_budget_heartbeats": 250000,
+    "level_0_unseen": true
+  },
+  "namespaces": [
+    "Prefunctor",
+    "Function",
+    "ExistsUnique"
+  ],
+  "interdisciplinarity": 3,
+  "dependencies": {
+    "nodes": [
+      {
+        "namespace": "Prefunctor",
+        "lemma": "Prefunctor.isCovering_of_bijective_star",
+        "kind": "mathlib",
+        "id": "0"
+      },
+      {
+        "namespace": "Prefunctor",
+        "lemma": "Prefunctor.IsCovering.costar_bijective",
+        "kind": "mathlib",
+        "id": "5"
+      },
+      {
+        "namespace": "Function",
+        "lemma": "Function.Bijective.existsUnique",
+        "kind": "mathlib",
+        "id": "9"
+      },
+      {
+        "namespace": "ExistsUnique",
+        "lemma": "ExistsUnique.exists",
+        "kind": "mathlib",
+        "id": "10"
+      }
+    ],
+    "edges": [
+      {
+        "to": "5",
+        "step": "step_5",
+        "lemma": "Prefunctor.IsCovering.costar_bijective",
+        "from": "0"
+      },
+      {
+        "to": "9",
+        "step": "step_9",
+        "lemma": "Function.Bijective.existsUnique",
+        "from": "5"
+      },
+      {
+        "to": "10",
+        "step": "step_10",
+        "lemma": "ExistsUnique.exists",
+        "from": "9"
+      }
+    ]
+  },
+  "proof_shape": {
+    "specialist_symbols": [
+      "Prefunctor.costar",
+      "Quiver.Costar",
+      "Prefunctor.obj"
+    ],
+    "joins": 0,
+    "depth": 4
+  },
+  "interest": {
+    "steps": 4,
+    "statement_size": 187,
+    "score": 17.1,
+    "readable_size": 24,
+    "modules": 3,
+    "joins": 0,
+    "focus_steps": 2,
+    "conclusion_size": 57,
+    "concepts": 4
+  },
+  "checks": {
+    "simp_normal": true,
+    "premise_reuse": 0
+  },
+  "specialist_focus": "Mathlib.Combinatorics.Quiver",
+  "specialist_module": "Mathlib.Combinatorics.Quiver.Covering",
+  "mutation_kind": "explore",
+  "selection": {
+    "pool_size": 12,
+    "rank": 5,
+    "source": "interest_score",
+    "score": 4.275
+  },
+  "editorial": {
+    "kind": "Theorem",
+    "mean_importance": 8.5,
+    "referee_disagreement": 1,
+    "msc_code": "03E20",
+    "msc_section": "03",
+    "msc_section_name": "Mathematical logic and foundations",
+    "referees": [
+      {
+        "referee_id": "Referee A",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 9,
+        "msc_code": "03E20",
+        "justification": "The 4-step synthesis across Prefunctor, Function, ExistsUnique resists single-lemma lookup and yields a proof-to-statement ratio of 10.12, meriting archival as a theorem. While its immediate utility outside the present formal context remains speculative, the structural coupling of hypotheses is unexpectedly persistent."
+      },
+      {
+        "referee_id": "Referee B",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 8,
+        "msc_code": "03E20",
+        "justification": "Although the statement clears the Level 1 lookup gate across Prefunctor, Function, ExistsUnique, the conclusion reads primarily as an accidental consequence of chaining 4 library facts. I recommend publication solely as a theorem of modest significance (8/10), noting that the kernel's indifference to mathematical taste is on full display."
+      }
+    ],
+    "title": "The Prefunctor Exists Theorem",
+    "proved_by": "Chiaroscuro-1.8-Max & Tephra-1.5-mini-high",
+    "joint_eponym": true,
+    "families": [
+      {
+        "family": "Chiaroscuro",
+        "version": "1.8",
+        "tier": "Max",
+        "legacy": false
+      },
+      {
+        "family": "Tephra",
+        "version": "1.5",
+        "tier": "mini-high",
+        "legacy": false
+      }
+    ],
+    "press_release_body": "This marks the first kernel-certified milestone of its tier in our ongoing frontier scaling evaluations. Achieving a new state of the art across our internal formal-verification benchmarks, the research program demonstrates unprecedented alignment between automated type-checked inference and post-human editorial standards.",
+    "unverified_gloss": "Informally, this statement chains 4 verified forward inferences drawn from Prefunctor, Function, ExistsUnique (including Prefunctor.isCovering_of_bijective_star, Prefunctor.IsCovering.costar_bijective, Function.Bijective.existsUnique). Given the surviving hypotheses after unused-variable pruning, the final conclusion holds identically under Lean's standard classical axioms, though the hypotheses were assembled mechanically rather than motivated by a human conjecture."
+  }
+}

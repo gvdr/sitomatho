@@ -1,0 +1,210 @@
+{
+  "id": "AKCM-2026-0146",
+  "issue": null,
+  "generated_at": "2026-12-25T10:05:14Z",
+  "generator": "A",
+  "seed": 1798200202,
+  "steps_requested": 15,
+  "steps_taken": 8,
+  "interdisciplinary_bias": 2.6,
+  "theorem_name": "akcm_2026_0146",
+  "statement_lean": "theorem akcm_2026_0146\n    {α : Type}\n    (l : Language.{0} α)\n    (h_3 : @Even.{0} (Language.{0} α)\n  (@Distrib.toAdd.{0} (Language.{0} α)\n    (@instDistribOfSemiring.{0} (Language.{0} α) (@Language.instSemiring.{0} α)))\n  (@HMul.hMul.{0, 0, 0} (Language.{0} α) (Language.{0} α) (Language.{0} α)\n    (@instHMul.{0} (Language.{0} α) (@Language.instMul.{0} α))\n    (@KStar.kstar.{0} (Language.{0} α) (@Language.instKStar.{0} α) l) l))\n    {u : Language.{0} α}\n    (h_5 : @Odd.{0} (Language.{0} α) (@Language.instSemiring.{0} α) u)\n    (h_6 : ∀ (y₁ y₂ : Language.{0} α),\n  @Eq.{1} (Language.{0} α)\n      (@HMul.hMul.{0, 0, 0} (Language.{0} α) (Language.{0} α) (Language.{0} α)\n        (@instHMul.{0} (Language.{0} α)\n          (@Distrib.toMul.{0} (Language.{0} α)\n            (@instDistribOfSemiring.{0} (Language.{0} α)\n              (@Language.instSemiring.{0} α))))\n        (@HAdd.hAdd.{0, 0, 0} (Language.{0} α) (Language.{0} α) (Language.{0} α)\n          (@instHAdd.{0} (Language.{0} α)\n            (@Distrib.toAdd.{0} (Language.{0} α)\n              (@instDistribOfSemiring.{0} (Language.{0} α)\n                (@Language.instSemiring.{0} α))))\n          (@HMul.hMul.{0, 0, 0} (Language.{0} α) (Language.{0} α) (Language.{0} α)\n            (@instHMul.{0} (Language.{0} α) (@Language.instMul.{0} α)) l\n            (@KStar.kstar.{0} (Language.{0} α) (@Language.instKStar.{0} α) l))\n          (@OfNat.ofNat.{0} (Language.{0} α) (nat_lit 1)\n            (@One.toOfNat1.{0} (Language.{0} α)\n              (@AddMonoidWithOne.toOne.{0} (Language.{0} α)\n                (@AddCommMonoidWithOne.toAddMonoidWithOne.{0} (Language.{0} α)\n                  (@NonAssocSemiring.toAddCommMonoidWithOne.{0} (Language.{0} α)\n                    (@Semiring.toNonAssocSemiring.{0} (Language.{0} α)\n                      (@Language.instSemiring.{0} α))))))))\n        u)\n      (@HAdd.hAdd.{0, 0, 0} (Language.{0} α) (Language.{0} α) (Language.{0} α)\n        (@instHAdd.{0} (Language.{0} α)\n          (@Distrib.toAdd.{0} (Language.{0} α)\n            (@instDistribOfSemiring.{0} (Language.{0} α)\n              (@Language.instSemiring.{0} α))))\n        (@HMul.hMul.{0, 0, 0} (Language.{0} α) (Language.{0} α) (Language.{0} α)\n          (@instHMul.{0} (Language.{0} α)\n            (@Distrib.toMul.{0} (Language.{0} α)\n              (@instDistribOfSemiring.{0} (Language.{0} α)\n                (@Language.instSemiring.{0} α))))\n          (@OfNat.ofNat.{0} (Language.{0} α) (nat_lit 2)\n            (@instOfNatAtLeastTwo.{0} (Language.{0} α) (nat_lit 2)\n              (@AddMonoidWithOne.toNatCast.{0} (Language.{0} α)\n                (@AddCommMonoidWithOne.toAddMonoidWithOne.{0} (Language.{0} α)\n                  (@NonAssocSemiring.toAddCommMonoidWithOne.{0} (Language.{0} α)\n                    (@Semiring.toNonAssocSemiring.{0} (Language.{0} α)\n                      (@Language.instSemiring.{0} α)))))\n              (@Nat.instAtLeastTwoHAddOfNat\n                (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))\n                (@Nat.instNeZeroSucc\n                  (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0)))))))\n          y₁)\n        (@OfNat.ofNat.{0} (Language.{0} α) (nat_lit 1)\n          (@One.toOfNat1.{0} (Language.{0} α)\n            (@AddMonoidWithOne.toOne.{0} (Language.{0} α)\n              (@AddCommMonoidWithOne.toAddMonoidWithOne.{0} (Language.{0} α)\n                (@NonAssocSemiring.toAddCommMonoidWithOne.{0} (Language.{0} α)\n                  (@Semiring.toNonAssocSemiring.{0} (Language.{0} α)\n                    (@Language.instSemiring.{0} α)))))))) →\n    @Eq.{1} (Language.{0} α)\n        (@HMul.hMul.{0, 0, 0} (Language.{0} α) (Language.{0} α) (Language.{0} α)\n          (@instHMul.{0} (Language.{0} α)\n            (@Distrib.toMul.{0} (Language.{0} α)\n              (@instDistribOfSemiring.{0} (Language.{0} α)\n                (@Language.instSemiring.{0} α))))\n          (@HAdd.hAdd.{0, 0, 0} (Language.{0} α) (Language.{0} α) (Language.{0} α)\n            (@instHAdd.{0} (Language.{0} α)\n              (@Distrib.toAdd.{0} (Language.{0} α)\n                (@instDistribOfSemiring.{0} (Language.{0} α)\n                  (@Language.instSemiring.{0} α))))\n            (@HMul.hMul.{0, 0, 0} (Language.{0} α) (Language.{0} α) (Language.{0} α)\n              (@instHMul.{0} (Language.{0} α) (@Language.instMul.{0} α)) l\n              (@KStar.kstar.{0} (Language.{0} α) (@Language.instKStar.{0} α) l))\n            (@OfNat.ofNat.{0} (Language.{0} α) (nat_lit 1)\n              (@One.toOfNat1.{0} (Language.{0} α)\n                (@AddMonoidWithOne.toOne.{0} (Language.{0} α)\n                  (@AddCommMonoidWithOne.toAddMonoidWithOne.{0} (Language.{0} α)\n                    (@NonAssocSemiring.toAddCommMonoidWithOne.{0} (Language.{0} α)\n                      (@Semiring.toNonAssocSemiring.{0} (Language.{0} α)\n                        (@Language.instSemiring.{0} α))))))))\n          u)\n        (@HAdd.hAdd.{0, 0, 0} (Language.{0} α) (Language.{0} α) (Language.{0} α)\n          (@instHAdd.{0} (Language.{0} α)\n            (@Distrib.toAdd.{0} (Language.{0} α)\n              (@instDistribOfSemiring.{0} (Language.{0} α)\n                (@Language.instSemiring.{0} α))))\n          (@HMul.hMul.{0, 0, 0} (Language.{0} α) (Language.{0} α) (Language.{0} α)\n            (@instHMul.{0} (Language.{0} α)\n              (@Distrib.toMul.{0} (Language.{0} α)\n                (@instDistribOfSemiring.{0} (Language.{0} α)\n                  (@Language.instSemiring.{0} α))))\n            (@OfNat.ofNat.{0} (Language.{0} α) (nat_lit 2)\n              (@instOfNatAtLeastTwo.{0} (Language.{0} α) (nat_lit 2)\n                (@AddMonoidWithOne.toNatCast.{0} (Language.{0} α)\n                  (@AddCommMonoidWithOne.toAddMonoidWithOne.{0} (Language.{0} α)\n                    (@NonAssocSemiring.toAddCommMonoidWithOne.{0} (Language.{0} α)\n                      (@Semiring.toNonAssocSemiring.{0} (Language.{0} α)\n                        (@Language.instSemiring.{0} α)))))\n                (@Nat.instAtLeastTwoHAddOfNat\n                  (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))\n                  (@Nat.instNeZeroSucc\n                    (@OfNat.ofNat.{0} Nat (nat_lit 0)\n                      (instOfNatNat (nat_lit 0)))))))\n            y₂)\n          (@OfNat.ofNat.{0} (Language.{0} α) (nat_lit 1)\n            (@One.toOfNat1.{0} (Language.{0} α)\n              (@AddMonoidWithOne.toOne.{0} (Language.{0} α)\n                (@AddCommMonoidWithOne.toAddMonoidWithOne.{0} (Language.{0} α)\n                  (@NonAssocSemiring.toAddCommMonoidWithOne.{0} (Language.{0} α)\n                    (@Semiring.toNonAssocSemiring.{0} (Language.{0} α)\n                      (@Language.instSemiring.{0} α)))))))) →\n      @Eq.{1} (Language.{0} α) y₁ y₂) :\n    @Set.Subsingleton.{0} (Language.{0} α)\n  (@Set.ofPred.{0} (Language.{0} α) fun x ↦\n    @Eq.{1} (Language.{0} α)\n      (@HMul.hMul.{0, 0, 0} (Language.{0} α) (Language.{0} α) (Language.{0} α)\n        (@instHMul.{0} (Language.{0} α)\n          (@Distrib.toMul.{0} (Language.{0} α)\n            (@instDistribOfSemiring.{0} (Language.{0} α)\n              (@Language.instSemiring.{0} α))))\n        (@HAdd.hAdd.{0, 0, 0} (Language.{0} α) (Language.{0} α) (Language.{0} α)\n          (@instHAdd.{0} (Language.{0} α)\n            (@Distrib.toAdd.{0} (Language.{0} α)\n              (@instDistribOfSemiring.{0} (Language.{0} α)\n                (@Language.instSemiring.{0} α))))\n          (@HMul.hMul.{0, 0, 0} (Language.{0} α) (Language.{0} α) (Language.{0} α)\n            (@instHMul.{0} (Language.{0} α) (@Language.instMul.{0} α)) l\n            (@KStar.kstar.{0} (Language.{0} α) (@Language.instKStar.{0} α) l))\n          (@OfNat.ofNat.{0} (Language.{0} α) (nat_lit 1)\n            (@One.toOfNat1.{0} (Language.{0} α)\n              (@AddMonoidWithOne.toOne.{0} (Language.{0} α)\n                (@AddCommMonoidWithOne.toAddMonoidWithOne.{0} (Language.{0} α)\n                  (@NonAssocSemiring.toAddCommMonoidWithOne.{0} (Language.{0} α)\n                    (@Semiring.toNonAssocSemiring.{0} (Language.{0} α)\n                      (@Language.instSemiring.{0} α))))))))\n        u)\n      (@HAdd.hAdd.{0, 0, 0} (Language.{0} α) (Language.{0} α) (Language.{0} α)\n        (@instHAdd.{0} (Language.{0} α)\n          (@Distrib.toAdd.{0} (Language.{0} α)\n            (@instDistribOfSemiring.{0} (Language.{0} α)\n              (@Language.instSemiring.{0} α))))\n        (@HMul.hMul.{0, 0, 0} (Language.{0} α) (Language.{0} α) (Language.{0} α)\n          (@instHMul.{0} (Language.{0} α)\n            (@Distrib.toMul.{0} (Language.{0} α)\n              (@instDistribOfSemiring.{0} (Language.{0} α)\n                (@Language.instSemiring.{0} α))))\n          (@OfNat.ofNat.{0} (Language.{0} α) (nat_lit 2)\n            (@instOfNatAtLeastTwo.{0} (Language.{0} α) (nat_lit 2)\n              (@AddMonoidWithOne.toNatCast.{0} (Language.{0} α)\n                (@AddCommMonoidWithOne.toAddMonoidWithOne.{0} (Language.{0} α)\n                  (@NonAssocSemiring.toAddCommMonoidWithOne.{0} (Language.{0} α)\n                    (@Semiring.toNonAssocSemiring.{0} (Language.{0} α)\n                      (@Language.instSemiring.{0} α)))))\n              (@Nat.instAtLeastTwoHAddOfNat\n                (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))\n                (@Nat.instNeZeroSucc\n                  (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0)))))))\n          x)\n        (@OfNat.ofNat.{0} (Language.{0} α) (nat_lit 1)\n          (@One.toOfNat1.{0} (Language.{0} α)\n            (@AddMonoidWithOne.toOne.{0} (Language.{0} α)\n              (@AddCommMonoidWithOne.toAddMonoidWithOne.{0} (Language.{0} α)\n                (@NonAssocSemiring.toAddCommMonoidWithOne.{0} (Language.{0} α)\n                  (@Semiring.toNonAssocSemiring.{0} (Language.{0} α)\n                    (@Language.instSemiring.{0} α)))))))))",
+  "statement_pretty": "∀ {α : Type} (l : Language α),\n  Even (KStar.kstar l * l) →\n    ∀ {u : Language α},\n      Odd u →\n        (∀ (y₁ y₂ : Language α),\n            (l * KStar.kstar l + 1) * u = 2 * y₁ + 1 →\n              (l * KStar.kstar l + 1) * u = 2 * y₂ + 1 → y₁ = y₂) →\n          {x | (l * KStar.kstar l + 1) * u = 2 * x + 1}.Subsingleton",
+  "statement_hash": "expr:2fd32dd31a063e82834a14fb2f728e12",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "verified": true,
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "v4.36.0",
+  "novelty": {
+    "level_3_statement_size": 1147,
+    "level_3_ratio": 1.77,
+    "level_3_proof_size": 2025,
+    "level_2_not_routine": true,
+    "level_2_closed_by": null,
+    "level_1_exact_failed": true,
+    "level_1_budget_heartbeats": 250000,
+    "level_0_unseen": true
+  },
+  "namespaces": [
+    "Language",
+    "dvd_of_eq",
+    "Even",
+    "Odd",
+    "existsUnique_of_exists_of_unique",
+    "ExistsUnique"
+  ],
+  "interdisciplinarity": 6,
+  "dependencies": {
+    "nodes": [
+      {
+        "namespace": "Language",
+        "lemma": "Language.mul_self_kstar_comm",
+        "kind": "mathlib",
+        "id": "0"
+      },
+      {
+        "namespace": "dvd_of_eq",
+        "lemma": "dvd_of_eq",
+        "kind": "mathlib",
+        "id": "1"
+      },
+      {
+        "namespace": "Even",
+        "lemma": "Even.trans_dvd",
+        "kind": "mathlib",
+        "id": "4"
+      },
+      {
+        "namespace": "Even",
+        "lemma": "Even.add_one",
+        "kind": "mathlib",
+        "id": "5"
+      },
+      {
+        "namespace": "Odd",
+        "lemma": "Odd.mul",
+        "kind": "mathlib",
+        "id": "6"
+      },
+      {
+        "namespace": "Odd",
+        "lemma": "Odd.exists_bit1",
+        "kind": "mathlib",
+        "id": "7"
+      },
+      {
+        "namespace": "existsUnique_of_exists_of_unique",
+        "lemma": "existsUnique_of_exists_of_unique",
+        "kind": "mathlib",
+        "id": "8"
+      },
+      {
+        "namespace": "ExistsUnique",
+        "lemma": "ExistsUnique.setSubsingleton",
+        "kind": "mathlib",
+        "id": "14"
+      }
+    ],
+    "edges": [
+      {
+        "to": "1",
+        "step": "step_1",
+        "lemma": "dvd_of_eq",
+        "from": "0"
+      },
+      {
+        "to": "4",
+        "step": "step_4",
+        "lemma": "Even.trans_dvd",
+        "from": "1"
+      },
+      {
+        "to": "5",
+        "step": "step_5",
+        "lemma": "Even.add_one",
+        "from": "4"
+      },
+      {
+        "to": "6",
+        "step": "step_6",
+        "lemma": "Odd.mul",
+        "from": "5"
+      },
+      {
+        "to": "7",
+        "step": "step_7",
+        "lemma": "Odd.exists_bit1",
+        "from": "6"
+      },
+      {
+        "to": "8",
+        "step": "step_8",
+        "lemma": "existsUnique_of_exists_of_unique",
+        "from": "7"
+      },
+      {
+        "to": "14",
+        "step": "step_14",
+        "lemma": "ExistsUnique.setSubsingleton",
+        "from": "8"
+      }
+    ]
+  },
+  "proof_shape": {
+    "specialist_symbols": [
+      "Language.instSemiring",
+      "Language.instKStar",
+      "Language.instMul",
+      "Language"
+    ],
+    "joins": 0,
+    "depth": 8
+  },
+  "interest": {
+    "steps": 8,
+    "statement_size": 1147,
+    "score": 22.2,
+    "readable_size": 78,
+    "modules": 5,
+    "joins": 0,
+    "focus_steps": 1,
+    "conclusion_size": 359,
+    "concepts": 7
+  },
+  "checks": {
+    "simp_normal": true,
+    "premise_reuse": 0
+  },
+  "specialist_focus": "Mathlib.Computability",
+  "specialist_module": "Mathlib.Computability.NFA",
+  "mutation_kind": "explore",
+  "selection": {
+    "pool_size": 12,
+    "rank": 2,
+    "source": "interest_score",
+    "score": 5.55
+  },
+  "editorial": {
+    "kind": "Proposition",
+    "mean_importance": 5.0,
+    "referee_disagreement": 2,
+    "msc_code": "03B05",
+    "msc_section": "03",
+    "msc_section_name": "Mathematical logic and foundations",
+    "referees": [
+      {
+        "referee_id": "Referee A",
+        "model": "offline-heuristic-referee",
+        "kind": "Proposition",
+        "importance": 6,
+        "msc_code": "03B05",
+        "justification": "The 8-step synthesis across Language, dvd_of_eq, Even resists single-lemma lookup and yields a proof-to-statement ratio of 1.77, meriting archival as a proposition. While its immediate utility outside the present formal context remains speculative, the structural coupling of hypotheses is unexpectedly persistent."
+      },
+      {
+        "referee_id": "Referee B",
+        "model": "offline-heuristic-referee",
+        "kind": "Lemma",
+        "importance": 4,
+        "msc_code": "03B05",
+        "justification": "Although the statement clears the Level 1 lookup gate across Language, dvd_of_eq, Even, the conclusion reads primarily as an accidental consequence of chaining 8 library facts. I recommend publication solely as a lemma of modest significance (4/10), noting that the kernel's indifference to mathematical taste is on full display."
+      }
+    ],
+    "title": "The Language Setsubsingleton Proposition",
+    "proved_by": "Takahe-4.4-Turbo",
+    "joint_eponym": false,
+    "families": [
+      {
+        "family": "Takahe",
+        "version": "4.4",
+        "tier": "Turbo",
+        "legacy": false
+      }
+    ],
+    "press_release_body": "This marks the first kernel-certified milestone of its tier in our ongoing frontier scaling evaluations. Achieving a new state of the art across our internal formal-verification benchmarks, the research program demonstrates unprecedented alignment between automated type-checked inference and post-human editorial standards.",
+    "unverified_gloss": "Informally, this statement chains 8 verified forward inferences drawn from Language, dvd_of_eq, Even, Odd (including Language.mul_self_kstar_comm, dvd_of_eq, Even.trans_dvd). Given the surviving hypotheses after unused-variable pruning, the final conclusion holds identically under Lean's standard classical axioms, though the hypotheses were assembled mechanically rather than motivated by a human conjecture."
+  }
+}

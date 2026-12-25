@@ -34,13 +34,13 @@
       "deprecated": false,
       "major": 1,
       "minor": 8,
-      "result_count": 14
+      "result_count": 16
     },
     "Gnomon": {
       "deprecated": false,
       "major": 1,
       "minor": 7,
-      "result_count": 8
+      "result_count": 9
     },
     "Heliodor": {
       "deprecated": false,
@@ -136,19 +136,19 @@
       "deprecated": false,
       "major": 4,
       "minor": 4,
-      "result_count": 5
+      "result_count": 6
     },
     "Tephra": {
       "deprecated": false,
       "major": 1,
       "minor": 5,
-      "result_count": 12
+      "result_count": 13
     },
     "Tui": {
       "deprecated": false,
       "major": 4,
       "minor": 7,
-      "result_count": 8
+      "result_count": 9
     }
   }
 }

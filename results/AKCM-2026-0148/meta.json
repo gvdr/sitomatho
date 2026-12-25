@@ -1,0 +1,161 @@
+{
+  "id": "AKCM-2026-0148",
+  "issue": null,
+  "generated_at": "2026-12-25T10:05:18Z",
+  "generator": "A",
+  "seed": 1798241440,
+  "steps_requested": 12,
+  "steps_taken": 4,
+  "interdisciplinary_bias": 2.2,
+  "theorem_name": "akcm_2026_0148",
+  "statement_lean": "theorem akcm_2026_0148\n    {U : Type}\n    [inst_2 : Quiver.{0, 0} U]\n    {V : Type}\n    [inst_4 : Quiver.{0, 0} V]\n    (φ : @Prefunctor.{0, 0, 0, 0} U inst_2 V inst_4)\n    (hφ : @Prefunctor.IsCovering.{0, 0, 0, 0} U inst_2 V inst_4 φ)\n    (u : Quiver.Symmetrify.{0} U)\n    (v : @Quiver.PathStar.{0, 0} (Quiver.Symmetrify.{0} V)\n  (@Quiver.symmetrifyQuiver.{0, 0} V inst_4)\n  (@Prefunctor.obj.{0, 0, 0, 0} (Quiver.Symmetrify.{0} U)\n    (@Quiver.symmetrifyQuiver.{0, 0} U inst_2) (Quiver.Symmetrify.{0} V)\n    (@Quiver.symmetrifyQuiver.{0, 0} V inst_4)\n    (@Prefunctor.symmetrify.{0, 0, 0, 0} U V inst_2 inst_4 φ) u)) :\n    @Exists.{1}\n  (@Quiver.PathStar.{0, 0} (Quiver.Symmetrify.{0} U)\n    (@Quiver.symmetrifyQuiver.{0, 0} U inst_2) u)\n  fun x ↦\n  @Eq.{1}\n    (@Quiver.PathStar.{0, 0} (Quiver.Symmetrify.{0} V)\n      (@Quiver.symmetrifyQuiver.{0, 0} V inst_4)\n      (@Prefunctor.obj.{0, 0, 0, 0} (Quiver.Symmetrify.{0} U)\n        (@Quiver.symmetrifyQuiver.{0, 0} U inst_2) (Quiver.Symmetrify.{0} V)\n        (@Quiver.symmetrifyQuiver.{0, 0} V inst_4)\n        (@Prefunctor.symmetrify.{0, 0, 0, 0} U V inst_2 inst_4 φ) u))\n    (@Prefunctor.pathStar.{0, 0, 0, 0} (Quiver.Symmetrify.{0} U)\n      (@Quiver.symmetrifyQuiver.{0, 0} U inst_2) (Quiver.Symmetrify.{0} V)\n      (@Quiver.symmetrifyQuiver.{0, 0} V inst_4)\n      (@Prefunctor.symmetrify.{0, 0, 0, 0} U V inst_2 inst_4 φ) u x)\n    v",
+  "statement_pretty": "∀ {U : Type} [inst_2 : Quiver U] {V : Type} [inst_4 : Quiver V] (φ : U ⥤q V),\n  φ.IsCovering →\n    ∀ (u : Quiver.Symmetrify U) (v : Quiver.PathStar (φ.symmetrify.obj u)),\n      ∃ x, φ.symmetrify.pathStar u x = v",
+  "statement_hash": "expr:eb8c472ee8992205bce4728763310115",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "verified": true,
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "v4.36.0",
+  "novelty": {
+    "level_3_statement_size": 205,
+    "level_3_ratio": 8.35,
+    "level_3_proof_size": 1711,
+    "level_2_not_routine": true,
+    "level_2_closed_by": null,
+    "level_1_exact_failed": true,
+    "level_1_budget_heartbeats": 250000,
+    "level_0_unseen": true
+  },
+  "namespaces": [
+    "Prefunctor",
+    "Function",
+    "ExistsUnique"
+  ],
+  "interdisciplinarity": 3,
+  "dependencies": {
+    "nodes": [
+      {
+        "namespace": "Prefunctor",
+        "lemma": "Prefunctor.IsCovering.symmetrify",
+        "kind": "mathlib",
+        "id": "0"
+      },
+      {
+        "namespace": "Prefunctor",
+        "lemma": "Prefunctor.IsCovering.pathStar_bijective",
+        "kind": "mathlib",
+        "id": "1"
+      },
+      {
+        "namespace": "Function",
+        "lemma": "Function.Bijective.existsUnique",
+        "kind": "mathlib",
+        "id": "2"
+      },
+      {
+        "namespace": "ExistsUnique",
+        "lemma": "ExistsUnique.exists",
+        "kind": "mathlib",
+        "id": "3"
+      }
+    ],
+    "edges": [
+      {
+        "to": "1",
+        "step": "step_1",
+        "lemma": "Prefunctor.IsCovering.pathStar_bijective",
+        "from": "0"
+      },
+      {
+        "to": "2",
+        "step": "step_2",
+        "lemma": "Function.Bijective.existsUnique",
+        "from": "1"
+      },
+      {
+        "to": "3",
+        "step": "step_3",
+        "lemma": "ExistsUnique.exists",
+        "from": "2"
+      }
+    ]
+  },
+  "proof_shape": {
+    "specialist_symbols": [
+      "Quiver.symmetrifyQuiver",
+      "Quiver.Symmetrify",
+      "Quiver.PathStar",
+      "Prefunctor.symmetrify",
+      "Prefunctor.pathStar",
+      "Prefunctor.obj"
+    ],
+    "joins": 0,
+    "depth": 4
+  },
+  "interest": {
+    "steps": 4,
+    "statement_size": 205,
+    "score": 17,
+    "readable_size": 25,
+    "modules": 3,
+    "joins": 0,
+    "focus_steps": 2,
+    "conclusion_size": 119,
+    "concepts": 4
+  },
+  "checks": {
+    "simp_normal": true,
+    "premise_reuse": 0
+  },
+  "specialist_focus": "Mathlib.Combinatorics.Quiver",
+  "specialist_module": "Mathlib.Combinatorics.Quiver.Covering",
+  "mutation_kind": "explore",
+  "selection": {
+    "pool_size": 12,
+    "rank": 6,
+    "source": "interest_score",
+    "score": 4.25
+  },
+  "editorial": {
+    "kind": "Theorem",
+    "mean_importance": 8.0,
+    "referee_disagreement": 2,
+    "msc_code": "03E20",
+    "msc_section": "03",
+    "msc_section_name": "Mathematical logic and foundations",
+    "referees": [
+      {
+        "referee_id": "Referee A",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 9,
+        "msc_code": "03E20",
+        "justification": "The 4-step synthesis across Prefunctor, Function, ExistsUnique resists single-lemma lookup and yields a proof-to-statement ratio of 8.35, meriting archival as a theorem. While its immediate utility outside the present formal context remains speculative, the structural coupling of hypotheses is unexpectedly persistent."
+      },
+      {
+        "referee_id": "Referee B",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 7,
+        "msc_code": "03E20",
+        "justification": "Although the statement clears the Level 1 lookup gate across Prefunctor, Function, ExistsUnique, the conclusion reads primarily as an accidental consequence of chaining 4 library facts. I recommend publication solely as a theorem of modest significance (7/10), noting that the kernel's indifference to mathematical taste is on full display."
+      }
+    ],
+    "title": "The Prefunctor Exists Theorem",
+    "proved_by": "Chiaroscuro-1.8-Thinking",
+    "joint_eponym": false,
+    "families": [
+      {
+        "family": "Chiaroscuro",
+        "version": "1.8",
+        "tier": "Thinking",
+        "legacy": false
+      }
+    ],
+    "press_release_body": "This marks the first kernel-certified milestone of its tier in our ongoing frontier scaling evaluations. Achieving a new state of the art across our internal formal-verification benchmarks, the research program demonstrates unprecedented alignment between automated type-checked inference and post-human editorial standards.",
+    "unverified_gloss": "Informally, this statement chains 4 verified forward inferences drawn from Prefunctor, Function, ExistsUnique (including Prefunctor.IsCovering.symmetrify, Prefunctor.IsCovering.pathStar_bijective, Function.Bijective.existsUnique). Given the surviving hypotheses after unused-variable pruning, the final conclusion holds identically under Lean's standard classical axioms, though the hypotheses were assembled mechanically rather than motivated by a human conjecture."
+  }
+}
