@@ -1,0 +1,181 @@
+{
+  "id": "AKCM-2026-0151",
+  "issue": null,
+  "generated_at": "2026-12-26T09:41:22Z",
+  "generator": "A",
+  "seed": 1798436443,
+  "steps_requested": 10,
+  "steps_taken": 6,
+  "interdisciplinary_bias": 3.6,
+  "theorem_name": "akcm_2026_0151",
+  "statement_lean": "theorem akcm_2026_0151\n    {n : Type}\n    {R : Type}\n    [inst_3 : DecidableEq.{1} n]\n    [inst_4 : CommRing.{0} R]\n    [inst_5 : Fintype.{0} n]\n    (L : List.{0} (Matrix.TransvectionStruct.{0, 0} n R))\n    {u : Matrix.{0, 0, 0} n n R}\n    {v : Matrix.{0, 0, 0} n n R}\n    (h_9 : @Eq.{1} (Matrix.{0, 0, 0} n n R) u\n  (@HMul.hMul.{0, 0, 0} (Matrix.{0, 0, 0} n n R) (Matrix.{0, 0, 0} n n R)\n    (Matrix.{0, 0, 0} n n R)\n    (@Matrix.instHMulOfFintypeOfMulOfAddCommMonoid.{0, 0, 0, 0} n n n R inst_5\n      (@Distrib.toMul.{0} R\n        (@instDistribOfSemiring.{0} R\n          (@CommSemiring.toSemiring.{0} R (@CommRing.toCommSemiring.{0} R inst_4))))\n      (@Semiring.toAddCommMonoid.{0} R\n        (@CommSemiring.toSemiring.{0} R (@CommRing.toCommSemiring.{0} R inst_4))))\n    v\n    (@List.prod.{0} (Matrix.{0, 0, 0} n n R)\n      (@Matrix.instMulOfFintypeOfAddCommMonoid.{0, 0} n R inst_5\n        (@Distrib.toMul.{0} R\n          (@instDistribOfSemiring.{0} R\n            (@CommSemiring.toSemiring.{0} R\n              (@CommRing.toCommSemiring.{0} R inst_4))))\n        (@Semiring.toAddCommMonoid.{0} R\n          (@CommSemiring.toSemiring.{0} R (@CommRing.toCommSemiring.{0} R inst_4))))\n      (@Matrix.one.{0, 0} n R inst_3\n        (@MulZeroClass.toZero.{0} R\n          (@instMulZeroClassOfSemiring.{0} R\n            (@CommSemiring.toSemiring.{0} R\n              (@CommRing.toCommSemiring.{0} R inst_4))))\n        (@AddMonoidWithOne.toOne.{0} R\n          (@AddGroupWithOne.toAddMonoidWithOne.{0} R\n            (@Ring.toAddGroupWithOne.{0} R (@CommRing.toRing.{0} R inst_4)))))\n      (@List.map.{0, 0} (Matrix.TransvectionStruct.{0, 0} n R)\n        (Matrix.{0, 0, 0} n n R)\n        (@Matrix.TransvectionStruct.toMatrix.{0, 0} n R inst_3 inst_4) L))))\n    (h_10 : @IsUnit.{0} R (@CommMonoid.toMonoid.{0} R (@CommRing.toCommMonoid.{0} R inst_4))\n  (@Matrix.det.{0, 0} n inst_3 inst_5 R inst_4 v)) :\n    @Function.Injective.{1, 1} R R fun x ↦\n  @HMul.hMul.{0, 0, 0} R R R\n    (@instHMul.{0} R\n      (@MulOne.toMul.{0} R\n        (@MulOneClass.toMulOne.{0} R\n          (@Monoid.toMulOneClass.{0} R\n            (@CommMonoid.toMonoid.{0} R (@CommRing.toCommMonoid.{0} R inst_4))))))\n    x (@Matrix.det.{0, 0} n inst_3 inst_5 R inst_4 u)",
+  "statement_pretty": "∀ {n R : Type} [inst_3 : DecidableEq n] [inst_4 : CommRing R] [inst_5 : Fintype n]\n  (L : List (Matrix.TransvectionStruct n R)) {u v : Matrix n n R},\n  u = v * (List.map Matrix.TransvectionStruct.toMatrix L).prod →\n    IsUnit v.det → Function.Injective fun x ↦ x * u.det",
+  "statement_hash": "expr:d3807c969d83621320b3c6d2da534cc3",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "verified": true,
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "v4.36.0",
+  "novelty": {
+    "level_3_statement_size": 331,
+    "level_3_ratio": 1.77,
+    "level_3_proof_size": 587,
+    "level_2_not_routine": true,
+    "level_2_closed_by": null,
+    "level_1_exact_failed": true,
+    "level_1_budget_heartbeats": 250000,
+    "level_0_unseen": true
+  },
+  "namespaces": [
+    "Matrix",
+    "Associated",
+    "isUnit_of_dvd_unit",
+    "IsUnit"
+  ],
+  "interdisciplinarity": 4,
+  "dependencies": {
+    "nodes": [
+      {
+        "namespace": "Matrix",
+        "lemma": "Matrix.TransvectionStruct.det_toMatrix_prod",
+        "kind": "mathlib",
+        "id": "0"
+      },
+      {
+        "namespace": "Matrix",
+        "lemma": "Matrix.det_eq_of_eq_mul_det_one",
+        "kind": "mathlib",
+        "id": "1"
+      },
+      {
+        "namespace": "Associated",
+        "lemma": "Associated.of_eq",
+        "kind": "mathlib",
+        "id": "5"
+      },
+      {
+        "namespace": "Associated",
+        "lemma": "Associated.dvd",
+        "kind": "mathlib",
+        "id": "7"
+      },
+      {
+        "namespace": "isUnit_of_dvd_unit",
+        "lemma": "isUnit_of_dvd_unit",
+        "kind": "mathlib",
+        "id": "8"
+      },
+      {
+        "namespace": "IsUnit",
+        "lemma": "IsUnit.mul_left_injective",
+        "kind": "mathlib",
+        "id": "9"
+      }
+    ],
+    "edges": [
+      {
+        "to": "1",
+        "step": "step_1",
+        "lemma": "Matrix.det_eq_of_eq_mul_det_one",
+        "from": "0"
+      },
+      {
+        "to": "5",
+        "step": "step_5",
+        "lemma": "Associated.of_eq",
+        "from": "1"
+      },
+      {
+        "to": "7",
+        "step": "step_7",
+        "lemma": "Associated.dvd",
+        "from": "5"
+      },
+      {
+        "to": "8",
+        "step": "step_8",
+        "lemma": "isUnit_of_dvd_unit",
+        "from": "7"
+      },
+      {
+        "to": "9",
+        "step": "step_9",
+        "lemma": "IsUnit.mul_left_injective",
+        "from": "8"
+      }
+    ]
+  },
+  "proof_shape": {
+    "specialist_symbols": [
+      "Matrix.det"
+    ],
+    "joins": 0,
+    "depth": 6
+  },
+  "interest": {
+    "steps": 6,
+    "statement_size": 331,
+    "score": 22.43,
+    "readable_size": 24,
+    "modules": 5,
+    "joins": 0,
+    "focus_steps": 2,
+    "conclusion_size": 57,
+    "concepts": 5
+  },
+  "checks": {
+    "simp_normal": true,
+    "premise_reuse": 0
+  },
+  "specialist_focus": "Mathlib.LinearAlgebra.Matrix",
+  "specialist_module": "Mathlib.LinearAlgebra.Matrix.Transvection",
+  "mutation_kind": "explore",
+  "selection": {
+    "pool_size": 12,
+    "rank": 3,
+    "source": "interest_score",
+    "score": 5.6075
+  },
+  "editorial": {
+    "kind": "Theorem",
+    "mean_importance": 7.5,
+    "referee_disagreement": 1,
+    "msc_code": "15A24",
+    "msc_section": "15",
+    "msc_section_name": "Linear and multilinear algebra; matrix theory",
+    "referees": [
+      {
+        "referee_id": "Referee A",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 8,
+        "msc_code": "15A24",
+        "justification": "The 6-step synthesis across Matrix, Associated, isUnit_of_dvd_unit resists single-lemma lookup and yields a proof-to-statement ratio of 1.77, meriting archival as a theorem. While its immediate utility outside the present formal context remains speculative, the structural coupling of hypotheses is unexpectedly persistent."
+      },
+      {
+        "referee_id": "Referee B",
+        "model": "offline-heuristic-referee",
+        "kind": "Proposition",
+        "importance": 7,
+        "msc_code": "15A24",
+        "justification": "Although the statement clears the Level 1 lookup gate across Matrix, Associated, isUnit_of_dvd_unit, the conclusion reads primarily as an accidental consequence of chaining 6 library facts. I recommend publication solely as a proposition of modest significance (7/10), noting that the kernel's indifference to mathematical taste is on full display."
+      }
+    ],
+    "title": "The Matrix Mul Left Injective Theorem",
+    "proved_by": "Takahe-4.4-Ultra",
+    "joint_eponym": false,
+    "families": [
+      {
+        "family": "Takahe",
+        "version": "4.4",
+        "tier": "Ultra",
+        "legacy": false
+      }
+    ],
+    "press_release_body": "This marks the first kernel-certified milestone of its tier in our ongoing frontier scaling evaluations. Achieving a new state of the art across our internal formal-verification benchmarks, the research program demonstrates unprecedented alignment between automated type-checked inference and post-human editorial standards.",
+    "unverified_gloss": "Informally, this statement chains 6 verified forward inferences drawn from Matrix, Associated, isUnit_of_dvd_unit, IsUnit (including Matrix.TransvectionStruct.det_toMatrix_prod, Matrix.det_eq_of_eq_mul_det_one, Associated.of_eq). Given the surviving hypotheses after unused-variable pruning, the final conclusion holds identically under Lean's standard classical axioms, though the hypotheses were assembled mechanically rather than motivated by a human conjecture."
+  }
+}

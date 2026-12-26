@@ -1,0 +1,180 @@
+{
+  "id": "AKCM-2026-0152",
+  "issue": null,
+  "generated_at": "2026-12-26T09:41:25Z",
+  "generator": "A",
+  "seed": 1798356732,
+  "steps_requested": 10,
+  "steps_taken": 6,
+  "interdisciplinary_bias": 3.6,
+  "theorem_name": "akcm_2026_0152",
+  "statement_lean": "theorem akcm_2026_0152\n    {n : Type}\n    {R : Type}\n    [inst_3 : Fintype.{0} n]\n    [inst_4 : DecidableEq.{1} n]\n    [inst_5 : CommSemiring.{0} R]\n    {A : Matrix.{0, 0, 0} n n R}\n    {a : R}\n    {b : R}\n    (h_9 : @Matrix.IsDetpBalanced.{0, 0} n R inst_3 inst_4 inst_5 A a b)\n    (u : @Units.{0} Int Int.instMonoid)\n    (v : @Units.{0} Int Int.instMonoid)\n    (h_12 : @IsUnit.{0} R (@Semiring.toMonoid.{0} R (@CommSemiring.toSemiring.{0} R inst_5))\n  (@HAdd.hAdd.{0, 0, 0} R R R\n    (@instHAdd.{0} R\n      (@Distrib.toAdd.{0} R\n        (@instDistribOfSemiring.{0} R (@CommSemiring.toSemiring.{0} R inst_5))))\n    (@HMul.hMul.{0, 0, 0} R R R\n      (@instHMul.{0} R\n        (@Distrib.toMul.{0} R\n          (@instDistribOfSemiring.{0} R (@CommSemiring.toSemiring.{0} R inst_5))))\n      a (@Matrix.detp.{0, 0} n R inst_3 inst_4 inst_5 u A))\n    (@HMul.hMul.{0, 0, 0} R R R\n      (@instHMul.{0} R\n        (@Distrib.toMul.{0} R\n          (@instDistribOfSemiring.{0} R (@CommSemiring.toSemiring.{0} R inst_5))))\n      b (@Matrix.detp.{0, 0} n R inst_3 inst_4 inst_5 v A)))) :\n    Not\n  (@FiniteMultiplicity.{0} R\n    (@Semiring.toMonoid.{0} R (@CommSemiring.toSemiring.{0} R inst_5))\n    (@HAdd.hAdd.{0, 0, 0} R R R\n      (@instHAdd.{0} R\n        (@Distrib.toAdd.{0} R\n          (@instDistribOfSemiring.{0} R (@CommSemiring.toSemiring.{0} R inst_5))))\n      (@HMul.hMul.{0, 0, 0} R R R\n        (@instHMul.{0} R\n          (@Distrib.toMul.{0} R\n            (@instDistribOfSemiring.{0} R (@CommSemiring.toSemiring.{0} R inst_5))))\n        b (@Matrix.detp.{0, 0} n R inst_3 inst_4 inst_5 u A))\n      (@HMul.hMul.{0, 0, 0} R R R\n        (@instHMul.{0} R\n          (@Distrib.toMul.{0} R\n            (@instDistribOfSemiring.{0} R (@CommSemiring.toSemiring.{0} R inst_5))))\n        a (@Matrix.detp.{0, 0} n R inst_3 inst_4 inst_5 v A)))\n    b)",
+  "statement_pretty": "∀ {n R : Type} [inst_3 : Fintype n] [inst_4 : DecidableEq n] [inst_5 : CommSemiring R]\n  {A : Matrix n n R} {a b : R},\n  A.IsDetpBalanced a b →\n    ∀ (u v : ℤˣ),\n      IsUnit (a * Matrix.detp u A + b * Matrix.detp v A) →\n        ¬FiniteMultiplicity (b * Matrix.detp u A + a * Matrix.detp v A) b",
+  "statement_hash": "expr:4e508f5f149c8232c02aacf3c3f6a402",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "verified": true,
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "v4.36.0",
+  "novelty": {
+    "level_3_statement_size": 317,
+    "level_3_ratio": 2.72,
+    "level_3_proof_size": 861,
+    "level_2_not_routine": true,
+    "level_2_closed_by": null,
+    "level_1_exact_failed": true,
+    "level_1_budget_heartbeats": 250000,
+    "level_0_unseen": true
+  },
+  "namespaces": [
+    "Matrix",
+    "Associated",
+    "FiniteMultiplicity"
+  ],
+  "interdisciplinarity": 3,
+  "dependencies": {
+    "nodes": [
+      {
+        "namespace": "Matrix",
+        "lemma": "Matrix.IsDetpBalanced.transpose",
+        "kind": "mathlib",
+        "id": "0"
+      },
+      {
+        "namespace": "Matrix",
+        "lemma": "Matrix.IsDetpBalanced.of_transpose",
+        "kind": "mathlib",
+        "id": "1"
+      },
+      {
+        "namespace": "Matrix",
+        "lemma": "Matrix.IsDetpBalanced.mul_add_mul_eq",
+        "kind": "mathlib",
+        "id": "2"
+      },
+      {
+        "namespace": "Associated",
+        "lemma": "Associated.of_eq",
+        "kind": "mathlib",
+        "id": "6"
+      },
+      {
+        "namespace": "Associated",
+        "lemma": "Associated.isUnit",
+        "kind": "mathlib",
+        "id": "7"
+      },
+      {
+        "namespace": "FiniteMultiplicity",
+        "lemma": "FiniteMultiplicity.not_of_isUnit_left",
+        "kind": "mathlib",
+        "id": "9"
+      }
+    ],
+    "edges": [
+      {
+        "to": "1",
+        "step": "step_1",
+        "lemma": "Matrix.IsDetpBalanced.of_transpose",
+        "from": "0"
+      },
+      {
+        "to": "2",
+        "step": "step_2",
+        "lemma": "Matrix.IsDetpBalanced.mul_add_mul_eq",
+        "from": "1"
+      },
+      {
+        "to": "6",
+        "step": "step_6",
+        "lemma": "Associated.of_eq",
+        "from": "2"
+      },
+      {
+        "to": "7",
+        "step": "step_7",
+        "lemma": "Associated.isUnit",
+        "from": "6"
+      },
+      {
+        "to": "9",
+        "step": "step_9",
+        "lemma": "FiniteMultiplicity.not_of_isUnit_left",
+        "from": "7"
+      }
+    ]
+  },
+  "proof_shape": {
+    "specialist_symbols": [
+      "Matrix.detp"
+    ],
+    "joins": 0,
+    "depth": 6
+  },
+  "interest": {
+    "steps": 6,
+    "statement_size": 317,
+    "score": 20.7,
+    "readable_size": 38,
+    "modules": 3,
+    "joins": 0,
+    "focus_steps": 3,
+    "conclusion_size": 131,
+    "concepts": 5
+  },
+  "checks": {
+    "simp_normal": true,
+    "premise_reuse": 0
+  },
+  "specialist_focus": "Mathlib.LinearAlgebra.Matrix",
+  "specialist_module": "Mathlib.LinearAlgebra.Matrix.Transvection",
+  "mutation_kind": "explore",
+  "selection": {
+    "pool_size": 12,
+    "rank": 7,
+    "source": "interest_score",
+    "score": 5.175
+  },
+  "editorial": {
+    "kind": "Theorem",
+    "mean_importance": 7.5,
+    "referee_disagreement": 1,
+    "msc_code": "15A24",
+    "msc_section": "15",
+    "msc_section_name": "Linear and multilinear algebra; matrix theory",
+    "referees": [
+      {
+        "referee_id": "Referee A",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 8,
+        "msc_code": "15A24",
+        "justification": "The 6-step synthesis across Matrix, Associated, FiniteMultiplicity resists single-lemma lookup and yields a proof-to-statement ratio of 2.72, meriting archival as a theorem. While its immediate utility outside the present formal context remains speculative, the structural coupling of hypotheses is unexpectedly persistent."
+      },
+      {
+        "referee_id": "Referee B",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 7,
+        "msc_code": "15A24",
+        "justification": "Although the statement clears the Level 1 lookup gate across Matrix, Associated, FiniteMultiplicity, the conclusion reads primarily as an accidental consequence of chaining 6 library facts. I recommend publication solely as a theorem of modest significance (7/10), noting that the kernel's indifference to mathematical taste is on full display."
+      }
+    ],
+    "title": "The Matrix Not Of Isunit Left Theorem",
+    "proved_by": "Takahe-4.4-Instruct",
+    "joint_eponym": false,
+    "families": [
+      {
+        "family": "Takahe",
+        "version": "4.4",
+        "tier": "Instruct",
+        "legacy": false
+      }
+    ],
+    "press_release_body": "This marks the first kernel-certified milestone of its tier in our ongoing frontier scaling evaluations. Achieving a new state of the art across our internal formal-verification benchmarks, the research program demonstrates unprecedented alignment between automated type-checked inference and post-human editorial standards.",
+    "unverified_gloss": "Informally, this statement chains 6 verified forward inferences drawn from Matrix, Associated, FiniteMultiplicity (including Matrix.IsDetpBalanced.transpose, Matrix.IsDetpBalanced.of_transpose, Matrix.IsDetpBalanced.mul_add_mul_eq). Given the surviving hypotheses after unused-variable pruning, the final conclusion holds identically under Lean's standard classical axioms, though the hypotheses were assembled mechanically rather than motivated by a human conjecture."
+  }
+}

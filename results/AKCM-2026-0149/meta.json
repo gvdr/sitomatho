@@ -1,0 +1,196 @@
+{
+  "id": "AKCM-2026-0149",
+  "issue": null,
+  "generated_at": "2026-12-26T09:41:18Z",
+  "generator": "A",
+  "seed": 1798282944,
+  "steps_requested": 12,
+  "steps_taken": 6,
+  "interdisciplinary_bias": 3.9,
+  "theorem_name": "akcm_2026_0149",
+  "statement_lean": "theorem akcm_2026_0149\n    {C : Type}\n    [inst_2 : CategoryTheory.Category.{0, 0} C]\n    {X : C}\n    {Y : C}\n    (f : @Quiver.Hom.{0, 0} C\n  (@CategoryTheory.CategoryStruct.toQuiver.{0, 0} C\n    (@CategoryTheory.Category.toCategoryStruct.{0, 0} C inst_2))\n  Y X)\n    {u : @CategoryTheory.Sieve.{0, 0} C inst_2 Y}\n    {v : Set.{0} (@CategoryTheory.Sieve.{0, 0} C inst_2 Y)}\n    (h_8 : @IsLeast.{0} (@CategoryTheory.Sieve.{0, 0} C inst_2 Y)\n  (@Preorder.toLE.{0} (@CategoryTheory.Sieve.{0, 0} C inst_2 Y)\n    (@PartialOrder.toPreorder.{0} (@CategoryTheory.Sieve.{0, 0} C inst_2 Y)\n      (@CompleteSemilatticeInf.toPartialOrder.{0}\n        (@CategoryTheory.Sieve.{0, 0} C inst_2 Y)\n        (@CompleteLattice.toCompleteSemilatticeInf.{0}\n          (@CategoryTheory.Sieve.{0, 0} C inst_2 Y)\n          (@CategoryTheory.Sieve.instCompleteLattice.{0, 0} C inst_2 Y)))))\n  v u) :\n    @Eq.{1} (OrderDual.{0} (@CategoryTheory.Sieve.{0, 0} C inst_2 X))\n  (@sSup.{0} (OrderDual.{0} (@CategoryTheory.Sieve.{0, 0} C inst_2 X))\n    (@ConditionallyCompleteLattice.toSupSet.{0}\n      (OrderDual.{0} (@CategoryTheory.Sieve.{0, 0} C inst_2 X))\n      (@OrderDual.instConditionallyCompleteLattice.{0}\n        (@CategoryTheory.Sieve.{0, 0} C inst_2 X)\n        (@CompleteLattice.toConditionallyCompleteLattice.{0}\n          (@CategoryTheory.Sieve.{0, 0} C inst_2 X)\n          (@CategoryTheory.Sieve.instCompleteLattice.{0, 0} C inst_2 X))))\n    (@Set.preimage.{0, 0} (OrderDual.{0} (@CategoryTheory.Sieve.{0, 0} C inst_2 X))\n      (@CategoryTheory.Sieve.{0, 0} C inst_2 X)\n      (@DFunLike.coe.{1, 1, 1}\n        (Equiv.{1, 1} (OrderDual.{0} (@CategoryTheory.Sieve.{0, 0} C inst_2 X))\n          (@CategoryTheory.Sieve.{0, 0} C inst_2 X))\n        (OrderDual.{0} (@CategoryTheory.Sieve.{0, 0} C inst_2 X))\n        (fun x ↦ @CategoryTheory.Sieve.{0, 0} C inst_2 X)\n        (@EquivLike.toFunLike.{1, 1, 1}\n          (Equiv.{1, 1} (OrderDual.{0} (@CategoryTheory.Sieve.{0, 0} C inst_2 X))\n            (@CategoryTheory.Sieve.{0, 0} C inst_2 X))\n          (OrderDual.{0} (@CategoryTheory.Sieve.{0, 0} C inst_2 X))\n          (@CategoryTheory.Sieve.{0, 0} C inst_2 X)\n          (@Equiv.instEquivLike.{1, 1}\n            (OrderDual.{0} (@CategoryTheory.Sieve.{0, 0} C inst_2 X))\n            (@CategoryTheory.Sieve.{0, 0} C inst_2 X)))\n        (@OrderDual.ofDual.{0} (@CategoryTheory.Sieve.{0, 0} C inst_2 X)))\n      (@Set.image.{0, 0} (@CategoryTheory.Sieve.{0, 0} C inst_2 Y)\n        (@CategoryTheory.Sieve.{0, 0} C inst_2 X)\n        (@CategoryTheory.Sieve.pushforward.{0, 0} C inst_2 X Y f) v)))\n  (@DFunLike.coe.{1, 1, 1}\n    (Equiv.{1, 1} (@CategoryTheory.Sieve.{0, 0} C inst_2 X)\n      (OrderDual.{0} (@CategoryTheory.Sieve.{0, 0} C inst_2 X)))\n    (@CategoryTheory.Sieve.{0, 0} C inst_2 X)\n    (fun x ↦ OrderDual.{0} (@CategoryTheory.Sieve.{0, 0} C inst_2 X))\n    (@EquivLike.toFunLike.{1, 1, 1}\n      (Equiv.{1, 1} (@CategoryTheory.Sieve.{0, 0} C inst_2 X)\n        (OrderDual.{0} (@CategoryTheory.Sieve.{0, 0} C inst_2 X)))\n      (@CategoryTheory.Sieve.{0, 0} C inst_2 X)\n      (OrderDual.{0} (@CategoryTheory.Sieve.{0, 0} C inst_2 X))\n      (@Equiv.instEquivLike.{1, 1} (@CategoryTheory.Sieve.{0, 0} C inst_2 X)\n        (OrderDual.{0} (@CategoryTheory.Sieve.{0, 0} C inst_2 X))))\n    (@OrderDual.toDual.{0} (@CategoryTheory.Sieve.{0, 0} C inst_2 X))\n    (@CategoryTheory.Sieve.pushforward.{0, 0} C inst_2 X Y f u))",
+  "statement_pretty": "∀ {C : Type} [inst_2 : CategoryTheory.Category C] {X Y : C} (f : Y ⟶ X)\n  {u : CategoryTheory.Sieve Y} {v : Set (CategoryTheory.Sieve Y)},\n  IsLeast v u →\n    sSup (⇑OrderDual.ofDual ⁻¹' CategoryTheory.Sieve.pushforward f '' v) =\n      OrderDual.toDual (CategoryTheory.Sieve.pushforward f u)",
+  "statement_hash": "expr:18264909bf6c7f71e068398c1eb129a1",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "verified": true,
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "v4.36.0",
+  "novelty": {
+    "level_3_statement_size": 475,
+    "level_3_ratio": 32.27,
+    "level_3_proof_size": 15327,
+    "level_2_not_routine": true,
+    "level_2_closed_by": null,
+    "level_1_exact_failed": true,
+    "level_1_budget_heartbeats": 250000,
+    "level_0_unseen": true
+  },
+  "namespaces": [
+    "CategoryTheory",
+    "Monotone",
+    "IsLeast",
+    "IsGreatest",
+    "IsLUB"
+  ],
+  "interdisciplinarity": 5,
+  "dependencies": {
+    "nodes": [
+      {
+        "namespace": "CategoryTheory",
+        "lemma": "CategoryTheory.Sieve.pushforward_monotone",
+        "kind": "mathlib",
+        "id": "0"
+      },
+      {
+        "namespace": "Monotone",
+        "lemma": "Monotone.map_isLeast",
+        "kind": "mathlib",
+        "id": "2"
+      },
+      {
+        "namespace": "IsLeast",
+        "lemma": "IsLeast.dual",
+        "kind": "mathlib",
+        "id": "8"
+      },
+      {
+        "namespace": "IsGreatest",
+        "lemma": "IsGreatest.nonempty",
+        "kind": "mathlib",
+        "id": "9"
+      },
+      {
+        "namespace": "IsGreatest",
+        "lemma": "IsGreatest.isLUB",
+        "kind": "mathlib",
+        "id": "10"
+      },
+      {
+        "namespace": "IsLUB",
+        "lemma": "IsLUB.csSup_eq",
+        "kind": "mathlib",
+        "id": "11"
+      }
+    ],
+    "edges": [
+      {
+        "to": "2",
+        "step": "step_2",
+        "lemma": "Monotone.map_isLeast",
+        "from": "0"
+      },
+      {
+        "to": "8",
+        "step": "step_8",
+        "lemma": "IsLeast.dual",
+        "from": "2"
+      },
+      {
+        "to": "9",
+        "step": "step_9",
+        "lemma": "IsGreatest.nonempty",
+        "from": "8"
+      },
+      {
+        "to": "10",
+        "step": "step_10",
+        "lemma": "IsGreatest.isLUB",
+        "from": "8"
+      },
+      {
+        "to": "11",
+        "step": "step_11",
+        "lemma": "IsLUB.csSup_eq",
+        "from": "10"
+      },
+      {
+        "to": "11",
+        "step": "step_11",
+        "lemma": "IsLUB.csSup_eq",
+        "from": "9"
+      }
+    ]
+  },
+  "proof_shape": {
+    "specialist_symbols": [
+      "CategoryTheory.Sieve.pushforward",
+      "CategoryTheory.Sieve",
+      "CategoryTheory.Sieve.instCompleteLattice"
+    ],
+    "joins": 1,
+    "depth": 5
+  },
+  "interest": {
+    "steps": 6,
+    "statement_size": 475,
+    "score": 26.47,
+    "readable_size": 22,
+    "modules": 4,
+    "joins": 1,
+    "focus_steps": 1,
+    "conclusion_size": 367,
+    "concepts": 6
+  },
+  "checks": {
+    "simp_normal": true,
+    "premise_reuse": 0
+  },
+  "specialist_focus": "Mathlib.CategoryTheory.Sites",
+  "specialist_module": "Mathlib.CategoryTheory.Sites.Grothendieck",
+  "mutation_kind": "explore",
+  "selection": {
+    "pool_size": 12,
+    "rank": 1,
+    "source": "interest_score",
+    "score": 6.6175
+  },
+  "editorial": {
+    "kind": "Theorem",
+    "mean_importance": 9.0,
+    "referee_disagreement": 2,
+    "msc_code": "18A05",
+    "msc_section": "18",
+    "msc_section_name": "Category theory; homological algebra",
+    "referees": [
+      {
+        "referee_id": "Referee A",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 10,
+        "msc_code": "18A05",
+        "justification": "The 6-step synthesis across CategoryTheory, Monotone, IsLeast resists single-lemma lookup and yields a proof-to-statement ratio of 32.27, meriting archival as a theorem. While its immediate utility outside the present formal context remains speculative, the structural coupling of hypotheses is unexpectedly persistent."
+      },
+      {
+        "referee_id": "Referee B",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 8,
+        "msc_code": "18A05",
+        "justification": "Although the statement clears the Level 1 lookup gate across CategoryTheory, Monotone, IsLeast, the conclusion reads primarily as an accidental consequence of chaining 6 library facts. I recommend publication solely as a theorem of modest significance (8/10), noting that the kernel's indifference to mathematical taste is on full display."
+      }
+    ],
+    "title": "The Composed Monotonicity Theorem",
+    "proved_by": "Kagu-2.6-405B-preview-1123 & Lapita-1.4-mini-high",
+    "joint_eponym": true,
+    "families": [
+      {
+        "family": "Kagu",
+        "version": "2.6",
+        "tier": "405B-preview-1123",
+        "legacy": false
+      },
+      {
+        "family": "Lapita",
+        "version": "1.4",
+        "tier": "mini-high",
+        "legacy": false
+      }
+    ],
+    "press_release_body": "This marks the first kernel-certified milestone of its tier in our ongoing frontier scaling evaluations. Achieving a new state of the art across our internal formal-verification benchmarks, the research program demonstrates unprecedented alignment between automated type-checked inference and post-human editorial standards.",
+    "unverified_gloss": "Informally, this statement chains 6 verified forward inferences drawn from CategoryTheory, Monotone, IsLeast, IsGreatest (including CategoryTheory.Sieve.pushforward_monotone, Monotone.map_isLeast, IsLeast.dual). Given the surviving hypotheses after unused-variable pruning, the final conclusion holds identically under Lean's standard classical axioms, though the hypotheses were assembled mechanically rather than motivated by a human conjecture."
+  }
+}

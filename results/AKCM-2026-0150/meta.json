@@ -1,0 +1,190 @@
+{
+  "id": "AKCM-2026-0150",
+  "issue": null,
+  "generated_at": "2026-12-26T09:41:20Z",
+  "generator": "A",
+  "seed": 1798308169,
+  "steps_requested": 12,
+  "steps_taken": 6,
+  "interdisciplinary_bias": 3.9,
+  "theorem_name": "akcm_2026_0150",
+  "statement_lean": "theorem akcm_2026_0150\n    {C : Type}\n    [inst_2 : CategoryTheory.Category.{0, 0} C]\n    (J : @CategoryTheory.GrothendieckTopology.{0, 0} C inst_2)\n    (X : C)\n    (h_5 : @IsGLB.{0} (@CategoryTheory.Sieve.{0, 0} C inst_2 X)\n  (@Preorder.toLE.{0} (@CategoryTheory.Sieve.{0, 0} C inst_2 X)\n    (@PartialOrder.toPreorder.{0} (@CategoryTheory.Sieve.{0, 0} C inst_2 X)\n      (@ConditionallyCompletePartialOrderSup.toPartialOrder.{0}\n        (@CategoryTheory.Sieve.{0, 0} C inst_2 X)\n        (@ConditionallyCompletePartialOrder.toConditionallyCompletePartialOrderSup.{0}\n          (@CategoryTheory.Sieve.{0, 0} C inst_2 X)\n          (@ConditionallyCompleteLattice.toConditionallyCompletePartialOrder.{0}\n            (@CategoryTheory.Sieve.{0, 0} C inst_2 X)\n            (@CompleteLattice.toConditionallyCompleteLattice.{0}\n              (@CategoryTheory.Sieve.{0, 0} C inst_2 X)\n              (@CategoryTheory.Sieve.instCompleteLattice.{0, 0} C inst_2 X)))))))\n  (@DFunLike.coe.{1, 1, 1} (@CategoryTheory.GrothendieckTopology.{0, 0} C inst_2) C\n    (fun X ↦ Set.{0} (@CategoryTheory.Sieve.{0, 0} C inst_2 X))\n    (@CategoryTheory.GrothendieckTopology.instDFunLikeSetSieve.{0, 0} C inst_2) J X)\n  (@Top.top.{0} (@CategoryTheory.Sieve.{0, 0} C inst_2 X)\n    (@OrderTop.toTop.{0} (@CategoryTheory.Sieve.{0, 0} C inst_2 X)\n      (@Preorder.toLE.{0} (@CategoryTheory.Sieve.{0, 0} C inst_2 X)\n        (@PartialOrder.toPreorder.{0} (@CategoryTheory.Sieve.{0, 0} C inst_2 X)\n          (@SemilatticeSup.toPartialOrder.{0}\n            (@CategoryTheory.Sieve.{0, 0} C inst_2 X)\n            (@Lattice.toSemilatticeSup.{0} (@CategoryTheory.Sieve.{0, 0} C inst_2 X)\n              (@CompleteLattice.toLattice.{0}\n                (@CategoryTheory.Sieve.{0, 0} C inst_2 X)\n                (@CategoryTheory.Sieve.instCompleteLattice.{0, 0} C inst_2 X))))))\n      (@BoundedOrder.toOrderTop.{0} (@CategoryTheory.Sieve.{0, 0} C inst_2 X)\n        (@Preorder.toLE.{0} (@CategoryTheory.Sieve.{0, 0} C inst_2 X)\n          (@PartialOrder.toPreorder.{0} (@CategoryTheory.Sieve.{0, 0} C inst_2 X)\n            (@SemilatticeSup.toPartialOrder.{0}\n              (@CategoryTheory.Sieve.{0, 0} C inst_2 X)\n              (@Lattice.toSemilatticeSup.{0}\n                (@CategoryTheory.Sieve.{0, 0} C inst_2 X)\n                (@CompleteLattice.toLattice.{0}\n                  (@CategoryTheory.Sieve.{0, 0} C inst_2 X)\n                  (@CategoryTheory.Sieve.instCompleteLattice.{0, 0} C inst_2 X))))))\n        (@CompleteLattice.toBoundedOrder.{0}\n          (@CategoryTheory.Sieve.{0, 0} C inst_2 X)\n          (@CategoryTheory.Sieve.instCompleteLattice.{0, 0} C inst_2 X)))))) :\n    @Set.Nontrivial.{0} (Set.{0} (@CategoryTheory.Sieve.{0, 0} C inst_2 X))\n  (@insert.{0, 0} (Set.{0} (@CategoryTheory.Sieve.{0, 0} C inst_2 X))\n    (Set.{0} (Set.{0} (@CategoryTheory.Sieve.{0, 0} C inst_2 X)))\n    (@Set.instInsert.{0} (Set.{0} (@CategoryTheory.Sieve.{0, 0} C inst_2 X)))\n    (@compl.{0} (Set.{0} (@CategoryTheory.Sieve.{0, 0} C inst_2 X))\n      (@Set.instCompl.{0} (@CategoryTheory.Sieve.{0, 0} C inst_2 X))\n      (@DFunLike.coe.{1, 1, 1} (@CategoryTheory.GrothendieckTopology.{0, 0} C inst_2) C\n        (fun X ↦ Set.{0} (@CategoryTheory.Sieve.{0, 0} C inst_2 X))\n        (@CategoryTheory.GrothendieckTopology.instDFunLikeSetSieve.{0, 0} C inst_2) J\n        X))\n    (@singleton.{0, 0} (Set.{0} (@CategoryTheory.Sieve.{0, 0} C inst_2 X))\n      (Set.{0} (Set.{0} (@CategoryTheory.Sieve.{0, 0} C inst_2 X)))\n      (@Set.instSingletonSet.{0} (Set.{0} (@CategoryTheory.Sieve.{0, 0} C inst_2 X)))\n      (@Top.top.{0} (Set.{0} (@CategoryTheory.Sieve.{0, 0} C inst_2 X))\n        (@OrderTop.toTop.{0} (Set.{0} (@CategoryTheory.Sieve.{0, 0} C inst_2 X))\n          (@Preorder.toLE.{0} (Set.{0} (@CategoryTheory.Sieve.{0, 0} C inst_2 X))\n            (@PartialOrder.toPreorder.{0}\n              (Set.{0} (@CategoryTheory.Sieve.{0, 0} C inst_2 X))\n              (@ConditionallyCompletePartialOrderSup.toPartialOrder.{0}\n                (Set.{0} (@CategoryTheory.Sieve.{0, 0} C inst_2 X))\n                (@ConditionallyCompletePartialOrder.toConditionallyCompletePartialOrderSup.{0}\n                  (Set.{0} (@CategoryTheory.Sieve.{0, 0} C inst_2 X))\n                  (@ConditionallyCompleteLattice.toConditionallyCompletePartialOrder.{0}\n                    (Set.{0} (@CategoryTheory.Sieve.{0, 0} C inst_2 X))\n                    (@CompleteLattice.toConditionallyCompleteLattice.{0}\n                      (Set.{0} (@CategoryTheory.Sieve.{0, 0} C inst_2 X))\n                      (@CompleteBooleanAlgebra.toCompleteLattice.{0}\n                        (Set.{0} (@CategoryTheory.Sieve.{0, 0} C inst_2 X))\n                        (@CompleteAtomicBooleanAlgebra.toCompleteBooleanAlgebra.{0}\n                          (Set.{0} (@CategoryTheory.Sieve.{0, 0} C inst_2 X))\n                          (@Set.instCompleteAtomicBooleanAlgebra.{0}\n                            (@CategoryTheory.Sieve.{0, 0} C inst_2 X))))))))))\n          (@Set.instOrderTop.{0} (@CategoryTheory.Sieve.{0, 0} C inst_2 X))))))",
+  "statement_pretty": "∀ {C : Type} [inst_2 : CategoryTheory.Category C]\n  (J : CategoryTheory.GrothendieckTopology C) (X : C),\n  IsGLB (J X) ⊤ → {(J X)ᶜ, ⊤}.Nontrivial",
+  "statement_hash": "expr:47c13720eaa89ef973003d1717614149",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "verified": true,
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "v4.36.0",
+  "novelty": {
+    "level_3_statement_size": 565,
+    "level_3_ratio": 9.42,
+    "level_3_proof_size": 5321,
+    "level_2_not_routine": true,
+    "level_2_closed_by": null,
+    "level_1_exact_failed": true,
+    "level_1_budget_heartbeats": 250000,
+    "level_0_unseen": true
+  },
+  "namespaces": [
+    "CategoryTheory",
+    "IsGLB",
+    "IsLeast",
+    "Set",
+    "ne_top_of_lt"
+  ],
+  "interdisciplinarity": 5,
+  "dependencies": {
+    "nodes": [
+      {
+        "namespace": "CategoryTheory",
+        "lemma": "CategoryTheory.GrothendieckTopology.top_mem",
+        "kind": "mathlib",
+        "id": "0"
+      },
+      {
+        "namespace": "IsGLB",
+        "lemma": "IsGLB.isLeast",
+        "kind": "mathlib",
+        "id": "1"
+      },
+      {
+        "namespace": "IsLeast",
+        "lemma": "IsLeast.nonempty",
+        "kind": "mathlib",
+        "id": "2"
+      },
+      {
+        "namespace": "Set",
+        "lemma": "Set.Nonempty.compl_ssubset_univ",
+        "kind": "mathlib",
+        "id": "3"
+      },
+      {
+        "namespace": "ne_top_of_lt",
+        "lemma": "ne_top_of_lt",
+        "kind": "mathlib",
+        "id": "10"
+      },
+      {
+        "namespace": "Set",
+        "lemma": "Set.nontrivial_pair",
+        "kind": "mathlib",
+        "id": "11"
+      }
+    ],
+    "edges": [
+      {
+        "to": "1",
+        "step": "step_1",
+        "lemma": "IsGLB.isLeast",
+        "from": "0"
+      },
+      {
+        "to": "2",
+        "step": "step_2",
+        "lemma": "IsLeast.nonempty",
+        "from": "1"
+      },
+      {
+        "to": "3",
+        "step": "step_3",
+        "lemma": "Set.Nonempty.compl_ssubset_univ",
+        "from": "2"
+      },
+      {
+        "to": "10",
+        "step": "step_10",
+        "lemma": "ne_top_of_lt",
+        "from": "3"
+      },
+      {
+        "to": "11",
+        "step": "step_11",
+        "lemma": "Set.nontrivial_pair",
+        "from": "10"
+      }
+    ]
+  },
+  "proof_shape": {
+    "specialist_symbols": [
+      "CategoryTheory.Sieve",
+      "CategoryTheory.GrothendieckTopology",
+      "CategoryTheory.GrothendieckTopology.instDFunLikeSetSieve"
+    ],
+    "joins": 0,
+    "depth": 6
+  },
+  "interest": {
+    "steps": 6,
+    "statement_size": 565,
+    "score": 25.27,
+    "readable_size": 19,
+    "modules": 5,
+    "joins": 0,
+    "focus_steps": 1,
+    "conclusion_size": 277,
+    "concepts": 6
+  },
+  "checks": {
+    "simp_normal": true,
+    "premise_reuse": 0
+  },
+  "specialist_focus": "Mathlib.CategoryTheory.Sites",
+  "specialist_module": "Mathlib.CategoryTheory.Sites.Grothendieck",
+  "mutation_kind": "explore",
+  "selection": {
+    "pool_size": 12,
+    "rank": 2,
+    "source": "interest_score",
+    "score": 6.3175
+  },
+  "editorial": {
+    "kind": "Theorem",
+    "mean_importance": 8.0,
+    "referee_disagreement": 0,
+    "msc_code": "03E20",
+    "msc_section": "03",
+    "msc_section_name": "Mathematical logic and foundations",
+    "referees": [
+      {
+        "referee_id": "Referee A",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 8,
+        "msc_code": "03E20",
+        "justification": "The 6-step synthesis across CategoryTheory, IsGLB, IsLeast resists single-lemma lookup and yields a proof-to-statement ratio of 9.42, meriting archival as a theorem. While its immediate utility outside the present formal context remains speculative, the structural coupling of hypotheses is unexpectedly persistent."
+      },
+      {
+        "referee_id": "Referee B",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 8,
+        "msc_code": "03E20",
+        "justification": "Although the statement clears the Level 1 lookup gate across CategoryTheory, IsGLB, IsLeast, the conclusion reads primarily as an accidental consequence of chaining 6 library facts. I recommend publication solely as a theorem of modest significance (8/10), noting that the kernel's indifference to mathematical taste is on full display."
+      }
+    ],
+    "title": "The CategoryTheory Nontrivial Pair Theorem",
+    "proved_by": "Cassowary-2.3-Instruct & Takahe-4.4-mini-high",
+    "joint_eponym": true,
+    "families": [
+      {
+        "family": "Cassowary",
+        "version": "2.3",
+        "tier": "Instruct",
+        "legacy": false
+      },
+      {
+        "family": "Takahe",
+        "version": "4.4",
+        "tier": "mini-high",
+        "legacy": false
+      }
+    ],
+    "press_release_body": "This marks the first kernel-certified milestone of its tier in our ongoing frontier scaling evaluations. Achieving a new state of the art across our internal formal-verification benchmarks, the research program demonstrates unprecedented alignment between automated type-checked inference and post-human editorial standards.",
+    "unverified_gloss": "Informally, this statement chains 6 verified forward inferences drawn from CategoryTheory, IsGLB, IsLeast, Set (including CategoryTheory.GrothendieckTopology.top_mem, IsGLB.isLeast, IsLeast.nonempty). Given the surviving hypotheses after unused-variable pruning, the final conclusion holds identically under Lean's standard classical axioms, though the hypotheses were assembled mechanically rather than motivated by a human conjecture."
+  }
+}
