@@ -1,0 +1,182 @@
+{
+  "id": "AKCM-2026-0155",
+  "issue": null,
+  "generated_at": "2026-12-27T10:02:46Z",
+  "generator": "A",
+  "seed": 1798414132,
+  "steps_requested": 12,
+  "steps_taken": 6,
+  "interdisciplinary_bias": 2.1,
+  "theorem_name": "akcm_2026_0155",
+  "statement_lean": "theorem akcm_2026_0155\n    {x : Real}\n    (hx : @Ne.{1} Real x\n  (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)))\n    (h_3 : @Monotone.{0, 0} Real Real\n  (@PartialOrder.toPreorder.{0} Real\n    (@SemilatticeInf.toPartialOrder.{0} Real\n      (@Lattice.toSemilatticeInf.{0} Real\n        (@DistribLattice.toLattice.{0} Real\n          (@instDistribLatticeOfLinearOrder.{0} Real Real.linearOrder)))))\n  (@PartialOrder.toPreorder.{0} Real\n    (@SemilatticeInf.toPartialOrder.{0} Real\n      (@Lattice.toSemilatticeInf.{0} Real\n        (@DistribLattice.toLattice.{0} Real\n          (@instDistribLatticeOfLinearOrder.{0} Real Real.linearOrder)))))\n  InformationTheory.klFun) :\n    ∃ x_1,\n  @Filter.Tendsto.{0, 0} Real Real\n    (fun x_2 ↦\n      @HDiv.hDiv.{0, 0, 0} Real Real Real\n        (@instHDiv.{0} Real\n          (@DivInvMonoid.toDiv.{0} Real\n            (@DivisionRing.toDivInvMonoid.{0} Real\n              (@Field.toDivisionRing.{0} Real Real.instField))))\n        (@Nat.cast.{0} Real\n          (@AddMonoidWithOne.toNatCast.{0} Real\n            (@AddGroupWithOne.toAddMonoidWithOne.{0} Real\n              (@Ring.toAddGroupWithOne.{0} Real\n                (@DivisionRing.toRing.{0} Real\n                  (@Field.toDivisionRing.{0} Real Real.instField)))))\n          (@Nat.floor.{0} Real\n            (@CommSemiring.toSemiring.{0} Real\n              (@Semifield.toCommSemiring.{0} Real\n                (@Field.toSemifield.{0} Real Real.instField)))\n            (@SemilatticeInf.toPartialOrder.{0} Real\n              (@Lattice.toSemilatticeInf.{0} Real\n                (@DistribLattice.toLattice.{0} Real\n                  (@instDistribLatticeOfLinearOrder.{0} Real Real.linearOrder))))\n            (@FloorRing.toFloorSemiring.{0} Real\n              (@DivisionRing.toRing.{0} Real\n                (@Field.toDivisionRing.{0} Real Real.instField))\n              Real.linearOrder Real.instFloorRing)\n            (@HMul.hMul.{0, 0, 0} Real Real Real\n              (@instHMul.{0} Real\n                (@Distrib.toMul.{0} Real\n                  (@instDistribOfSemiring.{0} Real\n                    (@CommSemiring.toSemiring.{0} Real\n                      (@Semifield.toCommSemiring.{0} Real\n                        (@Field.toSemifield.{0} Real Real.instField))))))\n              (InformationTheory.klFun (Real.log x)) x_2)))\n        x_2)\n    (@Filter.atTop.{0} Real\n      (@PartialOrder.toPreorder.{0} Real\n        (@SemilatticeSup.toPartialOrder.{0} Real Real.instSemilatticeSup)))\n    (@nhds.{0} Real\n      (@UniformSpace.toTopologicalSpace.{0} Real\n        (@PseudoMetricSpace.toUniformSpace.{0} Real Real.pseudoMetricSpace))\n      x_1)",
+  "statement_pretty": "∀ {x : ℝ},\n  x ≠ 0 →\n    Monotone InformationTheory.klFun →\n      ∃ x_1,\n        Filter.Tendsto (fun x_2 ↦ ↑⌊InformationTheory.klFun (Real.log x) * x_2⌋₊ / x_2)\n          Filter.atTop (nhds x_1)",
+  "statement_hash": "expr:3f52fc186c27f9886384a5567ae68fb8",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "verified": true,
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "v4.36.0",
+  "novelty": {
+    "level_3_statement_size": 265,
+    "level_3_ratio": 1.86,
+    "level_3_proof_size": 493,
+    "level_2_not_routine": true,
+    "level_2_closed_by": null,
+    "level_1_exact_failed": true,
+    "level_1_budget_heartbeats": 250000,
+    "level_0_unseen": true
+  },
+  "namespaces": [
+    "InformationTheory",
+    "HasDerivAt",
+    "tendsto_nat_floor_mul_div_atTop",
+    "Filter",
+    "cauchySeq_tendsto_of_complete"
+  ],
+  "interdisciplinarity": 5,
+  "dependencies": {
+    "nodes": [
+      {
+        "namespace": "InformationTheory",
+        "lemma": "InformationTheory.hasDerivAt_klFun",
+        "kind": "mathlib",
+        "id": "0"
+      },
+      {
+        "namespace": "HasDerivAt",
+        "lemma": "HasDerivAt.nonneg_of_monotone",
+        "kind": "mathlib",
+        "id": "1"
+      },
+      {
+        "namespace": "InformationTheory",
+        "lemma": "InformationTheory.klFun_nonneg",
+        "kind": "mathlib",
+        "id": "2"
+      },
+      {
+        "namespace": "tendsto_nat_floor_mul_div_atTop",
+        "lemma": "tendsto_nat_floor_mul_div_atTop",
+        "kind": "mathlib",
+        "id": "9"
+      },
+      {
+        "namespace": "Filter",
+        "lemma": "Filter.Tendsto.cauchySeq",
+        "kind": "mathlib",
+        "id": "10"
+      },
+      {
+        "namespace": "cauchySeq_tendsto_of_complete",
+        "lemma": "cauchySeq_tendsto_of_complete",
+        "kind": "mathlib",
+        "id": "11"
+      }
+    ],
+    "edges": [
+      {
+        "to": "1",
+        "step": "step_1",
+        "lemma": "HasDerivAt.nonneg_of_monotone",
+        "from": "0"
+      },
+      {
+        "to": "2",
+        "step": "step_2",
+        "lemma": "InformationTheory.klFun_nonneg",
+        "from": "1"
+      },
+      {
+        "to": "9",
+        "step": "step_9",
+        "lemma": "tendsto_nat_floor_mul_div_atTop",
+        "from": "2"
+      },
+      {
+        "to": "10",
+        "step": "step_10",
+        "lemma": "Filter.Tendsto.cauchySeq",
+        "from": "9"
+      },
+      {
+        "to": "11",
+        "step": "step_11",
+        "lemma": "cauchySeq_tendsto_of_complete",
+        "from": "10"
+      }
+    ]
+  },
+  "proof_shape": {
+    "specialist_symbols": [
+      "InformationTheory.klFun"
+    ],
+    "joins": 0,
+    "depth": 6
+  },
+  "interest": {
+    "steps": 6,
+    "statement_size": 265,
+    "score": 21.93,
+    "readable_size": 24,
+    "modules": 4,
+    "joins": 0,
+    "focus_steps": 2,
+    "conclusion_size": 193,
+    "concepts": 5
+  },
+  "checks": {
+    "simp_normal": true,
+    "premise_reuse": 0
+  },
+  "specialist_focus": "Mathlib.InformationTheory.KullbackLeibler",
+  "specialist_module": "Mathlib.InformationTheory.KullbackLeibler.Basic",
+  "mutation_kind": "explore",
+  "selection": {
+    "pool_size": 12,
+    "rank": 3,
+    "source": "interest_score",
+    "score": 5.4825
+  },
+  "editorial": {
+    "kind": "Theorem",
+    "mean_importance": 6.5,
+    "referee_disagreement": 5,
+    "msc_code": "11A05",
+    "msc_section": "11",
+    "msc_section_name": "Number theory",
+    "referees": [
+      {
+        "referee_id": "Referee A",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 9,
+        "msc_code": "11A05",
+        "justification": "The 6-step synthesis across InformationTheory, HasDerivAt, tendsto_nat_floor_mul_div_atTop resists single-lemma lookup and yields a proof-to-statement ratio of 1.86, meriting archival as a theorem. While its immediate utility outside the present formal context remains speculative, the structural coupling of hypotheses is unexpectedly persistent."
+      },
+      {
+        "referee_id": "Referee B",
+        "model": "offline-heuristic-referee",
+        "kind": "Lemma",
+        "importance": 4,
+        "msc_code": "11A05",
+        "justification": "Although the statement clears the Level 1 lookup gate across InformationTheory, HasDerivAt, tendsto_nat_floor_mul_div_atTop, the conclusion reads primarily as an accidental consequence of chaining 6 library facts. I recommend publication solely as a lemma of modest significance (4/10), noting that the kernel's indifference to mathematical taste is on full display."
+      }
+    ],
+    "title": "The Composed Monotonicity Theorem",
+    "proved_by": "Pumice-4.8-Pro",
+    "joint_eponym": false,
+    "families": [
+      {
+        "family": "Pumice",
+        "version": "4.8",
+        "tier": "Pro",
+        "legacy": false
+      }
+    ],
+    "press_release_body": "This marks the first kernel-certified milestone of its tier in our ongoing frontier scaling evaluations. Achieving a new state of the art across our internal formal-verification benchmarks, the research program demonstrates unprecedented alignment between automated type-checked inference and post-human editorial standards.",
+    "unverified_gloss": "Informally, this statement chains 6 verified forward inferences drawn from InformationTheory, HasDerivAt, tendsto_nat_floor_mul_div_atTop, Filter (including InformationTheory.hasDerivAt_klFun, HasDerivAt.nonneg_of_monotone, InformationTheory.klFun_nonneg). Given the surviving hypotheses after unused-variable pruning, the final conclusion holds identically under Lean's standard classical axioms, though the hypotheses were assembled mechanically rather than motivated by a human conjecture."
+  }
+}

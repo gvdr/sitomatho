@@ -1,0 +1,194 @@
+{
+  "id": "AKCM-2026-0157",
+  "issue": null,
+  "generated_at": "2026-12-27T10:02:51Z",
+  "generator": "A",
+  "seed": 1798375659,
+  "steps_requested": 13,
+  "steps_taken": 7,
+  "interdisciplinary_bias": 3.5,
+  "theorem_name": "akcm_2026_0157",
+  "statement_lean": "theorem akcm_2026_0157\n    {R : Type}\n    {M : Type}\n    {N : Type}\n    {O : Type}\n    [inst_5 : Semiring.{0} R]\n    [inst_6 : PartialOrder.{0} R]\n    [inst_7 : AddCommMonoid.{0} M]\n    [inst_8 : AddCommMonoid.{0} N]\n    [inst_9 : AddCommMonoid.{0} O]\n    [inst_10 : @Module.{0, 0} R M inst_5 inst_7]\n    [inst_11 : @Module.{0, 0} R N inst_5 inst_8]\n    [inst_12 : @Module.{0, 0} R O inst_5 inst_9]\n    (g : @LinearMap.{0, 0, 0, 0} R R inst_5 inst_5\n  (@RingHom.id.{0} R (@Semiring.toNonAssocSemiring.{0} R inst_5)) N O inst_8 inst_9\n  inst_11 inst_12)\n    (f : @LinearMap.{0, 0, 0, 0} R R inst_5 inst_5\n  (@RingHom.id.{0} R (@Semiring.toNonAssocSemiring.{0} R inst_5)) M N inst_7 inst_8\n  inst_10 inst_11)\n    (C : @ConvexCone.{0, 0} R M inst_5 inst_6 inst_7\n  (@SMulZeroClass.toSMul.{0, 0} R M\n    (@AddZero.toZero.{0} M\n      (@AddZeroClass.toAddZero.{0} M\n        (@AddMonoid.toAddZeroClass.{0} M\n          (@AddCommMonoid.toAddMonoid.{0} M inst_7))))\n    (@DistribSMul.toSMulZeroClass.{0, 0} R M\n      (@AddMonoid.toAddZeroClass.{0} M (@AddCommMonoid.toAddMonoid.{0} M inst_7))\n      (@DistribMulAction.toDistribSMul.{0, 0} R M (@Semiring.toMonoid.{0} R inst_5)\n        (@AddCommMonoid.toAddMonoid.{0} M inst_7)\n        (@Module.toDistribMulAction.{0, 0} R M inst_5 inst_7 inst_10)))))\n    {u : Set.{0} O}\n    {v : Set.{0} O}\n    (h_18 : @LE.le.{0} (Set.{0} O)\n  (@Preorder.toLE.{0} (Set.{0} O)\n    (@PartialOrder.toPreorder.{0} (Set.{0} O)\n      (@ChainCompletePartialOrder.toPartialOrder.{0} (Set.{0} O)\n        (@ChainCompletePartialOrder.instOfCompleteLattice.{0} (Set.{0} O)\n          (@CompleteBooleanAlgebra.toCompleteLattice.{0} (Set.{0} O)\n            (@CompleteAtomicBooleanAlgebra.toCompleteBooleanAlgebra.{0} (Set.{0} O)\n              (@Set.instCompleteAtomicBooleanAlgebra.{0} O)))))))\n  u v)\n    (h_19 : @Disjoint.{0} (Set.{0} O)\n  (@ChainCompletePartialOrder.toPartialOrder.{0} (Set.{0} O)\n    (@ChainCompletePartialOrder.instOfCompleteLattice.{0} (Set.{0} O)\n      (@CompleteBooleanAlgebra.toCompleteLattice.{0} (Set.{0} O)\n        (@CompleteAtomicBooleanAlgebra.toCompleteBooleanAlgebra.{0} (Set.{0} O)\n          (@Set.instCompleteAtomicBooleanAlgebra.{0} O)))))\n  (@HeytingAlgebra.toOrderBot.{0} (Set.{0} O)\n    (@Order.Frame.toHeytingAlgebra.{0} (Set.{0} O)\n      (@CompleteDistribLattice.toFrame.{0} (Set.{0} O)\n        (@CompleteBooleanAlgebra.toCompleteDistribLattice.{0} (Set.{0} O)\n          (@CompleteAtomicBooleanAlgebra.toCompleteBooleanAlgebra.{0} (Set.{0} O)\n            (@Set.instCompleteAtomicBooleanAlgebra.{0} O))))))\n  (@ConvexCone.carrier.{0, 0} R O inst_5 inst_6 inst_9\n    (@SMulZeroClass.toSMul.{0, 0} R O\n      (@AddZero.toZero.{0} O\n        (@AddZeroClass.toAddZero.{0} O\n          (@AddMonoid.toAddZeroClass.{0} O\n            (@AddCommMonoid.toAddMonoid.{0} O inst_9))))\n      (@DistribSMul.toSMulZeroClass.{0, 0} R O\n        (@AddMonoid.toAddZeroClass.{0} O (@AddCommMonoid.toAddMonoid.{0} O inst_9))\n        (@DistribMulAction.toDistribSMul.{0, 0} R O\n          (@Semiring.toMonoid.{0} R inst_5)\n          (@AddCommMonoid.toAddMonoid.{0} O inst_9)\n          (@Module.toDistribMulAction.{0, 0} R O inst_5 inst_9 inst_12))))\n    (@ConvexCone.map.{0, 0, 0} R N O inst_5 inst_6 inst_8 inst_9 inst_11 inst_12 g\n      (@ConvexCone.map.{0, 0, 0} R M N inst_5 inst_6 inst_7 inst_8 inst_10 inst_11 f\n        C)))\n  v) :\n    @IsGLB.{0} (Set.{0} O)\n  (@Preorder.toLE.{0} (Set.{0} O)\n    (@PartialOrder.toPreorder.{0} (Set.{0} O)\n      (@ChainCompletePartialOrder.toPartialOrder.{0} (Set.{0} O)\n        (@ChainCompletePartialOrder.instOfCompleteLattice.{0} (Set.{0} O)\n          (@CompleteBooleanAlgebra.toCompleteLattice.{0} (Set.{0} O)\n            (@CompleteAtomicBooleanAlgebra.toCompleteBooleanAlgebra.{0} (Set.{0} O)\n              (@Set.instCompleteAtomicBooleanAlgebra.{0} O)))))))\n  (@Set.Icc.{0} (Set.{0} O)\n    (@PartialOrder.toPreorder.{0} (Set.{0} O)\n      (@ChainCompletePartialOrder.toPartialOrder.{0} (Set.{0} O)\n        (@ChainCompletePartialOrder.instOfCompleteLattice.{0} (Set.{0} O)\n          (@CompleteBooleanAlgebra.toCompleteLattice.{0} (Set.{0} O)\n            (@CompleteAtomicBooleanAlgebra.toCompleteBooleanAlgebra.{0} (Set.{0} O)\n              (@Set.instCompleteAtomicBooleanAlgebra.{0} O))))))\n    u\n    (@sdiff.{0} (Set.{0} O)\n      (@GeneralizedCoheytingAlgebra.toSDiff.{0} (Set.{0} O)\n        (@CoheytingAlgebra.toGeneralizedCoheytingAlgebra.{0} (Set.{0} O)\n          (@Order.Coframe.toCoheytingAlgebra.{0} (Set.{0} O)\n            (@CompleteDistribLattice.toCoframe.{0} (Set.{0} O)\n              (@CompleteBooleanAlgebra.toCompleteDistribLattice.{0} (Set.{0} O)\n                (@CompleteAtomicBooleanAlgebra.toCompleteBooleanAlgebra.{0} (Set.{0} O)\n                  (@Set.instCompleteAtomicBooleanAlgebra.{0} O)))))))\n      v\n      (@ConvexCone.carrier.{0, 0} R O inst_5 inst_6 inst_9\n        (@SMulZeroClass.toSMul.{0, 0} R O\n          (@AddZero.toZero.{0} O\n            (@AddZeroClass.toAddZero.{0} O\n              (@AddMonoid.toAddZeroClass.{0} O\n                (@AddCommMonoid.toAddMonoid.{0} O inst_9))))\n          (@DistribSMul.toSMulZeroClass.{0, 0} R O\n            (@AddMonoid.toAddZeroClass.{0} O (@AddCommMonoid.toAddMonoid.{0} O inst_9))\n            (@DistribMulAction.toDistribSMul.{0, 0} R O\n              (@Semiring.toMonoid.{0} R inst_5)\n              (@AddCommMonoid.toAddMonoid.{0} O inst_9)\n              (@Module.toDistribMulAction.{0, 0} R O inst_5 inst_9 inst_12))))\n        (@ConvexCone.map.{0, 0, 0} R M O inst_5 inst_6 inst_7 inst_9 inst_10 inst_12\n          (@LinearMap.comp.{0, 0, 0, 0, 0, 0} R R R M N O inst_5 inst_5 inst_5 inst_7\n            inst_8 inst_9 inst_10 inst_11 inst_12\n            (@RingHom.id.{0} R (@Semiring.toNonAssocSemiring.{0} R inst_5))\n            (@RingHom.id.{0} R (@Semiring.toNonAssocSemiring.{0} R inst_5))\n            (@RingHom.id.{0} R (@Semiring.toNonAssocSemiring.{0} R inst_5))\n            (@RingHomCompTriple.ids.{0, 0} R R inst_5 inst_5\n              (@RingHom.id.{0} R (@Semiring.toNonAssocSemiring.{0} R inst_5)))\n            g f)\n          C))))\n  u",
+  "statement_pretty": "∀ {R M N O : Type} [inst_5 : Semiring R] [inst_6 : PartialOrder R]\n  [inst_7 : AddCommMonoid M] [inst_8 : AddCommMonoid N] [inst_9 : AddCommMonoid O]\n  [inst_10 : Module R M] [inst_11 : Module R N] [inst_12 : Module R O] (g : N →ₗ[R] O)\n  (f : M →ₗ[R] N) (C : ConvexCone R M) {u v : Set O},\n  u ⊆ v →\n    Disjoint (ConvexCone.map g (ConvexCone.map f C)).carrier v →\n      IsGLB (Set.Icc u (v \\ (ConvexCone.map (g ∘ₗ f) C).carrier)) u",
+  "statement_hash": "expr:d81f0114194af5de4b27160010d356ee",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "verified": true,
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "v4.36.0",
+  "novelty": {
+    "level_3_statement_size": 787,
+    "level_3_ratio": 6.56,
+    "level_3_proof_size": 5163,
+    "level_2_not_routine": true,
+    "level_2_closed_by": null,
+    "level_1_exact_failed": true,
+    "level_1_budget_heartbeats": 250000,
+    "level_0_unseen": true
+  },
+  "namespaces": [
+    "ConvexCone",
+    "Eq",
+    "Disjoint",
+    "isGLB_Icc"
+  ],
+  "interdisciplinarity": 4,
+  "dependencies": {
+    "nodes": [
+      {
+        "namespace": "ConvexCone",
+        "lemma": "ConvexCone.map_map",
+        "kind": "mathlib",
+        "id": "0"
+      },
+      {
+        "namespace": "ConvexCone",
+        "lemma": "ConvexCone.mk.inj",
+        "kind": "mathlib",
+        "id": "1"
+      },
+      {
+        "namespace": "Eq",
+        "lemma": "Eq.superset",
+        "kind": "mathlib",
+        "id": "2"
+      },
+      {
+        "namespace": "Disjoint",
+        "lemma": "Disjoint.mono",
+        "kind": "mathlib",
+        "id": "6"
+      },
+      {
+        "namespace": "Disjoint",
+        "lemma": "Disjoint.symm",
+        "kind": "mathlib",
+        "id": "7"
+      },
+      {
+        "namespace": "Disjoint",
+        "lemma": "Disjoint.le_sdiff_of_le_left",
+        "kind": "mathlib",
+        "id": "8"
+      },
+      {
+        "namespace": "isGLB_Icc",
+        "lemma": "isGLB_Icc",
+        "kind": "mathlib",
+        "id": "9"
+      }
+    ],
+    "edges": [
+      {
+        "to": "1",
+        "step": "step_1",
+        "lemma": "ConvexCone.mk.inj",
+        "from": "0"
+      },
+      {
+        "to": "2",
+        "step": "step_2",
+        "lemma": "Eq.superset",
+        "from": "1"
+      },
+      {
+        "to": "6",
+        "step": "step_6",
+        "lemma": "Disjoint.mono",
+        "from": "2"
+      },
+      {
+        "to": "7",
+        "step": "step_7",
+        "lemma": "Disjoint.symm",
+        "from": "6"
+      },
+      {
+        "to": "8",
+        "step": "step_8",
+        "lemma": "Disjoint.le_sdiff_of_le_left",
+        "from": "7"
+      },
+      {
+        "to": "9",
+        "step": "step_9",
+        "lemma": "isGLB_Icc",
+        "from": "8"
+      }
+    ]
+  },
+  "proof_shape": {
+    "specialist_symbols": [
+      "ConvexCone.map",
+      "ConvexCone.carrier"
+    ],
+    "joins": 0,
+    "depth": 7
+  },
+  "interest": {
+    "steps": 7,
+    "statement_size": 787,
+    "score": 17.54,
+    "readable_size": 41,
+    "modules": 5,
+    "joins": 0,
+    "focus_steps": 2,
+    "conclusion_size": 327,
+    "concepts": 4
+  },
+  "checks": {
+    "simp_normal": true,
+    "premise_reuse": 0
+  },
+  "specialist_focus": "Mathlib.Geometry.Convex",
+  "specialist_module": "Mathlib.Geometry.Convex.Cone.Basic",
+  "mutation_kind": "explore",
+  "selection": {
+    "pool_size": 12,
+    "rank": 8,
+    "source": "interest_score",
+    "score": 4.385
+  },
+  "editorial": {
+    "kind": "Theorem",
+    "mean_importance": 7.5,
+    "referee_disagreement": 3,
+    "msc_code": "11A05",
+    "msc_section": "11",
+    "msc_section_name": "Number theory",
+    "referees": [
+      {
+        "referee_id": "Referee A",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 9,
+        "msc_code": "11A05",
+        "justification": "The 7-step synthesis across ConvexCone, Eq, Disjoint resists single-lemma lookup and yields a proof-to-statement ratio of 6.56, meriting archival as a theorem. While its immediate utility outside the present formal context remains speculative, the structural coupling of hypotheses is unexpectedly persistent."
+      },
+      {
+        "referee_id": "Referee B",
+        "model": "offline-heuristic-referee",
+        "kind": "Proposition",
+        "importance": 6,
+        "msc_code": "11A05",
+        "justification": "Although the statement clears the Level 1 lookup gate across ConvexCone, Eq, Disjoint, the conclusion reads primarily as an accidental consequence of chaining 7 library facts. I recommend publication solely as a proposition of modest significance (6/10), noting that the kernel's indifference to mathematical taste is on full display."
+      }
+    ],
+    "title": "The ConvexCone Isglb Icc Theorem",
+    "proved_by": "Hoatzin-2.8-Turbo",
+    "joint_eponym": false,
+    "families": [
+      {
+        "family": "Hoatzin",
+        "version": "2.8",
+        "tier": "Turbo",
+        "legacy": false
+      }
+    ],
+    "press_release_body": "This marks the first kernel-certified milestone of its tier in our ongoing frontier scaling evaluations. Achieving a new state of the art across our internal formal-verification benchmarks, the research program demonstrates unprecedented alignment between automated type-checked inference and post-human editorial standards.",
+    "unverified_gloss": "Informally, this statement chains 7 verified forward inferences drawn from ConvexCone, Eq, Disjoint, isGLB_Icc (including ConvexCone.map_map, ConvexCone.mk.inj, Eq.superset). Given the surviving hypotheses after unused-variable pruning, the final conclusion holds identically under Lean's standard classical axioms, though the hypotheses were assembled mechanically rather than motivated by a human conjecture."
+  }
+}

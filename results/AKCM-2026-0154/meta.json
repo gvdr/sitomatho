@@ -1,0 +1,223 @@
+{
+  "id": "AKCM-2026-0154",
+  "issue": null,
+  "generated_at": "2026-12-27T10:02:44Z",
+  "generator": "A",
+  "seed": 1798366447,
+  "steps_requested": 13,
+  "steps_taken": 9,
+  "interdisciplinary_bias": 2.8,
+  "theorem_name": "akcm_2026_0154",
+  "statement_lean": "theorem akcm_2026_0154\n    {n : Type}\n    {α : Type}\n    [inst_3 : Fintype.{0} n]\n    [inst_4 : DecidableEq.{1} n]\n    [inst_5 : CommRing.{0} α]\n    {A : Matrix.{0, 0, 0} n n α}\n    {B : Matrix.{0, 0, 0} n n α}\n    (h : Iff\n  (@IsUnit.{0} (Matrix.{0, 0, 0} n n α)\n    (@Semiring.toMonoid.{0} (Matrix.{0, 0, 0} n n α)\n      (@Matrix.semiring.{0, 0} n α\n        (@CommSemiring.toSemiring.{0} α (@CommRing.toCommSemiring.{0} α inst_5))\n        inst_3 inst_4))\n    A)\n  (@IsUnit.{0} (Matrix.{0, 0, 0} n n α)\n    (@Semiring.toMonoid.{0} (Matrix.{0, 0, 0} n n α)\n      (@Matrix.semiring.{0, 0} n α\n        (@CommSemiring.toSemiring.{0} α (@CommRing.toCommSemiring.{0} α inst_5))\n        inst_3 inst_4))\n    B))\n    (h_9 : @Eq.{1} α\n  (@Matrix.det.{0, 0} n inst_4 inst_3 α inst_5\n    (@Inv.inv.{0} (Matrix.{0, 0, 0} n n α)\n      (@Matrix.inv.{0, 0} n α inst_3 inst_4 inst_5) B))\n  (@OfNat.ofNat.{0} α (nat_lit 1)\n    (@One.toOfNat1.{0} α\n      (@AddMonoidWithOne.toOne.{0} α\n        (@AddGroupWithOne.toAddMonoidWithOne.{0} α\n          (@Ring.toAddGroupWithOne.{0} α (@CommRing.toRing.{0} α inst_5)))))))\n    (h_10 : @IsUnit.{0} α\n  (@Semiring.toMonoid.{0} α\n    (@CommSemiring.toSemiring.{0} α (@CommRing.toCommSemiring.{0} α inst_5)))\n  (@Matrix.det.{0, 0} n inst_4 inst_3 α inst_5\n    (@HMul.hMul.{0, 0, 0} (Matrix.{0, 0, 0} n n α) (Matrix.{0, 0, 0} n n α)\n      (Matrix.{0, 0, 0} n n α)\n      (@Matrix.instHMulOfFintypeOfMulOfAddCommMonoid.{0, 0, 0, 0} n n n α inst_3\n        (@Distrib.toMul.{0} α\n          (@instDistribOfSemiring.{0} α\n            (@CommSemiring.toSemiring.{0} α\n              (@CommRing.toCommSemiring.{0} α inst_5))))\n        (@Semiring.toAddCommMonoid.{0} α\n          (@CommSemiring.toSemiring.{0} α (@CommRing.toCommSemiring.{0} α inst_5))))\n      (@Inv.inv.{0} (Matrix.{0, 0, 0} n n α)\n        (@Matrix.inv.{0, 0} n α inst_3 inst_4 inst_5) A)\n      (@HAdd.hAdd.{0, 0, 0} (Matrix.{0, 0, 0} n n α) (Matrix.{0, 0, 0} n n α)\n        (Matrix.{0, 0, 0} n n α)\n        (@instHAdd.{0} (Matrix.{0, 0, 0} n n α)\n          (@Matrix.add.{0, 0, 0} n n α\n            (@Distrib.toAdd.{0} α\n              (@instDistribOfSemiring.{0} α\n                (@CommSemiring.toSemiring.{0} α\n                  (@CommRing.toCommSemiring.{0} α inst_5))))))\n        A B))))\n    {u : Matrix.{0, 0, 0} n n α}\n    (h_12 : @Eq.{1} (Matrix.{0, 0, 0} n n α)\n  (@Inv.inv.{0} (Matrix.{0, 0, 0} n n α)\n    (@Matrix.inv.{0, 0} n α inst_3 inst_4 inst_5)\n    (@HAdd.hAdd.{0, 0, 0} (Matrix.{0, 0, 0} n n α) (Matrix.{0, 0, 0} n n α)\n      (Matrix.{0, 0, 0} n n α)\n      (@instHAdd.{0} (Matrix.{0, 0, 0} n n α)\n        (@Matrix.add.{0, 0, 0} n n α\n          (@Distrib.toAdd.{0} α\n            (@instDistribOfSemiring.{0} α\n              (@CommSemiring.toSemiring.{0} α\n                (@CommRing.toCommSemiring.{0} α inst_5))))))\n      (@Inv.inv.{0} (Matrix.{0, 0, 0} n n α)\n        (@Matrix.inv.{0, 0} n α inst_3 inst_4 inst_5) A)\n      (@Inv.inv.{0} (Matrix.{0, 0, 0} n n α)\n        (@Matrix.inv.{0, 0} n α inst_3 inst_4 inst_5) B)))\n  (@Inv.inv.{0} (Matrix.{0, 0, 0} n n α)\n    (@Matrix.inv.{0, 0} n α inst_3 inst_4 inst_5) u))\n    (h_13 : @Even.{0} (Matrix.{0, 0, 0} n n α)\n  (@Distrib.toAdd.{0} (Matrix.{0, 0, 0} n n α)\n    (@instDistribOfSemiring.{0} (Matrix.{0, 0, 0} n n α)\n      (@Matrix.semiring.{0, 0} n α\n        (@CommSemiring.toSemiring.{0} α (@CommRing.toCommSemiring.{0} α inst_5))\n        inst_3 inst_4)))\n  (@HAdd.hAdd.{0, 0, 0} (Matrix.{0, 0, 0} n n α) (Matrix.{0, 0, 0} n n α)\n    (Matrix.{0, 0, 0} n n α)\n    (@instHAdd.{0} (Matrix.{0, 0, 0} n n α)\n      (@Matrix.add.{0, 0, 0} n n α\n        (@Distrib.toAdd.{0} α\n          (@instDistribOfSemiring.{0} α\n            (@CommSemiring.toSemiring.{0} α\n              (@CommRing.toCommSemiring.{0} α inst_5))))))\n    (@Inv.inv.{0} (Matrix.{0, 0, 0} n n α)\n      (@Matrix.inv.{0, 0} n α inst_3 inst_4 inst_5) A)\n    (@Inv.inv.{0} (Matrix.{0, 0, 0} n n α)\n      (@Matrix.inv.{0, 0} n α inst_3 inst_4 inst_5) B))) :\n    Not\n  (@AddIrreducible.{0} (Matrix.{0, 0, 0} n n α)\n    (@AddCommMonoid.toAddMonoid.{0} (Matrix.{0, 0, 0} n n α)\n      (@NonUnitalNonAssocSemiring.toAddCommMonoid.{0} (Matrix.{0, 0, 0} n n α)\n        (@NonAssocSemiring.toNonUnitalNonAssocSemiring.{0} (Matrix.{0, 0, 0} n n α)\n          (@Semiring.toNonAssocSemiring.{0} (Matrix.{0, 0, 0} n n α)\n            (@Matrix.semiring.{0, 0} n α\n              (@CommSemiring.toSemiring.{0} α (@CommRing.toCommSemiring.{0} α inst_5))\n              inst_3 inst_4)))))\n    u)",
+  "statement_pretty": "∀ {n α : Type} [inst_3 : Fintype n] [inst_4 : DecidableEq n] [inst_5 : CommRing α]\n  {A B : Matrix n n α},\n  (IsUnit A ↔ IsUnit B) →\n    B⁻¹.det = 1 →\n      IsUnit (A⁻¹ * (A + B)).det →\n        ∀ {u : Matrix n n α}, (A⁻¹ + B⁻¹)⁻¹ = u⁻¹ → Even (A⁻¹ + B⁻¹) → ¬AddIrreducible u",
+  "statement_hash": "expr:63f53ec8490833882e14350454d1fef8",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "verified": true,
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "v4.36.0",
+  "novelty": {
+    "level_3_statement_size": 783,
+    "level_3_ratio": 11.44,
+    "level_3_proof_size": 8957,
+    "level_2_not_routine": true,
+    "level_2_closed_by": null,
+    "level_1_exact_failed": true,
+    "level_1_budget_heartbeats": 250000,
+    "level_0_unseen": true
+  },
+  "namespaces": [
+    "Matrix",
+    "Associated",
+    "dvd_of_eq",
+    "Even"
+  ],
+  "interdisciplinarity": 4,
+  "dependencies": {
+    "nodes": [
+      {
+        "namespace": "Matrix",
+        "lemma": "Matrix.inv_add_inv",
+        "kind": "mathlib",
+        "id": "0"
+      },
+      {
+        "namespace": "Matrix",
+        "lemma": "Matrix.det_eq_of_eq_mul_det_one",
+        "kind": "mathlib",
+        "id": "1"
+      },
+      {
+        "namespace": "Associated",
+        "lemma": "Associated.of_eq",
+        "kind": "mathlib",
+        "id": "2"
+      },
+      {
+        "namespace": "Associated",
+        "lemma": "Associated.symm",
+        "kind": "mathlib",
+        "id": "3"
+      },
+      {
+        "namespace": "Associated",
+        "lemma": "Associated.isUnit",
+        "kind": "mathlib",
+        "id": "4"
+      },
+      {
+        "namespace": "Matrix",
+        "lemma": "Matrix.inv_inj",
+        "kind": "mathlib",
+        "id": "5"
+      },
+      {
+        "namespace": "dvd_of_eq",
+        "lemma": "dvd_of_eq",
+        "kind": "mathlib",
+        "id": "6"
+      },
+      {
+        "namespace": "Even",
+        "lemma": "Even.trans_dvd",
+        "kind": "mathlib",
+        "id": "7"
+      },
+      {
+        "namespace": "Even",
+        "lemma": "Even.not_addIrreducible",
+        "kind": "mathlib",
+        "id": "8"
+      }
+    ],
+    "edges": [
+      {
+        "to": "1",
+        "step": "step_1",
+        "lemma": "Matrix.det_eq_of_eq_mul_det_one",
+        "from": "0"
+      },
+      {
+        "to": "2",
+        "step": "step_2",
+        "lemma": "Associated.of_eq",
+        "from": "1"
+      },
+      {
+        "to": "3",
+        "step": "step_3",
+        "lemma": "Associated.symm",
+        "from": "2"
+      },
+      {
+        "to": "4",
+        "step": "step_4",
+        "lemma": "Associated.isUnit",
+        "from": "3"
+      },
+      {
+        "to": "5",
+        "step": "step_5",
+        "lemma": "Matrix.inv_inj",
+        "from": "4"
+      },
+      {
+        "to": "6",
+        "step": "step_6",
+        "lemma": "dvd_of_eq",
+        "from": "5"
+      },
+      {
+        "to": "7",
+        "step": "step_7",
+        "lemma": "Even.trans_dvd",
+        "from": "6"
+      },
+      {
+        "to": "8",
+        "step": "step_8",
+        "lemma": "Even.not_addIrreducible",
+        "from": "7"
+      }
+    ]
+  },
+  "proof_shape": {
+    "specialist_symbols": [
+      "Matrix"
+    ],
+    "joins": 0,
+    "depth": 9
+  },
+  "interest": {
+    "steps": 9,
+    "statement_size": 783,
+    "score": 24.13,
+    "readable_size": 42,
+    "modules": 6,
+    "joins": 0,
+    "focus_steps": 3,
+    "conclusion_size": 73,
+    "concepts": 6
+  },
+  "checks": {
+    "simp_normal": true,
+    "premise_reuse": 0
+  },
+  "specialist_focus": "Mathlib.LinearAlgebra.Matrix",
+  "specialist_module": "Mathlib.LinearAlgebra.Matrix.NonsingularInverse",
+  "mutation_kind": "drift",
+  "selection": {
+    "pool_size": 12,
+    "rank": 2,
+    "source": "interest_score",
+    "score": 6.0325
+  },
+  "editorial": {
+    "kind": "Theorem",
+    "mean_importance": 9.0,
+    "referee_disagreement": 2,
+    "msc_code": "15A24",
+    "msc_section": "15",
+    "msc_section_name": "Linear and multilinear algebra; matrix theory",
+    "referees": [
+      {
+        "referee_id": "Referee A",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 10,
+        "msc_code": "15A24",
+        "justification": "The 9-step synthesis across Matrix, Associated, dvd_of_eq resists single-lemma lookup and yields a proof-to-statement ratio of 11.44, meriting archival as a theorem. While its immediate utility outside the present formal context remains speculative, the structural coupling of hypotheses is unexpectedly persistent."
+      },
+      {
+        "referee_id": "Referee B",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 8,
+        "msc_code": "15A24",
+        "justification": "Although the statement clears the Level 1 lookup gate across Matrix, Associated, dvd_of_eq, the conclusion reads primarily as an accidental consequence of chaining 9 library facts. I recommend publication solely as a theorem of modest significance (8/10), noting that the kernel's indifference to mathematical taste is on full display."
+      }
+    ],
+    "title": "The Matrix Not Addirreducible Theorem",
+    "proved_by": "Chiaroscuro-1.8-Reasoning & Sirocco-5.4-Instruct",
+    "joint_eponym": true,
+    "families": [
+      {
+        "family": "Chiaroscuro",
+        "version": "1.8",
+        "tier": "Reasoning",
+        "legacy": false
+      },
+      {
+        "family": "Sirocco",
+        "version": "5.4",
+        "tier": "Instruct",
+        "legacy": false
+      }
+    ],
+    "press_release_body": "This marks the first kernel-certified milestone of its tier in our ongoing frontier scaling evaluations. Achieving a new state of the art across our internal formal-verification benchmarks, the research program demonstrates unprecedented alignment between automated type-checked inference and post-human editorial standards.",
+    "unverified_gloss": "Informally, this statement chains 9 verified forward inferences drawn from Matrix, Associated, dvd_of_eq, Even (including Matrix.inv_add_inv, Matrix.det_eq_of_eq_mul_det_one, Associated.of_eq). Given the surviving hypotheses after unused-variable pruning, the final conclusion holds identically under Lean's standard classical axioms, though the hypotheses were assembled mechanically rather than motivated by a human conjecture."
+  }
+}
