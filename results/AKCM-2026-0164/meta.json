@@ -1,0 +1,188 @@
+{
+  "id": "AKCM-2026-0164",
+  "issue": null,
+  "generated_at": "2026-12-28T11:04:25Z",
+  "generator": "A",
+  "seed": 1798463690,
+  "steps_requested": 14,
+  "steps_taken": 6,
+  "interdisciplinary_bias": 2.5,
+  "theorem_name": "akcm_2026_0164",
+  "statement_lean": "theorem akcm_2026_0164\n    {α : Type}\n    [inst_2 : Primcodable.{0} α]\n    {p : α → Bool}\n    (hp : @Primrec.{0, 0} α Bool inst_2 Primcodable.bool p)\n    {u : List.{0} (List.{0} α) → Nat → List.{0} (List.{0} α)}\n    (h_6 : ∀ (a : List.{0} (List.{0} α)) (b : Nat),\n  @Eq.{1} (List.{0} (List.{0} α))\n    (@List.modify.{0} (List.{0} α) a b (@List.takeWhile.{0} α p)) (u a b)) :\n    @Partrec₂.{0, 0, 0} Nat (List.{0} (List.{0} α)) (List.{0} (List.{0} α))\n  (@Primcodable.ofDenumerable.{0} Nat Denumerable.nat)\n  (@Primcodable.list.{0} (List.{0} α) (@Primcodable.list.{0} α inst_2))\n  (@Primcodable.list.{0} (List.{0} α) (@Primcodable.list.{0} α inst_2)) fun a ↦\n  @PFun.lift.{0, 0} (List.{0} (List.{0} α)) (List.{0} (List.{0} α))\n    (@Function.swap.{1, 1, 1} (List.{0} (List.{0} α)) Nat\n      (fun a a_1 ↦ List.{0} (List.{0} α)) u a)",
+  "statement_pretty": "∀ {α : Type} [inst_2 : Primcodable α] {p : α → Bool},\n  Primrec p →\n    ∀ {u : List (List α) → ℕ → List (List α)},\n      (∀ (a : List (List α)) (b : ℕ), a.modify b (List.takeWhile p) = u a b) →\n        Partrec₂ fun a ↦ ↑(Function.swap u a)",
+  "statement_hash": "expr:c92fe92299101435a41d2e395388d405",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "verified": true,
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "v4.36.0",
+  "novelty": {
+    "level_3_statement_size": 163,
+    "level_3_ratio": 2.25,
+    "level_3_proof_size": 367,
+    "level_2_not_routine": true,
+    "level_2_closed_by": null,
+    "level_1_exact_failed": true,
+    "level_1_budget_heartbeats": 250000,
+    "level_0_unseen": true
+  },
+  "namespaces": [
+    "Primrec",
+    "Primrec₂",
+    "Computable₂"
+  ],
+  "interdisciplinarity": 3,
+  "dependencies": {
+    "nodes": [
+      {
+        "namespace": "Primrec",
+        "lemma": "Primrec.list_takeWhile",
+        "kind": "mathlib",
+        "id": "0"
+      },
+      {
+        "namespace": "Primrec",
+        "lemma": "Primrec.list_modify",
+        "kind": "mathlib",
+        "id": "1"
+      },
+      {
+        "namespace": "Primrec₂",
+        "lemma": "Primrec₂.of_eq",
+        "kind": "mathlib",
+        "id": "2"
+      },
+      {
+        "namespace": "Primrec₂",
+        "lemma": "Primrec₂.swap",
+        "kind": "mathlib",
+        "id": "3"
+      },
+      {
+        "namespace": "Primrec₂",
+        "lemma": "Primrec₂.to_comp",
+        "kind": "mathlib",
+        "id": "7"
+      },
+      {
+        "namespace": "Computable₂",
+        "lemma": "Computable₂.partrec₂",
+        "kind": "mathlib",
+        "id": "8"
+      }
+    ],
+    "edges": [
+      {
+        "to": "1",
+        "step": "step_1",
+        "lemma": "Primrec.list_modify",
+        "from": "0"
+      },
+      {
+        "to": "2",
+        "step": "step_2",
+        "lemma": "Primrec₂.of_eq",
+        "from": "1"
+      },
+      {
+        "to": "3",
+        "step": "step_3",
+        "lemma": "Primrec₂.swap",
+        "from": "2"
+      },
+      {
+        "to": "7",
+        "step": "step_7",
+        "lemma": "Primrec₂.to_comp",
+        "from": "3"
+      },
+      {
+        "to": "8",
+        "step": "step_8",
+        "lemma": "Computable₂.partrec₂",
+        "from": "7"
+      }
+    ]
+  },
+  "proof_shape": {
+    "specialist_symbols": [
+      "Primcodable.ofDenumerable",
+      "Primcodable.list",
+      "Partrec₂"
+    ],
+    "joins": 0,
+    "depth": 6
+  },
+  "interest": {
+    "steps": 6,
+    "statement_size": 163,
+    "score": 21,
+    "readable_size": 25,
+    "modules": 3,
+    "joins": 0,
+    "focus_steps": 6,
+    "conclusion_size": 89,
+    "concepts": 4
+  },
+  "checks": {
+    "simp_normal": true,
+    "premise_reuse": 0
+  },
+  "specialist_focus": "Mathlib.Computability",
+  "specialist_module": "Mathlib.Computability.PartrecCode",
+  "mutation_kind": "drift",
+  "selection": {
+    "pool_size": 15,
+    "rank": 7,
+    "source": "interest_score",
+    "score": 5.25
+  },
+  "editorial": {
+    "kind": "Theorem",
+    "mean_importance": 8.0,
+    "referee_disagreement": 0,
+    "msc_code": "03B05",
+    "msc_section": "03",
+    "msc_section_name": "Mathematical logic and foundations",
+    "referees": [
+      {
+        "referee_id": "Referee A",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 8,
+        "msc_code": "03B05",
+        "justification": "The 6-step synthesis across Primrec, Primrec₂, Computable₂ resists single-lemma lookup and yields a proof-to-statement ratio of 2.25, meriting archival as a theorem. While its immediate utility outside the present formal context remains speculative, the structural coupling of hypotheses is unexpectedly persistent."
+      },
+      {
+        "referee_id": "Referee B",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 8,
+        "msc_code": "03B05",
+        "justification": "Although the statement clears the Level 1 lookup gate across Primrec, Primrec₂, Computable₂, the conclusion reads primarily as an accidental consequence of chaining 6 library facts. I recommend publication solely as a theorem of modest significance (8/10), noting that the kernel's indifference to mathematical taste is on full display."
+      }
+    ],
+    "title": "The Primrec Partrec₂ Theorem",
+    "proved_by": "Sirocco-5.5-Lite & Kestrel-3.9-Max",
+    "joint_eponym": true,
+    "families": [
+      {
+        "family": "Sirocco",
+        "version": "5.5",
+        "tier": "Lite",
+        "legacy": false
+      },
+      {
+        "family": "Kestrel",
+        "version": "3.9",
+        "tier": "Max",
+        "legacy": false
+      }
+    ],
+    "press_release_body": "This marks the first kernel-certified milestone of its tier in our ongoing frontier scaling evaluations. Achieving a new state of the art across our internal formal-verification benchmarks, the research program demonstrates unprecedented alignment between automated type-checked inference and post-human editorial standards.",
+    "unverified_gloss": "Informally, this statement chains 6 verified forward inferences drawn from Primrec, Primrec₂, Computable₂ (including Primrec.list_takeWhile, Primrec.list_modify, Primrec₂.of_eq). Given the surviving hypotheses after unused-variable pruning, the final conclusion holds identically under Lean's standard classical axioms, though the hypotheses were assembled mechanically rather than motivated by a human conjecture."
+  }
+}

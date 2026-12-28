@@ -1,0 +1,195 @@
+{
+  "id": "AKCM-2026-0162",
+  "issue": null,
+  "generated_at": "2026-12-28T11:04:21Z",
+  "generator": "A",
+  "seed": 1798498127,
+  "steps_requested": 12,
+  "steps_taken": 7,
+  "interdisciplinary_bias": 2.8,
+  "theorem_name": "akcm_2026_0162",
+  "statement_lean": "theorem akcm_2026_0162\n    {R : Type}\n    [inst_2 : Ring.{0} R]\n    [inst_3 : LinearOrder.{0} R]\n    [inst_4 : @IsOrderedAddMonoid.{0} R\n  (@Semiring.toAddCommMonoid.{0} R (@Ring.toSemiring.{0} R inst_2))\n  (@PartialOrder.toPreorder.{0} R\n    (@SemilatticeInf.toPartialOrder.{0} R\n      (@Lattice.toSemilatticeInf.{0} R\n        (@DistribLattice.toLattice.{0} R\n          (@instDistribLatticeOfLinearOrder.{0} R inst_3)))))]\n    [inst_5 : @FloorSemiring.{0} R (@Ring.toSemiring.{0} R inst_2)\n  (@SemilatticeInf.toPartialOrder.{0} R\n    (@Lattice.toSemilatticeInf.{0} R\n      (@DistribLattice.toLattice.{0} R\n        (@instDistribLatticeOfLinearOrder.{0} R inst_3))))]\n    {a : R}\n    (ha : @LE.le.{0} R\n  (@Preorder.toLE.{0} R\n    (@PartialOrder.toPreorder.{0} R\n      (@SemilatticeInf.toPartialOrder.{0} R\n        (@Lattice.toSemilatticeInf.{0} R\n          (@DistribLattice.toLattice.{0} R\n            (@instDistribLatticeOfLinearOrder.{0} R inst_3))))))\n  (@OfNat.ofNat.{0} R (nat_lit 0)\n    (@Zero.toOfNat0.{0} R\n      (@MulZeroClass.toZero.{0} R\n        (@instMulZeroClassOfSemiring.{0} R (@Ring.toSemiring.{0} R inst_2)))))\n  a)\n    {u : R}\n    {v : R}\n    (h_10 : @LT.lt.{0} R\n  (@Preorder.toLT.{0} R\n    (@PartialOrder.toPreorder.{0} R\n      (@SemilatticeInf.toPartialOrder.{0} R\n        (@Lattice.toSemilatticeInf.{0} R\n          (@DistribLattice.toLattice.{0} R\n            (@instDistribLatticeOfLinearOrder.{0} R inst_3))))))\n  u v) :\n    @BddBelow.{0} (OrderDual.{0} R)\n  (@Preorder.toLE.{0} (OrderDual.{0} R)\n    (@OrderDual.instPreorder.{0} R\n      (@PartialOrder.toPreorder.{0} R\n        (@SemilatticeInf.toPartialOrder.{0} R\n          (@Lattice.toSemilatticeInf.{0} R\n            (@DistribLattice.toLattice.{0} R\n              (@instDistribLatticeOfLinearOrder.{0} R inst_3)))))))\n  (@upperBounds.{0} (OrderDual.{0} R)\n    (@Preorder.toLE.{0} (OrderDual.{0} R)\n      (@OrderDual.instPreorder.{0} R\n        (@PartialOrder.toPreorder.{0} R\n          (@SemilatticeInf.toPartialOrder.{0} R\n            (@Lattice.toSemilatticeInf.{0} R\n              (@DistribLattice.toLattice.{0} R\n                (@instDistribLatticeOfLinearOrder.{0} R inst_3)))))))\n    (@Set.preimage.{0, 0} (OrderDual.{0} R) R\n      (@DFunLike.coe.{1, 1, 1} (Equiv.{1, 1} (OrderDual.{0} R) R) (OrderDual.{0} R)\n        (fun x ↦ R)\n        (@EquivLike.toFunLike.{1, 1, 1} (Equiv.{1, 1} (OrderDual.{0} R) R)\n          (OrderDual.{0} R) R (@Equiv.instEquivLike.{1, 1} (OrderDual.{0} R) R))\n        (@OrderDual.ofDual.{0} R))\n      (@Set.Ico.{0} R\n        (@PartialOrder.toPreorder.{0} R\n          (@SemilatticeInf.toPartialOrder.{0} R\n            (@Lattice.toSemilatticeInf.{0} R\n              (@DistribLattice.toLattice.{0} R\n                (@instDistribLatticeOfLinearOrder.{0} R inst_3)))))\n        (@HSub.hSub.{0, 0, 0} R R R\n          (@instHSub.{0} R\n            (@SubNegMonoid.toSub.{0} R\n              (@AddGroup.toSubNegMonoid.{0} R\n                (@AddCommGroup.toAddGroup.{0} R (@Ring.toAddCommGroup.{0} R inst_2)))))\n          u v)\n        (@HSub.hSub.{0, 0, 0} R R R\n          (@instHSub.{0} R\n            (@SubNegMonoid.toSub.{0} R\n              (@AddGroup.toSubNegMonoid.{0} R\n                (@AddCommGroup.toAddGroup.{0} R (@Ring.toAddCommGroup.{0} R inst_2)))))\n          (@HAdd.hAdd.{0, 0, 0} R R R\n            (@instHAdd.{0} R\n              (@AddZero.toAdd.{0} R\n                (@AddZeroClass.toAddZero.{0} R\n                  (@AddMonoid.toAddZeroClass.{0} R\n                    (@AddMonoidWithOne.toAddMonoid.{0} R\n                      (@AddGroupWithOne.toAddMonoidWithOne.{0} R\n                        (@Ring.toAddGroupWithOne.{0} R inst_2)))))))\n            (@HSub.hSub.{0, 0, 0} R R R\n              (@instHSub.{0} R\n                (@SubNegMonoid.toSub.{0} R\n                  (@AddGroup.toSubNegMonoid.{0} R\n                    (@AddGroupWithOne.toAddGroup.{0} R\n                      (@Ring.toAddGroupWithOne.{0} R inst_2)))))\n              a\n              (@Nat.cast.{0} R\n                (@AddMonoidWithOne.toNatCast.{0} R\n                  (@AddGroupWithOne.toAddMonoidWithOne.{0} R\n                    (@Ring.toAddGroupWithOne.{0} R inst_2)))\n                (@Nat.floor.{0} R (@Ring.toSemiring.{0} R inst_2)\n                  (@SemilatticeInf.toPartialOrder.{0} R\n                    (@Lattice.toSemilatticeInf.{0} R\n                      (@DistribLattice.toLattice.{0} R\n                        (@instDistribLatticeOfLinearOrder.{0} R inst_3))))\n                  inst_5 a)))\n            v)\n          u))))",
+  "statement_pretty": "∀ {R : Type} [inst_2 : Ring R] [inst_3 : LinearOrder R] [inst_4 : IsOrderedAddMonoid R]\n  [inst_5 : FloorSemiring R] {a : R},\n  0 ≤ a →\n    ∀ {u v : R},\n      u < v →\n        BddBelow (upperBounds (⇑OrderDual.ofDual ⁻¹' Set.Ico (u - v) (a - ↑⌊a⌋₊ + v - u)))",
+  "statement_hash": "expr:fde364cbb7bb4b7887c69db4dedcd008",
+  "axioms": [
+    "propext",
+    "Quot.sound"
+  ],
+  "verified": true,
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "v4.36.0",
+  "novelty": {
+    "level_3_statement_size": 515,
+    "level_3_ratio": 19.42,
+    "level_3_proof_size": 9999,
+    "level_2_not_routine": true,
+    "level_2_closed_by": null,
+    "level_1_exact_failed": true,
+    "level_1_budget_heartbeats": 250000,
+    "level_0_unseen": true
+  },
+  "namespaces": [
+    "Nat",
+    "lt_add_of_nonneg_of_lt",
+    "sub_lt_sub",
+    "isLeast_Ico",
+    "IsLeast",
+    "IsGreatest",
+    "Set"
+  ],
+  "interdisciplinarity": 7,
+  "dependencies": {
+    "nodes": [
+      {
+        "namespace": "Nat",
+        "lemma": "Nat.zero_le_self_sub_floor",
+        "kind": "mathlib",
+        "id": "0"
+      },
+      {
+        "namespace": "lt_add_of_nonneg_of_lt",
+        "lemma": "lt_add_of_nonneg_of_lt",
+        "kind": "mathlib",
+        "id": "3"
+      },
+      {
+        "namespace": "sub_lt_sub",
+        "lemma": "sub_lt_sub",
+        "kind": "mathlib",
+        "id": "4"
+      },
+      {
+        "namespace": "isLeast_Ico",
+        "lemma": "isLeast_Ico",
+        "kind": "mathlib",
+        "id": "8"
+      },
+      {
+        "namespace": "IsLeast",
+        "lemma": "IsLeast.dual",
+        "kind": "mathlib",
+        "id": "9"
+      },
+      {
+        "namespace": "IsGreatest",
+        "lemma": "IsGreatest.nonempty",
+        "kind": "mathlib",
+        "id": "10"
+      },
+      {
+        "namespace": "Set",
+        "lemma": "Set.Nonempty.bddBelow_upperBounds",
+        "kind": "mathlib",
+        "id": "11"
+      }
+    ],
+    "edges": [
+      {
+        "to": "3",
+        "step": "step_3",
+        "lemma": "lt_add_of_nonneg_of_lt",
+        "from": "0"
+      },
+      {
+        "to": "4",
+        "step": "step_4",
+        "lemma": "sub_lt_sub",
+        "from": "3"
+      },
+      {
+        "to": "8",
+        "step": "step_8",
+        "lemma": "isLeast_Ico",
+        "from": "4"
+      },
+      {
+        "to": "9",
+        "step": "step_9",
+        "lemma": "IsLeast.dual",
+        "from": "8"
+      },
+      {
+        "to": "10",
+        "step": "step_10",
+        "lemma": "IsGreatest.nonempty",
+        "from": "9"
+      },
+      {
+        "to": "11",
+        "step": "step_11",
+        "lemma": "Set.Nonempty.bddBelow_upperBounds",
+        "from": "10"
+      }
+    ]
+  },
+  "proof_shape": {
+    "specialist_symbols": [
+      "Nat.floor"
+    ],
+    "joins": 0,
+    "depth": 7
+  },
+  "interest": {
+    "steps": 7,
+    "statement_size": 515,
+    "score": 25.01,
+    "readable_size": 27,
+    "modules": 4,
+    "joins": 0,
+    "focus_steps": 3,
+    "conclusion_size": 345,
+    "concepts": 6
+  },
+  "checks": {
+    "simp_normal": true,
+    "premise_reuse": 0
+  },
+  "specialist_focus": "Mathlib.Algebra.Order",
+  "specialist_module": "Mathlib.Algebra.Order.Floor.Ring",
+  "mutation_kind": "explore",
+  "selection": {
+    "pool_size": 15,
+    "rank": 4,
+    "source": "interest_score",
+    "score": 6.2525
+  },
+  "editorial": {
+    "kind": "Theorem",
+    "mean_importance": 8.0,
+    "referee_disagreement": 2,
+    "msc_code": "11A05",
+    "msc_section": "11",
+    "msc_section_name": "Number theory",
+    "referees": [
+      {
+        "referee_id": "Referee A",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 9,
+        "msc_code": "11A05",
+        "justification": "The 7-step synthesis across Nat, lt_add_of_nonneg_of_lt, sub_lt_sub resists single-lemma lookup and yields a proof-to-statement ratio of 19.42, meriting archival as a theorem. While its immediate utility outside the present formal context remains speculative, the structural coupling of hypotheses is unexpectedly persistent."
+      },
+      {
+        "referee_id": "Referee B",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 7,
+        "msc_code": "11A05",
+        "justification": "Although the statement clears the Level 1 lookup gate across Nat, lt_add_of_nonneg_of_lt, sub_lt_sub, the conclusion reads primarily as an accidental consequence of chaining 7 library facts. I recommend publication solely as a theorem of modest significance (7/10), noting that the kernel's indifference to mathematical taste is on full display."
+      }
+    ],
+    "title": "The Nat Bddbelow Upperbounds Theorem",
+    "proved_by": "Tui-4.8-Lite",
+    "joint_eponym": false,
+    "families": [
+      {
+        "family": "Tui",
+        "version": "4.8",
+        "tier": "Lite",
+        "legacy": false
+      }
+    ],
+    "press_release_body": "This marks the first kernel-certified milestone of its tier in our ongoing frontier scaling evaluations. Achieving a new state of the art across our internal formal-verification benchmarks, the research program demonstrates unprecedented alignment between automated type-checked inference and post-human editorial standards.",
+    "unverified_gloss": "Informally, this statement chains 7 verified forward inferences drawn from Nat, lt_add_of_nonneg_of_lt, sub_lt_sub, isLeast_Ico (including Nat.zero_le_self_sub_floor, lt_add_of_nonneg_of_lt, sub_lt_sub). Given the surviving hypotheses after unused-variable pruning, the final conclusion holds identically under Lean's standard classical axioms, though the hypotheses were assembled mechanically rather than motivated by a human conjecture."
+  }
+}

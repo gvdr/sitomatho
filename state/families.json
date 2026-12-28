@@ -16,19 +16,19 @@
       "deprecated": false,
       "major": 3,
       "minor": 5,
-      "result_count": 4
+      "result_count": 5
     },
     "Caldera": {
       "deprecated": false,
       "major": 2,
       "minor": 6,
-      "result_count": 9
+      "result_count": 10
     },
     "Cassowary": {
       "deprecated": false,
       "major": 2,
       "minor": 4,
-      "result_count": 9
+      "result_count": 10
     },
     "Chiaroscuro": {
       "deprecated": false,
@@ -46,7 +46,7 @@
       "deprecated": false,
       "major": 1,
       "minor": 7,
-      "result_count": 12
+      "result_count": 13
     },
     "Hoatzin": {
       "deprecated": false,
@@ -70,7 +70,7 @@
       "deprecated": false,
       "major": 3,
       "minor": 9,
-      "result_count": 18
+      "result_count": 19
     },
     "Lapita": {
       "deprecated": false,
@@ -82,7 +82,7 @@
       "deprecated": false,
       "major": 4,
       "minor": 4,
-      "result_count": 3
+      "result_count": 4
     },
     "Noumenon": {
       "deprecated": false,
@@ -94,7 +94,7 @@
       "deprecated": false,
       "major": 5,
       "minor": 7,
-      "result_count": 4
+      "result_count": 5
     },
     "Parhelion": {
       "deprecated": false,
@@ -124,13 +124,13 @@
       "deprecated": false,
       "major": 3,
       "minor": 7,
-      "result_count": 6
+      "result_count": 7
     },
     "Sirocco": {
       "deprecated": false,
       "major": 5,
       "minor": 5,
-      "result_count": 13
+      "result_count": 14
     },
     "Takahe": {
       "deprecated": false,
@@ -148,7 +148,7 @@
       "deprecated": false,
       "major": 4,
       "minor": 8,
-      "result_count": 9
+      "result_count": 10
     }
   }
 }

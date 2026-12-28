@@ -1,0 +1,195 @@
+{
+  "id": "AKCM-2026-0161",
+  "issue": null,
+  "generated_at": "2026-12-28T11:04:19Z",
+  "generator": "A",
+  "seed": 1798534582,
+  "steps_requested": 13,
+  "steps_taken": 7,
+  "interdisciplinary_bias": 2.2,
+  "theorem_name": "akcm_2026_0161",
+  "statement_lean": "theorem akcm_2026_0161\n    {ι : Type}\n    {σ : Type}\n    {A : Type}\n    [inst_4 : CommSemiring.{0} A]\n    [inst_5 : DecidableEq.{1} ι]\n    [inst_6 : AddMonoid.{0} ι]\n    [inst_7 : SetLike.{0, 0} σ A]\n    [inst_8 : @AddSubmonoidClass.{0, 0} σ A\n  (@AddMonoid.toAddZeroClass.{0} A\n    (@AddMonoidWithOne.toAddMonoid.{0} A\n      (@AddCommMonoidWithOne.toAddMonoidWithOne.{0} A\n        (@NonAssocSemiring.toAddCommMonoidWithOne.{0} A\n          (@Semiring.toNonAssocSemiring.{0} A\n            (@CommSemiring.toSemiring.{0} A inst_4))))))\n  inst_7]\n    {x_9 : ι → σ}\n    [inst_10 : @GradedRing.{0, 0, 0} ι A σ inst_5 inst_6 (@CommSemiring.toSemiring.{0} A inst_4)\n  inst_7 inst_8 x_9]\n    {I : @Ideal.{0} A (@CommSemiring.toSemiring.{0} A inst_4)}\n    {J : @Ideal.{0} A (@CommSemiring.toSemiring.{0} A inst_4)}\n    (HI : @Ideal.IsHomogeneous.{0, 0, 0} ι σ A (@CommSemiring.toSemiring.{0} A inst_4) inst_7\n  inst_8 x_9 inst_5 inst_6 inst_10 I)\n    (HJ : @Ideal.IsHomogeneous.{0, 0, 0} ι σ A (@CommSemiring.toSemiring.{0} A inst_4) inst_7\n  inst_8 x_9 inst_5 inst_6 inst_10 J)\n    {u : @Ideal.{0} A (@CommSemiring.toSemiring.{0} A inst_4)}\n    (h_16 : Not\n  (@IsMax.{0} ENat (@Preorder.toLE.{0} ENat instPreorderENat)\n    (@emultiplicity.{0} (@Ideal.{0} A (@CommSemiring.toSemiring.{0} A inst_4))\n      (@CommMonoid.toMonoid.{0}\n        (@Ideal.{0} A (@CommSemiring.toSemiring.{0} A inst_4))\n        (@CommSemiring.toCommMonoid.{0}\n          (@Ideal.{0} A (@CommSemiring.toSemiring.{0} A inst_4))\n          (@IdemCommSemiring.toCommSemiring.{0}\n            (@Ideal.{0} A (@CommSemiring.toSemiring.{0} A inst_4))\n            (@Ideal.instIdemCommSemiring.{0} A inst_4))))\n      (@HomogeneousIdeal.toIdeal.{0, 0, 0} ι σ A\n        (@CommSemiring.toSemiring.{0} A inst_4) inst_7 inst_8 x_9 inst_5 inst_6\n        inst_10\n        (@Ideal.homogeneousCore.{0, 0, 0} ι σ A\n          (@CommSemiring.toSemiring.{0} A inst_4) inst_7 inst_8 x_9 inst_5 inst_6\n          inst_10\n          (@HMul.hMul.{0, 0, 0}\n            (@Ideal.{0} A (@CommSemiring.toSemiring.{0} A inst_4))\n            (@Ideal.{0} A (@CommSemiring.toSemiring.{0} A inst_4))\n            (@Ideal.{0} A (@CommSemiring.toSemiring.{0} A inst_4))\n            (@instHMul.{0} (@Ideal.{0} A (@CommSemiring.toSemiring.{0} A inst_4))\n              (@Submodule.mul.{0, 0} A (@CommSemiring.toSemiring.{0} A inst_4) A\n                (@CommSemiring.toSemiring.{0} A inst_4)\n                (@Semiring.toModule.{0} A (@CommSemiring.toSemiring.{0} A inst_4))\n                (@IsScalarTower.right.{0, 0} A A inst_4\n                  (@CommSemiring.toSemiring.{0} A inst_4)\n                  (@Algebra.id.{0} A inst_4))))\n            I J)))\n      u)))\n    {v : ENat} :\n    @Set.InjOn.{0, 0} (Set.{0} ENat) (Set.{0} ENat)\n  (@insert.{0, 0} ENat (Set.{0} ENat) (@Set.instInsert.{0} ENat)\n    (@Order.succ.{0} ENat instPreorderENat instSuccOrderENat\n      (@emultiplicity.{0} (@Ideal.{0} A (@CommSemiring.toSemiring.{0} A inst_4))\n        (@CommMonoid.toMonoid.{0} (@Ideal.{0} A (@CommSemiring.toSemiring.{0} A inst_4))\n          (@CommSemiring.toCommMonoid.{0}\n            (@Ideal.{0} A (@CommSemiring.toSemiring.{0} A inst_4))\n            (@IdemCommSemiring.toCommSemiring.{0}\n              (@Ideal.{0} A (@CommSemiring.toSemiring.{0} A inst_4))\n              (@Ideal.instIdemCommSemiring.{0} A inst_4))))\n        (@HomogeneousIdeal.toIdeal.{0, 0, 0} ι σ A\n          (@CommSemiring.toSemiring.{0} A inst_4) inst_7 inst_8 x_9 inst_5 inst_6\n          inst_10\n          (@Ideal.homogeneousCore.{0, 0, 0} ι σ A\n            (@CommSemiring.toSemiring.{0} A inst_4) inst_7 inst_8 x_9 inst_5 inst_6\n            inst_10\n            (@HMul.hMul.{0, 0, 0} (@Ideal.{0} A (@CommSemiring.toSemiring.{0} A inst_4))\n              (@Ideal.{0} A (@CommSemiring.toSemiring.{0} A inst_4))\n              (@Ideal.{0} A (@CommSemiring.toSemiring.{0} A inst_4))\n              (@instHMul.{0} (@Ideal.{0} A (@CommSemiring.toSemiring.{0} A inst_4))\n                (@Submodule.mul.{0, 0} A (@CommSemiring.toSemiring.{0} A inst_4) A\n                  (@CommSemiring.toSemiring.{0} A inst_4)\n                  (@Semiring.toModule.{0} A (@CommSemiring.toSemiring.{0} A inst_4))\n                  (@IsScalarTower.right.{0, 0} A A inst_4\n                    (@CommSemiring.toSemiring.{0} A inst_4)\n                    (@Algebra.id.{0} A inst_4))))\n              I J)))\n        u)))\n  (@Set.powerset.{0} ENat\n    (@Set.Icc.{0} ENat instPreorderENat v\n      (@emultiplicity.{0} (@Ideal.{0} A (@CommSemiring.toSemiring.{0} A inst_4))\n        (@CommMonoid.toMonoid.{0} (@Ideal.{0} A (@CommSemiring.toSemiring.{0} A inst_4))\n          (@CommSemiring.toCommMonoid.{0}\n            (@Ideal.{0} A (@CommSemiring.toSemiring.{0} A inst_4))\n            (@IdemCommSemiring.toCommSemiring.{0}\n              (@Ideal.{0} A (@CommSemiring.toSemiring.{0} A inst_4))\n              (@Ideal.instIdemCommSemiring.{0} A inst_4))))\n        (@HMul.hMul.{0, 0, 0} (@Ideal.{0} A (@CommSemiring.toSemiring.{0} A inst_4))\n          (@Ideal.{0} A (@CommSemiring.toSemiring.{0} A inst_4))\n          (@Ideal.{0} A (@CommSemiring.toSemiring.{0} A inst_4))\n          (@instHMul.{0} (@Ideal.{0} A (@CommSemiring.toSemiring.{0} A inst_4))\n            (@Submodule.mul.{0, 0} A (@CommSemiring.toSemiring.{0} A inst_4) A\n              (@CommSemiring.toSemiring.{0} A inst_4)\n              (@Semiring.toModule.{0} A (@CommSemiring.toSemiring.{0} A inst_4))\n              (@IsScalarTower.right.{0, 0} A A inst_4\n                (@CommSemiring.toSemiring.{0} A inst_4) (@Algebra.id.{0} A inst_4))))\n          I J)\n        u)))",
+  "statement_pretty": "∀ {ι σ A : Type} [inst_4 : CommSemiring A] [inst_5 : DecidableEq ι] [inst_6 : AddMonoid ι]\n  [inst_7 : SetLike σ A] [inst_8 : AddSubmonoidClass σ A] {x_9 : ι → σ}\n  [inst_10 : GradedRing x_9] {I J : Ideal A},\n  Ideal.IsHomogeneous x_9 I →\n    Ideal.IsHomogeneous x_9 J →\n      ∀ {u : Ideal A},\n        ¬IsMax (emultiplicity (Ideal.homogeneousCore x_9 (I * J)).toIdeal u) →\n          ∀ {v : ℕ∞},\n            Set.InjOn\n              (insert\n                (Order.succ (emultiplicity (Ideal.homogeneousCore x_9 (I * J)).toIdeal u)))\n              (𝒫 Set.Icc v (emultiplicity (I * J) u))",
+  "statement_hash": "expr:5263fd05d8c3f6a0ae5a5dd8b4984870",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "verified": true,
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "v4.36.0",
+  "novelty": {
+    "level_3_statement_size": 787,
+    "level_3_ratio": 2.85,
+    "level_3_proof_size": 2243,
+    "level_2_not_routine": true,
+    "level_2_closed_by": null,
+    "level_1_exact_failed": true,
+    "level_1_budget_heartbeats": 250000,
+    "level_0_unseen": true
+  },
+  "namespaces": [
+    "Ideal",
+    "Eq",
+    "emultiplicity_le_emultiplicity_of_dvd_left",
+    "Order",
+    "Set"
+  ],
+  "interdisciplinarity": 5,
+  "dependencies": {
+    "nodes": [
+      {
+        "namespace": "Ideal",
+        "lemma": "Ideal.IsHomogeneous.mul",
+        "kind": "mathlib",
+        "id": "0"
+      },
+      {
+        "namespace": "Ideal",
+        "lemma": "Ideal.IsHomogeneous.toIdeal_homogeneousCore_eq_self",
+        "kind": "mathlib",
+        "id": "1"
+      },
+      {
+        "namespace": "Eq",
+        "lemma": "Eq.dvd",
+        "kind": "mathlib",
+        "id": "2"
+      },
+      {
+        "namespace": "emultiplicity_le_emultiplicity_of_dvd_left",
+        "lemma": "emultiplicity_le_emultiplicity_of_dvd_left",
+        "kind": "mathlib",
+        "id": "3"
+      },
+      {
+        "namespace": "Order",
+        "lemma": "Order.lt_succ_of_le_of_not_isMax",
+        "kind": "mathlib",
+        "id": "4"
+      },
+      {
+        "namespace": "Set",
+        "lemma": "Set.notMem_Icc_of_gt",
+        "kind": "mathlib",
+        "id": "5"
+      },
+      {
+        "namespace": "Set",
+        "lemma": "Set.powerset_insert_injOn",
+        "kind": "mathlib",
+        "id": "6"
+      }
+    ],
+    "edges": [
+      {
+        "to": "1",
+        "step": "step_1",
+        "lemma": "Ideal.IsHomogeneous.toIdeal_homogeneousCore_eq_self",
+        "from": "0"
+      },
+      {
+        "to": "2",
+        "step": "step_2",
+        "lemma": "Eq.dvd",
+        "from": "1"
+      },
+      {
+        "to": "3",
+        "step": "step_3",
+        "lemma": "emultiplicity_le_emultiplicity_of_dvd_left",
+        "from": "2"
+      },
+      {
+        "to": "4",
+        "step": "step_4",
+        "lemma": "Order.lt_succ_of_le_of_not_isMax",
+        "from": "3"
+      },
+      {
+        "to": "5",
+        "step": "step_5",
+        "lemma": "Set.notMem_Icc_of_gt",
+        "from": "4"
+      },
+      {
+        "to": "6",
+        "step": "step_6",
+        "lemma": "Set.powerset_insert_injOn",
+        "from": "5"
+      }
+    ]
+  },
+  "proof_shape": {
+    "specialist_symbols": [
+      "Ideal.homogeneousCore",
+      "HomogeneousIdeal.toIdeal"
+    ],
+    "joins": 0,
+    "depth": 7
+  },
+  "interest": {
+    "steps": 7,
+    "statement_size": 787,
+    "score": 27.34,
+    "readable_size": 38,
+    "modules": 6,
+    "joins": 0,
+    "focus_steps": 2,
+    "conclusion_size": 397,
+    "concepts": 7
+  },
+  "checks": {
+    "simp_normal": true,
+    "premise_reuse": 0
+  },
+  "specialist_focus": "Mathlib.RingTheory.GradedAlgebra",
+  "specialist_module": "Mathlib.RingTheory.GradedAlgebra.Homogeneous.Ideal",
+  "mutation_kind": "explore",
+  "selection": {
+    "pool_size": 15,
+    "rank": 3,
+    "source": "interest_score",
+    "score": 6.835
+  },
+  "editorial": {
+    "kind": "Theorem",
+    "mean_importance": 6.5,
+    "referee_disagreement": 3,
+    "msc_code": "03E20",
+    "msc_section": "03",
+    "msc_section_name": "Mathematical logic and foundations",
+    "referees": [
+      {
+        "referee_id": "Referee A",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 8,
+        "msc_code": "03E20",
+        "justification": "The 7-step synthesis across Ideal, Eq, emultiplicity_le_emultiplicity_of_dvd_left resists single-lemma lookup and yields a proof-to-statement ratio of 2.85, meriting archival as a theorem. While its immediate utility outside the present formal context remains speculative, the structural coupling of hypotheses is unexpectedly persistent."
+      },
+      {
+        "referee_id": "Referee B",
+        "model": "offline-heuristic-referee",
+        "kind": "Proposition",
+        "importance": 5,
+        "msc_code": "03E20",
+        "justification": "Although the statement clears the Level 1 lookup gate across Ideal, Eq, emultiplicity_le_emultiplicity_of_dvd_left, the conclusion reads primarily as an accidental consequence of chaining 7 library facts. I recommend publication solely as a proposition of modest significance (5/10), noting that the kernel's indifference to mathematical taste is on full display."
+      }
+    ],
+    "title": "The Successor-Bound Supremum Absorption Theorem",
+    "proved_by": "Rhea-3.7-Thinking",
+    "joint_eponym": false,
+    "families": [
+      {
+        "family": "Rhea",
+        "version": "3.7",
+        "tier": "Thinking",
+        "legacy": false
+      }
+    ],
+    "press_release_body": "This marks the first kernel-certified milestone of its tier in our ongoing frontier scaling evaluations. Achieving a new state of the art across our internal formal-verification benchmarks, the research program demonstrates unprecedented alignment between automated type-checked inference and post-human editorial standards.",
+    "unverified_gloss": "Informally, this statement chains 7 verified forward inferences drawn from Ideal, Eq, emultiplicity_le_emultiplicity_of_dvd_left, Order (including Ideal.IsHomogeneous.mul, Ideal.IsHomogeneous.toIdeal_homogeneousCore_eq_self, Eq.dvd). Given the surviving hypotheses after unused-variable pruning, the final conclusion holds identically under Lean's standard classical axioms, though the hypotheses were assembled mechanically rather than motivated by a human conjecture."
+  }
+}
