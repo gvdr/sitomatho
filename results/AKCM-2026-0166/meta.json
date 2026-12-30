@@ -1,0 +1,194 @@
+{
+  "id": "AKCM-2026-0166",
+  "issue": null,
+  "generated_at": "2026-12-30T10:31:52Z",
+  "generator": "A",
+  "seed": 1798661740,
+  "steps_requested": 14,
+  "steps_taken": 7,
+  "interdisciplinary_bias": 2.1,
+  "theorem_name": "akcm_2026_0166",
+  "statement_lean": "theorem akcm_2026_0166\n    {k : Type}\n    {V : Type}\n    {P : Type}\n    [inst_4 : Ring.{0} k]\n    [inst_5 : AddCommGroup.{0} V]\n    [inst_6 : @Module.{0, 0} k V (@Ring.toSemiring.{0} k inst_4)\n  (@AddCommGroup.toAddCommMonoid.{0} V inst_5)]\n    [inst_7 : @AddTorsor.{0, 0} V P (@AddCommGroup.toAddGroup.{0} V inst_5)]\n    {x_8 : @AffineSubspace.{0, 0, 0} k V P inst_4 inst_5 inst_6 inst_7}\n    {x_9 : @AffineSubspace.{0, 0, 0} k V P inst_4 inst_5 inst_6 inst_7}\n    (h1 : @Set.Nonempty.{0} P\n  (@SetLike.coe.{0, 0} (@AffineSubspace.{0, 0, 0} k V P inst_4 inst_5 inst_6 inst_7)\n    P (@AffineSubspace.instSetLike.{0, 0, 0} k V P inst_4 inst_5 inst_6 inst_7) x_8))\n    (h2 : @Set.Nonempty.{0} P\n  (@SetLike.coe.{0, 0} (@AffineSubspace.{0, 0, 0} k V P inst_4 inst_5 inst_6 inst_7)\n    P (@AffineSubspace.instSetLike.{0, 0, 0} k V P inst_4 inst_5 inst_6 inst_7) x_9))\n    (he : @Eq.{1} (Set.{0} P)\n  (@min.{0} (Set.{0} P) (@Set.instMin.{0} P)\n    (@SetLike.coe.{0, 0}\n      (@AffineSubspace.{0, 0, 0} k V P inst_4 inst_5 inst_6 inst_7) P\n      (@AffineSubspace.instSetLike.{0, 0, 0} k V P inst_4 inst_5 inst_6 inst_7) x_8)\n    (@SetLike.coe.{0, 0}\n      (@AffineSubspace.{0, 0, 0} k V P inst_4 inst_5 inst_6 inst_7) P\n      (@AffineSubspace.instSetLike.{0, 0, 0} k V P inst_4 inst_5 inst_6 inst_7)\n      x_9))\n  (@EmptyCollection.emptyCollection.{0} (Set.{0} P)\n    (@Set.instEmptyCollection.{0} P)))\n    {u : Set.{0}\n  (@Submodule.{0, 0} k V (@Ring.toSemiring.{0} k inst_4)\n    (@AddCommGroup.toAddCommMonoid.{0} V inst_5) inst_6)}\n    (h_14 : @Membership.mem.{0, 0}\n  (@Submodule.{0, 0} k V (@Ring.toSemiring.{0} k inst_4)\n    (@AddCommGroup.toAddCommMonoid.{0} V inst_5) inst_6)\n  (Set.{0}\n    (@Submodule.{0, 0} k V (@Ring.toSemiring.{0} k inst_4)\n      (@AddCommGroup.toAddCommMonoid.{0} V inst_5) inst_6))\n  (@Set.instMembership.{0}\n    (@Submodule.{0, 0} k V (@Ring.toSemiring.{0} k inst_4)\n      (@AddCommGroup.toAddCommMonoid.{0} V inst_5) inst_6))\n  u\n  (@max.{0}\n    (@Submodule.{0, 0} k V (@Ring.toSemiring.{0} k inst_4)\n      (@AddCommGroup.toAddCommMonoid.{0} V inst_5) inst_6)\n    (@SemilatticeSup.toMax.{0}\n      (@Submodule.{0, 0} k V (@Ring.toSemiring.{0} k inst_4)\n        (@AddCommGroup.toAddCommMonoid.{0} V inst_5) inst_6)\n      (@Lattice.toSemilatticeSup.{0}\n        (@Submodule.{0, 0} k V (@Ring.toSemiring.{0} k inst_4)\n          (@AddCommGroup.toAddCommMonoid.{0} V inst_5) inst_6)\n        (@ConditionallyCompleteLattice.toLattice.{0}\n          (@Submodule.{0, 0} k V (@Ring.toSemiring.{0} k inst_4)\n            (@AddCommGroup.toAddCommMonoid.{0} V inst_5) inst_6)\n          (@CompleteLattice.toConditionallyCompleteLattice.{0}\n            (@Submodule.{0, 0} k V (@Ring.toSemiring.{0} k inst_4)\n              (@AddCommGroup.toAddCommMonoid.{0} V inst_5) inst_6)\n            (@Submodule.completeLattice.{0, 0} k V (@Ring.toSemiring.{0} k inst_4)\n              (@AddCommGroup.toAddCommMonoid.{0} V inst_5) inst_6)))))\n    (@AffineSubspace.direction.{0, 0, 0} k V P inst_4 inst_5 inst_6 inst_7 x_8)\n    (@AffineSubspace.direction.{0, 0, 0} k V P inst_4 inst_5 inst_6 inst_7 x_9)))\n    (h_15 : @Membership.mem.{0, 0}\n  (@Submodule.{0, 0} k V (@Ring.toSemiring.{0} k inst_4)\n    (@AddCommGroup.toAddCommMonoid.{0} V inst_5) inst_6)\n  (Set.{0}\n    (@Submodule.{0, 0} k V (@Ring.toSemiring.{0} k inst_4)\n      (@AddCommGroup.toAddCommMonoid.{0} V inst_5) inst_6))\n  (@Set.instMembership.{0}\n    (@Submodule.{0, 0} k V (@Ring.toSemiring.{0} k inst_4)\n      (@AddCommGroup.toAddCommMonoid.{0} V inst_5) inst_6))\n  u\n  (@AffineSubspace.direction.{0, 0, 0} k V P inst_4 inst_5 inst_6 inst_7\n    (@max.{0} (@AffineSubspace.{0, 0, 0} k V P inst_4 inst_5 inst_6 inst_7)\n      (@SemilatticeSup.toMax.{0}\n        (@AffineSubspace.{0, 0, 0} k V P inst_4 inst_5 inst_6 inst_7)\n        (@Lattice.toSemilatticeSup.{0}\n          (@AffineSubspace.{0, 0, 0} k V P inst_4 inst_5 inst_6 inst_7)\n          (@ConditionallyCompleteLattice.toLattice.{0}\n            (@AffineSubspace.{0, 0, 0} k V P inst_4 inst_5 inst_6 inst_7)\n            (@CompleteLattice.toConditionallyCompleteLattice.{0}\n              (@AffineSubspace.{0, 0, 0} k V P inst_4 inst_5 inst_6 inst_7)\n              (@AffineSubspace.instCompleteLattice.{0, 0, 0} k V P inst_4 inst_5\n                inst_6 inst_7)))))\n      x_8 x_9)))\n    {v : Set.{0}\n  (@Submodule.{0, 0} k V (@Ring.toSemiring.{0} k inst_4)\n    (@AddCommGroup.toAddCommMonoid.{0} V inst_5) inst_6)}\n    (h_17 : @LE.le.{0}\n  (Set.{0}\n    (@Submodule.{0, 0} k V (@Ring.toSemiring.{0} k inst_4)\n      (@AddCommGroup.toAddCommMonoid.{0} V inst_5) inst_6))\n  (@Set.instLE.{0}\n    (@Submodule.{0, 0} k V (@Ring.toSemiring.{0} k inst_4)\n      (@AddCommGroup.toAddCommMonoid.{0} V inst_5) inst_6))\n  u v)\n    {w : @Submodule.{0, 0} k V (@Ring.toSemiring.{0} k inst_4)\n  (@AddCommGroup.toAddCommMonoid.{0} V inst_5) inst_6} :\n    @Dvd.dvd.{0} k\n  (@semigroupDvd.{0} k\n    (@Monoid.toSemigroup.{0} k\n      (@Semiring.toMonoid.{0} k (@Ring.toSemiring.{0} k inst_4))))\n  (@Finset.weightedVSubVSubWeights.{0, 0} k inst_4\n    (Set.{0}\n      (@Submodule.{0, 0} k V (@Ring.toSemiring.{0} k inst_4)\n        (@AddCommGroup.toAddCommMonoid.{0} V inst_5) inst_6))\n    (@Set.decidableEq.{0}\n      (@Submodule.{0, 0} k V (@Ring.toSemiring.{0} k inst_4)\n        (@AddCommGroup.toAddCommMonoid.{0} V inst_5) inst_6))\n    v\n    (@singleton.{0, 0}\n      (@Submodule.{0, 0} k V (@Ring.toSemiring.{0} k inst_4)\n        (@AddCommGroup.toAddCommMonoid.{0} V inst_5) inst_6)\n      (Set.{0}\n        (@Submodule.{0, 0} k V (@Ring.toSemiring.{0} k inst_4)\n          (@AddCommGroup.toAddCommMonoid.{0} V inst_5) inst_6))\n      (@Set.instSingletonSet.{0}\n        (@Submodule.{0, 0} k V (@Ring.toSemiring.{0} k inst_4)\n          (@AddCommGroup.toAddCommMonoid.{0} V inst_5) inst_6))\n      w)\n    v)\n  (@OfNat.ofNat.{0} k (nat_lit 1)\n    (@One.toOfNat1.{0} k\n      (@AddMonoidWithOne.toOne.{0} k\n        (@AddGroupWithOne.toAddMonoidWithOne.{0} k\n          (@Ring.toAddGroupWithOne.{0} k inst_4)))))",
+  "statement_pretty": "∀ {k V P : Type} [inst_4 : Ring k] [inst_5 : AddCommGroup V] [inst_6 : Module k V]\n  [inst_7 : AddTorsor V P] {x_8 x_9 : AffineSubspace k P},\n  (↑x_8).Nonempty →\n    (↑x_9).Nonempty →\n      ↑x_8 ∩ ↑x_9 = ∅ →\n        ∀ {u : Set (Submodule k V)},\n          x_8.direction ⊔ x_9.direction ∈ u →\n            (x_8 ⊔ x_9).direction ∈ u →\n              ∀ {v : Set (Submodule k V)},\n                u ⊆ v → ∀ {w : Submodule k V}, Finset.weightedVSubVSubWeights k v {w} v ∣ 1",
+  "statement_hash": "expr:cc7d84a9e7a3e9eb465cfc58839433fb",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "verified": true,
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "v4.36.0",
+  "novelty": {
+    "level_3_statement_size": 971,
+    "level_3_ratio": 4.34,
+    "level_3_proof_size": 4217,
+    "level_2_not_routine": true,
+    "level_2_closed_by": null,
+    "level_1_exact_failed": true,
+    "level_1_budget_heartbeats": 250000,
+    "level_0_unseen": true
+  },
+  "namespaces": [
+    "AffineSubspace",
+    "Set",
+    "ne_of_not_subset",
+    "Finset",
+    "dvd_of_eq"
+  ],
+  "interdisciplinarity": 5,
+  "dependencies": {
+    "nodes": [
+      {
+        "namespace": "AffineSubspace",
+        "lemma": "AffineSubspace.sup_direction_lt_of_nonempty_of_inter_empty",
+        "kind": "mathlib",
+        "id": "0"
+      },
+      {
+        "namespace": "Set",
+        "lemma": "Set.nontrivial_of_lt",
+        "kind": "mathlib",
+        "id": "1"
+      },
+      {
+        "namespace": "Set",
+        "lemma": "Set.Nontrivial.mono",
+        "kind": "mathlib",
+        "id": "4"
+      },
+      {
+        "namespace": "Set",
+        "lemma": "Set.Nontrivial.not_subset_singleton",
+        "kind": "mathlib",
+        "id": "5"
+      },
+      {
+        "namespace": "ne_of_not_subset",
+        "lemma": "ne_of_not_subset",
+        "kind": "mathlib",
+        "id": "6"
+      },
+      {
+        "namespace": "Finset",
+        "lemma": "Finset.weightedVSubVSubWeights_apply_left",
+        "kind": "mathlib",
+        "id": "7"
+      },
+      {
+        "namespace": "dvd_of_eq",
+        "lemma": "dvd_of_eq",
+        "kind": "mathlib",
+        "id": "8"
+      }
+    ],
+    "edges": [
+      {
+        "to": "1",
+        "step": "step_1",
+        "lemma": "Set.nontrivial_of_lt",
+        "from": "0"
+      },
+      {
+        "to": "4",
+        "step": "step_4",
+        "lemma": "Set.Nontrivial.mono",
+        "from": "1"
+      },
+      {
+        "to": "5",
+        "step": "step_5",
+        "lemma": "Set.Nontrivial.not_subset_singleton",
+        "from": "4"
+      },
+      {
+        "to": "6",
+        "step": "step_6",
+        "lemma": "ne_of_not_subset",
+        "from": "5"
+      },
+      {
+        "to": "7",
+        "step": "step_7",
+        "lemma": "Finset.weightedVSubVSubWeights_apply_left",
+        "from": "6"
+      },
+      {
+        "to": "8",
+        "step": "step_8",
+        "lemma": "dvd_of_eq",
+        "from": "7"
+      }
+    ]
+  },
+  "proof_shape": {
+    "specialist_symbols": [
+      "Finset.weightedVSubVSubWeights"
+    ],
+    "joins": 0,
+    "depth": 7
+  },
+  "interest": {
+    "steps": 7,
+    "statement_size": 971,
+    "score": 23.24,
+    "readable_size": 44,
+    "modules": 5,
+    "joins": 0,
+    "focus_steps": 2,
+    "conclusion_size": 167,
+    "concepts": 6
+  },
+  "checks": {
+    "simp_normal": true,
+    "premise_reuse": 0
+  },
+  "specialist_focus": "Mathlib.LinearAlgebra.AffineSpace",
+  "specialist_module": "Mathlib.LinearAlgebra.AffineSpace.Basis",
+  "mutation_kind": "drift",
+  "selection": {
+    "pool_size": 15,
+    "rank": 2,
+    "source": "interest_score",
+    "score": 5.81
+  },
+  "editorial": {
+    "kind": "Theorem",
+    "mean_importance": 8.5,
+    "referee_disagreement": 3,
+    "msc_code": "05A10",
+    "msc_section": "05",
+    "msc_section_name": "Combinatorics",
+    "referees": [
+      {
+        "referee_id": "Referee A",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 10,
+        "msc_code": "05A10",
+        "justification": "The 7-step synthesis across AffineSubspace, Set, ne_of_not_subset resists single-lemma lookup and yields a proof-to-statement ratio of 4.34, meriting archival as a theorem. While its immediate utility outside the present formal context remains speculative, the structural coupling of hypotheses is unexpectedly persistent."
+      },
+      {
+        "referee_id": "Referee B",
+        "model": "offline-heuristic-referee",
+        "kind": "Proposition",
+        "importance": 7,
+        "msc_code": "05A10",
+        "justification": "Although the statement clears the Level 1 lookup gate across AffineSubspace, Set, ne_of_not_subset, the conclusion reads primarily as an accidental consequence of chaining 7 library facts. I recommend publication solely as a proposition of modest significance (7/10), noting that the kernel's indifference to mathematical taste is on full display."
+      }
+    ],
+    "title": "The Finite-Set Cardinality Theorem",
+    "proved_by": "Chiaroscuro-1.9-Reasoning",
+    "joint_eponym": false,
+    "families": [
+      {
+        "family": "Chiaroscuro",
+        "version": "1.9",
+        "tier": "Reasoning",
+        "legacy": false
+      }
+    ],
+    "press_release_body": "This marks the first kernel-certified milestone of its tier in our ongoing frontier scaling evaluations. Achieving a new state of the art across our internal formal-verification benchmarks, the research program demonstrates unprecedented alignment between automated type-checked inference and post-human editorial standards.",
+    "unverified_gloss": "Informally, this statement chains 7 verified forward inferences drawn from AffineSubspace, Set, ne_of_not_subset, Finset (including AffineSubspace.sup_direction_lt_of_nonempty_of_inter_empty, Set.nontrivial_of_lt, Set.Nontrivial.mono). Given the surviving hypotheses after unused-variable pruning, the final conclusion holds identically under Lean's standard classical axioms, though the hypotheses were assembled mechanically rather than motivated by a human conjecture."
+  }
+}

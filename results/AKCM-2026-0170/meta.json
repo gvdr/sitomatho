@@ -1,0 +1,186 @@
+{
+  "id": "AKCM-2026-0170",
+  "issue": null,
+  "generated_at": "2026-12-30T10:32:01Z",
+  "generator": "A",
+  "seed": 1798673101,
+  "steps_requested": 15,
+  "steps_taken": 6,
+  "interdisciplinary_bias": 2.4,
+  "theorem_name": "akcm_2026_0170",
+  "statement_lean": "theorem akcm_2026_0170\n    {α : Type}\n    {m : MeasurableSpace.{0} α}\n    {M : Type}\n    [inst_4 : TopologicalSpace.{0} M]\n    [inst_5 : AddCommMonoid.{0} M]\n    [inst_6 : PartialOrder.{0} M]\n    (v : @MeasureTheory.VectorMeasure.{0, 0} α m M inst_5 inst_4)\n    (w : @MeasureTheory.VectorMeasure.{0, 0} α m M inst_5 inst_4)\n    {i : Set.{0} α}\n    (h : ∀ ⦃j : Set.{0} α⦄,\n  @MeasurableSet.{0} α m j →\n    @LE.le.{0} (Set.{0} α) (@Set.instLE.{0} α) j i →\n      @LE.le.{0} M (@Preorder.toLE.{0} M (@PartialOrder.toPreorder.{0} M inst_6))\n        (@DFunLike.coe.{1, 1, 1}\n          (@MeasureTheory.VectorMeasure.{0, 0} α m M inst_5 inst_4) (Set.{0} α)\n          (fun x ↦ M)\n          (@MeasureTheory.VectorMeasure.instFunLikeSet.{0, 0} α m M inst_5 inst_4) v\n          j)\n        (@DFunLike.coe.{1, 1, 1}\n          (@MeasureTheory.VectorMeasure.{0, 0} α m M inst_5 inst_4) (Set.{0} α)\n          (fun x ↦ M)\n          (@MeasureTheory.VectorMeasure.instFunLikeSet.{0, 0} α m M inst_5 inst_4) w\n          j))\n    (h_11 : @MeasurableSet.{0} α m i)\n    {u : Set.{0} α}\n    (h_13 : @LE.le.{0} (Set.{0} α) (@Set.instLE.{0} α) u i)\n    {a : M} :\n    @Set.EqOn.{0, 0} (Set.{0} M) (Set.{0} M)\n  (@Function.comp.{1, 1, 1} (Set.{0} M) (Set.{0} M) (Set.{0} M)\n    (@Function.invFunOn.{0, 0} (Set.{0} M) (Set.{0} M)\n      (@instNonemptyOfInhabited.{1} (Set.{0} M) (@Set.instInhabited.{0} M))\n      (@insert.{0, 0} M (Set.{0} M) (@Set.instInsert.{0} M)\n        (@DFunLike.coe.{1, 1, 1}\n          (@MeasureTheory.VectorMeasure.{0, 0} α m M inst_5 inst_4) (Set.{0} α)\n          (fun x ↦ M)\n          (@MeasureTheory.VectorMeasure.instFunLikeSet.{0, 0} α m M inst_5 inst_4) w u))\n      (@Set.powerset.{0} M\n        (@Set.Ico.{0} M (@PartialOrder.toPreorder.{0} M inst_6) a\n          (@DFunLike.coe.{1, 1, 1}\n            (@MeasureTheory.VectorMeasure.{0, 0} α m M inst_5 inst_4) (Set.{0} α)\n            (fun x ↦ M)\n            (@MeasureTheory.VectorMeasure.instFunLikeSet.{0, 0} α m M inst_5 inst_4) v\n            u))))\n    (@insert.{0, 0} M (Set.{0} M) (@Set.instInsert.{0} M)\n      (@DFunLike.coe.{1, 1, 1} (@MeasureTheory.VectorMeasure.{0, 0} α m M inst_5 inst_4)\n        (Set.{0} α) (fun x ↦ M)\n        (@MeasureTheory.VectorMeasure.instFunLikeSet.{0, 0} α m M inst_5 inst_4) w u)))\n  (@id.{1} (Set.{0} M))\n  (@Set.powerset.{0} M\n    (@Set.Ico.{0} M (@PartialOrder.toPreorder.{0} M inst_6) a\n      (@DFunLike.coe.{1, 1, 1} (@MeasureTheory.VectorMeasure.{0, 0} α m M inst_5 inst_4)\n        (Set.{0} α) (fun x ↦ M)\n        (@MeasureTheory.VectorMeasure.instFunLikeSet.{0, 0} α m M inst_5 inst_4) v u)))",
+  "statement_pretty": "∀ {α : Type} {m : MeasurableSpace α} {M : Type} [inst_4 : TopologicalSpace M]\n  [inst_5 : AddCommMonoid M] [inst_6 : PartialOrder M]\n  (v w : MeasureTheory.VectorMeasure α M) {i : Set α},\n  (∀ ⦃j : Set α⦄, MeasurableSet j → j ⊆ i → v j ≤ w j) →\n    MeasurableSet i →\n      ∀ {u : Set α},\n        u ⊆ i →\n          ∀ {a : M},\n            Set.EqOn (Function.invFunOn (insert (w u)) (𝒫 Set.Ico a (v u)) ∘ insert (w u))\n              id (𝒫 Set.Ico a (v u))",
+  "statement_hash": "expr:0a69c61aafbe3888b205238311fd8f18",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "verified": true,
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "v4.36.0",
+  "novelty": {
+    "level_3_statement_size": 461,
+    "level_3_ratio": 15.25,
+    "level_3_proof_size": 7029,
+    "level_2_not_routine": true,
+    "level_2_closed_by": null,
+    "level_1_exact_failed": true,
+    "level_1_budget_heartbeats": 250000,
+    "level_0_unseen": true
+  },
+  "namespaces": [
+    "MeasureTheory",
+    "Set"
+  ],
+  "interdisciplinarity": 2,
+  "dependencies": {
+    "nodes": [
+      {
+        "namespace": "MeasureTheory",
+        "lemma": "MeasureTheory.VectorMeasure.restrict_le_restrict_of_subset_le",
+        "kind": "mathlib",
+        "id": "0"
+      },
+      {
+        "namespace": "MeasureTheory",
+        "lemma": "MeasureTheory.VectorMeasure.subset_le_of_restrict_le_restrict",
+        "kind": "mathlib",
+        "id": "1"
+      },
+      {
+        "namespace": "Set",
+        "lemma": "Set.notMem_Ico_of_ge",
+        "kind": "mathlib",
+        "id": "2"
+      },
+      {
+        "namespace": "Set",
+        "lemma": "Set.powerset_insert_injOn",
+        "kind": "mathlib",
+        "id": "4"
+      },
+      {
+        "namespace": "Set",
+        "lemma": "Set.InjOn.leftInvOn_invFunOn",
+        "kind": "mathlib",
+        "id": "7"
+      },
+      {
+        "namespace": "Set",
+        "lemma": "Set.LeftInvOn.eqOn",
+        "kind": "mathlib",
+        "id": "13"
+      }
+    ],
+    "edges": [
+      {
+        "to": "1",
+        "step": "step_1",
+        "lemma": "MeasureTheory.VectorMeasure.subset_le_of_restrict_le_restrict",
+        "from": "0"
+      },
+      {
+        "to": "2",
+        "step": "step_2",
+        "lemma": "Set.notMem_Ico_of_ge",
+        "from": "1"
+      },
+      {
+        "to": "4",
+        "step": "step_4",
+        "lemma": "Set.powerset_insert_injOn",
+        "from": "2"
+      },
+      {
+        "to": "7",
+        "step": "step_7",
+        "lemma": "Set.InjOn.leftInvOn_invFunOn",
+        "from": "4"
+      },
+      {
+        "to": "13",
+        "step": "step_13",
+        "lemma": "Set.LeftInvOn.eqOn",
+        "from": "7"
+      }
+    ]
+  },
+  "proof_shape": {
+    "specialist_symbols": [
+      "MeasureTheory.VectorMeasure.instFunLikeSet",
+      "MeasureTheory.VectorMeasure"
+    ],
+    "joins": 0,
+    "depth": 6
+  },
+  "interest": {
+    "steps": 6,
+    "statement_size": 461,
+    "score": 18.93,
+    "readable_size": 54,
+    "modules": 4,
+    "joins": 0,
+    "focus_steps": 2,
+    "conclusion_size": 265,
+    "concepts": 5
+  },
+  "checks": {
+    "simp_normal": true,
+    "premise_reuse": 0
+  },
+  "specialist_focus": "Mathlib.MeasureTheory.VectorMeasure",
+  "specialist_module": "Mathlib.MeasureTheory.VectorMeasure.Decomposition.Jordan",
+  "mutation_kind": "explore",
+  "selection": {
+    "pool_size": 15,
+    "rank": 9,
+    "source": "interest_score",
+    "score": 4.7325
+  },
+  "editorial": {
+    "kind": "Theorem",
+    "mean_importance": 8.0,
+    "referee_disagreement": 0,
+    "msc_code": "03E20",
+    "msc_section": "03",
+    "msc_section_name": "Mathematical logic and foundations",
+    "referees": [
+      {
+        "referee_id": "Referee A",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 8,
+        "msc_code": "03E20",
+        "justification": "The 6-step synthesis across MeasureTheory, Set resists single-lemma lookup and yields a proof-to-statement ratio of 15.25, meriting archival as a theorem. While its immediate utility outside the present formal context remains speculative, the structural coupling of hypotheses is unexpectedly persistent."
+      },
+      {
+        "referee_id": "Referee B",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 8,
+        "msc_code": "03E20",
+        "justification": "Although the statement clears the Level 1 lookup gate across MeasureTheory, Set, the conclusion reads primarily as an accidental consequence of chaining 6 library facts. I recommend publication solely as a theorem of modest significance (8/10), noting that the kernel's indifference to mathematical taste is on full display."
+      }
+    ],
+    "title": "The Restricted-Map Injectivity Inequality",
+    "proved_by": "Kakapo-2.5-Ultra & Noumenon-5.9-mini-high",
+    "joint_eponym": true,
+    "families": [
+      {
+        "family": "Kakapo",
+        "version": "2.5",
+        "tier": "Ultra",
+        "legacy": false
+      },
+      {
+        "family": "Noumenon",
+        "version": "5.9",
+        "tier": "mini-high",
+        "legacy": false
+      }
+    ],
+    "press_release_body": "This marks the first kernel-certified milestone of its tier in our ongoing frontier scaling evaluations. Achieving a new state of the art across our internal formal-verification benchmarks, the research program demonstrates unprecedented alignment between automated type-checked inference and post-human editorial standards.",
+    "unverified_gloss": "Informally, this statement chains 6 verified forward inferences drawn from MeasureTheory, Set (including MeasureTheory.VectorMeasure.restrict_le_restrict_of_subset_le, MeasureTheory.VectorMeasure.subset_le_of_restrict_le_restrict, Set.notMem_Ico_of_ge). Given the surviving hypotheses after unused-variable pruning, the final conclusion holds identically under Lean's standard classical axioms, though the hypotheses were assembled mechanically rather than motivated by a human conjecture."
+  }
+}

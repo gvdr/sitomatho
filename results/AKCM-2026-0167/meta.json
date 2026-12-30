@@ -1,0 +1,197 @@
+{
+  "id": "AKCM-2026-0167",
+  "issue": null,
+  "generated_at": "2026-12-30T10:31:55Z",
+  "generator": "A",
+  "seed": 1798640944,
+  "steps_requested": 13,
+  "steps_taken": 7,
+  "interdisciplinary_bias": 2.5,
+  "theorem_name": "akcm_2026_0167",
+  "statement_lean": "theorem akcm_2026_0167\n    {x_1 : Type}\n    [inst_2 : NontriviallyNormedField.{0} x_1]\n    {E : Type}\n    [inst_4 : NormedAddCommGroup.{0} E]\n    [inst_5 : @NormedSpace.{0, 0} x_1 E (@NontriviallyNormedField.toNormedField.{0} x_1 inst_2)\n  (@NormedAddCommGroup.toSeminormedAddCommGroup.{0} E inst_4)]\n    {E' : Type}\n    [inst_7 : NormedAddCommGroup.{0} E']\n    [inst_8 : @NormedSpace.{0, 0} x_1 E' (@NontriviallyNormedField.toNormedField.{0} x_1 inst_2)\n  (@NormedAddCommGroup.toSeminormedAddCommGroup.{0} E' inst_7)]\n    {H : Type}\n    [inst_10 : TopologicalSpace.{0} H]\n    (I : @ModelWithCorners.{0, 0, 0} x_1 inst_2 E inst_4 inst_5 H inst_10)\n    {M : Type}\n    [inst_13 : TopologicalSpace.{0} M]\n    [inst_14 : @ChartedSpace.{0, 0} H inst_10 M inst_13]\n    (e : @ContinuousLinearEquiv.{0, 0, 0, 0} x_1 x_1\n  (@CommSemiring.toSemiring.{0} x_1\n    (@Semifield.toCommSemiring.{0} x_1\n      (@Field.toSemifield.{0} x_1\n        (@NormedField.toField.{0} x_1\n          (@NontriviallyNormedField.toNormedField.{0} x_1 inst_2)))))\n  (@CommSemiring.toSemiring.{0} x_1\n    (@Semifield.toCommSemiring.{0} x_1\n      (@Field.toSemifield.{0} x_1\n        (@NormedField.toField.{0} x_1\n          (@NontriviallyNormedField.toNormedField.{0} x_1 inst_2)))))\n  (@RingHom.id.{0} x_1\n    (@Semiring.toNonAssocSemiring.{0} x_1\n      (@CommSemiring.toSemiring.{0} x_1\n        (@Semifield.toCommSemiring.{0} x_1\n          (@Field.toSemifield.{0} x_1\n            (@NormedField.toField.{0} x_1\n              (@NontriviallyNormedField.toNormedField.{0} x_1 inst_2)))))))\n  (@RingHom.id.{0} x_1\n    (@Semiring.toNonAssocSemiring.{0} x_1\n      (@CommSemiring.toSemiring.{0} x_1\n        (@Semifield.toCommSemiring.{0} x_1\n          (@Field.toSemifield.{0} x_1\n            (@NormedField.toField.{0} x_1\n              (@NontriviallyNormedField.toNormedField.{0} x_1 inst_2)))))))\n  (@RingHomInvPair.ids.{0} x_1\n    (@CommSemiring.toSemiring.{0} x_1\n      (@Semifield.toCommSemiring.{0} x_1\n        (@Field.toSemifield.{0} x_1\n          (@NormedField.toField.{0} x_1\n            (@NontriviallyNormedField.toNormedField.{0} x_1 inst_2))))))\n  (@RingHomInvPair.ids.{0} x_1\n    (@CommSemiring.toSemiring.{0} x_1\n      (@Semifield.toCommSemiring.{0} x_1\n        (@Field.toSemifield.{0} x_1\n          (@NormedField.toField.{0} x_1\n            (@NontriviallyNormedField.toNormedField.{0} x_1 inst_2))))))\n  E\n  (@UniformSpace.toTopologicalSpace.{0} E\n    (@PseudoMetricSpace.toUniformSpace.{0} E\n      (@SeminormedAddCommGroup.toPseudoMetricSpace.{0} E\n        (@NormedAddCommGroup.toSeminormedAddCommGroup.{0} E inst_4))))\n  (@AddCommGroup.toAddCommMonoid.{0} E\n    (@NormedAddCommGroup.toAddCommGroup.{0} E inst_4))\n  E'\n  (@UniformSpace.toTopologicalSpace.{0} E'\n    (@PseudoMetricSpace.toUniformSpace.{0} E'\n      (@SeminormedAddCommGroup.toPseudoMetricSpace.{0} E'\n        (@NormedAddCommGroup.toSeminormedAddCommGroup.{0} E' inst_7))))\n  (@AddCommGroup.toAddCommMonoid.{0} E'\n    (@NormedAddCommGroup.toAddCommGroup.{0} E' inst_7))\n  (@NormedSpace.toModule.{0, 0} x_1 E\n    (@NontriviallyNormedField.toNormedField.{0} x_1 inst_2)\n    (@NormedAddCommGroup.toSeminormedAddCommGroup.{0} E inst_4) inst_5)\n  (@NormedSpace.toModule.{0, 0} x_1 E'\n    (@NontriviallyNormedField.toNormedField.{0} x_1 inst_2)\n    (@NormedAddCommGroup.toSeminormedAddCommGroup.{0} E' inst_7) inst_8))\n    (x : M)\n    {u : Set.{0} E'}\n    (h_18 : @LT.lt.{0} (Set.{0} E')\n  (@Preorder.toLT.{0} (Set.{0} E')\n    (@PartialOrder.toPreorder.{0} (Set.{0} E')\n      (@ChainCompletePartialOrder.toPartialOrder.{0} (Set.{0} E')\n        (@ChainCompletePartialOrder.instOfCompleteLattice.{0} (Set.{0} E')\n          (@CompleteBooleanAlgebra.toCompleteLattice.{0} (Set.{0} E')\n            (@CompleteAtomicBooleanAlgebra.toCompleteBooleanAlgebra.{0} (Set.{0} E')\n              (@Set.instCompleteAtomicBooleanAlgebra.{0} E')))))))\n  (@Set.preimage.{0, 0} E' E\n    (@DFunLike.coe.{1, 1, 1}\n      (@ContinuousLinearEquiv.{0, 0, 0, 0} x_1 x_1\n        (@CommSemiring.toSemiring.{0} x_1\n          (@Semifield.toCommSemiring.{0} x_1\n            (@Field.toSemifield.{0} x_1\n              (@NormedField.toField.{0} x_1\n                (@NontriviallyNormedField.toNormedField.{0} x_1 inst_2)))))\n        (@CommSemiring.toSemiring.{0} x_1\n          (@Semifield.toCommSemiring.{0} x_1\n            (@Field.toSemifield.{0} x_1\n              (@NormedField.toField.{0} x_1\n                (@NontriviallyNormedField.toNormedField.{0} x_1 inst_2)))))\n        (@RingHom.id.{0} x_1\n          (@Semiring.toNonAssocSemiring.{0} x_1\n            (@CommSemiring.toSemiring.{0} x_1\n              (@Semifield.toCommSemiring.{0} x_1\n                (@Field.toSemifield.{0} x_1\n                  (@NormedField.toField.{0} x_1\n                    (@NontriviallyNormedField.toNormedField.{0} x_1 inst_2)))))))\n        (@RingHom.id.{0} x_1\n          (@Semiring.toNonAssocSemiring.{0} x_1\n            (@CommSemiring.toSemiring.{0} x_1\n              (@Semifield.toCommSemiring.{0} x_1\n                (@Field.toSemifield.{0} x_1\n                  (@NormedField.toField.{0} x_1\n                    (@NontriviallyNormedField.toNormedField.{0} x_1 inst_2)))))))\n        (@RingHomInvPair.ids.{0} x_1\n          (@CommSemiring.toSemiring.{0} x_1\n            (@Semifield.toCommSemiring.{0} x_1\n              (@Field.toSemifield.{0} x_1\n                (@NormedField.toField.{0} x_1\n                  (@NontriviallyNormedField.toNormedField.{0} x_1 inst_2))))))\n        (@RingHomInvPair.ids.{0} x_1\n          (@CommSemiring.toSemiring.{0} x_1\n            (@Semifield.toCommSemiring.{0} x_1\n              (@Field.toSemifield.{0} x_1\n                (@NormedField.toField.{0} x_1\n                  (@NontriviallyNormedField.toNormedField.{0} x_1 inst_2))))))\n        E'\n        (@UniformSpace.toTopologicalSpace.{0} E'\n          (@PseudoMetricSpace.toUniformSpace.{0} E'\n            (@SeminormedAddCommGroup.toPseudoMetricSpace.{0} E'\n              (@NormedAddCommGroup.toSeminormedAddCommGroup.{0} E' inst_7))))\n        (@AddCommGroup.toAddCommMonoid.{0} E'\n          (@NormedAddCommGroup.toAddCommGroup.{0} E' inst_7))\n        E\n        (@UniformSpace.toTopologicalSpace.{0} E\n          (@PseudoMetricSpace.toUniformSpace.{0} E\n            (@SeminormedAddCommGroup.toPseudoMetricSpace.{0} E\n              (@NormedAddCommGroup.toSeminormedAddCommGroup.{0} E inst_4))))\n        (@AddCommGroup.toAddCommMonoid.{0} E\n          (@NormedAddCommGroup.toAddCommGroup.{0} E inst_4))\n        (@NormedSpace.toModule.{0, 0} x_1 E'\n          (@NontriviallyNormedField.toNormedField.{0} x_1 inst_2)\n          (@NormedAddCommGroup.toSeminormedAddCommGroup.{0} E' inst_7) inst_8)\n        (@NormedSpace.toModule.{0, 0} x_1 E\n          (@NontriviallyNormedField.toNormedField.{0} x_1 inst_2)\n          (@NormedAddCommGroup.toSeminormedAddCommGroup.{0} E inst_4) inst_5))\n      E' (fun x ↦ E)\n      (@EquivLike.toFunLike.{1, 1, 1}\n        (@ContinuousLinearEquiv.{0, 0, 0, 0} x_1 x_1\n          (@CommSemiring.toSemiring.{0} x_1\n            (@Semifield.toCommSemiring.{0} x_1\n              (@Field.toSemifield.{0} x_1\n                (@NormedField.toField.{0} x_1\n                  (@NontriviallyNormedField.toNormedField.{0} x_1 inst_2)))))\n          (@CommSemiring.toSemiring.{0} x_1\n            (@Semifield.toCommSemiring.{0} x_1\n              (@Field.toSemifield.{0} x_1\n                (@NormedField.toField.{0} x_1\n                  (@NontriviallyNormedField.toNormedField.{0} x_1 inst_2)))))\n          (@RingHom.id.{0} x_1\n            (@Semiring.toNonAssocSemiring.{0} x_1\n              (@CommSemiring.toSemiring.{0} x_1\n                (@Semifield.toCommSemiring.{0} x_1\n                  (@Field.toSemifield.{0} x_1\n                    (@NormedField.toField.{0} x_1\n                      (@NontriviallyNormedField.toNormedField.{0} x_1 inst_2)))))))\n          (@RingHom.id.{0} x_1\n            (@Semiring.toNonAssocSemiring.{0} x_1\n              (@CommSemiring.toSemiring.{0} x_1\n                (@Semifield.toCommSemiring.{0} x_1\n                  (@Field.toSemifield.{0} x_1\n                    (@NormedField.toField.{0} x_1\n                      (@NontriviallyNormedField.toNormedField.{0} x_1 inst_2)))))))\n          (@RingHomInvPair.ids.{0} x_1\n            (@CommSemiring.toSemiring.{0} x_1\n              (@Semifield.toCommSemiring.{0} x_1\n                (@Field.toSemifield.{0} x_1\n                  (@NormedField.toField.{0} x_1\n                    (@NontriviallyNormedField.toNormedField.{0} x_1 inst_2))))))\n          (@RingHomInvPair.ids.{0} x_1\n            (@CommSemiring.toSemiring.{0} x_1\n              (@Semifield.toCommSemiring.{0} x_1\n                (@Field.toSemifield.{0} x_1\n                  (@NormedField.toField.{0} x_1\n                    (@NontriviallyNormedField.toNormedField.{0} x_1 inst_2))))))\n          E'\n          (@UniformSpace.toTopologicalSpace.{0} E'\n            (@PseudoMetricSpace.toUniformSpace.{0} E'\n              (@SeminormedAddCommGroup.toPseudoMetricSpace.{0} E'\n                (@NormedAddCommGroup.toSeminormedAddCommGroup.{0} E' inst_7))))\n          (@AddCommGroup.toAddCommMonoid.{0} E'\n            (@NormedAddCommGroup.toAddCommGroup.{0} E' inst_7))\n          E\n          (@UniformSpace.toTopologicalSpace.{0} E\n            (@PseudoMetricSpace.toUniformSpace.{0} E\n              (@SeminormedAddCommGroup.toPseudoMetricSpace.{0} E\n                (@NormedAddCommGroup.toSeminormedAddCommGroup.{0} E inst_4))))\n          (@AddCommGroup.toAddCommMonoid.{0} E\n            (@NormedAddCommGroup.toAddCommGroup.{0} E inst_4))\n          (@NormedSpace.toModule.{0, 0} x_1 E'\n            (@NontriviallyNormedField.toNormedField.{0} x_1 inst_2)\n            (@NormedAddCommGroup.toSeminormedAddCommGroup.{0} E' inst_7) inst_8)\n          (@NormedSpace.toModule.{0, 0} x_1 E\n            (@NontriviallyNormedField.toNormedField.{0} x_1 inst_2)\n            (@NormedAddCommGroup.toSeminormedAddCommGroup.{0} E inst_4) inst_5))\n        E' E\n        (@ContinuousLinearEquiv.equivLike.{0, 0, 0, 0} x_1 x_1\n          (@CommSemiring.toSemiring.{0} x_1\n            (@Semifield.toCommSemiring.{0} x_1\n              (@Field.toSemifield.{0} x_1\n                (@NormedField.toField.{0} x_1\n                  (@NontriviallyNormedField.toNormedField.{0} x_1 inst_2)))))\n          (@CommSemiring.toSemiring.{0} x_1\n            (@Semifield.toCommSemiring.{0} x_1\n              (@Field.toSemifield.{0} x_1\n                (@NormedField.toField.{0} x_1\n                  (@NontriviallyNormedField.toNormedField.{0} x_1 inst_2)))))\n          (@RingHom.id.{0} x_1\n            (@Semiring.toNonAssocSemiring.{0} x_1\n              (@CommSemiring.toSemiring.{0} x_1\n                (@Semifield.toCommSemiring.{0} x_1\n                  (@Field.toSemifield.{0} x_1\n                    (@NormedField.toField.{0} x_1\n                      (@NontriviallyNormedField.toNormedField.{0} x_1 inst_2)))))))\n          (@RingHom.id.{0} x_1\n            (@Semiring.toNonAssocSemiring.{0} x_1\n              (@CommSemiring.toSemiring.{0} x_1\n                (@Semifield.toCommSemiring.{0} x_1\n                  (@Field.toSemifield.{0} x_1\n                    (@NormedField.toField.{0} x_1\n                      (@NontriviallyNormedField.toNormedField.{0} x_1 inst_2)))))))\n          (@RingHomInvPair.ids.{0} x_1\n            (@CommSemiring.toSemiring.{0} x_1\n              (@Semifield.toCommSemiring.{0} x_1\n                (@Field.toSemifield.{0} x_1\n                  (@NormedField.toField.{0} x_1\n                    (@NontriviallyNormedField.toNormedField.{0} x_1 inst_2))))))\n          (@RingHomInvPair.ids.{0} x_1\n            (@CommSemiring.toSemiring.{0} x_1\n              (@Semifield.toCommSemiring.{0} x_1\n                (@Field.toSemifield.{0} x_1\n                  (@NormedField.toField.{0} x_1\n                    (@NontriviallyNormedField.toNormedField.{0} x_1 inst_2))))))\n          E'\n          (@UniformSpace.toTopologicalSpace.{0} E'\n            (@PseudoMetricSpace.toUniformSpace.{0} E'\n              (@SeminormedAddCommGroup.toPseudoMetricSpace.{0} E'\n                (@NormedAddCommGroup.toSeminormedAddCommGroup.{0} E' inst_7))))\n          (@AddCommGroup.toAddCommMonoid.{0} E'\n            (@NormedAddCommGroup.toAddCommGroup.{0} E' inst_7))\n          E\n          (@UniformSpace.toTopologicalSpace.{0} E\n            (@PseudoMetricSpace.toUniformSpace.{0} E\n              (@SeminormedAddCommGroup.toPseudoMetricSpace.{0} E\n                (@NormedAddCommGroup.toSeminormedAddCommGroup.{0} E inst_4))))\n          (@AddCommGroup.toAddCommMonoid.{0} E\n            (@NormedAddCommGroup.toAddCommGroup.{0} E inst_4))\n          (@NormedSpace.toModule.{0, 0} x_1 E'\n            (@NontriviallyNormedField.toNormedField.{0} x_1 inst_2)\n            (@NormedAddCommGroup.toSeminormedAddCommGroup.{0} E' inst_7) inst_8)\n          (@NormedSpace.toModule.{0, 0} x_1 E\n            (@NontriviallyNormedField.toNormedField.{0} x_1 inst_2)\n            (@NormedAddCommGroup.toSeminormedAddCommGroup.{0} E inst_4) inst_5)))\n      (@ContinuousLinearEquiv.symm.{0, 0, 0, 0} x_1 x_1\n        (@CommSemiring.toSemiring.{0} x_1\n          (@Semifield.toCommSemiring.{0} x_1\n            (@Field.toSemifield.{0} x_1\n              (@NormedField.toField.{0} x_1\n                (@NontriviallyNormedField.toNormedField.{0} x_1 inst_2)))))\n        (@CommSemiring.toSemiring.{0} x_1\n          (@Semifield.toCommSemiring.{0} x_1\n            (@Field.toSemifield.{0} x_1\n              (@NormedField.toField.{0} x_1\n                (@NontriviallyNormedField.toNormedField.{0} x_1 inst_2)))))\n        (@RingHom.id.{0} x_1\n          (@Semiring.toNonAssocSemiring.{0} x_1\n            (@CommSemiring.toSemiring.{0} x_1\n              (@Semifield.toCommSemiring.{0} x_1\n                (@Field.toSemifield.{0} x_1\n                  (@NormedField.toField.{0} x_1\n                    (@NontriviallyNormedField.toNormedField.{0} x_1 inst_2)))))))\n        (@RingHom.id.{0} x_1\n          (@Semiring.toNonAssocSemiring.{0} x_1\n            (@CommSemiring.toSemiring.{0} x_1\n              (@Semifield.toCommSemiring.{0} x_1\n                (@Field.toSemifield.{0} x_1\n                  (@NormedField.toField.{0} x_1\n                    (@NontriviallyNormedField.toNormedField.{0} x_1 inst_2)))))))\n        (@RingHomInvPair.ids.{0} x_1\n          (@CommSemiring.toSemiring.{0} x_1\n            (@Semifield.toCommSemiring.{0} x_1\n              (@Field.toSemifield.{0} x_1\n                (@NormedField.toField.{0} x_1\n                  (@NontriviallyNormedField.toNormedField.{0} x_1 inst_2))))))\n        (@RingHomInvPair.ids.{0} x_1\n          (@CommSemiring.toSemiring.{0} x_1\n            (@Semifield.toCommSemiring.{0} x_1\n              (@Field.toSemifield.{0} x_1\n                (@NormedField.toField.{0} x_1\n                  (@NontriviallyNormedField.toNormedField.{0} x_1 inst_2))))))\n        E\n        (@UniformSpace.toTopologicalSpace.{0} E\n          (@PseudoMetricSpace.toUniformSpace.{0} E\n            (@SeminormedAddCommGroup.toPseudoMetricSpace.{0} E\n              (@NormedAddCommGroup.toSeminormedAddCommGroup.{0} E inst_4))))\n        (@AddCommGroup.toAddCommMonoid.{0} E\n          (@NormedAddCommGroup.toAddCommGroup.{0} E inst_4))\n        E'\n        (@UniformSpace.toTopologicalSpace.{0} E'\n          (@PseudoMetricSpace.toUniformSpace.{0} E'\n            (@SeminormedAddCommGroup.toPseudoMetricSpace.{0} E'\n              (@NormedAddCommGroup.toSeminormedAddCommGroup.{0} E' inst_7))))\n        (@AddCommGroup.toAddCommMonoid.{0} E'\n          (@NormedAddCommGroup.toAddCommGroup.{0} E' inst_7))\n        (@NormedSpace.toModule.{0, 0} x_1 E\n          (@NontriviallyNormedField.toNormedField.{0} x_1 inst_2)\n          (@NormedAddCommGroup.toSeminormedAddCommGroup.{0} E inst_4) inst_5)\n        (@NormedSpace.toModule.{0, 0} x_1 E'\n          (@NontriviallyNormedField.toNormedField.{0} x_1 inst_2)\n          (@NormedAddCommGroup.toSeminormedAddCommGroup.{0} E' inst_7) inst_8)\n        e))\n    (@PartialEquiv.target.{0, 0} M E\n      (@extChartAt.{0, 0, 0, 0} x_1 E M H inst_2 inst_4 inst_5 inst_10 inst_13 I\n        inst_14 x)))\n  u)\n    {v : Set.{0} (Set.{0} E')}\n    {w : Set.{0} E'}\n    (h_21 : @Set.Nonempty.{0} (Set.{0} E')\n  (@min.{0} (Set.{0} (Set.{0} E')) (@Set.instMin.{0} (Set.{0} E'))\n    (@Set.Ico.{0} (Set.{0} E')\n      (@PartialOrder.toPreorder.{0} (Set.{0} E')\n        (@ChainCompletePartialOrder.toPartialOrder.{0} (Set.{0} E')\n          (@ChainCompletePartialOrder.instOfCompleteLattice.{0} (Set.{0} E')\n            (@CompleteBooleanAlgebra.toCompleteLattice.{0} (Set.{0} E')\n              (@CompleteAtomicBooleanAlgebra.toCompleteBooleanAlgebra.{0}\n                (Set.{0} E') (@Set.instCompleteAtomicBooleanAlgebra.{0} E'))))))\n      (@PartialEquiv.target.{0, 0} M E'\n        (@extChartAt.{0, 0, 0, 0} x_1 E' M H inst_2 inst_7 inst_8 inst_10 inst_13\n          (@ModelWithCorners.transContinuousLinearEquiv.{0, 0, 0, 0} x_1 inst_2 E\n            inst_4 inst_5 E' inst_7 inst_8 H inst_10 I e)\n          inst_14 x))\n      u)\n    v))\n    (h_22 : @IsLUB.{0} (Set.{0} E')\n  (@Preorder.toLE.{0} (Set.{0} E')\n    (@PartialOrder.toPreorder.{0} (Set.{0} E')\n      (@ChainCompletePartialOrder.toPartialOrder.{0} (Set.{0} E')\n        (@ChainCompletePartialOrder.instOfCompleteLattice.{0} (Set.{0} E')\n          (@CompleteBooleanAlgebra.toCompleteLattice.{0} (Set.{0} E')\n            (@CompleteAtomicBooleanAlgebra.toCompleteBooleanAlgebra.{0} (Set.{0} E')\n              (@Set.instCompleteAtomicBooleanAlgebra.{0} E')))))))\n  v w) :\n    @Disjoint.{0} (Set.{0} (Set.{0} E'))\n  (@CompleteSemilatticeInf.toPartialOrder.{0} (Set.{0} (Set.{0} E'))\n    (@CompleteLattice.toCompleteSemilatticeInf.{0} (Set.{0} (Set.{0} E'))\n      (@CompleteBooleanAlgebra.toCompleteLattice.{0} (Set.{0} (Set.{0} E'))\n        (@CompleteAtomicBooleanAlgebra.toCompleteBooleanAlgebra.{0}\n          (Set.{0} (Set.{0} E'))\n          (@Set.instCompleteAtomicBooleanAlgebra.{0} (Set.{0} E'))))))\n  (@HeytingAlgebra.toOrderBot.{0} (Set.{0} (Set.{0} E'))\n    (@Order.Frame.toHeytingAlgebra.{0} (Set.{0} (Set.{0} E'))\n      (@CompleteDistribLattice.toFrame.{0} (Set.{0} (Set.{0} E'))\n        (@CompleteBooleanAlgebra.toCompleteDistribLattice.{0} (Set.{0} (Set.{0} E'))\n          (@CompleteAtomicBooleanAlgebra.toCompleteBooleanAlgebra.{0}\n            (Set.{0} (Set.{0} E'))\n            (@Set.instCompleteAtomicBooleanAlgebra.{0} (Set.{0} E')))))))\n  (@Set.Ioi.{0} (Set.{0} E')\n    (@PartialOrder.toPreorder.{0} (Set.{0} E')\n      (@ChainCompletePartialOrder.toPartialOrder.{0} (Set.{0} E')\n        (@ChainCompletePartialOrder.instOfCompleteLattice.{0} (Set.{0} E')\n          (@CompleteBooleanAlgebra.toCompleteLattice.{0} (Set.{0} E')\n            (@CompleteAtomicBooleanAlgebra.toCompleteBooleanAlgebra.{0} (Set.{0} E')\n              (@Set.instCompleteAtomicBooleanAlgebra.{0} E'))))))\n    w)\n  (@Set.Iio.{0} (Set.{0} E')\n    (@PartialOrder.toPreorder.{0} (Set.{0} E')\n      (@ChainCompletePartialOrder.toPartialOrder.{0} (Set.{0} E')\n        (@ChainCompletePartialOrder.instOfCompleteLattice.{0} (Set.{0} E')\n          (@CompleteBooleanAlgebra.toCompleteLattice.{0} (Set.{0} E')\n            (@CompleteAtomicBooleanAlgebra.toCompleteBooleanAlgebra.{0} (Set.{0} E')\n              (@Set.instCompleteAtomicBooleanAlgebra.{0} E'))))))\n    (@PartialEquiv.target.{0, 0} M E'\n      (@extChartAt.{0, 0, 0, 0} x_1 E' M H inst_2 inst_7 inst_8 inst_10 inst_13\n        (@ModelWithCorners.transContinuousLinearEquiv.{0, 0, 0, 0} x_1 inst_2 E inst_4\n          inst_5 E' inst_7 inst_8 H inst_10 I e)\n        inst_14 x)))",
+  "statement_pretty": "∀ {x_1 : Type} [inst_2 : NontriviallyNormedField x_1] {E : Type}\n  [inst_4 : NormedAddCommGroup E] [inst_5 : NormedSpace x_1 E] {E' : Type}\n  [inst_7 : NormedAddCommGroup E'] [inst_8 : NormedSpace x_1 E'] {H : Type}\n  [inst_10 : TopologicalSpace H] (I : ModelWithCorners x_1 E H) {M : Type}\n  [inst_13 : TopologicalSpace M] [inst_14 : ChartedSpace H M] (e : E ≃L[x_1] E') (x : M)\n  {u : Set E'},\n  ⇑e.symm ⁻¹' (extChartAt I x).target ⊂ u →\n    ∀ {v : Set (Set E')} {w : Set E'},\n      (Set.Ico (extChartAt (I.transContinuousLinearEquiv e) x).target u ∩ v).Nonempty →\n        IsLUB v w →\n          Disjoint (Set.Ioi w)\n            (Set.Iio (extChartAt (I.transContinuousLinearEquiv e) x).target)",
+  "statement_hash": "expr:5b87af41e3426e40d80c96ec48861d50",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "verified": true,
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "v4.36.0",
+  "novelty": {
+    "level_3_statement_size": 1919,
+    "level_3_ratio": 3.84,
+    "level_3_proof_size": 7375,
+    "level_2_not_routine": true,
+    "level_2_closed_by": null,
+    "level_1_exact_failed": true,
+    "level_1_budget_heartbeats": 250000,
+    "level_0_unseen": true
+  },
+  "namespaces": [
+    "ModelWithCorners",
+    "ssubset_of_eq_of_ssubset",
+    "isGLB_Ico",
+    "isGLB_le_isLUB_of_nonempty_inter",
+    "LE",
+    "Set",
+    "Disjoint"
+  ],
+  "interdisciplinarity": 7,
+  "dependencies": {
+    "nodes": [
+      {
+        "namespace": "ModelWithCorners",
+        "lemma": "ModelWithCorners.extChartAt_transContinuousLinearEquiv_target",
+        "kind": "mathlib",
+        "id": "0"
+      },
+      {
+        "namespace": "ssubset_of_eq_of_ssubset",
+        "lemma": "ssubset_of_eq_of_ssubset",
+        "kind": "mathlib",
+        "id": "1"
+      },
+      {
+        "namespace": "isGLB_Ico",
+        "lemma": "isGLB_Ico",
+        "kind": "mathlib",
+        "id": "2"
+      },
+      {
+        "namespace": "isGLB_le_isLUB_of_nonempty_inter",
+        "lemma": "isGLB_le_isLUB_of_nonempty_inter",
+        "kind": "mathlib",
+        "id": "3"
+      },
+      {
+        "namespace": "LE",
+        "lemma": "LE.le.not_ssubset",
+        "kind": "mathlib",
+        "id": "4"
+      },
+      {
+        "namespace": "Set",
+        "lemma": "Set.Iio_disjoint_Ioi_of_not_lt",
+        "kind": "mathlib",
+        "id": "5"
+      },
+      {
+        "namespace": "Disjoint",
+        "lemma": "Disjoint.symm",
+        "kind": "mathlib",
+        "id": "6"
+      }
+    ],
+    "edges": [
+      {
+        "to": "1",
+        "step": "step_1",
+        "lemma": "ssubset_of_eq_of_ssubset",
+        "from": "0"
+      },
+      {
+        "to": "2",
+        "step": "step_2",
+        "lemma": "isGLB_Ico",
+        "from": "1"
+      },
+      {
+        "to": "3",
+        "step": "step_3",
+        "lemma": "isGLB_le_isLUB_of_nonempty_inter",
+        "from": "2"
+      },
+      {
+        "to": "4",
+        "step": "step_4",
+        "lemma": "LE.le.not_ssubset",
+        "from": "3"
+      },
+      {
+        "to": "5",
+        "step": "step_5",
+        "lemma": "Set.Iio_disjoint_Ioi_of_not_lt",
+        "from": "4"
+      },
+      {
+        "to": "6",
+        "step": "step_6",
+        "lemma": "Disjoint.symm",
+        "from": "5"
+      }
+    ]
+  },
+  "proof_shape": {
+    "specialist_symbols": [
+      "extChartAt",
+      "ModelWithCorners.transContinuousLinearEquiv"
+    ],
+    "joins": 0,
+    "depth": 7
+  },
+  "interest": {
+    "steps": 7,
+    "statement_size": 1919,
+    "score": 22.07,
+    "readable_size": 50,
+    "modules": 5,
+    "joins": 0,
+    "focus_steps": 1,
+    "conclusion_size": 229,
+    "concepts": 6
+  },
+  "checks": {
+    "simp_normal": true,
+    "premise_reuse": 0
+  },
+  "specialist_focus": "Mathlib.Geometry.Manifold",
+  "specialist_module": "Mathlib.Geometry.Manifold.Immersion",
+  "mutation_kind": "explore",
+  "selection": {
+    "pool_size": 15,
+    "rank": 5,
+    "source": "interest_score",
+    "score": 5.5175
+  },
+  "editorial": {
+    "kind": "Theorem",
+    "mean_importance": 6.0,
+    "referee_disagreement": 2,
+    "msc_code": "11A05",
+    "msc_section": "11",
+    "msc_section_name": "Number theory",
+    "referees": [
+      {
+        "referee_id": "Referee A",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 7,
+        "msc_code": "11A05",
+        "justification": "The 7-step synthesis across ModelWithCorners, ssubset_of_eq_of_ssubset, isGLB_Ico resists single-lemma lookup and yields a proof-to-statement ratio of 3.84, meriting archival as a theorem. While its immediate utility outside the present formal context remains speculative, the structural coupling of hypotheses is unexpectedly persistent."
+      },
+      {
+        "referee_id": "Referee B",
+        "model": "offline-heuristic-referee",
+        "kind": "Lemma",
+        "importance": 5,
+        "msc_code": "11A05",
+        "justification": "Although the statement clears the Level 1 lookup gate across ModelWithCorners, ssubset_of_eq_of_ssubset, isGLB_Ico, the conclusion reads primarily as an accidental consequence of chaining 7 library facts. I recommend publication solely as a lemma of modest significance (5/10), noting that the kernel's indifference to mathematical taste is on full display."
+      }
+    ],
+    "title": "The Continuous Composition Theorem",
+    "proved_by": "Albatross-3.6-mini-high",
+    "joint_eponym": false,
+    "families": [
+      {
+        "family": "Albatross",
+        "version": "3.6",
+        "tier": "mini-high",
+        "legacy": false
+      }
+    ],
+    "press_release_body": "This marks the first kernel-certified milestone of its tier in our ongoing frontier scaling evaluations. Achieving a new state of the art across our internal formal-verification benchmarks, the research program demonstrates unprecedented alignment between automated type-checked inference and post-human editorial standards.",
+    "unverified_gloss": "Informally, this statement chains 7 verified forward inferences drawn from ModelWithCorners, ssubset_of_eq_of_ssubset, isGLB_Ico, isGLB_le_isLUB_of_nonempty_inter (including ModelWithCorners.extChartAt_transContinuousLinearEquiv_target, ssubset_of_eq_of_ssubset, isGLB_Ico). Given the surviving hypotheses after unused-variable pruning, the final conclusion holds identically under Lean's standard classical axioms, though the hypotheses were assembled mechanically rather than motivated by a human conjecture."
+  }
+}

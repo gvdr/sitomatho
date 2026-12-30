@@ -1,0 +1,188 @@
+{
+  "id": "AKCM-2026-0168",
+  "issue": null,
+  "generated_at": "2026-12-30T10:31:57Z",
+  "generator": "A",
+  "seed": 1798722542,
+  "steps_requested": 15,
+  "steps_taken": 6,
+  "interdisciplinary_bias": 2.4,
+  "theorem_name": "akcm_2026_0168",
+  "statement_lean": "theorem akcm_2026_0168\n    {α : Type}\n    {m : MeasurableSpace.{0} α}\n    {μ : @MeasureTheory.Measure.{0} α m}\n    {ν : @MeasureTheory.Measure.{0} α m}\n    [inst_5 : @MeasureTheory.IsFiniteMeasure.{0} α m μ]\n    [inst_6 : @MeasureTheory.IsFiniteMeasure.{0} α m ν]\n    (h : @Eq.{1} (@MeasureTheory.Measure.{0} α m) μ ν)\n    (h_8 : @IsUnit.{0} (Set.{0} α → Real)\n  (@Pi.monoid.{0, 0} (Set.{0} α) (fun a ↦ Real) fun i ↦ Real.instMonoid)\n  (@MeasureTheory.VectorMeasure.measureOf'.{0, 0} α m Real Real.instAddCommMonoid\n    (@UniformSpace.toTopologicalSpace.{0} Real\n      (@PseudoMetricSpace.toUniformSpace.{0} Real Real.pseudoMetricSpace))\n    (@MeasureTheory.Measure.toSignedMeasure.{0} α m μ inst_5))) :\n    ∃ u v,\n  And\n    (@Membership.mem.{0, 0} (Set.{0} (Set.{0} α → Real)) (Filter.{0} (Set.{0} α → Real))\n      (@Filter.instMembership.{0} (Set.{0} α → Real))\n      (@nhds.{0} (Set.{0} α → Real)\n        (@Pi.topologicalSpace.{0, 0} (Set.{0} α) (fun a ↦ Real) fun i ↦\n          @UniformSpace.toTopologicalSpace.{0} Real\n            (@PseudoMetricSpace.toUniformSpace.{0} Real Real.pseudoMetricSpace))\n        (@MeasureTheory.VectorMeasure.measureOf'.{0, 0} α m Real Real.instAddCommMonoid\n          (@UniformSpace.toTopologicalSpace.{0} Real\n            (@PseudoMetricSpace.toUniformSpace.{0} Real Real.pseudoMetricSpace))\n          (@MeasureTheory.Measure.toSignedMeasure.{0} α m ν inst_6)))\n      u)\n    (And\n      (@Membership.mem.{0, 0} (Set.{0} (Set.{0} α → Real))\n        (Filter.{0} (Set.{0} α → Real)) (@Filter.instMembership.{0} (Set.{0} α → Real))\n        (@nhds.{0} (Set.{0} α → Real)\n          (@Pi.topologicalSpace.{0, 0} (Set.{0} α) (fun a ↦ Real) fun i ↦\n            @UniformSpace.toTopologicalSpace.{0} Real\n              (@PseudoMetricSpace.toUniformSpace.{0} Real Real.pseudoMetricSpace))\n          (@OfNat.ofNat.{0} (Set.{0} α → Real) (nat_lit 0)\n            (@Zero.toOfNat0.{0} (Set.{0} α → Real)\n              (@MulZeroClass.toZero.{0} (Set.{0} α → Real)\n                (@MulZeroOneClass.toMulZeroClass.{0} (Set.{0} α → Real)\n                  (@MonoidWithZero.toMulZeroOneClass.{0} (Set.{0} α → Real)\n                    (@Pi.monoidWithZero.{0, 0} (Set.{0} α) (fun a ↦ Real) fun i ↦\n                      Real.instMonoidWithZero)))))))\n        v)\n      (@Disjoint.{0} (Set.{0} (Set.{0} α → Real))\n        (@ConditionallyCompletePartialOrderSup.toPartialOrder.{0}\n          (Set.{0} (Set.{0} α → Real))\n          (@ConditionallyCompletePartialOrder.toConditionallyCompletePartialOrderSup.{0}\n            (Set.{0} (Set.{0} α → Real))\n            (@ConditionallyCompleteLattice.toConditionallyCompletePartialOrder.{0}\n              (Set.{0} (Set.{0} α → Real))\n              (@CompleteLattice.toConditionallyCompleteLattice.{0}\n                (Set.{0} (Set.{0} α → Real))\n                (@CompleteBooleanAlgebra.toCompleteLattice.{0}\n                  (Set.{0} (Set.{0} α → Real))\n                  (@CompleteAtomicBooleanAlgebra.toCompleteBooleanAlgebra.{0}\n                    (Set.{0} (Set.{0} α → Real))\n                    (@Set.instCompleteAtomicBooleanAlgebra.{0} (Set.{0} α → Real))))))))\n        (@HeytingAlgebra.toOrderBot.{0} (Set.{0} (Set.{0} α → Real))\n          (@Order.Frame.toHeytingAlgebra.{0} (Set.{0} (Set.{0} α → Real))\n            (@CompleteDistribLattice.toFrame.{0} (Set.{0} (Set.{0} α → Real))\n              (@CompleteBooleanAlgebra.toCompleteDistribLattice.{0}\n                (Set.{0} (Set.{0} α → Real))\n                (@CompleteAtomicBooleanAlgebra.toCompleteBooleanAlgebra.{0}\n                  (Set.{0} (Set.{0} α → Real))\n                  (@Set.instCompleteAtomicBooleanAlgebra.{0} (Set.{0} α → Real)))))))\n        u v))",
+  "statement_pretty": "∀ {α : Type} {m : MeasurableSpace α} {μ ν : MeasureTheory.Measure α}\n  [inst_5 : MeasureTheory.IsFiniteMeasure μ] [inst_6 : MeasureTheory.IsFiniteMeasure ν],\n  μ = ν →\n    IsUnit μ.toSignedMeasure.measureOf' →\n      ∃ u v, u ∈ nhds ν.toSignedMeasure.measureOf' ∧ v ∈ nhds 0 ∧ Disjoint u v",
+  "statement_hash": "expr:afcab2fed1c7ba7614795777fc295b26",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "verified": true,
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "v4.36.0",
+  "novelty": {
+    "level_3_statement_size": 495,
+    "level_3_ratio": 24.87,
+    "level_3_proof_size": 12309,
+    "level_2_not_routine": true,
+    "level_2_closed_by": null,
+    "level_1_exact_failed": true,
+    "level_1_budget_heartbeats": 250000,
+    "level_0_unseen": true
+  },
+  "namespaces": [
+    "MeasureTheory",
+    "Associated",
+    "IsUnit",
+    "t2_separation_nhds"
+  ],
+  "interdisciplinarity": 4,
+  "dependencies": {
+    "nodes": [
+      {
+        "namespace": "MeasureTheory",
+        "lemma": "MeasureTheory.Measure.toSignedMeasure_congr",
+        "kind": "mathlib",
+        "id": "0"
+      },
+      {
+        "namespace": "MeasureTheory",
+        "lemma": "MeasureTheory.VectorMeasure.mk.inj",
+        "kind": "mathlib",
+        "id": "6"
+      },
+      {
+        "namespace": "Associated",
+        "lemma": "Associated.of_eq",
+        "kind": "mathlib",
+        "id": "11"
+      },
+      {
+        "namespace": "Associated",
+        "lemma": "Associated.isUnit",
+        "kind": "mathlib",
+        "id": "12"
+      },
+      {
+        "namespace": "IsUnit",
+        "lemma": "IsUnit.ne_zero",
+        "kind": "mathlib",
+        "id": "13"
+      },
+      {
+        "namespace": "t2_separation_nhds",
+        "lemma": "t2_separation_nhds",
+        "kind": "mathlib",
+        "id": "14"
+      }
+    ],
+    "edges": [
+      {
+        "to": "6",
+        "step": "step_6",
+        "lemma": "MeasureTheory.VectorMeasure.mk.inj",
+        "from": "0"
+      },
+      {
+        "to": "11",
+        "step": "step_11",
+        "lemma": "Associated.of_eq",
+        "from": "6"
+      },
+      {
+        "to": "12",
+        "step": "step_12",
+        "lemma": "Associated.isUnit",
+        "from": "11"
+      },
+      {
+        "to": "13",
+        "step": "step_13",
+        "lemma": "IsUnit.ne_zero",
+        "from": "12"
+      },
+      {
+        "to": "14",
+        "step": "step_14",
+        "lemma": "t2_separation_nhds",
+        "from": "13"
+      }
+    ]
+  },
+  "proof_shape": {
+    "specialist_symbols": [
+      "MeasureTheory.VectorMeasure.measureOf'",
+      "MeasureTheory.Measure.toSignedMeasure"
+    ],
+    "joins": 0,
+    "depth": 6
+  },
+  "interest": {
+    "steps": 6,
+    "statement_size": 495,
+    "score": 21.93,
+    "readable_size": 29,
+    "modules": 5,
+    "joins": 0,
+    "focus_steps": 2,
+    "conclusion_size": 393,
+    "concepts": 5
+  },
+  "checks": {
+    "simp_normal": true,
+    "premise_reuse": 0
+  },
+  "specialist_focus": "Mathlib.MeasureTheory.VectorMeasure",
+  "specialist_module": "Mathlib.MeasureTheory.VectorMeasure.Decomposition.Jordan",
+  "mutation_kind": "explore",
+  "selection": {
+    "pool_size": 15,
+    "rank": 6,
+    "source": "interest_score",
+    "score": 5.4825
+  },
+  "editorial": {
+    "kind": "Theorem",
+    "mean_importance": 8.5,
+    "referee_disagreement": 1,
+    "msc_code": "28A05",
+    "msc_section": "28",
+    "msc_section_name": "Measure and integration",
+    "referees": [
+      {
+        "referee_id": "Referee A",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 8,
+        "msc_code": "28A05",
+        "justification": "The 6-step synthesis across MeasureTheory, Associated, IsUnit resists single-lemma lookup and yields a proof-to-statement ratio of 24.87, meriting archival as a theorem. While its immediate utility outside the present formal context remains speculative, the structural coupling of hypotheses is unexpectedly persistent."
+      },
+      {
+        "referee_id": "Referee B",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 9,
+        "msc_code": "28A05",
+        "justification": "Although the statement clears the Level 1 lookup gate across MeasureTheory, Associated, IsUnit, the conclusion reads primarily as an accidental consequence of chaining 6 library facts. I recommend publication solely as a theorem of modest significance (9/10), noting that the kernel's indifference to mathematical taste is on full display."
+      }
+    ],
+    "title": "The MeasureTheory T2 Separation Nhds Theorem",
+    "proved_by": "Kakapo-2.5-Turbo & Albatross-3.6-Turbo",
+    "joint_eponym": true,
+    "families": [
+      {
+        "family": "Kakapo",
+        "version": "2.5",
+        "tier": "Turbo",
+        "legacy": false
+      },
+      {
+        "family": "Albatross",
+        "version": "3.6",
+        "tier": "Turbo",
+        "legacy": false
+      }
+    ],
+    "press_release_body": "This marks the first kernel-certified milestone of its tier in our ongoing frontier scaling evaluations. Achieving a new state of the art across our internal formal-verification benchmarks, the research program demonstrates unprecedented alignment between automated type-checked inference and post-human editorial standards.",
+    "unverified_gloss": "Informally, this statement chains 6 verified forward inferences drawn from MeasureTheory, Associated, IsUnit, t2_separation_nhds (including MeasureTheory.Measure.toSignedMeasure_congr, MeasureTheory.VectorMeasure.mk.inj, Associated.of_eq). Given the surviving hypotheses after unused-variable pruning, the final conclusion holds identically under Lean's standard classical axioms, though the hypotheses were assembled mechanically rather than motivated by a human conjecture."
+  }
+}

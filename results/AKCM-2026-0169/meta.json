@@ -1,0 +1,192 @@
+{
+  "id": "AKCM-2026-0169",
+  "issue": null,
+  "generated_at": "2026-12-30T10:31:59Z",
+  "generator": "A",
+  "seed": 1798638926,
+  "steps_requested": 13,
+  "steps_taken": 6,
+  "interdisciplinary_bias": 2.5,
+  "theorem_name": "akcm_2026_0169",
+  "statement_lean": "theorem akcm_2026_0169\n    {x_1 : Type}\n    [inst_2 : NontriviallyNormedField.{0} x_1]\n    {E : Type}\n    [inst_4 : NormedAddCommGroup.{0} E]\n    [inst_5 : @NormedSpace.{0, 0} x_1 E (@NontriviallyNormedField.toNormedField.{0} x_1 inst_2)\n  (@NormedAddCommGroup.toSeminormedAddCommGroup.{0} E inst_4)]\n    {H : Type}\n    [inst_7 : TopologicalSpace.{0} H]\n    (I : @ModelWithCorners.{0, 0, 0} x_1 inst_2 E inst_4 inst_5 H inst_7)\n    {s : Set.{0} H}\n    (h_10 : @IsConnected.{0} H inst_7 s) :\n    @IsPreconnected.{0} (Prod.{0, 0} E E)\n  (@instTopologicalSpaceProd.{0, 0} E E\n    (@UniformSpace.toTopologicalSpace.{0} E\n      (@PseudoMetricSpace.toUniformSpace.{0} E\n        (@SeminormedAddCommGroup.toPseudoMetricSpace.{0} E\n          (@NormedAddCommGroup.toSeminormedAddCommGroup.{0} E inst_4))))\n    (@UniformSpace.toTopologicalSpace.{0} E\n      (@PseudoMetricSpace.toUniformSpace.{0} E\n        (@SeminormedAddCommGroup.toPseudoMetricSpace.{0} E\n          (@NormedAddCommGroup.toSeminormedAddCommGroup.{0} E inst_4)))))\n  (@Set.image.{0, 0} H (Prod.{0, 0} E E)\n    (fun x ↦\n      @Prod.mk.{0, 0} E E\n        (@Neg.neg.{0} (H → E)\n          (@Pi.instNeg.{0, 0} H (fun a ↦ E) fun i ↦\n            @NegZeroClass.toNeg.{0} E\n              (@SubNegZeroMonoid.toNegZeroClass.{0} E\n                (@SubtractionMonoid.toSubNegZeroMonoid.{0} E\n                  (@SubtractionCommMonoid.toSubtractionMonoid.{0} E\n                    (@AddCommGroup.toDivisionAddCommMonoid.{0} E\n                      (@NormedAddCommGroup.toAddCommGroup.{0} E inst_4))))))\n          (@ModelWithCorners.toFun'.{0, 0, 0} x_1 inst_2 E inst_4 inst_5 H inst_7 I) x)\n        (@ModelWithCorners.toFun'.{0, 0, 0} x_1 inst_2 E inst_4 inst_5 H inst_7 I x))\n    s)",
+  "statement_pretty": "∀ {x_1 : Type} [inst_2 : NontriviallyNormedField x_1] {E : Type}\n  [inst_4 : NormedAddCommGroup E] [inst_5 : NormedSpace x_1 E] {H : Type}\n  [inst_7 : TopologicalSpace H] (I : ModelWithCorners x_1 E H) {s : Set H},\n  IsConnected s → IsPreconnected ((fun x ↦ ((-↑I) x, ↑I x)) '' s)",
+  "statement_hash": "expr:a97bf4813ac06a5df679ad74afac32cd",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "verified": true,
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "v4.36.0",
+  "novelty": {
+    "level_3_statement_size": 215,
+    "level_3_ratio": 19.72,
+    "level_3_proof_size": 4239,
+    "level_2_not_routine": true,
+    "level_2_closed_by": null,
+    "level_1_exact_failed": true,
+    "level_1_budget_heartbeats": 250000,
+    "level_0_unseen": true
+  },
+  "namespaces": [
+    "ModelWithCorners",
+    "MDifferentiableOn",
+    "IsConnected"
+  ],
+  "interdisciplinarity": 3,
+  "dependencies": {
+    "nodes": [
+      {
+        "namespace": "ModelWithCorners",
+        "lemma": "ModelWithCorners.mdifferentiableOn",
+        "kind": "mathlib",
+        "id": "0"
+      },
+      {
+        "namespace": "MDifferentiableOn",
+        "lemma": "MDifferentiableOn.neg",
+        "kind": "mathlib",
+        "id": "1"
+      },
+      {
+        "namespace": "MDifferentiableOn",
+        "lemma": "MDifferentiableOn.prodMk_space",
+        "kind": "mathlib",
+        "id": "2"
+      },
+      {
+        "namespace": "MDifferentiableOn",
+        "lemma": "MDifferentiableOn.continuousOn",
+        "kind": "mathlib",
+        "id": "3"
+      },
+      {
+        "namespace": "IsConnected",
+        "lemma": "IsConnected.image",
+        "kind": "mathlib",
+        "id": "8"
+      },
+      {
+        "namespace": "IsConnected",
+        "lemma": "IsConnected.isPreconnected",
+        "kind": "mathlib",
+        "id": "9"
+      }
+    ],
+    "edges": [
+      {
+        "to": "1",
+        "step": "step_1",
+        "lemma": "MDifferentiableOn.neg",
+        "from": "0"
+      },
+      {
+        "to": "2",
+        "step": "step_2",
+        "lemma": "MDifferentiableOn.prodMk_space",
+        "from": "1"
+      },
+      {
+        "to": "2",
+        "step": "step_2",
+        "lemma": "MDifferentiableOn.prodMk_space",
+        "from": "0"
+      },
+      {
+        "to": "3",
+        "step": "step_3",
+        "lemma": "MDifferentiableOn.continuousOn",
+        "from": "2"
+      },
+      {
+        "to": "8",
+        "step": "step_8",
+        "lemma": "IsConnected.image",
+        "from": "3"
+      },
+      {
+        "to": "9",
+        "step": "step_9",
+        "lemma": "IsConnected.isPreconnected",
+        "from": "8"
+      }
+    ]
+  },
+  "proof_shape": {
+    "specialist_symbols": [
+      "ModelWithCorners.toFun'"
+    ],
+    "joins": 0,
+    "depth": 6
+  },
+  "interest": {
+    "steps": 6,
+    "statement_size": 215,
+    "score": 20.67,
+    "readable_size": 20,
+    "modules": 4,
+    "joins": 0,
+    "focus_steps": 4,
+    "conclusion_size": 151,
+    "concepts": 4
+  },
+  "checks": {
+    "simp_normal": true,
+    "premise_reuse": 0
+  },
+  "specialist_focus": "Mathlib.Geometry.Manifold",
+  "specialist_module": "Mathlib.Geometry.Manifold.Immersion",
+  "mutation_kind": "explore",
+  "selection": {
+    "pool_size": 15,
+    "rank": 8,
+    "source": "interest_score",
+    "score": 5.1675
+  },
+  "editorial": {
+    "kind": "Theorem",
+    "mean_importance": 9.5,
+    "referee_disagreement": 1,
+    "msc_code": "03B05",
+    "msc_section": "03",
+    "msc_section_name": "Mathematical logic and foundations",
+    "referees": [
+      {
+        "referee_id": "Referee A",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 10,
+        "msc_code": "03B05",
+        "justification": "The 6-step synthesis across ModelWithCorners, MDifferentiableOn, IsConnected resists single-lemma lookup and yields a proof-to-statement ratio of 19.72, meriting archival as a theorem. While its immediate utility outside the present formal context remains speculative, the structural coupling of hypotheses is unexpectedly persistent."
+      },
+      {
+        "referee_id": "Referee B",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 9,
+        "msc_code": "03B05",
+        "justification": "Although the statement clears the Level 1 lookup gate across ModelWithCorners, MDifferentiableOn, IsConnected, the conclusion reads primarily as an accidental consequence of chaining 6 library facts. I recommend publication solely as a theorem of modest significance (9/10), noting that the kernel's indifference to mathematical taste is on full display."
+      }
+    ],
+    "title": "The Continuous Composition Theorem",
+    "proved_by": "Nacre-4.4-70B-Base & Orogen-5.7-Reasoning",
+    "joint_eponym": true,
+    "families": [
+      {
+        "family": "Nacre",
+        "version": "4.4",
+        "tier": "70B-Base",
+        "legacy": false
+      },
+      {
+        "family": "Orogen",
+        "version": "5.7",
+        "tier": "Reasoning",
+        "legacy": false
+      }
+    ],
+    "press_release_body": "This marks the first kernel-certified milestone of its tier in our ongoing frontier scaling evaluations. Achieving a new state of the art across our internal formal-verification benchmarks, the research program demonstrates unprecedented alignment between automated type-checked inference and post-human editorial standards.",
+    "unverified_gloss": "Informally, this statement chains 6 verified forward inferences drawn from ModelWithCorners, MDifferentiableOn, IsConnected (including ModelWithCorners.mdifferentiableOn, MDifferentiableOn.neg, MDifferentiableOn.prodMk_space). Given the surviving hypotheses after unused-variable pruning, the final conclusion holds identically under Lean's standard classical axioms, though the hypotheses were assembled mechanically rather than motivated by a human conjecture."
+  }
+}
