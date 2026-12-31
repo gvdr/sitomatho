@@ -1,0 +1,190 @@
+{
+  "id": "AKCM-2026-0173",
+  "issue": null,
+  "generated_at": "2026-12-31T10:29:50Z",
+  "generator": "A",
+  "seed": 1798716585,
+  "steps_requested": 10,
+  "steps_taken": 6,
+  "interdisciplinary_bias": 3.5,
+  "theorem_name": "akcm_2026_0173",
+  "statement_lean": "theorem akcm_2026_0173\n    {x_1 : Type}\n    [inst_2 : NontriviallyNormedField.{0} x_1]\n    {E : Type}\n    [inst_4 : NormedAddCommGroup.{0} E]\n    [inst_5 : @NormedSpace.{0, 0} x_1 E (@NontriviallyNormedField.toNormedField.{0} x_1 inst_2)\n  (@NormedAddCommGroup.toSeminormedAddCommGroup.{0} E inst_4)]\n    {F : Type}\n    [inst_7 : NormedAddCommGroup.{0} F]\n    [inst_8 : @NormedSpace.{0, 0} x_1 F (@NontriviallyNormedField.toNormedField.{0} x_1 inst_2)\n  (@NormedAddCommGroup.toSeminormedAddCommGroup.{0} F inst_7)]\n    {x_9 : Type}\n    [inst_10 : TopologicalSpace.{0} x_9]\n    {x_11 : Type}\n    [inst_12 : TopologicalSpace.{0} x_11]\n    {I : @ModelWithCorners.{0, 0, 0} x_1 inst_2 E inst_4 inst_5 x_9 inst_10}\n    {J : @ModelWithCorners.{0, 0, 0} x_1 inst_2 F inst_7 inst_8 x_11 inst_12}\n    {M : Type}\n    [inst_16 : TopologicalSpace.{0} M]\n    [inst_17 : @ChartedSpace.{0, 0} x_9 inst_10 M inst_16]\n    {N : Type}\n    [inst_19 : TopologicalSpace.{0} N]\n    [inst_20 : @ChartedSpace.{0, 0} x_11 inst_12 N inst_19]\n    {n : WithTop.{0} ENat}\n    {f : M → N}\n    {x : M}\n    (hf : @IsLocalDiffeomorphAt.{0, 0, 0, 0, 0, 0, 0} x_1 inst_2 E inst_4 inst_5 F inst_7\n  inst_8 x_9 inst_10 x_11 inst_12 I J M inst_16 inst_17 N inst_19 inst_20 n f x)\n    {u : Filter.{0} N}\n    (h_26 : @ClusterPt.{0} N inst_19 (f x) u) :\n    @Filter.NeBot.{0} N\n  (@Filter.map.{0, 0} M N f\n    (@min.{0} (Filter.{0} M) (@Filter.instInf.{0} M)\n      (@nhds.{0} M inst_16\n        (@PartialEquiv.toFun.{0, 0} N M\n          (@PartialDiffeomorph.toPartialEquiv.{0, 0, 0, 0, 0, 0, 0} x_1 inst_2 F inst_7\n            inst_8 E inst_4 inst_5 x_11 inst_12 x_9 inst_10 J I N inst_19 inst_20 M\n            inst_16 inst_17 n\n            (@IsLocalDiffeomorphAt.localInverse.{0, 0, 0, 0, 0, 0, 0} x_1 inst_2 E\n              inst_4 inst_5 F inst_7 inst_8 x_9 inst_10 x_11 inst_12 I J M inst_16\n              inst_17 N inst_19 inst_20 n f x hf))\n          (f x)))\n      (@Filter.map.{0, 0} N M\n        (@PartialEquiv.toFun.{0, 0} N M\n          (@PartialDiffeomorph.toPartialEquiv.{0, 0, 0, 0, 0, 0, 0} x_1 inst_2 F inst_7\n            inst_8 E inst_4 inst_5 x_11 inst_12 x_9 inst_10 J I N inst_19 inst_20 M\n            inst_16 inst_17 n\n            (@IsLocalDiffeomorphAt.localInverse.{0, 0, 0, 0, 0, 0, 0} x_1 inst_2 E\n              inst_4 inst_5 F inst_7 inst_8 x_9 inst_10 x_11 inst_12 I J M inst_16\n              inst_17 N inst_19 inst_20 n f x hf)))\n        u)))",
+  "statement_pretty": "∀ {x_1 : Type} [inst_2 : NontriviallyNormedField x_1] {E : Type}\n  [inst_4 : NormedAddCommGroup E] [inst_5 : NormedSpace x_1 E] {F : Type}\n  [inst_7 : NormedAddCommGroup F] [inst_8 : NormedSpace x_1 F] {x_9 : Type}\n  [inst_10 : TopologicalSpace x_9] {x_11 : Type} [inst_12 : TopologicalSpace x_11]\n  {I : ModelWithCorners x_1 E x_9} {J : ModelWithCorners x_1 F x_11} {M : Type}\n  [inst_16 : TopologicalSpace M] [inst_17 : ChartedSpace x_9 M] {N : Type}\n  [inst_19 : TopologicalSpace N] [inst_20 : ChartedSpace x_11 N] {n : WithTop ℕ∞}\n  {f : M → N} {x : M} (hf : IsLocalDiffeomorphAt I J n f x) {u : Filter N},\n  ClusterPt (f x) u →\n    (Filter.map f\n        (nhds (↑hf.localInverse.toPartialEquiv (f x)) ⊓\n          Filter.map (↑hf.localInverse.toPartialEquiv) u)).NeBot",
+  "statement_hash": "expr:ece16e286946caa1c150589c4315d611",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "verified": true,
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "v4.36.0",
+  "novelty": {
+    "level_3_statement_size": 443,
+    "level_3_ratio": 9.77,
+    "level_3_proof_size": 4327,
+    "level_2_not_routine": true,
+    "level_2_closed_by": null,
+    "level_1_exact_failed": true,
+    "level_1_budget_heartbeats": 250000,
+    "level_0_unseen": true
+  },
+  "namespaces": [
+    "IsLocalDiffeomorphAt",
+    "ContMDiffAt",
+    "ContinuousAt",
+    "MapClusterPt",
+    "ClusterPt",
+    "Filter"
+  ],
+  "interdisciplinarity": 6,
+  "dependencies": {
+    "nodes": [
+      {
+        "namespace": "IsLocalDiffeomorphAt",
+        "lemma": "IsLocalDiffeomorphAt.contMDiffAt_localInverse",
+        "kind": "mathlib",
+        "id": "0"
+      },
+      {
+        "namespace": "ContMDiffAt",
+        "lemma": "ContMDiffAt.continuousAt",
+        "kind": "mathlib",
+        "id": "1"
+      },
+      {
+        "namespace": "ContinuousAt",
+        "lemma": "ContinuousAt.mapClusterPt",
+        "kind": "mathlib",
+        "id": "2"
+      },
+      {
+        "namespace": "MapClusterPt",
+        "lemma": "MapClusterPt.clusterPt",
+        "kind": "mathlib",
+        "id": "5"
+      },
+      {
+        "namespace": "ClusterPt",
+        "lemma": "ClusterPt.neBot",
+        "kind": "mathlib",
+        "id": "7"
+      },
+      {
+        "namespace": "Filter",
+        "lemma": "Filter.NeBot.map",
+        "kind": "mathlib",
+        "id": "9"
+      }
+    ],
+    "edges": [
+      {
+        "to": "1",
+        "step": "step_1",
+        "lemma": "ContMDiffAt.continuousAt",
+        "from": "0"
+      },
+      {
+        "to": "2",
+        "step": "step_2",
+        "lemma": "ContinuousAt.mapClusterPt",
+        "from": "1"
+      },
+      {
+        "to": "5",
+        "step": "step_5",
+        "lemma": "MapClusterPt.clusterPt",
+        "from": "2"
+      },
+      {
+        "to": "7",
+        "step": "step_7",
+        "lemma": "ClusterPt.neBot",
+        "from": "5"
+      },
+      {
+        "to": "9",
+        "step": "step_9",
+        "lemma": "Filter.NeBot.map",
+        "from": "7"
+      }
+    ]
+  },
+  "proof_shape": {
+    "specialist_symbols": [
+      "IsLocalDiffeomorphAt.localInverse",
+      "PartialDiffeomorph.toPartialEquiv"
+    ],
+    "joins": 0,
+    "depth": 6
+  },
+  "interest": {
+    "steps": 6,
+    "statement_size": 443,
+    "score": 21.43,
+    "readable_size": 29,
+    "modules": 4,
+    "joins": 0,
+    "focus_steps": 2,
+    "conclusion_size": 239,
+    "concepts": 5
+  },
+  "checks": {
+    "simp_normal": true,
+    "premise_reuse": 0
+  },
+  "specialist_focus": "Mathlib.Geometry.Manifold",
+  "specialist_module": "Mathlib.Geometry.Manifold.Riemannian.PathELength",
+  "mutation_kind": "drift",
+  "selection": {
+    "pool_size": 10,
+    "rank": 4,
+    "source": "interest_score",
+    "score": 5.3575
+  },
+  "editorial": {
+    "kind": "Theorem",
+    "mean_importance": 9.5,
+    "referee_disagreement": 1,
+    "msc_code": "54C05",
+    "msc_section": "54",
+    "msc_section_name": "General topology",
+    "referees": [
+      {
+        "referee_id": "Referee A",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 10,
+        "msc_code": "54C05",
+        "justification": "The 6-step synthesis across IsLocalDiffeomorphAt, ContMDiffAt, ContinuousAt resists single-lemma lookup and yields a proof-to-statement ratio of 9.77, meriting archival as a theorem. While its immediate utility outside the present formal context remains speculative, the structural coupling of hypotheses is unexpectedly persistent."
+      },
+      {
+        "referee_id": "Referee B",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 9,
+        "msc_code": "54C05",
+        "justification": "Although the statement clears the Level 1 lookup gate across IsLocalDiffeomorphAt, ContMDiffAt, ContinuousAt, the conclusion reads primarily as an accidental consequence of chaining 6 library facts. I recommend publication solely as a theorem of modest significance (9/10), noting that the kernel's indifference to mathematical taste is on full display."
+      }
+    ],
+    "title": "The Continuous Composition Theorem",
+    "proved_by": "Tephra-1.6-Ultra & Takahe-4.5-Lite",
+    "joint_eponym": true,
+    "families": [
+      {
+        "family": "Tephra",
+        "version": "1.6",
+        "tier": "Ultra",
+        "legacy": false
+      },
+      {
+        "family": "Takahe",
+        "version": "4.5",
+        "tier": "Lite",
+        "legacy": false
+      }
+    ],
+    "press_release_body": "This marks the first kernel-certified milestone of its tier in our ongoing frontier scaling evaluations. Achieving a new state of the art across our internal formal-verification benchmarks, the research program demonstrates unprecedented alignment between automated type-checked inference and post-human editorial standards.",
+    "unverified_gloss": "Informally, this statement chains 6 verified forward inferences drawn from IsLocalDiffeomorphAt, ContMDiffAt, ContinuousAt, MapClusterPt (including IsLocalDiffeomorphAt.contMDiffAt_localInverse, ContMDiffAt.continuousAt, ContinuousAt.mapClusterPt). Given the surviving hypotheses after unused-variable pruning, the final conclusion holds identically under Lean's standard classical axioms, though the hypotheses were assembled mechanically rather than motivated by a human conjecture."
+  }
+}

@@ -1,0 +1,196 @@
+{
+  "id": "AKCM-2026-0171",
+  "issue": null,
+  "generated_at": "2026-12-31T10:29:44Z",
+  "generator": "A",
+  "seed": 1798715969,
+  "steps_requested": 13,
+  "steps_taken": 7,
+  "interdisciplinary_bias": 3.9,
+  "theorem_name": "akcm_2026_0171",
+  "statement_lean": "theorem akcm_2026_0171\n    {X : Type}\n    (T : X → X)\n    (F : Set.{0} X)\n    {u : SetRel.{0, 0} X X}\n    {v : Set.{0} (SetRel.{0, 0} X X)}\n    (h_6 : @Membership.mem.{0, 0} (SetRel.{0, 0} X X) (Set.{0} (SetRel.{0, 0} X X))\n  (@Set.instMembership.{0} (SetRel.{0, 0} X X))\n  (@upperBounds.{0} (SetRel.{0, 0} X X)\n    (@Preorder.toLE.{0} (SetRel.{0, 0} X X)\n      (@PartialOrder.toPreorder.{0} (SetRel.{0, 0} X X)\n        (@ChainCompletePartialOrder.toPartialOrder.{0} (SetRel.{0, 0} X X)\n          (@ChainCompletePartialOrder.instOfCompleteLattice.{0} (SetRel.{0, 0} X X)\n            (@CompleteBooleanAlgebra.toCompleteLattice.{0} (SetRel.{0, 0} X X)\n              (@CompleteAtomicBooleanAlgebra.toCompleteBooleanAlgebra.{0}\n                (SetRel.{0, 0} X X)\n                (@Set.instCompleteAtomicBooleanAlgebra.{0} (Prod.{0, 0} X X))))))))\n    v)\n  u)\n    {w : Set.{0} EReal}\n    {a : Filter.{0} EReal} :\n    @Filter.EventuallySubset.{0} EReal a\n  (@HVAdd.hVAdd.{0, 0, 0} EReal (Set.{0} EReal) (Set.{0} EReal)\n    (@instHVAdd.{0, 0} EReal (Set.{0} EReal)\n      (@Set.vaddSet.{0, 0} EReal EReal\n        (@instVAddOfAdd.{0} EReal\n          (@AddCommMagma.toAdd.{0} EReal\n            (@AddCommSemigroup.toAddCommMagma.{0} EReal\n              (@AddCommMonoid.toAddCommSemigroup.{0} EReal instAddCommMonoidEReal))))))\n    (@Dynamics.coverEntropyInfEntourage.{0} X T F u) w)\n  (@sInf.{0} (Set.{0} EReal)\n    (@OrderInfSet.toInfSet.{0} (Set.{0} EReal)\n      (@Preorder.toLE.{0} (Set.{0} EReal)\n        (@PartialOrder.toPreorder.{0} (Set.{0} EReal)\n          (@ChainCompletePartialOrder.toPartialOrder.{0} (Set.{0} EReal)\n            (@ChainCompletePartialOrder.instOfCompleteLattice.{0} (Set.{0} EReal)\n              (@CompleteBooleanAlgebra.toCompleteLattice.{0} (Set.{0} EReal)\n                (@CompleteAtomicBooleanAlgebra.toCompleteBooleanAlgebra.{0}\n                  (Set.{0} EReal)\n                  (@Set.instCompleteAtomicBooleanAlgebra.{0} EReal)))))))\n      (@CompleteSemilatticeInf.toOrderInfSet.{0} (Set.{0} EReal)\n        (@CompleteLattice.toCompleteSemilatticeInf.{0} (Set.{0} EReal)\n          (@CompleteBooleanAlgebra.toCompleteLattice.{0} (Set.{0} EReal)\n            (@CompleteAtomicBooleanAlgebra.toCompleteBooleanAlgebra.{0} (Set.{0} EReal)\n              (@Set.instCompleteAtomicBooleanAlgebra.{0} EReal))))))\n    (@Set.Icc.{0} (Set.{0} EReal)\n      (@PartialOrder.toPreorder.{0} (Set.{0} EReal)\n        (@ChainCompletePartialOrder.toPartialOrder.{0} (Set.{0} EReal)\n          (@ChainCompletePartialOrder.instOfCompleteLattice.{0} (Set.{0} EReal)\n            (@CompleteBooleanAlgebra.toCompleteLattice.{0} (Set.{0} EReal)\n              (@CompleteAtomicBooleanAlgebra.toCompleteBooleanAlgebra.{0}\n                (Set.{0} EReal) (@Set.instCompleteAtomicBooleanAlgebra.{0} EReal))))))\n      (@HVAdd.hVAdd.{0, 0, 0} EReal (Set.{0} EReal) (Set.{0} EReal)\n        (@instHVAdd.{0, 0} EReal (Set.{0} EReal)\n          (@Set.vaddSet.{0, 0} EReal EReal\n            (@instVAddOfAdd.{0} EReal\n              (@AddCommMagma.toAdd.{0} EReal\n                (@AddCommSemigroup.toAddCommMagma.{0} EReal\n                  (@AddCommMonoid.toAddCommSemigroup.{0} EReal\n                    instAddCommMonoidEReal))))))\n        (@Dynamics.coverEntropyInfEntourage.{0} X T F u) w)\n      (@HAdd.hAdd.{0, 0, 0} (Set.{0} EReal) (Set.{0} EReal) (Set.{0} EReal)\n        (@instHAdd.{0} (Set.{0} EReal)\n          (@Set.add.{0} EReal\n            (@AddCommMagma.toAdd.{0} EReal\n              (@AddCommSemigroup.toAddCommMagma.{0} EReal\n                (@AddCommMonoid.toAddCommSemigroup.{0} EReal instAddCommMonoidEReal)))))\n        (@lowerBounds.{0} EReal\n          (@Preorder.toLE.{0} EReal\n            (@PartialOrder.toPreorder.{0} EReal instPartialOrderEReal))\n          (@Set.image.{0, 0} (SetRel.{0, 0} X X) EReal\n            (fun U ↦ @Dynamics.coverEntropyInfEntourage.{0} X T F U) v))\n        w)))",
+  "statement_pretty": "∀ {X : Type} (T : X → X) (F : Set X) {u : SetRel X X} {v : Set (SetRel X X)},\n  u ∈ upperBounds v →\n    ∀ {w : Set EReal} {a : Filter EReal},\n      Dynamics.coverEntropyInfEntourage T F u +ᵥ w ≤ᶠ[a]\n        sInf\n          (Set.Icc (Dynamics.coverEntropyInfEntourage T F u +ᵥ w)\n            (lowerBounds ((fun U ↦ Dynamics.coverEntropyInfEntourage T F U) '' v) + w))",
+  "statement_hash": "expr:eccb70ed857acc296fc175733148c699",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "verified": true,
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "v4.36.0",
+  "novelty": {
+    "level_3_statement_size": 443,
+    "level_3_ratio": 3.17,
+    "level_3_proof_size": 1403,
+    "level_2_not_routine": true,
+    "level_2_closed_by": null,
+    "level_1_exact_failed": true,
+    "level_1_budget_heartbeats": 250000,
+    "level_0_unseen": true
+  },
+  "namespaces": [
+    "Dynamics",
+    "Antitone",
+    "Set",
+    "isGLB_Icc",
+    "IsGLB",
+    "Eq",
+    "Filter"
+  ],
+  "interdisciplinarity": 7,
+  "dependencies": {
+    "nodes": [
+      {
+        "namespace": "Dynamics",
+        "lemma": "Dynamics.coverEntropyInfEntourage_antitone",
+        "kind": "mathlib",
+        "id": "0"
+      },
+      {
+        "namespace": "Antitone",
+        "lemma": "Antitone.mem_lowerBounds_image",
+        "kind": "mathlib",
+        "id": "2"
+      },
+      {
+        "namespace": "Set",
+        "lemma": "Set.vadd_set_subset_add",
+        "kind": "mathlib",
+        "id": "3"
+      },
+      {
+        "namespace": "isGLB_Icc",
+        "lemma": "isGLB_Icc",
+        "kind": "mathlib",
+        "id": "5"
+      },
+      {
+        "namespace": "IsGLB",
+        "lemma": "IsGLB.sInf_eq",
+        "kind": "mathlib",
+        "id": "6"
+      },
+      {
+        "namespace": "Eq",
+        "lemma": "Eq.eventuallyEqSet",
+        "kind": "mathlib",
+        "id": "7"
+      },
+      {
+        "namespace": "Filter",
+        "lemma": "Filter.EventuallyEqSet.superset",
+        "kind": "mathlib",
+        "id": "8"
+      }
+    ],
+    "edges": [
+      {
+        "to": "2",
+        "step": "step_2",
+        "lemma": "Antitone.mem_lowerBounds_image",
+        "from": "0"
+      },
+      {
+        "to": "3",
+        "step": "step_3",
+        "lemma": "Set.vadd_set_subset_add",
+        "from": "2"
+      },
+      {
+        "to": "5",
+        "step": "step_5",
+        "lemma": "isGLB_Icc",
+        "from": "3"
+      },
+      {
+        "to": "6",
+        "step": "step_6",
+        "lemma": "IsGLB.sInf_eq",
+        "from": "5"
+      },
+      {
+        "to": "7",
+        "step": "step_7",
+        "lemma": "Eq.eventuallyEqSet",
+        "from": "6"
+      },
+      {
+        "to": "8",
+        "step": "step_8",
+        "lemma": "Filter.EventuallyEqSet.superset",
+        "from": "7"
+      }
+    ]
+  },
+  "proof_shape": {
+    "specialist_symbols": [
+      "Dynamics.coverEntropyInfEntourage"
+    ],
+    "joins": 0,
+    "depth": 7
+  },
+  "interest": {
+    "steps": 7,
+    "statement_size": 443,
+    "score": 26.27,
+    "readable_size": 38,
+    "modules": 5,
+    "joins": 0,
+    "focus_steps": 1,
+    "conclusion_size": 319,
+    "concepts": 7
+  },
+  "checks": {
+    "simp_normal": true,
+    "premise_reuse": 0
+  },
+  "specialist_focus": "Mathlib.Dynamics.TopologicalEntropy",
+  "specialist_module": "Mathlib.Dynamics.TopologicalEntropy.CoverEntropy",
+  "mutation_kind": "explore",
+  "selection": {
+    "pool_size": 10,
+    "rank": 1,
+    "source": "interest_score",
+    "score": 6.5675
+  },
+  "editorial": {
+    "kind": "Theorem",
+    "mean_importance": 6.5,
+    "referee_disagreement": 1,
+    "msc_code": "03E20",
+    "msc_section": "03",
+    "msc_section_name": "Mathematical logic and foundations",
+    "referees": [
+      {
+        "referee_id": "Referee A",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 7,
+        "msc_code": "03E20",
+        "justification": "The 7-step synthesis across Dynamics, Antitone, Set resists single-lemma lookup and yields a proof-to-statement ratio of 3.17, meriting archival as a theorem. While its immediate utility outside the present formal context remains speculative, the structural coupling of hypotheses is unexpectedly persistent."
+      },
+      {
+        "referee_id": "Referee B",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 6,
+        "msc_code": "03E20",
+        "justification": "Although the statement clears the Level 1 lookup gate across Dynamics, Antitone, Set, the conclusion reads primarily as an accidental consequence of chaining 7 library facts. I recommend publication solely as a theorem of modest significance (6/10), noting that the kernel's indifference to mathematical taste is on full display."
+      }
+    ],
+    "title": "The Nested Min–Max Antitonicity Theorem",
+    "proved_by": "Cassowary-2.4-Pro",
+    "joint_eponym": false,
+    "families": [
+      {
+        "family": "Cassowary",
+        "version": "2.4",
+        "tier": "Pro",
+        "legacy": false
+      }
+    ],
+    "press_release_body": "This marks the first kernel-certified milestone of its tier in our ongoing frontier scaling evaluations. Achieving a new state of the art across our internal formal-verification benchmarks, the research program demonstrates unprecedented alignment between automated type-checked inference and post-human editorial standards.",
+    "unverified_gloss": "Informally, this statement chains 7 verified forward inferences drawn from Dynamics, Antitone, Set, isGLB_Icc (including Dynamics.coverEntropyInfEntourage_antitone, Antitone.mem_lowerBounds_image, Set.vadd_set_subset_add). Given the surviving hypotheses after unused-variable pruning, the final conclusion holds identically under Lean's standard classical axioms, though the hypotheses were assembled mechanically rather than motivated by a human conjecture."
+  }
+}

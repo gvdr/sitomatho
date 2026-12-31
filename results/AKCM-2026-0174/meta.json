@@ -1,0 +1,183 @@
+{
+  "id": "AKCM-2026-0174",
+  "issue": null,
+  "generated_at": "2026-12-31T10:29:52Z",
+  "generator": "A",
+  "seed": 1798721014,
+  "steps_requested": 13,
+  "steps_taken": 6,
+  "interdisciplinary_bias": 3.9,
+  "theorem_name": "akcm_2026_0174",
+  "statement_lean": "theorem akcm_2026_0174\n    {X : Type}\n    {F : Set.{0} X}\n    [inst_3 : UniformSpace.{0} X]\n    (T : X → X)\n    (h : @Set.Nonempty.{0} X F)\n    {u : EReal}\n    (h_7 : @LE.le.{0} EReal\n  (@Preorder.toLE.{0} EReal\n    (@PartialOrder.toPreorder.{0} EReal instPartialOrderEReal))\n  (@OfNat.ofNat.{0} EReal (nat_lit 0) (@Zero.toOfNat0.{0} EReal instZeroEReal)) u)\n    (h_8 : @IsUnit.{0} ENNReal\n  (@CommMonoid.toMonoid.{0} ENNReal\n    (@CommSemiring.toCommMonoid.{0} ENNReal ENNReal.instCommSemiring))\n  (@HAdd.hAdd.{0, 0, 0} ENNReal ENNReal ENNReal\n    (@instHAdd.{0} ENNReal ENNReal.instAdd)\n    (@Dynamics.coverEntropyInf.{0} X inst_3 T F).toENNReal u.toENNReal))\n    {v : ENNReal} :\n    @Associated.{0}\n  (@Submodule.{0, 0} ENNReal ENNReal\n    (@CommSemiring.toSemiring.{0} ENNReal ENNReal.instCommSemiring)\n    ENNReal.instAddCommMonoid\n    (@Semiring.toModule.{0} ENNReal\n      (@CommSemiring.toSemiring.{0} ENNReal ENNReal.instCommSemiring)))\n  (@Semiring.toMonoid.{0}\n    (@Submodule.{0, 0} ENNReal ENNReal\n      (@CommSemiring.toSemiring.{0} ENNReal ENNReal.instCommSemiring)\n      ENNReal.instAddCommMonoid\n      (@Semiring.toModule.{0} ENNReal\n        (@CommSemiring.toSemiring.{0} ENNReal ENNReal.instCommSemiring)))\n    (@IdemSemiring.toSemiring.{0}\n      (@Submodule.{0, 0} ENNReal ENNReal\n        (@CommSemiring.toSemiring.{0} ENNReal ENNReal.instCommSemiring)\n        ENNReal.instAddCommMonoid\n        (@Semiring.toModule.{0} ENNReal\n          (@CommSemiring.toSemiring.{0} ENNReal ENNReal.instCommSemiring)))\n      (@Submodule.idemSemiring.{0, 0} ENNReal ENNReal.instCommSemiring ENNReal\n        (@CommSemiring.toSemiring.{0} ENNReal ENNReal.instCommSemiring)\n        (@Algebra.id.{0} ENNReal ENNReal.instCommSemiring))))\n  (@Submodule.span.{0, 0} ENNReal ENNReal\n    (@CommSemiring.toSemiring.{0} ENNReal ENNReal.instCommSemiring)\n    ENNReal.instAddCommMonoid\n    (@Semiring.toModule.{0} ENNReal\n      (@CommSemiring.toSemiring.{0} ENNReal ENNReal.instCommSemiring))\n    (@singleton.{0, 0} ENNReal (Set.{0} ENNReal) (@Set.instSingletonSet.{0} ENNReal)\n      (@HSMul.hSMul.{0, 0, 0} ENNReal ENNReal ENNReal\n        (@instHSMul.{0, 0} ENNReal ENNReal\n          (@SMulZeroClass.toSMul.{0, 0} ENNReal ENNReal\n            (@AddZero.toZero.{0} ENNReal\n              (@AddZeroClass.toAddZero.{0} ENNReal\n                (@AddMonoid.toAddZeroClass.{0} ENNReal\n                  (@AddCommMonoid.toAddMonoid.{0} ENNReal ENNReal.instAddCommMonoid))))\n            (@DistribSMul.toSMulZeroClass.{0, 0} ENNReal ENNReal\n              (@AddMonoid.toAddZeroClass.{0} ENNReal\n                (@AddCommMonoid.toAddMonoid.{0} ENNReal ENNReal.instAddCommMonoid))\n              (@DistribMulAction.toDistribSMul.{0, 0} ENNReal ENNReal\n                (@Semiring.toMonoid.{0} ENNReal\n                  (@CommSemiring.toSemiring.{0} ENNReal ENNReal.instCommSemiring))\n                (@AddCommMonoid.toAddMonoid.{0} ENNReal ENNReal.instAddCommMonoid)\n                (@Module.toDistribMulAction.{0, 0} ENNReal ENNReal\n                  (@CommSemiring.toSemiring.{0} ENNReal ENNReal.instCommSemiring)\n                  ENNReal.instAddCommMonoid\n                  (@Semiring.toModule.{0} ENNReal\n                    (@CommSemiring.toSemiring.{0} ENNReal\n                      ENNReal.instCommSemiring)))))))\n        (@HAdd.hAdd.{0, 0, 0} EReal EReal EReal\n            (@instHAdd.{0} EReal\n              (@AddCommMagma.toAdd.{0} EReal\n                (@AddCommSemigroup.toAddCommMagma.{0} EReal\n                  (@AddCommMonoid.toAddCommSemigroup.{0} EReal\n                    instAddCommMonoidEReal))))\n            (@Dynamics.coverEntropyInf.{0} X inst_3 T F) u).toENNReal\n        v)))\n  (@Submodule.span.{0, 0} ENNReal ENNReal\n    (@CommSemiring.toSemiring.{0} ENNReal ENNReal.instCommSemiring)\n    ENNReal.instAddCommMonoid\n    (@Semiring.toModule.{0} ENNReal\n      (@CommSemiring.toSemiring.{0} ENNReal ENNReal.instCommSemiring))\n    (@singleton.{0, 0} ENNReal (Set.{0} ENNReal) (@Set.instSingletonSet.{0} ENNReal) v))",
+  "statement_pretty": "∀ {X : Type} {F : Set X} [inst_3 : UniformSpace X] (T : X → X),\n  F.Nonempty →\n    ∀ {u : EReal},\n      0 ≤ u →\n        IsUnit ((Dynamics.coverEntropyInf T F).toENNReal + u.toENNReal) →\n          ∀ {v : ENNReal},\n            Associated (ENNReal ∙ (Dynamics.coverEntropyInf T F + u).toENNReal • v)\n              (ENNReal ∙ v)",
+  "statement_hash": "expr:8f68923ac672fd73e336f3cc711bed43",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "verified": true,
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "v4.36.0",
+  "novelty": {
+    "level_3_statement_size": 409,
+    "level_3_ratio": 1.64,
+    "level_3_proof_size": 669,
+    "level_2_not_routine": true,
+    "level_2_closed_by": null,
+    "level_1_exact_failed": true,
+    "level_1_budget_heartbeats": 250000,
+    "level_0_unseen": true
+  },
+  "namespaces": [
+    "Dynamics",
+    "EReal",
+    "dvd_of_eq",
+    "isUnit_of_dvd_unit",
+    "Submodule",
+    "Associated"
+  ],
+  "interdisciplinarity": 6,
+  "dependencies": {
+    "nodes": [
+      {
+        "namespace": "Dynamics",
+        "lemma": "Dynamics.coverEntropyInf_nonneg",
+        "kind": "mathlib",
+        "id": "0"
+      },
+      {
+        "namespace": "EReal",
+        "lemma": "EReal.toENNReal_add",
+        "kind": "mathlib",
+        "id": "1"
+      },
+      {
+        "namespace": "dvd_of_eq",
+        "lemma": "dvd_of_eq",
+        "kind": "mathlib",
+        "id": "2"
+      },
+      {
+        "namespace": "isUnit_of_dvd_unit",
+        "lemma": "isUnit_of_dvd_unit",
+        "kind": "mathlib",
+        "id": "4"
+      },
+      {
+        "namespace": "Submodule",
+        "lemma": "Submodule.span_singleton_smul_eq",
+        "kind": "mathlib",
+        "id": "10"
+      },
+      {
+        "namespace": "Associated",
+        "lemma": "Associated.of_eq",
+        "kind": "mathlib",
+        "id": "11"
+      }
+    ],
+    "edges": [
+      {
+        "to": "1",
+        "step": "step_1",
+        "lemma": "EReal.toENNReal_add",
+        "from": "0"
+      },
+      {
+        "to": "2",
+        "step": "step_2",
+        "lemma": "dvd_of_eq",
+        "from": "1"
+      },
+      {
+        "to": "4",
+        "step": "step_4",
+        "lemma": "isUnit_of_dvd_unit",
+        "from": "2"
+      },
+      {
+        "to": "10",
+        "step": "step_10",
+        "lemma": "Submodule.span_singleton_smul_eq",
+        "from": "4"
+      },
+      {
+        "to": "11",
+        "step": "step_11",
+        "lemma": "Associated.of_eq",
+        "from": "10"
+      }
+    ]
+  },
+  "proof_shape": {
+    "specialist_symbols": [
+      "Dynamics.coverEntropyInf"
+    ],
+    "joins": 0,
+    "depth": 6
+  },
+  "interest": {
+    "steps": 6,
+    "statement_size": 409,
+    "score": 20.97,
+    "readable_size": 37,
+    "modules": 6,
+    "joins": 0,
+    "focus_steps": 1,
+    "conclusion_size": 313,
+    "concepts": 5
+  },
+  "checks": {
+    "simp_normal": true,
+    "premise_reuse": 0
+  },
+  "specialist_focus": "Mathlib.Dynamics.TopologicalEntropy",
+  "specialist_module": "Mathlib.Dynamics.TopologicalEntropy.CoverEntropy",
+  "mutation_kind": "explore",
+  "selection": {
+    "pool_size": 10,
+    "rank": 5,
+    "source": "interest_score",
+    "score": 5.2425
+  },
+  "editorial": {
+    "kind": "Theorem",
+    "mean_importance": 5.5,
+    "referee_disagreement": 3,
+    "msc_code": "13C05",
+    "msc_section": "13",
+    "msc_section_name": "Commutative algebra",
+    "referees": [
+      {
+        "referee_id": "Referee A",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 7,
+        "msc_code": "13C05",
+        "justification": "The 6-step synthesis across Dynamics, EReal, dvd_of_eq resists single-lemma lookup and yields a proof-to-statement ratio of 1.64, meriting archival as a theorem. While its immediate utility outside the present formal context remains speculative, the structural coupling of hypotheses is unexpectedly persistent."
+      },
+      {
+        "referee_id": "Referee B",
+        "model": "offline-heuristic-referee",
+        "kind": "Proposition",
+        "importance": 4,
+        "msc_code": "13C05",
+        "justification": "Although the statement clears the Level 1 lookup gate across Dynamics, EReal, dvd_of_eq, the conclusion reads primarily as an accidental consequence of chaining 6 library facts. I recommend publication solely as a proposition of modest significance (4/10), noting that the kernel's indifference to mathematical taste is on full display."
+      }
+    ],
+    "title": "The Dynamics Of Eq Theorem",
+    "proved_by": "Lapita-1.5-405B-preview-1123",
+    "joint_eponym": false,
+    "families": [
+      {
+        "family": "Lapita",
+        "version": "1.5",
+        "tier": "405B-preview-1123",
+        "legacy": false
+      }
+    ],
+    "press_release_body": "This marks the first kernel-certified milestone of its tier in our ongoing frontier scaling evaluations. Achieving a new state of the art across our internal formal-verification benchmarks, the research program demonstrates unprecedented alignment between automated type-checked inference and post-human editorial standards.",
+    "unverified_gloss": "Informally, this statement chains 6 verified forward inferences drawn from Dynamics, EReal, dvd_of_eq, isUnit_of_dvd_unit (including Dynamics.coverEntropyInf_nonneg, EReal.toENNReal_add, dvd_of_eq). Given the surviving hypotheses after unused-variable pruning, the final conclusion holds identically under Lean's standard classical axioms, though the hypotheses were assembled mechanically rather than motivated by a human conjecture."
+  }
+}

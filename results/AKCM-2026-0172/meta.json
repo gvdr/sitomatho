@@ -1,0 +1,183 @@
+{
+  "id": "AKCM-2026-0172",
+  "issue": null,
+  "generated_at": "2026-12-31T10:29:48Z",
+  "generator": "A",
+  "seed": 1798758963,
+  "steps_requested": 10,
+  "steps_taken": 6,
+  "interdisciplinary_bias": 3.5,
+  "theorem_name": "akcm_2026_0172",
+  "statement_lean": "theorem akcm_2026_0172\n    {x_1 : Type}\n    [inst_2 : NontriviallyNormedField.{0} x_1]\n    {E : Type}\n    [inst_4 : NormedAddCommGroup.{0} E]\n    [inst_5 : @NormedSpace.{0, 0} x_1 E (@NontriviallyNormedField.toNormedField.{0} x_1 inst_2)\n  (@NormedAddCommGroup.toSeminormedAddCommGroup.{0} E inst_4)]\n    {F : Type}\n    [inst_7 : NormedAddCommGroup.{0} F]\n    [inst_8 : @NormedSpace.{0, 0} x_1 F (@NontriviallyNormedField.toNormedField.{0} x_1 inst_2)\n  (@NormedAddCommGroup.toSeminormedAddCommGroup.{0} F inst_7)]\n    {x_9 : Type}\n    [inst_10 : TopologicalSpace.{0} x_9]\n    {x_11 : Type}\n    [inst_12 : TopologicalSpace.{0} x_11]\n    {I : @ModelWithCorners.{0, 0, 0} x_1 inst_2 E inst_4 inst_5 x_9 inst_10}\n    {J : @ModelWithCorners.{0, 0, 0} x_1 inst_2 F inst_7 inst_8 x_11 inst_12}\n    {M : Type}\n    [inst_16 : TopologicalSpace.{0} M]\n    [inst_17 : @ChartedSpace.{0, 0} x_9 inst_10 M inst_16]\n    {N : Type}\n    [inst_19 : TopologicalSpace.{0} N]\n    [inst_20 : @ChartedSpace.{0, 0} x_11 inst_12 N inst_19]\n    {n : WithTop.{0} ENat}\n    (x_22 : @PartialDiffeomorph.{0, 0, 0, 0, 0, 0, 0} x_1 inst_2 E inst_4 inst_5 F inst_7 inst_8\n  x_9 inst_10 x_11 inst_12 I J M inst_16 inst_17 N inst_19 inst_20 n)\n    (hn : @Ne.{1} (WithTop.{0} ENat) n\n  (@OfNat.ofNat.{0} (WithTop.{0} ENat) (nat_lit 0)\n    (@Zero.toOfNat0.{0} (WithTop.{0} ENat) (@WithTop.zero.{0} ENat instZeroENat))))\n    {u : Set.{0} N}\n    (h_25 : @IsClosed.{0} M inst_16\n  (@PartialEquiv.source.{0, 0} M N\n    (@PartialDiffeomorph.toPartialEquiv.{0, 0, 0, 0, 0, 0, 0} x_1 inst_2 E inst_4\n      inst_5 F inst_7 inst_8 x_9 inst_10 x_11 inst_12 I J M inst_16 inst_17 N\n      inst_19 inst_20 n x_22)))\n    (h_26 : @IsClosed.{0} N inst_19 u)\n    {v : Set.{0} M}\n    (h_28 : @LE.le.{0} (Set.{0} M) (@Set.instLE.{0} M) v\n  (@min.{0} (Set.{0} M) (@Set.instMin.{0} M)\n    (@PartialEquiv.source.{0, 0} M N\n      (@PartialDiffeomorph.toPartialEquiv.{0, 0, 0, 0, 0, 0, 0} x_1 inst_2 E inst_4\n        inst_5 F inst_7 inst_8 x_9 inst_10 x_11 inst_12 I J M inst_16 inst_17 N\n        inst_19 inst_20 n x_22))\n    (@Set.preimage.{0, 0} M N\n      (@PartialEquiv.toFun.{0, 0} M N\n        (@PartialDiffeomorph.toPartialEquiv.{0, 0, 0, 0, 0, 0, 0} x_1 inst_2 E\n          inst_4 inst_5 F inst_7 inst_8 x_9 inst_10 x_11 inst_12 I J M inst_16\n          inst_17 N inst_19 inst_20 n x_22))\n      u))) :\n    @Eq.{1} (Set.{0} M)\n  (@himp.{0} (Set.{0} M)\n    (@GeneralizedHeytingAlgebra.toHImp.{0} (Set.{0} M)\n      (@HeytingAlgebra.toGeneralizedHeytingAlgebra.{0} (Set.{0} M)\n        (@Order.Frame.toHeytingAlgebra.{0} (Set.{0} M)\n          (@CompleteDistribLattice.toFrame.{0} (Set.{0} M)\n            (@CompleteBooleanAlgebra.toCompleteDistribLattice.{0} (Set.{0} M)\n              (@CompleteAtomicBooleanAlgebra.toCompleteBooleanAlgebra.{0} (Set.{0} M)\n                (@Set.instCompleteAtomicBooleanAlgebra.{0} M)))))))\n    (@hnot.{0} (Set.{0} M)\n      (@CoheytingAlgebra.toHNot.{0} (Set.{0} M)\n        (@Order.Coframe.toCoheytingAlgebra.{0} (Set.{0} M)\n          (@CompleteDistribLattice.toCoframe.{0} (Set.{0} M)\n            (@CompleteBooleanAlgebra.toCompleteDistribLattice.{0} (Set.{0} M)\n              (@CompleteAtomicBooleanAlgebra.toCompleteBooleanAlgebra.{0} (Set.{0} M)\n                (@Set.instCompleteAtomicBooleanAlgebra.{0} M))))))\n      (@closure.{0} M inst_16 v))\n    (@min.{0} (Set.{0} M) (@Set.instMin.{0} M)\n      (@PartialEquiv.source.{0, 0} M N\n        (@PartialDiffeomorph.toPartialEquiv.{0, 0, 0, 0, 0, 0, 0} x_1 inst_2 E inst_4\n          inst_5 F inst_7 inst_8 x_9 inst_10 x_11 inst_12 I J M inst_16 inst_17 N\n          inst_19 inst_20 n x_22))\n      (@Set.preimage.{0, 0} M N\n        (@PartialEquiv.toFun.{0, 0} M N\n          (@PartialDiffeomorph.toPartialEquiv.{0, 0, 0, 0, 0, 0, 0} x_1 inst_2 E inst_4\n            inst_5 F inst_7 inst_8 x_9 inst_10 x_11 inst_12 I J M inst_16 inst_17 N\n            inst_19 inst_20 n x_22))\n        u)))\n  (@min.{0} (Set.{0} M) (@Set.instMin.{0} M)\n    (@PartialEquiv.source.{0, 0} M N\n      (@PartialDiffeomorph.toPartialEquiv.{0, 0, 0, 0, 0, 0, 0} x_1 inst_2 E inst_4\n        inst_5 F inst_7 inst_8 x_9 inst_10 x_11 inst_12 I J M inst_16 inst_17 N inst_19\n        inst_20 n x_22))\n    (@Set.preimage.{0, 0} M N\n      (@PartialEquiv.toFun.{0, 0} M N\n        (@PartialDiffeomorph.toPartialEquiv.{0, 0, 0, 0, 0, 0, 0} x_1 inst_2 E inst_4\n          inst_5 F inst_7 inst_8 x_9 inst_10 x_11 inst_12 I J M inst_16 inst_17 N\n          inst_19 inst_20 n x_22))\n      u))",
+  "statement_pretty": "∀ {x_1 : Type} [inst_2 : NontriviallyNormedField x_1] {E : Type}\n  [inst_4 : NormedAddCommGroup E] [inst_5 : NormedSpace x_1 E] {F : Type}\n  [inst_7 : NormedAddCommGroup F] [inst_8 : NormedSpace x_1 F] {x_9 : Type}\n  [inst_10 : TopologicalSpace x_9] {x_11 : Type} [inst_12 : TopologicalSpace x_11]\n  {I : ModelWithCorners x_1 E x_9} {J : ModelWithCorners x_1 F x_11} {M : Type}\n  [inst_16 : TopologicalSpace M] [inst_17 : ChartedSpace x_9 M] {N : Type}\n  [inst_19 : TopologicalSpace N] [inst_20 : ChartedSpace x_11 N] {n : WithTop ℕ∞}\n  (x_22 : PartialDiffeomorph I J M N n),\n  n ≠ 0 →\n    ∀ {u : Set N},\n      IsClosed x_22.source →\n        IsClosed u →\n          ∀ {v : Set M},\n            v ⊆ x_22.source ∩ ↑x_22.toPartialEquiv ⁻¹' u →\n              ￢closure v ⇨ x_22.source ∩ ↑x_22.toPartialEquiv ⁻¹' u =\n                x_22.source ∩ ↑x_22.toPartialEquiv ⁻¹' u",
+  "statement_hash": "expr:3573b309f05b481155ba5fd95cdd5a01",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "verified": true,
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "v4.36.0",
+  "novelty": {
+    "level_3_statement_size": 757,
+    "level_3_ratio": 5.88,
+    "level_3_proof_size": 4453,
+    "level_2_not_routine": true,
+    "level_2_closed_by": null,
+    "level_1_exact_failed": true,
+    "level_1_budget_heartbeats": 250000,
+    "level_0_unseen": true
+  },
+  "namespaces": [
+    "PartialDiffeomorph",
+    "MDifferentiableOn",
+    "ContinuousOn",
+    "closure_minimal",
+    "LE",
+    "Codisjoint"
+  ],
+  "interdisciplinarity": 6,
+  "dependencies": {
+    "nodes": [
+      {
+        "namespace": "PartialDiffeomorph",
+        "lemma": "PartialDiffeomorph.mdifferentiableOn",
+        "kind": "mathlib",
+        "id": "0"
+      },
+      {
+        "namespace": "MDifferentiableOn",
+        "lemma": "MDifferentiableOn.continuousOn",
+        "kind": "mathlib",
+        "id": "1"
+      },
+      {
+        "namespace": "ContinuousOn",
+        "lemma": "ContinuousOn.preimage_isClosed_of_isClosed",
+        "kind": "mathlib",
+        "id": "2"
+      },
+      {
+        "namespace": "closure_minimal",
+        "lemma": "closure_minimal",
+        "kind": "mathlib",
+        "id": "3"
+      },
+      {
+        "namespace": "LE",
+        "lemma": "LE.le.codisjoint_hnot_left",
+        "kind": "mathlib",
+        "id": "4"
+      },
+      {
+        "namespace": "Codisjoint",
+        "lemma": "Codisjoint.himp_eq_left",
+        "kind": "mathlib",
+        "id": "5"
+      }
+    ],
+    "edges": [
+      {
+        "to": "1",
+        "step": "step_1",
+        "lemma": "MDifferentiableOn.continuousOn",
+        "from": "0"
+      },
+      {
+        "to": "2",
+        "step": "step_2",
+        "lemma": "ContinuousOn.preimage_isClosed_of_isClosed",
+        "from": "1"
+      },
+      {
+        "to": "3",
+        "step": "step_3",
+        "lemma": "closure_minimal",
+        "from": "2"
+      },
+      {
+        "to": "4",
+        "step": "step_4",
+        "lemma": "LE.le.codisjoint_hnot_left",
+        "from": "3"
+      },
+      {
+        "to": "5",
+        "step": "step_5",
+        "lemma": "Codisjoint.himp_eq_left",
+        "from": "4"
+      }
+    ]
+  },
+  "proof_shape": {
+    "specialist_symbols": [
+      "PartialDiffeomorph.toPartialEquiv"
+    ],
+    "joins": 0,
+    "depth": 6
+  },
+  "interest": {
+    "steps": 6,
+    "statement_size": 757,
+    "score": 22.33,
+    "readable_size": 55,
+    "modules": 5,
+    "joins": 0,
+    "focus_steps": 2,
+    "conclusion_size": 343,
+    "concepts": 6
+  },
+  "checks": {
+    "simp_normal": true,
+    "premise_reuse": 0
+  },
+  "specialist_focus": "Mathlib.Geometry.Manifold",
+  "specialist_module": "Mathlib.Geometry.Manifold.Riemannian.PathELength",
+  "mutation_kind": "drift",
+  "selection": {
+    "pool_size": 10,
+    "rank": 3,
+    "source": "interest_score",
+    "score": 5.5825
+  },
+  "editorial": {
+    "kind": "Theorem",
+    "mean_importance": 8.0,
+    "referee_disagreement": 4,
+    "msc_code": "11A05",
+    "msc_section": "11",
+    "msc_section_name": "Number theory",
+    "referees": [
+      {
+        "referee_id": "Referee A",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 10,
+        "msc_code": "11A05",
+        "justification": "The 6-step synthesis across PartialDiffeomorph, MDifferentiableOn, ContinuousOn resists single-lemma lookup and yields a proof-to-statement ratio of 5.88, meriting archival as a theorem. While its immediate utility outside the present formal context remains speculative, the structural coupling of hypotheses is unexpectedly persistent."
+      },
+      {
+        "referee_id": "Referee B",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 6,
+        "msc_code": "11A05",
+        "justification": "Although the statement clears the Level 1 lookup gate across PartialDiffeomorph, MDifferentiableOn, ContinuousOn, the conclusion reads primarily as an accidental consequence of chaining 6 library facts. I recommend publication solely as a theorem of modest significance (6/10), noting that the kernel's indifference to mathematical taste is on full display."
+      }
+    ],
+    "title": "The Iterated Preimage Injectivity Theorem",
+    "proved_by": "Kagu-2.7-Ultra",
+    "joint_eponym": false,
+    "families": [
+      {
+        "family": "Kagu",
+        "version": "2.7",
+        "tier": "Ultra",
+        "legacy": false
+      }
+    ],
+    "press_release_body": "This marks the first kernel-certified milestone of its tier in our ongoing frontier scaling evaluations. Achieving a new state of the art across our internal formal-verification benchmarks, the research program demonstrates unprecedented alignment between automated type-checked inference and post-human editorial standards.",
+    "unverified_gloss": "Informally, this statement chains 6 verified forward inferences drawn from PartialDiffeomorph, MDifferentiableOn, ContinuousOn, closure_minimal (including PartialDiffeomorph.mdifferentiableOn, MDifferentiableOn.continuousOn, ContinuousOn.preimage_isClosed_of_isClosed). Given the surviving hypotheses after unused-variable pruning, the final conclusion holds identically under Lean's standard classical axioms, though the hypotheses were assembled mechanically rather than motivated by a human conjecture."
+  }
+}
