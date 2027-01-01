@@ -1,0 +1,206 @@
+{
+  "id": "AKCM-2027-0003",
+  "issue": null,
+  "generated_at": "2027-01-01T10:56:22Z",
+  "generator": "A",
+  "seed": 1798851061,
+  "steps_requested": 11,
+  "steps_taken": 8,
+  "interdisciplinary_bias": 2.1,
+  "theorem_name": "akcm_2027_0003",
+  "statement_lean": "theorem akcm_2027_0003\n    {k : Type}\n    {V : Type}\n    {P : Type}\n    [inst_4 : Ring.{0} k]\n    [inst_5 : AddCommGroup.{0} V]\n    [inst_6 : @Module.{0, 0} k V (@Ring.toSemiring.{0} k inst_4)\n  (@AddCommGroup.toAddCommMonoid.{0} V inst_5)]\n    [inst_7 : @AddTorsor.{0, 0} V P (@AddCommGroup.toAddGroup.{0} V inst_5)]\n    (p : P)\n    (direction : @Submodule.{0, 0} k V (@Ring.toSemiring.{0} k inst_4)\n  (@AddCommGroup.toAddCommMonoid.{0} V inst_5) inst_6)\n    {u : P}\n    (h_11 : @Membership.mem.{0, 0} P\n  (@AffineSubspace.{0, 0, 0} k V P inst_4 inst_5 inst_6 inst_7)\n  (@SetLike.instMembership.{0, 0}\n    (@AffineSubspace.{0, 0, 0} k V P inst_4 inst_5 inst_6 inst_7) P\n    (@AffineSubspace.instSetLike.{0, 0, 0} k V P inst_4 inst_5 inst_6 inst_7))\n  (@AffineSubspace.mk'.{0, 0, 0} k V P inst_4 inst_5 inst_6 inst_7 p direction) u)\n    {v : Set.{0} (@AffineSubspace.{0, 0, 0} k V P inst_4 inst_5 inst_6 inst_7)}\n    (h_13 : @LE.le.{0} (Set.{0} (@AffineSubspace.{0, 0, 0} k V P inst_4 inst_5 inst_6 inst_7))\n  (@Set.instLE.{0} (@AffineSubspace.{0, 0, 0} k V P inst_4 inst_5 inst_6 inst_7)) v\n  (@sdiff.{0}\n    (Set.{0} (@AffineSubspace.{0, 0, 0} k V P inst_4 inst_5 inst_6 inst_7))\n    (@Set.instSDiff.{0}\n      (@AffineSubspace.{0, 0, 0} k V P inst_4 inst_5 inst_6 inst_7))\n    (@Set.Icc.{0} (@AffineSubspace.{0, 0, 0} k V P inst_4 inst_5 inst_6 inst_7)\n      (@PartialOrder.toPreorder.{0}\n        (@AffineSubspace.{0, 0, 0} k V P inst_4 inst_5 inst_6 inst_7)\n        (@AffineSubspace.instPartialOrder.{0, 0, 0} k V P inst_4 inst_5 inst_6\n          inst_7))\n      (@affineSpan.{0, 0, 0} k V P inst_4 inst_5 inst_6 inst_7\n        (@insert.{0, 0} P (Set.{0} P) (@Set.instInsert.{0} P) p\n          (@singleton.{0, 0} P (Set.{0} P) (@Set.instSingletonSet.{0} P) u)))\n      (@AffineSubspace.mk'.{0, 0, 0} k V P inst_4 inst_5 inst_6 inst_7 p direction))\n    (@Set.Ioc.{0} (@AffineSubspace.{0, 0, 0} k V P inst_4 inst_5 inst_6 inst_7)\n      (@PartialOrder.toPreorder.{0}\n        (@AffineSubspace.{0, 0, 0} k V P inst_4 inst_5 inst_6 inst_7)\n        (@AffineSubspace.instPartialOrder.{0, 0, 0} k V P inst_4 inst_5 inst_6\n          inst_7))\n      (@affineSpan.{0, 0, 0} k V P inst_4 inst_5 inst_6 inst_7\n        (@insert.{0, 0} P (Set.{0} P) (@Set.instInsert.{0} P) p\n          (@singleton.{0, 0} P (Set.{0} P) (@Set.instSingletonSet.{0} P) u)))\n      (@AffineSubspace.mk'.{0, 0, 0} k V P inst_4 inst_5 inst_6 inst_7 p\n        direction))))\n    {w : Set.{0} (@AffineSubspace.{0, 0, 0} k V P inst_4 inst_5 inst_6 inst_7)}\n    (h_15 : @Set.Infinite.{0}\n  (Set.{0} (Set.{0} (@AffineSubspace.{0, 0, 0} k V P inst_4 inst_5 inst_6 inst_7)))\n  (@Set.powerset.{0}\n    (Set.{0} (@AffineSubspace.{0, 0, 0} k V P inst_4 inst_5 inst_6 inst_7))\n    (@Set.Ico.{0}\n      (Set.{0} (@AffineSubspace.{0, 0, 0} k V P inst_4 inst_5 inst_6 inst_7))\n      (@PartialOrder.toPreorder.{0}\n        (Set.{0} (@AffineSubspace.{0, 0, 0} k V P inst_4 inst_5 inst_6 inst_7))\n        (@ChainCompletePartialOrder.toPartialOrder.{0}\n          (Set.{0} (@AffineSubspace.{0, 0, 0} k V P inst_4 inst_5 inst_6 inst_7))\n          (@ChainCompletePartialOrder.instOfCompleteLattice.{0}\n            (Set.{0} (@AffineSubspace.{0, 0, 0} k V P inst_4 inst_5 inst_6 inst_7))\n            (@CompleteBooleanAlgebra.toCompleteLattice.{0}\n              (Set.{0}\n                (@AffineSubspace.{0, 0, 0} k V P inst_4 inst_5 inst_6 inst_7))\n              (@CompleteAtomicBooleanAlgebra.toCompleteBooleanAlgebra.{0}\n                (Set.{0}\n                  (@AffineSubspace.{0, 0, 0} k V P inst_4 inst_5 inst_6 inst_7))\n                (@Set.instCompleteAtomicBooleanAlgebra.{0}\n                  (@AffineSubspace.{0, 0, 0} k V P inst_4 inst_5 inst_6\n                    inst_7)))))))\n      w v))) :\n    Infinite.{1}\n  (@Set.Elem.{0}\n    (Set.{0} (Set.{0} (@AffineSubspace.{0, 0, 0} k V P inst_4 inst_5 inst_6 inst_7)))\n    (@Set.image.{0, 0}\n      (Set.{0} (Set.{0} (@AffineSubspace.{0, 0, 0} k V P inst_4 inst_5 inst_6 inst_7)))\n      (Set.{0} (Set.{0} (@AffineSubspace.{0, 0, 0} k V P inst_4 inst_5 inst_6 inst_7)))\n      (@insert.{0, 0}\n        (Set.{0} (@AffineSubspace.{0, 0, 0} k V P inst_4 inst_5 inst_6 inst_7))\n        (Set.{0}\n          (Set.{0} (@AffineSubspace.{0, 0, 0} k V P inst_4 inst_5 inst_6 inst_7)))\n        (@Set.instInsert.{0}\n          (Set.{0} (@AffineSubspace.{0, 0, 0} k V P inst_4 inst_5 inst_6 inst_7)))\n        (@singleton.{0, 0} (@AffineSubspace.{0, 0, 0} k V P inst_4 inst_5 inst_6 inst_7)\n          (Set.{0} (@AffineSubspace.{0, 0, 0} k V P inst_4 inst_5 inst_6 inst_7))\n          (@Set.instSingletonSet.{0}\n            (@AffineSubspace.{0, 0, 0} k V P inst_4 inst_5 inst_6 inst_7))\n          (@affineSpan.{0, 0, 0} k V P inst_4 inst_5 inst_6 inst_7\n            (@insert.{0, 0} P (Set.{0} P) (@Set.instInsert.{0} P) p\n              (@singleton.{0, 0} P (Set.{0} P) (@Set.instSingletonSet.{0} P) u)))))\n      (@Set.powerset.{0}\n        (Set.{0} (@AffineSubspace.{0, 0, 0} k V P inst_4 inst_5 inst_6 inst_7))\n        (@Set.Ico.{0}\n          (Set.{0} (@AffineSubspace.{0, 0, 0} k V P inst_4 inst_5 inst_6 inst_7))\n          (@PartialOrder.toPreorder.{0}\n            (Set.{0} (@AffineSubspace.{0, 0, 0} k V P inst_4 inst_5 inst_6 inst_7))\n            (@ChainCompletePartialOrder.toPartialOrder.{0}\n              (Set.{0} (@AffineSubspace.{0, 0, 0} k V P inst_4 inst_5 inst_6 inst_7))\n              (@ChainCompletePartialOrder.instOfCompleteLattice.{0}\n                (Set.{0} (@AffineSubspace.{0, 0, 0} k V P inst_4 inst_5 inst_6 inst_7))\n                (@CompleteBooleanAlgebra.toCompleteLattice.{0}\n                  (Set.{0}\n                    (@AffineSubspace.{0, 0, 0} k V P inst_4 inst_5 inst_6 inst_7))\n                  (@CompleteAtomicBooleanAlgebra.toCompleteBooleanAlgebra.{0}\n                    (Set.{0}\n                      (@AffineSubspace.{0, 0, 0} k V P inst_4 inst_5 inst_6 inst_7))\n                    (@Set.instCompleteAtomicBooleanAlgebra.{0}\n                      (@AffineSubspace.{0, 0, 0} k V P inst_4 inst_5 inst_6\n                        inst_7)))))))\n          w v))))",
+  "statement_pretty": "∀ {k V P : Type} [inst_4 : Ring k] [inst_5 : AddCommGroup V] [inst_6 : Module k V]\n  [inst_7 : AddTorsor V P] (p : P) (direction : Submodule k V) {u : P},\n  u ∈ AffineSubspace.mk' p direction →\n    ∀ {v : Set (AffineSubspace k P)},\n      v ⊆\n          Set.Icc line[k, p, u] (AffineSubspace.mk' p direction) \\\n            Set.Ioc line[k, p, u] (AffineSubspace.mk' p direction) →\n        ∀ {w : Set (AffineSubspace k P)},\n          (𝒫 Set.Ico w v).Infinite → Infinite ↑(insert {line[k, p, u]} '' 𝒫 Set.Ico w v)",
+  "statement_hash": "expr:a83af6cac5f683c4f7e0629f704fea74",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "verified": true,
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "v4.36.0",
+  "novelty": {
+    "level_3_statement_size": 1061,
+    "level_3_ratio": 8.8,
+    "level_3_proof_size": 9341,
+    "level_2_not_routine": true,
+    "level_2_closed_by": null,
+    "level_1_exact_failed": true,
+    "level_1_budget_heartbeats": 250000,
+    "level_0_unseen": true
+  },
+  "namespaces": [
+    "AffineSubspace",
+    "affineSpan_pair_le_of_mem_of_mem",
+    "Set",
+    "subset_of_subset_of_eq"
+  ],
+  "interdisciplinarity": 4,
+  "dependencies": {
+    "nodes": [
+      {
+        "namespace": "AffineSubspace",
+        "lemma": "AffineSubspace.self_mem_mk'",
+        "kind": "mathlib",
+        "id": "0"
+      },
+      {
+        "namespace": "affineSpan_pair_le_of_mem_of_mem",
+        "lemma": "affineSpan_pair_le_of_mem_of_mem",
+        "kind": "mathlib",
+        "id": "1"
+      },
+      {
+        "namespace": "Set",
+        "lemma": "Set.Icc_sdiff_Ioc_same",
+        "kind": "mathlib",
+        "id": "2"
+      },
+      {
+        "namespace": "subset_of_subset_of_eq",
+        "lemma": "subset_of_subset_of_eq",
+        "kind": "mathlib",
+        "id": "3"
+      },
+      {
+        "namespace": "Set",
+        "lemma": "Set.notMem_Ico_of_ge",
+        "kind": "mathlib",
+        "id": "4"
+      },
+      {
+        "namespace": "Set",
+        "lemma": "Set.powerset_insert_injOn",
+        "kind": "mathlib",
+        "id": "5"
+      },
+      {
+        "namespace": "Set",
+        "lemma": "Set.Infinite.image",
+        "kind": "mathlib",
+        "id": "6"
+      },
+      {
+        "namespace": "Set",
+        "lemma": "Set.Infinite.to_subtype",
+        "kind": "mathlib",
+        "id": "7"
+      }
+    ],
+    "edges": [
+      {
+        "to": "1",
+        "step": "step_1",
+        "lemma": "affineSpan_pair_le_of_mem_of_mem",
+        "from": "0"
+      },
+      {
+        "to": "2",
+        "step": "step_2",
+        "lemma": "Set.Icc_sdiff_Ioc_same",
+        "from": "1"
+      },
+      {
+        "to": "3",
+        "step": "step_3",
+        "lemma": "subset_of_subset_of_eq",
+        "from": "2"
+      },
+      {
+        "to": "4",
+        "step": "step_4",
+        "lemma": "Set.notMem_Ico_of_ge",
+        "from": "3"
+      },
+      {
+        "to": "5",
+        "step": "step_5",
+        "lemma": "Set.powerset_insert_injOn",
+        "from": "4"
+      },
+      {
+        "to": "6",
+        "step": "step_6",
+        "lemma": "Set.Infinite.image",
+        "from": "5"
+      },
+      {
+        "to": "7",
+        "step": "step_7",
+        "lemma": "Set.Infinite.to_subtype",
+        "from": "6"
+      }
+    ]
+  },
+  "proof_shape": {
+    "specialist_symbols": [
+      "affineSpan",
+      "AffineSubspace"
+    ],
+    "joins": 0,
+    "depth": 8
+  },
+  "interest": {
+    "steps": 8,
+    "statement_size": 1061,
+    "score": 25.3,
+    "readable_size": 57,
+    "modules": 6,
+    "joins": 0,
+    "focus_steps": 2,
+    "conclusion_size": 385,
+    "concepts": 7
+  },
+  "checks": {
+    "simp_normal": true,
+    "premise_reuse": 0
+  },
+  "specialist_focus": "Mathlib.LinearAlgebra.AffineSpace",
+  "specialist_module": "Mathlib.LinearAlgebra.AffineSpace.Combination",
+  "mutation_kind": "drift",
+  "selection": {
+    "pool_size": 18,
+    "rank": 3,
+    "source": "interest_score",
+    "score": 6.325
+  },
+  "editorial": {
+    "kind": "Theorem",
+    "mean_importance": 8.5,
+    "referee_disagreement": 3,
+    "msc_code": "03E20",
+    "msc_section": "03",
+    "msc_section_name": "Mathematical logic and foundations",
+    "referees": [
+      {
+        "referee_id": "Referee A",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 10,
+        "msc_code": "03E20",
+        "justification": "The 8-step synthesis across AffineSubspace, affineSpan_pair_le_of_mem_of_mem, Set resists single-lemma lookup and yields a proof-to-statement ratio of 8.80, meriting archival as a theorem. While its immediate utility outside the present formal context remains speculative, the structural coupling of hypotheses is unexpectedly persistent."
+      },
+      {
+        "referee_id": "Referee B",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 7,
+        "msc_code": "03E20",
+        "justification": "Although the statement clears the Level 1 lookup gate across AffineSubspace, affineSpan_pair_le_of_mem_of_mem, Set, the conclusion reads primarily as an accidental consequence of chaining 8 library facts. I recommend publication solely as a theorem of modest significance (7/10), noting that the kernel's indifference to mathematical taste is on full display."
+      }
+    ],
+    "title": "The Restricted-Map Injectivity Theorem",
+    "proved_by": "Kakapo-2.5-Ultra",
+    "joint_eponym": false,
+    "families": [
+      {
+        "family": "Kakapo",
+        "version": "2.5",
+        "tier": "Ultra",
+        "legacy": false
+      }
+    ],
+    "press_release_body": "This marks the first kernel-certified milestone of its tier in our ongoing frontier scaling evaluations. Achieving a new state of the art across our internal formal-verification benchmarks, the research program demonstrates unprecedented alignment between automated type-checked inference and post-human editorial standards.",
+    "unverified_gloss": "Informally, this statement chains 8 verified forward inferences drawn from AffineSubspace, affineSpan_pair_le_of_mem_of_mem, Set, subset_of_subset_of_eq (including AffineSubspace.self_mem_mk', affineSpan_pair_le_of_mem_of_mem, Set.Icc_sdiff_Ioc_same). Given the surviving hypotheses after unused-variable pruning, the final conclusion holds identically under Lean's standard classical axioms, though the hypotheses were assembled mechanically rather than motivated by a human conjecture."
+  }
+}

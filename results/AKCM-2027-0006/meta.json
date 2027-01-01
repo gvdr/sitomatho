@@ -1,0 +1,203 @@
+{
+  "id": "AKCM-2027-0006",
+  "issue": null,
+  "generated_at": "2027-01-01T10:56:28Z",
+  "generator": "A",
+  "seed": 1798821931,
+  "steps_requested": 15,
+  "steps_taken": 7,
+  "interdisciplinary_bias": 2.2,
+  "theorem_name": "akcm_2027_0006",
+  "statement_lean": "theorem akcm_2027_0006\n    (c : Cardinal.{0})\n    (h_2 : @LT.lt.{1} Cardinal.{0}\n  (@Preorder.toLT.{1} Cardinal.{0}\n    (@PartialOrder.toPreorder.{1} Cardinal.{0} Cardinal.partialOrder.{0}))\n  (Cardinal.preBeth.{0} c.ord) Cardinal.aleph0.{0})\n    (h_3 : @Ne.{1} Nat\n  (@DFunLike.coe.{2, 2, 1}\n    (@MonoidWithZeroHom.{1, 0} Cardinal.{0} Nat\n      (@instMulZeroOneClassOfSemiring.{1} Cardinal.{0}\n        (@CommSemiring.toSemiring.{1} Cardinal.{0} Cardinal.commSemiring.{0}))\n      Nat.instMulZeroOneClass)\n    Cardinal.{0} (fun x ↦ Nat)\n    (@MonoidWithZeroHom.funLike.{1, 0} Cardinal.{0} Nat\n      (@instMulZeroOneClassOfSemiring.{1} Cardinal.{0}\n        (@CommSemiring.toSemiring.{1} Cardinal.{0} Cardinal.commSemiring.{0}))\n      Nat.instMulZeroOneClass)\n    Cardinal.toNat.{0} c)\n  (@Bot.bot.{0} Nat\n    (@OrderBot.toBot.{0} Nat\n      (@Preorder.toLE.{0} Nat\n        (@PartialOrder.toPreorder.{0} Nat Nat.instPartialOrder))\n      Nat.instOrderBot))) :\n    @Function.Injective.{1, 1} Nat Nat fun a ↦\n  @HMul.hMul.{0, 0, 0} Nat Nat Nat (@instHMul.{0} Nat instMulNat) a\n    (@DFunLike.coe.{2, 2, 1}\n      (@MonoidWithZeroHom.{1, 0} Cardinal.{0} Nat\n        (@instMulZeroOneClassOfSemiring.{1} Cardinal.{0}\n          (@CommSemiring.toSemiring.{1} Cardinal.{0} Cardinal.commSemiring.{0}))\n        Nat.instMulZeroOneClass)\n      Cardinal.{0} (fun x ↦ Nat)\n      (@MonoidWithZeroHom.funLike.{1, 0} Cardinal.{0} Nat\n        (@instMulZeroOneClassOfSemiring.{1} Cardinal.{0}\n          (@CommSemiring.toSemiring.{1} Cardinal.{0} Cardinal.commSemiring.{0}))\n        Nat.instMulZeroOneClass)\n      Cardinal.toNat.{0} (Cardinal.preBeth.{0} c.ord))",
+  "statement_pretty": "∀ (c : Cardinal),\n  Cardinal.preBeth c.ord < Cardinal.aleph0 →\n    Cardinal.toNat c ≠ ⊥ →\n      Function.Injective fun a ↦ a * Cardinal.toNat (Cardinal.preBeth c.ord)",
+  "statement_hash": "expr:8e1f8e3429b0fde2496eefc4fe9ff872",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "verified": true,
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "v4.36.0",
+  "novelty": {
+    "level_3_statement_size": 171,
+    "level_3_ratio": 7.75,
+    "level_3_proof_size": 1325,
+    "level_2_not_routine": true,
+    "level_2_closed_by": null,
+    "level_1_exact_failed": true,
+    "level_1_budget_heartbeats": 250000,
+    "level_0_unseen": true
+  },
+  "namespaces": [
+    "Cardinal",
+    "ne_bot_of_le_ne_bot",
+    "IsRegular",
+    "IsLeftRegular",
+    "mul_left_injective₀"
+  ],
+  "interdisciplinarity": 5,
+  "dependencies": {
+    "nodes": [
+      {
+        "namespace": "Cardinal",
+        "lemma": "Cardinal.le_preBeth_ord",
+        "kind": "mathlib",
+        "id": "0"
+      },
+      {
+        "namespace": "Cardinal",
+        "lemma": "Cardinal.toNat_le_toNat",
+        "kind": "mathlib",
+        "id": "1"
+      },
+      {
+        "namespace": "ne_bot_of_le_ne_bot",
+        "lemma": "ne_bot_of_le_ne_bot",
+        "kind": "mathlib",
+        "id": "2"
+      },
+      {
+        "namespace": "IsRegular",
+        "lemma": "IsRegular.of_ne_zero",
+        "kind": "mathlib",
+        "id": "7"
+      },
+      {
+        "namespace": "IsRegular",
+        "lemma": "IsRegular.left",
+        "kind": "mathlib",
+        "id": "12"
+      },
+      {
+        "namespace": "IsLeftRegular",
+        "lemma": "IsLeftRegular.ne_zero",
+        "kind": "mathlib",
+        "id": "13"
+      },
+      {
+        "namespace": "mul_left_injective₀",
+        "lemma": "mul_left_injective₀",
+        "kind": "mathlib",
+        "id": "14"
+      }
+    ],
+    "edges": [
+      {
+        "to": "1",
+        "step": "step_1",
+        "lemma": "Cardinal.toNat_le_toNat",
+        "from": "0"
+      },
+      {
+        "to": "2",
+        "step": "step_2",
+        "lemma": "ne_bot_of_le_ne_bot",
+        "from": "1"
+      },
+      {
+        "to": "7",
+        "step": "step_7",
+        "lemma": "IsRegular.of_ne_zero",
+        "from": "2"
+      },
+      {
+        "to": "12",
+        "step": "step_12",
+        "lemma": "IsRegular.left",
+        "from": "7"
+      },
+      {
+        "to": "13",
+        "step": "step_13",
+        "lemma": "IsLeftRegular.ne_zero",
+        "from": "12"
+      },
+      {
+        "to": "14",
+        "step": "step_14",
+        "lemma": "mul_left_injective₀",
+        "from": "13"
+      }
+    ]
+  },
+  "proof_shape": {
+    "specialist_symbols": [
+      "Cardinal",
+      "Cardinal.commSemiring",
+      "Cardinal.toNat",
+      "Cardinal.preBeth"
+    ],
+    "joins": 0,
+    "depth": 7
+  },
+  "interest": {
+    "steps": 7,
+    "statement_size": 171,
+    "score": 22.84,
+    "readable_size": 23,
+    "modules": 6,
+    "joins": 0,
+    "focus_steps": 2,
+    "conclusion_size": 75,
+    "concepts": 5
+  },
+  "checks": {
+    "simp_normal": true,
+    "premise_reuse": 0
+  },
+  "specialist_focus": "Mathlib.SetTheory.Cardinal",
+  "specialist_module": "Mathlib.SetTheory.Cardinal.Aleph",
+  "mutation_kind": "explore",
+  "selection": {
+    "pool_size": 18,
+    "rank": 6,
+    "source": "interest_score",
+    "score": 5.71
+  },
+  "editorial": {
+    "kind": "Theorem",
+    "mean_importance": 9.0,
+    "referee_disagreement": 0,
+    "msc_code": "03B05",
+    "msc_section": "03",
+    "msc_section_name": "Mathematical logic and foundations",
+    "referees": [
+      {
+        "referee_id": "Referee A",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 9,
+        "msc_code": "03B05",
+        "justification": "The 7-step synthesis across Cardinal, ne_bot_of_le_ne_bot, IsRegular resists single-lemma lookup and yields a proof-to-statement ratio of 7.75, meriting archival as a theorem. While its immediate utility outside the present formal context remains speculative, the structural coupling of hypotheses is unexpectedly persistent."
+      },
+      {
+        "referee_id": "Referee B",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 9,
+        "msc_code": "03B05",
+        "justification": "Although the statement clears the Level 1 lookup gate across Cardinal, ne_bot_of_le_ne_bot, IsRegular, the conclusion reads primarily as an accidental consequence of chaining 7 library facts. I recommend publication solely as a theorem of modest significance (9/10), noting that the kernel's indifference to mathematical taste is on full display."
+      }
+    ],
+    "title": "The Cardinal Mul Left Injective₀ Inequality",
+    "proved_by": "Noumenon-5.9-Ultra & Chiaroscuro-1.9-mini-high",
+    "joint_eponym": true,
+    "families": [
+      {
+        "family": "Noumenon",
+        "version": "5.9",
+        "tier": "Ultra",
+        "legacy": false
+      },
+      {
+        "family": "Chiaroscuro",
+        "version": "1.9",
+        "tier": "mini-high",
+        "legacy": false
+      }
+    ],
+    "press_release_body": "This marks the first kernel-certified milestone of its tier in our ongoing frontier scaling evaluations. Achieving a new state of the art across our internal formal-verification benchmarks, the research program demonstrates unprecedented alignment between automated type-checked inference and post-human editorial standards.",
+    "unverified_gloss": "Informally, this statement chains 7 verified forward inferences drawn from Cardinal, ne_bot_of_le_ne_bot, IsRegular, IsLeftRegular (including Cardinal.le_preBeth_ord, Cardinal.toNat_le_toNat, ne_bot_of_le_ne_bot). Given the surviving hypotheses after unused-variable pruning, the final conclusion holds identically under Lean's standard classical axioms, though the hypotheses were assembled mechanically rather than motivated by a human conjecture."
+  }
+}
