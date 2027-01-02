@@ -1,0 +1,183 @@
+{
+  "id": "AKCM-2027-0008",
+  "issue": null,
+  "generated_at": "2027-01-02T10:04:38Z",
+  "generator": "A",
+  "seed": 1798898209,
+  "steps_requested": 10,
+  "steps_taken": 6,
+  "interdisciplinary_bias": 2.2,
+  "theorem_name": "akcm_2027_0008",
+  "statement_lean": "theorem akcm_2027_0008\n    {k : Type}\n    {V : Type}\n    {P : Type}\n    [inst_4 : DivisionRing.{0} k]\n    [inst_5 : AddCommGroup.{0} V]\n    [inst_6 : @Module.{0, 0} k V (@Ring.toSemiring.{0} k (@DivisionRing.toRing.{0} k inst_4))\n  (@AddCommGroup.toAddCommMonoid.{0} V inst_5)]\n    [inst_7 : @AddTorsor.{0, 0} V P (@AddCommGroup.toAddGroup.{0} V inst_5)]\n    [inst_8 : @CharZero.{0} k\n  (@AddGroupWithOne.toAddMonoidWithOne.{0} k\n    (@Ring.toAddGroupWithOne.{0} k (@DivisionRing.toRing.{0} k inst_4)))]\n    {n : Nat}\n    (s : @Affine.Simplex.{0, 0, 0} k V P (@DivisionRing.toRing.{0} k inst_4) inst_5 inst_6\n  inst_7 n)\n    {u : P}\n    {v : P}\n    (h_13 : @Ne.{1} P (@Affine.Simplex.centroid.{0, 0, 0} k V P inst_4 inst_5 inst_6 inst_7 n s)\n  v)\n    (h_14 : u ∉\n  @affineSpan.{0, 0, 0} k V P (@DivisionRing.toRing.{0} k inst_4) inst_5 inst_6\n    inst_7\n    (@Set.range.{0, 1} P\n      (Fin\n        (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat) n\n          (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))\n      (@Affine.Simplex.points.{0, 0, 0} k V P (@DivisionRing.toRing.{0} k inst_4)\n        inst_5 inst_6 inst_7 n s)))\n    (h_15 : @Membership.mem.{0, 0} P\n  (@AffineSubspace.{0, 0, 0} k V P (@DivisionRing.toRing.{0} k inst_4) inst_5 inst_6\n    inst_7)\n  (@SetLike.instMembership.{0, 0}\n    (@AffineSubspace.{0, 0, 0} k V P (@DivisionRing.toRing.{0} k inst_4) inst_5\n      inst_6 inst_7)\n    P\n    (@AffineSubspace.instSetLike.{0, 0, 0} k V P (@DivisionRing.toRing.{0} k inst_4)\n      inst_5 inst_6 inst_7))\n  (@affineSpan.{0, 0, 0} k V P (@DivisionRing.toRing.{0} k inst_4) inst_5 inst_6\n    inst_7\n    (@Set.range.{0, 1} P\n      (Fin\n        (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat) n\n          (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))\n      (@Affine.Simplex.points.{0, 0, 0} k V P (@DivisionRing.toRing.{0} k inst_4)\n        inst_5 inst_6 inst_7 n s)))\n  v)\n    (w : Set.{0}\n  (Fin\n    (Nat.succ\n          (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0)))).succ.succ)) :\n    @Function.Surjective.{1, 1} (Setoid.{1} P)\n  (Setoid.{1}\n    (@Set.Elem.{0}\n      (Fin\n        (Nat.succ\n              (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0)))).succ.succ)\n      w))\n  (@Setoid.comap.{0, 0}\n    (@Set.Elem.{0}\n      (Fin\n        (Nat.succ\n              (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0)))).succ.succ)\n      w)\n    P\n    (@Set.domRestrict.{0, 0}\n      (Fin\n        (Nat.succ\n              (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0)))).succ.succ)\n      (fun a ↦ P) w\n      (@Matrix.vecCons.{0} P\n        (Nat.succ (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0)))).succ u\n        (@Matrix.vecCons.{0} P\n          (Nat.succ (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0))))\n          (@Affine.Simplex.centroid.{0, 0, 0} k V P inst_4 inst_5 inst_6 inst_7 n s)\n          (@Matrix.vecCons.{0} P\n            (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0))) v\n            (@Matrix.vecEmpty.{0} P))))))",
+  "statement_pretty": "∀ {k V P : Type} [inst_4 : DivisionRing k] [inst_5 : AddCommGroup V] [inst_6 : Module k V]\n  [inst_7 : AddTorsor V P] [inst_8 : CharZero k] {n : ℕ} (s : Affine.Simplex k P n)\n  {u v : P},\n  s.centroid ≠ v →\n    u ∉ affineSpan k (Set.range s.points) →\n      v ∈ affineSpan k (Set.range s.points) →\n        ∀ (w : Set (Fin (Nat.succ 0).succ.succ)),\n          Function.Surjective (Setoid.comap (w.domRestrict ![u, s.centroid, v]))",
+  "statement_hash": "expr:3473e303dcf3c72a75d2a4dc1b5b0c3a",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "verified": true,
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "v4.36.0",
+  "novelty": {
+    "level_3_statement_size": 607,
+    "level_3_ratio": 1.77,
+    "level_3_proof_size": 1073,
+    "level_2_not_routine": true,
+    "level_2_closed_by": null,
+    "level_1_exact_failed": true,
+    "level_1_budget_heartbeats": 250000,
+    "level_0_unseen": true
+  },
+  "namespaces": [
+    "Affine",
+    "affineIndependent_of_ne_of_notMem_of_mem_of_mem",
+    "AffineIndependent",
+    "AffineIndepOn",
+    "Set",
+    "Setoid"
+  ],
+  "interdisciplinarity": 6,
+  "dependencies": {
+    "nodes": [
+      {
+        "namespace": "Affine",
+        "lemma": "Affine.Simplex.centroid_mem_affineSpan",
+        "kind": "mathlib",
+        "id": "0"
+      },
+      {
+        "namespace": "affineIndependent_of_ne_of_notMem_of_mem_of_mem",
+        "lemma": "affineIndependent_of_ne_of_notMem_of_mem_of_mem",
+        "kind": "mathlib",
+        "id": "2"
+      },
+      {
+        "namespace": "AffineIndependent",
+        "lemma": "AffineIndependent.affineIndepOn",
+        "kind": "mathlib",
+        "id": "3"
+      },
+      {
+        "namespace": "AffineIndepOn",
+        "lemma": "AffineIndepOn.injOn",
+        "kind": "mathlib",
+        "id": "4"
+      },
+      {
+        "namespace": "Set",
+        "lemma": "Set.InjOn.injective",
+        "kind": "mathlib",
+        "id": "5"
+      },
+      {
+        "namespace": "Setoid",
+        "lemma": "Setoid.comap_surjective",
+        "kind": "mathlib",
+        "id": "6"
+      }
+    ],
+    "edges": [
+      {
+        "to": "2",
+        "step": "step_2",
+        "lemma": "affineIndependent_of_ne_of_notMem_of_mem_of_mem",
+        "from": "0"
+      },
+      {
+        "to": "3",
+        "step": "step_3",
+        "lemma": "AffineIndependent.affineIndepOn",
+        "from": "2"
+      },
+      {
+        "to": "4",
+        "step": "step_4",
+        "lemma": "AffineIndepOn.injOn",
+        "from": "3"
+      },
+      {
+        "to": "5",
+        "step": "step_5",
+        "lemma": "Set.InjOn.injective",
+        "from": "4"
+      },
+      {
+        "to": "6",
+        "step": "step_6",
+        "lemma": "Setoid.comap_surjective",
+        "from": "5"
+      }
+    ]
+  },
+  "proof_shape": {
+    "specialist_symbols": [
+      "Affine.Simplex.centroid"
+    ],
+    "joins": 0,
+    "depth": 6
+  },
+  "interest": {
+    "steps": 6,
+    "statement_size": 607,
+    "score": 23.97,
+    "readable_size": 47,
+    "modules": 4,
+    "joins": 0,
+    "focus_steps": 4,
+    "conclusion_size": 173,
+    "concepts": 6
+  },
+  "checks": {
+    "simp_normal": true,
+    "premise_reuse": 0
+  },
+  "specialist_focus": "Mathlib.LinearAlgebra.AffineSpace",
+  "specialist_module": "Mathlib.LinearAlgebra.AffineSpace.FiniteDimensional",
+  "mutation_kind": "drift",
+  "selection": {
+    "pool_size": 6,
+    "rank": 2,
+    "source": "interest_score",
+    "score": 5.9925
+  },
+  "editorial": {
+    "kind": "Theorem",
+    "mean_importance": 7.0,
+    "referee_disagreement": 2,
+    "msc_code": "03E20",
+    "msc_section": "03",
+    "msc_section_name": "Mathematical logic and foundations",
+    "referees": [
+      {
+        "referee_id": "Referee A",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 8,
+        "msc_code": "03E20",
+        "justification": "The 6-step synthesis across Affine, affineIndependent_of_ne_of_notMem_of_mem_of_mem, AffineIndependent resists single-lemma lookup and yields a proof-to-statement ratio of 1.77, meriting archival as a theorem. While its immediate utility outside the present formal context remains speculative, the structural coupling of hypotheses is unexpectedly persistent."
+      },
+      {
+        "referee_id": "Referee B",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 6,
+        "msc_code": "03E20",
+        "justification": "Although the statement clears the Level 1 lookup gate across Affine, affineIndependent_of_ne_of_notMem_of_mem_of_mem, AffineIndependent, the conclusion reads primarily as an accidental consequence of chaining 6 library facts. I recommend publication solely as a theorem of modest significance (6/10), noting that the kernel's indifference to mathematical taste is on full display."
+      }
+    ],
+    "title": "The Restricted-Map Injectivity Theorem",
+    "proved_by": "Boreal-3.5-Thinking",
+    "joint_eponym": false,
+    "families": [
+      {
+        "family": "Boreal",
+        "version": "3.5",
+        "tier": "Thinking",
+        "legacy": false
+      }
+    ],
+    "press_release_body": "This marks the first kernel-certified milestone of its tier in our ongoing frontier scaling evaluations. Achieving a new state of the art across our internal formal-verification benchmarks, the research program demonstrates unprecedented alignment between automated type-checked inference and post-human editorial standards.",
+    "unverified_gloss": "Informally, this statement chains 6 verified forward inferences drawn from Affine, affineIndependent_of_ne_of_notMem_of_mem_of_mem, AffineIndependent, AffineIndepOn (including Affine.Simplex.centroid_mem_affineSpan, affineIndependent_of_ne_of_notMem_of_mem_of_mem, AffineIndependent.affineIndepOn). Given the surviving hypotheses after unused-variable pruning, the final conclusion holds identically under Lean's standard classical axioms, though the hypotheses were assembled mechanically rather than motivated by a human conjecture."
+  }
+}

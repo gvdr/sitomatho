@@ -1,0 +1,188 @@
+{
+  "id": "AKCM-2027-0007",
+  "issue": null,
+  "generated_at": "2027-01-02T10:04:36Z",
+  "generator": "A",
+  "seed": 1798921416,
+  "steps_requested": 10,
+  "steps_taken": 6,
+  "interdisciplinary_bias": 2.2,
+  "theorem_name": "akcm_2027_0007",
+  "statement_lean": "theorem akcm_2027_0007\n    {k : Type}\n    {V : Type}\n    {P : Type}\n    [inst_4 : Ring.{0} k]\n    [inst_5 : AddCommGroup.{0} V]\n    [inst_6 : @Module.{0, 0} k V (@Ring.toSemiring.{0} k inst_4)\n  (@AddCommGroup.toAddCommMonoid.{0} V inst_5)]\n    [inst_7 : @AddTorsor.{0, 0} V P (@AddCommGroup.toAddGroup.{0} V inst_5)]\n    {ι : Type}\n    [inst_9 : Nontrivial.{0} k]\n    {p : ι → P}\n    (ha : @AffineIndependent.{0, 0, 0, 0} k V P inst_4 inst_5 inst_6 inst_7 ι p)\n    (u : Set.{0} P)\n    (h_13 : @Set.Nontrivial.{0} ι (@Set.preimage.{0, 0} ι P p u))\n    {v : P} :\n    @RightDvd.{0} k\n  (@Monoid.toSemigroup.{0} k (@Semiring.toMonoid.{0} k (@Ring.toSemiring.{0} k inst_4)))\n  (@Finset.weightedVSubVSubWeights.{0, 0} k inst_4 (Set.{0} P) (@Set.decidableEq.{0} P)\n    u (@singleton.{0, 0} P (Set.{0} P) (@Set.instSingletonSet.{0} P) v)\n    (@singleton.{0, 0} P (Set.{0} P) (@Set.instSingletonSet.{0} P) v))\n  (@Neg.neg.{0} k\n    (@NegZeroClass.toNeg.{0} k\n      (@SubNegZeroMonoid.toNegZeroClass.{0} k\n        (@SubtractionMonoid.toSubNegZeroMonoid.{0} k\n          (@SubtractionCommMonoid.toSubtractionMonoid.{0} k\n            (@AddCommGroup.toDivisionAddCommMonoid.{0} k\n              (@Ring.toAddCommGroup.{0} k inst_4))))))\n    (@OfNat.ofNat.{0} k (nat_lit 1)\n      (@One.toOfNat1.{0} k\n        (@AddMonoidWithOne.toOne.{0} k\n          (@AddGroupWithOne.toAddMonoidWithOne.{0} k\n            (@Ring.toAddGroupWithOne.{0} k inst_4))))))",
+  "statement_pretty": "∀ {k V P : Type} [inst_4 : Ring k] [inst_5 : AddCommGroup V] [inst_6 : Module k V]\n  [inst_7 : AddTorsor V P] {ι : Type} [inst_9 : Nontrivial k] {p : ι → P},\n  AffineIndependent k p →\n    ∀ (u : Set P),\n      (p ⁻¹' u).Nontrivial → ∀ {v : P}, Finset.weightedVSubVSubWeights k u {v} {v} ∣ᵣ -1",
+  "statement_hash": "expr:86057a66dce479c858ba198819f3f958",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "verified": true,
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "v4.36.0",
+  "novelty": {
+    "level_3_statement_size": 209,
+    "level_3_ratio": 1.62,
+    "level_3_proof_size": 339,
+    "level_2_not_routine": true,
+    "level_2_closed_by": null,
+    "level_1_exact_failed": true,
+    "level_1_budget_heartbeats": 250000,
+    "level_0_unseen": true
+  },
+  "namespaces": [
+    "AffineIndependent",
+    "Set",
+    "ne_of_not_subset",
+    "Finset",
+    "RightDvd"
+  ],
+  "interdisciplinarity": 5,
+  "dependencies": {
+    "nodes": [
+      {
+        "namespace": "AffineIndependent",
+        "lemma": "AffineIndependent.injective",
+        "kind": "mathlib",
+        "id": "0"
+      },
+      {
+        "namespace": "Set",
+        "lemma": "Set.nontrivial_of_preimage",
+        "kind": "mathlib",
+        "id": "1"
+      },
+      {
+        "namespace": "Set",
+        "lemma": "Set.Nontrivial.not_subset_singleton",
+        "kind": "mathlib",
+        "id": "3"
+      },
+      {
+        "namespace": "ne_of_not_subset",
+        "lemma": "ne_of_not_subset",
+        "kind": "mathlib",
+        "id": "4"
+      },
+      {
+        "namespace": "Finset",
+        "lemma": "Finset.weightedVSubVSubWeights_apply_right",
+        "kind": "mathlib",
+        "id": "5"
+      },
+      {
+        "namespace": "RightDvd",
+        "lemma": "RightDvd.of_eq",
+        "kind": "mathlib",
+        "id": "6"
+      }
+    ],
+    "edges": [
+      {
+        "to": "1",
+        "step": "step_1",
+        "lemma": "Set.nontrivial_of_preimage",
+        "from": "0"
+      },
+      {
+        "to": "3",
+        "step": "step_3",
+        "lemma": "Set.Nontrivial.not_subset_singleton",
+        "from": "1"
+      },
+      {
+        "to": "4",
+        "step": "step_4",
+        "lemma": "ne_of_not_subset",
+        "from": "3"
+      },
+      {
+        "to": "5",
+        "step": "step_5",
+        "lemma": "Finset.weightedVSubVSubWeights_apply_right",
+        "from": "4"
+      },
+      {
+        "to": "6",
+        "step": "step_6",
+        "lemma": "RightDvd.of_eq",
+        "from": "5"
+      }
+    ]
+  },
+  "proof_shape": {
+    "specialist_symbols": [
+      "Finset.weightedVSubVSubWeights"
+    ],
+    "joins": 0,
+    "depth": 6
+  },
+  "interest": {
+    "steps": 6,
+    "statement_size": 209,
+    "score": 26.03,
+    "readable_size": 23,
+    "modules": 6,
+    "joins": 0,
+    "focus_steps": 2,
+    "conclusion_size": 115,
+    "concepts": 6
+  },
+  "checks": {
+    "simp_normal": true,
+    "premise_reuse": 0
+  },
+  "specialist_focus": "Mathlib.LinearAlgebra.AffineSpace",
+  "specialist_module": "Mathlib.LinearAlgebra.AffineSpace.FiniteDimensional",
+  "mutation_kind": "drift",
+  "selection": {
+    "pool_size": 6,
+    "rank": 1,
+    "source": "interest_score",
+    "score": 6.5075
+  },
+  "editorial": {
+    "kind": "Theorem",
+    "mean_importance": 8.0,
+    "referee_disagreement": 0,
+    "msc_code": "05A10",
+    "msc_section": "05",
+    "msc_section_name": "Combinatorics",
+    "referees": [
+      {
+        "referee_id": "Referee A",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 8,
+        "msc_code": "05A10",
+        "justification": "The 6-step synthesis across AffineIndependent, Set, ne_of_not_subset resists single-lemma lookup and yields a proof-to-statement ratio of 1.62, meriting archival as a theorem. While its immediate utility outside the present formal context remains speculative, the structural coupling of hypotheses is unexpectedly persistent."
+      },
+      {
+        "referee_id": "Referee B",
+        "model": "offline-heuristic-referee",
+        "kind": "Theorem",
+        "importance": 8,
+        "msc_code": "05A10",
+        "justification": "Although the statement clears the Level 1 lookup gate across AffineIndependent, Set, ne_of_not_subset, the conclusion reads primarily as an accidental consequence of chaining 6 library facts. I recommend publication solely as a theorem of modest significance (8/10), noting that the kernel's indifference to mathematical taste is on full display."
+      }
+    ],
+    "title": "The Iterated Preimage Injectivity Theorem",
+    "proved_by": "Rhea-3.7-Turbo & Kakapo-2.5-Thinking",
+    "joint_eponym": true,
+    "families": [
+      {
+        "family": "Rhea",
+        "version": "3.7",
+        "tier": "Turbo",
+        "legacy": false
+      },
+      {
+        "family": "Kakapo",
+        "version": "2.5",
+        "tier": "Thinking",
+        "legacy": false
+      }
+    ],
+    "press_release_body": "This marks the first kernel-certified milestone of its tier in our ongoing frontier scaling evaluations. Achieving a new state of the art across our internal formal-verification benchmarks, the research program demonstrates unprecedented alignment between automated type-checked inference and post-human editorial standards.",
+    "unverified_gloss": "Informally, this statement chains 6 verified forward inferences drawn from AffineIndependent, Set, ne_of_not_subset, Finset (including AffineIndependent.injective, Set.nontrivial_of_preimage, Set.Nontrivial.not_subset_singleton). Given the surviving hypotheses after unused-variable pruning, the final conclusion holds identically under Lean's standard classical axioms, though the hypotheses were assembled mechanically rather than motivated by a human conjecture."
+  }
+}

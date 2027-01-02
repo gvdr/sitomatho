@@ -1,0 +1,154 @@
+{
+  "id": "AKCM-2027-0009",
+  "issue": null,
+  "generated_at": "2027-01-02T10:04:40Z",
+  "generator": "A",
+  "seed": 1798959889,
+  "steps_requested": 12,
+  "steps_taken": 4,
+  "interdisciplinary_bias": 2.2,
+  "theorem_name": "akcm_2027_0009",
+  "statement_lean": "theorem akcm_2027_0009\n    {C : Type}\n    [inst_2 : CategoryTheory.Category.{0, 0} C]\n    [inst_3 : @CategoryTheory.Limits.HasZeroObject.{0, 0} C inst_2]\n    [inst_4 : @CategoryTheory.Limits.HasZeroMorphisms.{0, 0} C inst_2]\n    {X : C}\n    (t : @CategoryTheory.Limits.IsTerminal.{0, 0} C inst_2 X)\n    (u : Opposite.{1} C) :\n    Nonempty.{1}\n  (Unique.{1}\n    (@Quiver.Hom.{0, 0} (Opposite.{1} C)\n      (@CategoryTheory.CategoryStruct.toQuiver.{0, 0} (Opposite.{1} C)\n        (@CategoryTheory.Category.toCategoryStruct.{0, 0} (Opposite.{1} C)\n          (@CategoryTheory.Category.opposite.{0, 0} C inst_2)))\n      u\n      (@Opposite.op.{1} C\n        (@OfNat.ofNat.{0} C (nat_lit 0)\n          (@Zero.toOfNat0.{0} C\n            (@CategoryTheory.Limits.HasZeroObject.zero'.{0, 0} C inst_2 inst_3))))))",
+  "statement_pretty": "∀ {C : Type} [inst_2 : CategoryTheory.Category C]\n  [inst_3 : CategoryTheory.Limits.HasZeroObject C]\n  [inst_4 : CategoryTheory.Limits.HasZeroMorphisms C] {X : C}\n  (t : CategoryTheory.Limits.IsTerminal X) (u : Cᵒᵖ), Nonempty (Unique (u ⟶ Opposite.op 0))",
+  "statement_hash": "expr:4ef3f861edcfb7dee8de5e7f1ca8c0ae",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "verified": true,
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "v4.36.0",
+  "novelty": {
+    "level_3_statement_size": 83,
+    "level_3_ratio": 15.48,
+    "level_3_proof_size": 1285,
+    "level_2_not_routine": true,
+    "level_2_closed_by": null,
+    "level_1_exact_failed": true,
+    "level_1_budget_heartbeats": 250000,
+    "level_0_unseen": true
+  },
+  "namespaces": [
+    "CategoryTheory"
+  ],
+  "interdisciplinarity": 1,
+  "dependencies": {
+    "nodes": [
+      {
+        "namespace": "CategoryTheory",
+        "lemma": "CategoryTheory.Limits.HasZeroObject.zeroIsoIsTerminal_hom",
+        "kind": "mathlib",
+        "id": "0"
+      },
+      {
+        "namespace": "CategoryTheory",
+        "lemma": "CategoryTheory.Limits.IsZero.of_mono_eq_zero",
+        "kind": "mathlib",
+        "id": "1"
+      },
+      {
+        "namespace": "CategoryTheory",
+        "lemma": "CategoryTheory.Limits.IsZero.op",
+        "kind": "mathlib",
+        "id": "5"
+      },
+      {
+        "namespace": "CategoryTheory",
+        "lemma": "CategoryTheory.Limits.IsZero.unique_from",
+        "kind": "mathlib",
+        "id": "6"
+      }
+    ],
+    "edges": [
+      {
+        "to": "1",
+        "step": "step_1",
+        "lemma": "CategoryTheory.Limits.IsZero.of_mono_eq_zero",
+        "from": "0"
+      },
+      {
+        "to": "5",
+        "step": "step_5",
+        "lemma": "CategoryTheory.Limits.IsZero.op",
+        "from": "1"
+      },
+      {
+        "to": "6",
+        "step": "step_6",
+        "lemma": "CategoryTheory.Limits.IsZero.unique_from",
+        "from": "5"
+      }
+    ]
+  },
+  "proof_shape": {
+    "specialist_symbols": [
+      "CategoryTheory.Limits.HasZeroObject.zero'"
+    ],
+    "joins": 0,
+    "depth": 4
+  },
+  "interest": {
+    "steps": 4,
+    "statement_size": 83,
+    "score": 16.7,
+    "readable_size": 13,
+    "modules": 2,
+    "joins": 0,
+    "focus_steps": 4,
+    "conclusion_size": 51,
+    "concepts": 3
+  },
+  "checks": {
+    "simp_normal": true,
+    "premise_reuse": 0
+  },
+  "specialist_focus": "Mathlib.CategoryTheory.Limits",
+  "specialist_module": "Mathlib.CategoryTheory.Limits.Preserves.Shapes.Biproducts",
+  "mutation_kind": "explore",
+  "selection": {
+    "pool_size": 6,
+    "rank": 6,
+    "source": "interest_score",
+    "score": 4.175
+  },
+  "editorial": {
+    "kind": "Proposition",
+    "mean_importance": 6.0,
+    "referee_disagreement": 2,
+    "msc_code": "18A05",
+    "msc_section": "18",
+    "msc_section_name": "Category theory; homological algebra",
+    "referees": [
+      {
+        "referee_id": "Referee A",
+        "model": "offline-heuristic-referee",
+        "kind": "Proposition",
+        "importance": 7,
+        "msc_code": "18A05",
+        "justification": "The 4-step synthesis across CategoryTheory resists single-lemma lookup and yields a proof-to-statement ratio of 15.48, meriting archival as a proposition. While its immediate utility outside the present formal context remains speculative, the structural coupling of hypotheses is unexpectedly persistent."
+      },
+      {
+        "referee_id": "Referee B",
+        "model": "offline-heuristic-referee",
+        "kind": "Lemma",
+        "importance": 5,
+        "msc_code": "18A05",
+        "justification": "Although the statement clears the Level 1 lookup gate across CategoryTheory, the conclusion reads primarily as an accidental consequence of chaining 4 library facts. I recommend publication solely as a lemma of modest significance (5/10), noting that the kernel's indifference to mathematical taste is on full display."
+      }
+    ],
+    "title": "The CategoryTheory Unique From Proposition",
+    "proved_by": "Tephra-1.6-Instruct",
+    "joint_eponym": false,
+    "families": [
+      {
+        "family": "Tephra",
+        "version": "1.6",
+        "tier": "Instruct",
+        "legacy": false
+      }
+    ],
+    "press_release_body": "This marks the first kernel-certified milestone of its tier in our ongoing frontier scaling evaluations. Achieving a new state of the art across our internal formal-verification benchmarks, the research program demonstrates unprecedented alignment between automated type-checked inference and post-human editorial standards.",
+    "unverified_gloss": "Informally, this statement chains 4 verified forward inferences drawn from CategoryTheory (including CategoryTheory.Limits.HasZeroObject.zeroIsoIsTerminal_hom, CategoryTheory.Limits.IsZero.of_mono_eq_zero, CategoryTheory.Limits.IsZero.op). Given the surviving hypotheses after unused-variable pruning, the final conclusion holds identically under Lean's standard classical axioms, though the hypotheses were assembled mechanically rather than motivated by a human conjecture."
+  }
+}
